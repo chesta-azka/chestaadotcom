@@ -46,6 +46,9 @@ import {
   ImageWithFallback,
 } from '../components/ui/DesignSystem';
 import FAQSchema from '../components/seo/FAQSchema';
+import LocationGeoFaqSection, {
+  getLocationGeoFaqItems,
+} from '../components/seo/LocationGeoFaqSection';
 import { buildWhatsAppLink, getWhatsAppCtaLabel } from '../lib/whatsapp';
 import { trackWaClick } from '../lib/analytics';
 import { parseLocalizedPath, toLocalizedHref } from '../lib/i18n';
@@ -471,6 +474,23 @@ export default function BlogPostPage() {
         : [],
     [post, bodyBlocks, hasSumberSection, isEn]
   );
+
+  // Compute the exact block index where H2 #8 ends (right before H2 #9, or at the end of bodyBlocks if H2 #8 is the last H2)
+  const h2EightEndBlockIndex = useMemo(() => {
+    let h2Count = 0;
+    let eighthH2Idx = -1;
+    for (let i = 0; i < bodyBlocks.length; i++) {
+      if (bodyBlocks[i].type === 'h2') {
+        h2Count++;
+        if (h2Count === 8) {
+          eighthH2Idx = i;
+        } else if (h2Count === 9) {
+          return i - 1;
+        }
+      }
+    }
+    return eighthH2Idx !== -1 ? bodyBlocks.length - 1 : -1;
+  }, [bodyBlocks]);
 
   // Thin Reading Progress Bar
   useEffect(() => {
@@ -1031,215 +1051,218 @@ export default function BlogPostPage() {
 
             <div className="space-y-5 text-[#5B5675] text-[15.5px] md:text-[16px] leading-[1.72]">
               {bodyBlocks.map((block, index) => {
-                switch (block.type) {
-                  case 'paragraph': {
-                    const prevBlock = index > 0 ? bodyBlocks[index - 1] : null;
-                    const isAnswerCapsule = prevBlock?.type === 'h2';
-                    return (
-                      <p
-                        key={index}
-                        className={
-                          isAnswerCapsule
-                            ? 'text-[#17122B] font-medium text-[16px] md:text-[17px] leading-[1.72] p-4 md:p-5 rounded-[16px] bg-[#F8F6FE] border-l-4 border-[#6A3FD0] shadow-[0_2px_12px_rgba(91,60,196,0.04)]'
-                            : 'text-[#3E3954]'
-                        }
-                      >
-                        {renderInlineContent(block.text)}
-                      </p>
-                    );
-                  }
-
-                  case 'h2':
-                    return (
-                      <h2
-                        key={block.id}
-                        id={block.id}
-                        className="group scroll-mt-28 pt-8 mt-10 border-t border-[rgba(91,60,196,0.14)] text-[22px] md:text-[26px] font-semibold text-[#17122B] leading-[1.28] flex items-center gap-2"
-                      >
-                        <span>{block.text}</span>
-                        <a
-                          href={`#${block.id}`}
-                          aria-label={
-                            isEn
-                              ? `Link to section ${block.text}`
-                              : `Tautan bagian ${block.text}`
+                const renderBlockElement = () => {
+                  switch (block.type) {
+                    case 'paragraph': {
+                      const prevBlock = index > 0 ? bodyBlocks[index - 1] : null;
+                      const isAnswerCapsule = prevBlock?.type === 'h2';
+                      return (
+                        <p
+                          className={
+                            isAnswerCapsule
+                              ? 'text-[#17122B] font-medium text-[16px] md:text-[17px] leading-[1.72] p-4 md:p-5 rounded-[16px] bg-[#F8F6FE] border-l-4 border-[#6A3FD0] shadow-[0_2px_12px_rgba(91,60,196,0.04)]'
+                              : 'text-[#3E3954]'
                           }
-                          className="opacity-0 group-hover:opacity-100 focus:opacity-100 text-[#6A3FD0] transition-opacity"
                         >
-                          <Hash size={17} />
-                        </a>
-                      </h2>
-                    );
-
-                  case 'h3':
-                    return (
-                      <h3
-                        key={block.id}
-                        id={block.id}
-                        className="group scroll-mt-28 pt-4 mt-6 text-[18px] md:text-[20px] font-semibold text-[#17122B] leading-[1.35] flex items-center gap-2"
-                      >
-                        <span>{block.text}</span>
-                        <a
-                          href={`#${block.id}`}
-                          aria-label={
-                            isEn
-                              ? `Link to subsection ${block.text}`
-                              : `Tautan sub-bagian ${block.text}`
-                          }
-                          className="opacity-0 group-hover:opacity-100 focus:opacity-100 text-[#6A3FD0] transition-opacity"
-                        >
-                          <Hash size={15} />
-                        </a>
-                      </h3>
-                    );
-
-                  case 'ul':
-                    return (
-                      <div key={index} className="my-5 space-y-2.5">
-                        {block.title && (
-                          <p className="font-semibold text-[#17122B] text-[15px]">
-                            {block.title}
-                          </p>
-                        )}
-                        <ul className="space-y-2.5 pl-5 list-disc marker:text-[#6A3FD0]">
-                          {block.items.map((item, i) => (
-                            <li key={i} className="pl-1 text-[#3E3954] leading-[1.68]">
-                              {renderInlineContent(item)}
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    );
-
-                  case 'ol':
-                    return (
-                      <div key={index} className="my-5 space-y-2.5">
-                        {block.title && (
-                          <p className="font-semibold text-[#17122B] text-[15px]">
-                            {block.title}
-                          </p>
-                        )}
-                        <ol className="space-y-3 pl-5 list-decimal marker:text-[#6A3FD0] marker:font-mono marker:font-semibold">
-                          {block.items.map((item, i) => (
-                            <li key={i} className="pl-1 text-[#3E3954] leading-[1.68]">
-                              {renderInlineContent(item)}
-                            </li>
-                          ))}
-                        </ol>
-                      </div>
-                    );
-
-                  case 'blockquote':
-                    return (
-                      <blockquote
-                        key={index}
-                        className="my-6 p-5 md:p-6 rounded-[20px] bg-[#F8F6FE] border-l-4 border-[#6A3FD0] border-y border-r border-[rgba(91,60,196,0.14)] space-y-2"
-                      >
-                        <p className="text-[16px] text-[#17122B] font-medium leading-[1.65]">
-                          &ldquo;{renderInlineContent(block.quote)}&rdquo;
+                          {renderInlineContent(block.text)}
                         </p>
-                        {block.attribution && (
-                          <cite className="block not-italic font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0]">
-                            — {block.attribution}
-                          </cite>
-                        )}
-                      </blockquote>
-                    );
+                      );
+                    }
 
-                  case 'callout':
-                    return (
-                      <CalloutBlockRenderer
-                        key={index}
-                        variant={block.variant}
-                        title={block.title}
-                        text={block.text}
-                        isEn={isEn}
-                      />
-                    );
+                    case 'h2':
+                      return (
+                        <h2
+                          id={block.id}
+                          className="group scroll-mt-28 pt-8 mt-10 border-t border-[rgba(91,60,196,0.14)] text-[22px] md:text-[26px] font-semibold text-[#17122B] leading-[1.28] flex items-center gap-2"
+                        >
+                          <span>{block.text}</span>
+                          <a
+                            href={`#${block.id}`}
+                            aria-label={
+                              isEn
+                                ? `Link to section ${block.text}`
+                                : `Tautan bagian ${block.text}`
+                            }
+                            className="opacity-0 group-hover:opacity-100 focus:opacity-100 text-[#6A3FD0] transition-opacity"
+                          >
+                            <Hash size={17} />
+                          </a>
+                        </h2>
+                      );
 
-                  case 'table':
-                    return (
-                      <figure
-                        key={index}
-                        className="my-6 rounded-[20px] border border-[rgba(91,60,196,0.16)] bg-[#FFFFFF] overflow-hidden"
-                      >
-                        <div className="overflow-x-auto">
-                          <table className="w-full text-left border-collapse min-w-[540px]">
-                            <thead>
-                              <tr className="bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)]">
-                                {block.headers.map((header, hIdx) => (
-                                  <th
-                                    key={hIdx}
-                                    scope="col"
-                                    className="px-4 py-3.5 font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold"
-                                  >
-                                    {header}
-                                  </th>
-                                ))}
-                              </tr>
-                            </thead>
-                            <tbody className="divide-y divide-[rgba(91,60,196,0.1)] text-[14px]">
-                              {block.rows.map((row, rIdx) => (
-                                <tr
-                                  key={rIdx}
-                                  className="hover:bg-[#F8F6FE]/60 transition-colors"
-                                >
-                                  {row.map((cell, cIdx) => (
-                                    <td
-                                      key={cIdx}
-                                      className={`px-4 py-3.5 align-top leading-[1.6] ${
-                                        cIdx === 0
-                                          ? 'font-semibold text-[#17122B]'
-                                          : 'text-[#3E3954]'
-                                      }`}
+                    case 'h3':
+                      return (
+                        <h3
+                          id={block.id}
+                          className="group scroll-mt-28 pt-4 mt-6 text-[18px] md:text-[20px] font-semibold text-[#17122B] leading-[1.35] flex items-center gap-2"
+                        >
+                          <span>{block.text}</span>
+                          <a
+                            href={`#${block.id}`}
+                            aria-label={
+                              isEn
+                                ? `Link to subsection ${block.text}`
+                                : `Tautan sub-bagian ${block.text}`
+                            }
+                            className="opacity-0 group-hover:opacity-100 focus:opacity-100 text-[#6A3FD0] transition-opacity"
+                          >
+                            <Hash size={15} />
+                          </a>
+                        </h3>
+                      );
+
+                    case 'ul':
+                      return (
+                        <div className="my-5 space-y-2.5">
+                          {block.title && (
+                            <p className="font-semibold text-[#17122B] text-[15px]">
+                              {block.title}
+                            </p>
+                          )}
+                          <ul className="space-y-2.5 pl-5 list-disc marker:text-[#6A3FD0]">
+                            {block.items.map((item, i) => (
+                              <li key={i} className="pl-1 text-[#3E3954] leading-[1.68]">
+                                {renderInlineContent(item)}
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      );
+
+                    case 'ol':
+                      return (
+                        <div className="my-5 space-y-2.5">
+                          {block.title && (
+                            <p className="font-semibold text-[#17122B] text-[15px]">
+                              {block.title}
+                            </p>
+                          )}
+                          <ol className="space-y-3 pl-5 list-decimal marker:text-[#6A3FD0] marker:font-mono marker:font-semibold">
+                            {block.items.map((item, i) => (
+                              <li key={i} className="pl-1 text-[#3E3954] leading-[1.68]">
+                                {renderInlineContent(item)}
+                              </li>
+                            ))}
+                          </ol>
+                        </div>
+                      );
+
+                    case 'blockquote':
+                      return (
+                        <blockquote
+                          className="my-6 p-5 md:p-6 rounded-[20px] bg-[#F8F6FE] border-l-4 border-[#6A3FD0] border-y border-r border-[rgba(91,60,196,0.14)] space-y-2"
+                        >
+                          <p className="text-[16px] text-[#17122B] font-medium leading-[1.65]">
+                            &ldquo;{renderInlineContent(block.quote)}&rdquo;
+                          </p>
+                          {block.attribution && (
+                            <cite className="block not-italic font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0]">
+                              — {block.attribution}
+                            </cite>
+                          )}
+                        </blockquote>
+                      );
+
+                    case 'callout':
+                      return (
+                        <CalloutBlockRenderer
+                          variant={block.variant}
+                          title={block.title}
+                          text={block.text}
+                          isEn={isEn}
+                        />
+                      );
+
+                    case 'table':
+                      return (
+                        <figure
+                          className="my-6 rounded-[20px] border border-[rgba(91,60,196,0.16)] bg-[#FFFFFF] overflow-hidden"
+                        >
+                          <div className="overflow-x-auto">
+                            <table className="w-full text-left border-collapse min-w-[540px]">
+                              <thead>
+                                <tr className="bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)]">
+                                  {block.headers.map((header, hIdx) => (
+                                    <th
+                                      key={hIdx}
+                                      scope="col"
+                                      className="px-4 py-3.5 font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold"
                                     >
-                                      {renderInlineContent(cell)}
-                                    </td>
+                                      {header}
+                                    </th>
                                   ))}
                                 </tr>
-                              ))}
-                            </tbody>
-                          </table>
-                        </div>
-                        {block.caption && (
-                          <figcaption className="px-4 py-2.5 bg-[#F8F6FE] border-t border-[rgba(91,60,196,0.12)] font-mono text-[11px] text-[#5B5675]">
+                              </thead>
+                              <tbody className="divide-y divide-[rgba(91,60,196,0.1)] text-[14px]">
+                                {block.rows.map((row, rIdx) => (
+                                  <tr
+                                    key={rIdx}
+                                    className="hover:bg-[#F8F6FE]/60 transition-colors"
+                                  >
+                                    {row.map((cell, cIdx) => (
+                                      <td
+                                        key={cIdx}
+                                        className={`px-4 py-3.5 align-top leading-[1.6] ${
+                                          cIdx === 0
+                                            ? 'font-semibold text-[#17122B]'
+                                            : 'text-[#3E3954]'
+                                        }`}
+                                      >
+                                        {renderInlineContent(cell)}
+                                      </td>
+                                    ))}
+                                  </tr>
+                                ))}
+                              </tbody>
+                            </table>
+                          </div>
+                          {block.caption && (
+                            <figcaption className="px-4 py-2.5 bg-[#F8F6FE] border-t border-[rgba(91,60,196,0.12)] font-mono text-[11px] text-[#5B5675]">
+                              {block.caption}
+                            </figcaption>
+                          )}
+                        </figure>
+                      );
+
+                    case 'code':
+                      return (
+                        <CodeBlockRenderer
+                          language={block.language}
+                          filename={block.filename}
+                          code={block.code}
+                          caption={block.caption}
+                          isEn={isEn}
+                        />
+                      );
+
+                    case 'image':
+                      return (
+                        <figure
+                          className="my-6 rounded-[20px] overflow-hidden border border-[rgba(91,60,196,0.14)] bg-[#F8F6FE]"
+                        >
+                          <ImageWithFallback
+                            src={block.src}
+                            alt={block.alt}
+                            width={block.width || 1280}
+                            height={block.height || 720}
+                            className="w-full h-auto object-cover"
+                          />
+                          <figcaption className="px-4 py-3 font-mono text-[11px] text-[#5B5675] border-t border-[rgba(91,60,196,0.12)]">
                             {block.caption}
                           </figcaption>
-                        )}
-                      </figure>
-                    );
+                        </figure>
+                      );
+                  }
+                };
 
-                  case 'code':
-                    return (
-                      <CodeBlockRenderer
-                        key={index}
-                        language={block.language}
-                        filename={block.filename}
-                        code={block.code}
-                        caption={block.caption}
-                        isEn={isEn}
-                      />
-                    );
-
-                  case 'image':
-                    return (
-                      <figure
-                        key={index}
-                        className="my-6 rounded-[20px] overflow-hidden border border-[rgba(91,60,196,0.14)] bg-[#F8F6FE]"
-                      >
-                        <ImageWithFallback
-                          src={block.src}
-                          alt={block.alt}
-                          width={block.width || 1280}
-                          height={block.height || 720}
-                          className="w-full h-auto object-cover"
-                        />
-                        <figcaption className="px-4 py-3 font-mono text-[11px] text-[#5B5675] border-t border-[rgba(91,60,196,0.12)]">
-                          {block.caption}
-                        </figcaption>
-                      </figure>
-                    );
-                }
+                return (
+                  <React.Fragment key={index}>
+                    {renderBlockElement()}
+                    {index === h2EightEndBlockIndex && (
+                      <LocationGeoFaqSection locale={effectiveLocale} />
+                    )}
+                  </React.Fragment>
+                );
               })}
             </div>
 
@@ -1350,7 +1373,15 @@ export default function BlogPostPage() {
                   </h2>
                 </div>
                 <FAQAccordion items={post.faq} defaultOpenIndex={0} />
-                <FAQSchema items={post.faq} />
+                <FAQSchema
+                  items={[
+                    ...post.faq,
+                    ...getLocationGeoFaqItems(effectiveLocale).map((locFaq) => ({
+                      question: locFaq.question,
+                      answer: locFaq.answer,
+                    })),
+                  ]}
+                />
               </section>
             )}
 

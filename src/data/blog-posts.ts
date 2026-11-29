@@ -81,6 +81,20 @@ import { BLOG_POSTS_55_ID_RAW } from './blog-posts-55-id';
 import { BLOG_POSTS_55_EN_RAW } from './blog-posts-55-en';
 import { BLOG_POSTS_56_ID_RAW } from './blog-posts-56-id';
 import { BLOG_POSTS_56_EN_RAW } from './blog-posts-56-en';
+import { BLOG_POSTS_57_ID_RAW } from './blog-posts-57-id';
+import { BLOG_POSTS_57_EN_RAW } from './blog-posts-57-en';
+import { BLOG_POSTS_58_ID_RAW } from './blog-posts-58-id';
+import { BLOG_POSTS_58_EN_RAW } from './blog-posts-58-en';
+import { BLOG_POSTS_59_ID_RAW } from './blog-posts-59-id';
+import { BLOG_POSTS_59_EN_RAW } from './blog-posts-59-en';
+import { BLOG_POSTS_60_ID_RAW } from './blog-posts-60-id';
+import { BLOG_POSTS_60_EN_RAW } from './blog-posts-60-en';
+import { BLOG_POSTS_61_ID_RAW } from './blog-posts-61-id';
+import { BLOG_POSTS_61_EN_RAW } from './blog-posts-61-en';
+import { BLOG_POSTS_62_ID_RAW } from './blog-posts-62-id';
+import { BLOG_POSTS_62_EN_RAW } from './blog-posts-62-en';
+import { BLOG_POSTS_63_ID_RAW } from './blog-posts-63-id';
+import { BLOG_POSTS_63_EN_RAW } from './blog-posts-63-en';
 
 export type BlogAuthorId = 'chesta' | 'zeeshan';
 
@@ -2994,6 +3008,13 @@ function enrichClusterAndInternalLinks(
 }
 
 const RAW_INDONESIAN_BLOG_POSTS: BlogPost[] = [
+  ...BLOG_POSTS_63_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_62_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_61_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_60_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_59_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_58_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_57_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_56_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_55_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_54_ID_RAW.map(defineBlogPost),
@@ -3034,6 +3055,13 @@ const RAW_INDONESIAN_BLOG_POSTS: BlogPost[] = [
 ];
 
 const RAW_ENGLISH_BLOG_POSTS: BlogPost[] = [
+  ...BLOG_POSTS_63_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_62_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_61_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_60_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_59_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_58_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_57_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_56_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_55_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_54_EN_RAW.map(defineBlogPost),

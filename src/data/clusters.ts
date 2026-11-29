@@ -225,6 +225,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent': 'agentic-ai',
   'agentic-commerce-preparing-business-websites-for-ai-agents': 'agentic-ai',
 
+  'ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna': 'agentic-ai',
+  'practical-ai-agents-for-local-businesses-what-actually-works': 'agentic-ai',
+
   // ============================================================================
   // CLUSTER 2: website-dan-performa
   // ============================================================================
@@ -263,6 +266,12 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
 
   'penyebab-iklan-meta-dan-google-ads-boncos': 'website-dan-performa',
   'meta-and-google-ads-not-converting-fix-web-and-whatsapp': 'website-dan-performa',
+
+  'website-company-profile-b2b-vs-pdf-untuk-klien-korporasi': 'website-dan-performa',
+  'b2b-company-profile-website-vs-pdf-for-corporate-clients': 'website-dan-performa',
+
+  'link-in-bio-gratisan-vs-website-bisnis': 'website-dan-performa',
+  'free-link-in-bio-vs-business-website': 'website-dan-performa',
 
   // ============================================================================
   // CLUSTER 3: seo-lokal-dan-geo
@@ -337,6 +346,15 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'cara-merapikan-follow-up-chat-whatsapp-bisnis': 'otomasi-dan-software',
   'how-to-organize-whatsapp-follow-ups-without-expensive-crms': 'otomasi-dan-software',
 
+  'dashboard-pantau-operasional-bisnis-dari-hp': 'otomasi-dan-software',
+  'track-daily-business-operations-and-reports-on-mobile': 'otomasi-dan-software',
+
+  'sistem-booking-jadwal-online-tanpa-aplikasi-ribet': 'otomasi-dan-software',
+  'online-booking-system-via-web-and-whatsapp-without-apps': 'otomasi-dan-software',
+
+  'otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp': 'otomasi-dan-software',
+  'automate-quotes-pdf-invoices-and-payment-tracking-whatsapp': 'otomasi-dan-software',
+
   // ============================================================================
   // CLUSTER 5: biaya-dan-memilih-vendor
   // ============================================================================
@@ -365,6 +383,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
 
   'cara-memilih-vendor-pembuatan-website-dan-software': 'biaya-dan-memilih-vendor',
   'how-to-choose-a-web-and-software-vendor': 'biaya-dan-memilih-vendor',
+
+  'bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta': 'biaya-dan-memilih-vendor',
+  'business-website-pricing-1-million-vs-10-million-rupiah': 'biaya-dan-memilih-vendor',
 };
 
 export function getTopicClusterById(clusterId: string): TopicCluster | undefined {

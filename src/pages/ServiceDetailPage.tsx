@@ -14,6 +14,9 @@ import {
   BookOpen,
 } from 'lucide-react';
 import SEOMetadata from '../components/atoms/SEOMetadata';
+import LocationGeoFaqSection, {
+  getLocationGeoFaqItems,
+} from '../components/seo/LocationGeoFaqSection';
 import FlowIllustration from '../components/atoms/FlowIllustration';
 import MobileDefectStockSimulator from '../components/blog/MobileDefectStockSimulator';
 import {
@@ -272,6 +275,104 @@ export default function ServiceDetailPage() {
     <Lock key="g4" size={18} className="text-[#6A3FD0]" />,
   ];
 
+  const locationGeoFaqs = getLocationGeoFaqItems(locale);
+  const combinedServiceFaqs = [
+    ...service.faq,
+    ...locationGeoFaqs.map((item) => ({
+      question: item.question,
+      answer: item.answer,
+    })),
+  ];
+
+  const localBusinessJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'LocalBusiness',
+        '@id': `https://chestaa.com${location.pathname}#localbusiness`,
+        name: `CHESTAADOTCOM — ${service.title}`,
+        url: `https://chestaa.com${location.pathname}`,
+        telephone: '+62-851-9944-9401',
+        priceRange: 'Rp1.200.000+',
+        description: service.seo.description,
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'BSD, Tangerang Selatan',
+          addressRegion: 'Banten',
+          addressCountry: 'ID',
+        },
+        location: [
+          {
+            '@type': 'Place',
+            name: 'BSD (BSD City), Tangerang Selatan',
+            address: {
+              '@type': 'PostalAddress',
+              addressLocality: 'BSD',
+              addressRegion: 'Tangerang Selatan, Banten',
+              addressCountry: 'ID',
+            },
+          },
+          {
+            '@type': 'Place',
+            name: 'Tangerang Selatan (Tangsel)',
+            address: {
+              '@type': 'PostalAddress',
+              addressLocality: 'Tangerang Selatan',
+              addressRegion: 'Banten',
+              addressCountry: 'ID',
+            },
+          },
+          {
+            '@type': 'Place',
+            name: 'Bintaro, Tangerang Selatan',
+            address: {
+              '@type': 'PostalAddress',
+              addressLocality: 'Bintaro',
+              addressRegion: 'Tangerang Selatan, Banten',
+              addressCountry: 'ID',
+            },
+          },
+        ],
+        areaServed: [
+          { '@type': 'Place', name: 'BSD' },
+          { '@type': 'Place', name: 'Tangsel' },
+          { '@type': 'Place', name: 'Tangerang Selatan' },
+          { '@type': 'Place', name: 'Bintaro' },
+          { '@type': 'Place', name: 'Alam Sutera' },
+          { '@type': 'Place', name: 'Pamulang' },
+          { '@type': 'Place', name: 'Jurang Mangu' },
+          { '@type': 'Place', name: 'Lebak Bulus' },
+          { '@type': 'Place', name: 'Jabodetabek' },
+        ],
+        hasOfferCatalog: {
+          '@type': 'OfferCatalog',
+          name: service.title,
+          itemListElement: service.deliverables.map((item, idx) => ({
+            '@type': 'Offer',
+            position: idx + 1,
+            itemOffered: {
+              '@type': 'Service',
+              name: item.title,
+              description: item.description,
+            },
+          })),
+        },
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `https://chestaa.com${location.pathname}#faq`,
+        mainEntity: combinedServiceFaqs.map((faqItem) => ({
+          '@type': 'Question',
+          name: faqItem.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: faqItem.answer,
+          },
+        })),
+      },
+    ],
+  };
+
   return (
     <div className="bg-[#FFFFFF] text-[#17122B] min-h-screen">
       <SEOMetadata
@@ -279,6 +380,7 @@ export default function ServiceDetailPage() {
         description={service.seo.description}
         path={location.pathname}
         image={SITE_IMAGES[service.imageKey as keyof typeof SITE_IMAGES]?.src}
+        jsonLd={localBusinessJsonLd}
       />
 
       {/* =====================================================
@@ -1197,6 +1299,7 @@ export default function ServiceDetailPage() {
             }
           />
           <FAQAccordion items={service.faq} />
+          <LocationGeoFaqSection locale={locale} className="mt-8 mb-0" />
         </Container>
       </section>
 

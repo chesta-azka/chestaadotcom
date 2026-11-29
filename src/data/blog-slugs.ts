@@ -64,7 +64,14 @@ export const BLOG_SLUGS_ID: readonly string[] = [
   "menghubungkan-google-maps-dengan-website-bisnis",
   "penyebab-iklan-meta-dan-google-ads-boncos",
   "cara-merapikan-follow-up-chat-whatsapp-bisnis",
-  "strategi-seo-geo-aeo-untuk-bisnis-lokal"
+  "strategi-seo-geo-aeo-untuk-bisnis-lokal",
+  "bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta",
+  "ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna",
+  "dashboard-pantau-operasional-bisnis-dari-hp",
+  "sistem-booking-jadwal-online-tanpa-aplikasi-ribet",
+  "otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp",
+  "website-company-profile-b2b-vs-pdf-untuk-klien-korporasi",
+  "link-in-bio-gratisan-vs-website-bisnis"
 ] as const;
 
 export const BLOG_SLUGS_EN: readonly string[] = [
@@ -128,7 +135,14 @@ export const BLOG_SLUGS_EN: readonly string[] = [
   "connect-google-business-profile-to-your-website",
   "meta-and-google-ads-not-converting-fix-web-and-whatsapp",
   "how-to-organize-whatsapp-follow-ups-without-expensive-crms",
-  "seo-geo-aeo-strategy-for-local-businesses"
+  "seo-geo-aeo-strategy-for-local-businesses",
+  "business-website-pricing-1-million-vs-10-million-rupiah",
+  "practical-ai-agents-for-local-businesses-what-actually-works",
+  "track-daily-business-operations-and-reports-on-mobile",
+  "online-booking-system-via-web-and-whatsapp-without-apps",
+  "automate-quotes-pdf-invoices-and-payment-tracking-whatsapp",
+  "b2b-company-profile-website-vs-pdf-for-corporate-clients",
+  "free-link-in-bio-vs-business-website"
 ] as const;
 
 export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
@@ -194,7 +208,14 @@ export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
   "menghubungkan-google-maps-dengan-website-bisnis": "connect-google-business-profile-to-your-website",
   "penyebab-iklan-meta-dan-google-ads-boncos": "meta-and-google-ads-not-converting-fix-web-and-whatsapp",
   "cara-merapikan-follow-up-chat-whatsapp-bisnis": "how-to-organize-whatsapp-follow-ups-without-expensive-crms",
-  "strategi-seo-geo-aeo-untuk-bisnis-lokal": "seo-geo-aeo-strategy-for-local-businesses"
+  "strategi-seo-geo-aeo-untuk-bisnis-lokal": "seo-geo-aeo-strategy-for-local-businesses",
+  "bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta": "business-website-pricing-1-million-vs-10-million-rupiah",
+  "ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna": "practical-ai-agents-for-local-businesses-what-actually-works",
+  "dashboard-pantau-operasional-bisnis-dari-hp": "track-daily-business-operations-and-reports-on-mobile",
+  "sistem-booking-jadwal-online-tanpa-aplikasi-ribet": "online-booking-system-via-web-and-whatsapp-without-apps",
+  "otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp": "automate-quotes-pdf-invoices-and-payment-tracking-whatsapp",
+  "website-company-profile-b2b-vs-pdf-untuk-klien-korporasi": "b2b-company-profile-website-vs-pdf-for-corporate-clients",
+  "link-in-bio-gratisan-vs-website-bisnis": "free-link-in-bio-vs-business-website"
 };
 
 export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
@@ -260,7 +281,14 @@ export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
   "connect-google-business-profile-to-your-website": "menghubungkan-google-maps-dengan-website-bisnis",
   "meta-and-google-ads-not-converting-fix-web-and-whatsapp": "penyebab-iklan-meta-dan-google-ads-boncos",
   "how-to-organize-whatsapp-follow-ups-without-expensive-crms": "cara-merapikan-follow-up-chat-whatsapp-bisnis",
-  "seo-geo-aeo-strategy-for-local-businesses": "strategi-seo-geo-aeo-untuk-bisnis-lokal"
+  "seo-geo-aeo-strategy-for-local-businesses": "strategi-seo-geo-aeo-untuk-bisnis-lokal",
+  "business-website-pricing-1-million-vs-10-million-rupiah": "bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta",
+  "practical-ai-agents-for-local-businesses-what-actually-works": "ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna",
+  "track-daily-business-operations-and-reports-on-mobile": "dashboard-pantau-operasional-bisnis-dari-hp",
+  "online-booking-system-via-web-and-whatsapp-without-apps": "sistem-booking-jadwal-online-tanpa-aplikasi-ribet",
+  "automate-quotes-pdf-invoices-and-payment-tracking-whatsapp": "otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp",
+  "b2b-company-profile-website-vs-pdf-for-corporate-clients": "website-company-profile-b2b-vs-pdf-untuk-klien-korporasi",
+  "free-link-in-bio-vs-business-website": "link-in-bio-gratisan-vs-website-bisnis"
 };
 
 export function isValidBlogSlug(slug: string): boolean {
