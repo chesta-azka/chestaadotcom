@@ -56,7 +56,14 @@ export const BLOG_SLUGS_ID: readonly string[] = [
   "kenapa-landing-page-iklan-lambat-di-hp",
   "website-katalog-dan-pesanan-usaha-kuliner",
   "sistem-internal-dan-website-pesantren-sekolah",
-  "cara-memilih-vendor-pembuatan-website-dan-software"
+  "cara-memilih-vendor-pembuatan-website-dan-software",
+  "mcp-dan-ai-agent-whatsapp-database-crm-bisnis",
+  "agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent",
+  "sistem-tagihan-dan-pengingat-sewa-kos-otomatis",
+  "form-estimasi-harga-di-website-bisnis",
+  "menghubungkan-google-maps-dengan-website-bisnis",
+  "penyebab-iklan-meta-dan-google-ads-boncos",
+  "cara-merapikan-follow-up-chat-whatsapp-bisnis"
 ] as const;
 
 export const BLOG_SLUGS_EN: readonly string[] = [
@@ -112,7 +119,14 @@ export const BLOG_SLUGS_EN: readonly string[] = [
   "why-ad-landing-pages-load-slowly-on-mobile",
   "direct-catalog-and-order-website-for-food-business",
   "internal-systems-and-websites-for-schools",
-  "how-to-choose-a-web-and-software-vendor"
+  "how-to-choose-a-web-and-software-vendor",
+  "mcp-and-whatsapp-ai-agent-database-crm-integration",
+  "agentic-commerce-preparing-business-websites-for-ai-agents",
+  "automated-boarding-house-billing-and-rent-reminders",
+  "how-to-add-price-estimator-on-business-website",
+  "connect-google-business-profile-to-your-website",
+  "meta-and-google-ads-not-converting-fix-web-and-whatsapp",
+  "how-to-organize-whatsapp-follow-ups-without-expensive-crms"
 ] as const;
 
 export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
@@ -170,7 +184,14 @@ export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
   "kenapa-landing-page-iklan-lambat-di-hp": "why-ad-landing-pages-load-slowly-on-mobile",
   "website-katalog-dan-pesanan-usaha-kuliner": "direct-catalog-and-order-website-for-food-business",
   "sistem-internal-dan-website-pesantren-sekolah": "internal-systems-and-websites-for-schools",
-  "cara-memilih-vendor-pembuatan-website-dan-software": "how-to-choose-a-web-and-software-vendor"
+  "cara-memilih-vendor-pembuatan-website-dan-software": "how-to-choose-a-web-and-software-vendor",
+  "mcp-dan-ai-agent-whatsapp-database-crm-bisnis": "mcp-and-whatsapp-ai-agent-database-crm-integration",
+  "agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent": "agentic-commerce-preparing-business-websites-for-ai-agents",
+  "sistem-tagihan-dan-pengingat-sewa-kos-otomatis": "automated-boarding-house-billing-and-rent-reminders",
+  "form-estimasi-harga-di-website-bisnis": "how-to-add-price-estimator-on-business-website",
+  "menghubungkan-google-maps-dengan-website-bisnis": "connect-google-business-profile-to-your-website",
+  "penyebab-iklan-meta-dan-google-ads-boncos": "meta-and-google-ads-not-converting-fix-web-and-whatsapp",
+  "cara-merapikan-follow-up-chat-whatsapp-bisnis": "how-to-organize-whatsapp-follow-ups-without-expensive-crms"
 };
 
 export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
@@ -228,7 +249,14 @@ export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
   "why-ad-landing-pages-load-slowly-on-mobile": "kenapa-landing-page-iklan-lambat-di-hp",
   "direct-catalog-and-order-website-for-food-business": "website-katalog-dan-pesanan-usaha-kuliner",
   "internal-systems-and-websites-for-schools": "sistem-internal-dan-website-pesantren-sekolah",
-  "how-to-choose-a-web-and-software-vendor": "cara-memilih-vendor-pembuatan-website-dan-software"
+  "how-to-choose-a-web-and-software-vendor": "cara-memilih-vendor-pembuatan-website-dan-software",
+  "mcp-and-whatsapp-ai-agent-database-crm-integration": "mcp-dan-ai-agent-whatsapp-database-crm-bisnis",
+  "agentic-commerce-preparing-business-websites-for-ai-agents": "agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent",
+  "automated-boarding-house-billing-and-rent-reminders": "sistem-tagihan-dan-pengingat-sewa-kos-otomatis",
+  "how-to-add-price-estimator-on-business-website": "form-estimasi-harga-di-website-bisnis",
+  "connect-google-business-profile-to-your-website": "menghubungkan-google-maps-dengan-website-bisnis",
+  "meta-and-google-ads-not-converting-fix-web-and-whatsapp": "penyebab-iklan-meta-dan-google-ads-boncos",
+  "how-to-organize-whatsapp-follow-ups-without-expensive-crms": "cara-merapikan-follow-up-chat-whatsapp-bisnis"
 };
 
 export function isValidBlogSlug(slug: string): boolean {

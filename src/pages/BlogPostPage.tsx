@@ -445,17 +445,31 @@ export default function BlogPostPage() {
     return { poinUtamaBlock: poinUtama, sumberBlocks: sumber, bodyBlocks: body };
   }, [post]);
 
+  const keyPointsItems = useMemo(() => {
+    if (post?.keyPoints && post.keyPoints.length > 0) {
+      return post.keyPoints;
+    }
+    if (poinUtamaBlock && poinUtamaBlock.type === 'ul') {
+      return poinUtamaBlock.items;
+    }
+    return [] as string[];
+  }, [post, poinUtamaBlock]);
+
+  const hasSumberSection = Boolean(
+    (post?.sources && post.sources.length > 0) || sumberBlocks.length > 0
+  );
+
   const tocItems = useMemo(
     () =>
       post
         ? buildTocFromContent(
             bodyBlocks,
             post.faq.length > 0,
-            sumberBlocks.length > 0,
+            hasSumberSection,
             isEn
           )
         : [],
-    [post, bodyBlocks, sumberBlocks, isEn]
+    [post, bodyBlocks, hasSumberSection, isEn]
   );
 
   // Thin Reading Progress Bar
@@ -602,20 +616,167 @@ export default function BlogPostPage() {
     }
   };
 
+  const resolvedPublishedDate = post.datePublished || post.date;
+  const resolvedModifiedDate = post.dateModified || post.updatedAt || post.date;
+  const resolvedKeywordsList = Array.from(
+    new Set([post.primaryKeyword, ...post.tags].filter((k): k is string => Boolean(k)))
+  );
+
+  const ecosystemServicePath = post.links?.service
+    ? isEn
+      ? `/en/services/${post.links.service}`
+      : `/id/layanan/${post.links.service}`
+    : toLocalizedHref(post.serviceLink.href, effectiveLocale, prefixMode);
+
+  const ecosystemAreaSlug = post.links?.area || 'bsd-city';
+  const ecosystemAreaPath = isEn
+    ? `/en/areas/${ecosystemAreaSlug}`
+    : `/id/area/${ecosystemAreaSlug}`;
+
+  const ecosystemCaseStudyPath = post.links?.caseStudy
+    ? isEn
+      ? `/en/case-studies/${post.links.caseStudy}`
+      : `/id/studi-kasus/${post.links.caseStudy}`
+    : undefined;
+
+  const ecosystemPostLinks = (post.links?.posts || post.relatedSlugs)
+    .map((s) => getBlogPostBySlug(s, effectiveLocale))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
+
+  const mentionsList: Record<string, string>[] = [
+    {
+      '@type': 'Service',
+      name: post.serviceLink.title,
+      url: `https://chestaa.com${ecosystemServicePath}`,
+    },
+    {
+      '@type': 'Place',
+      name: ecosystemAreaSlug.replace(/-/g, ' ').toUpperCase(),
+      url: `https://chestaa.com${ecosystemAreaPath}`,
+    },
+  ];
+  if (ecosystemCaseStudyPath && post.links?.caseStudy) {
+    mentionsList.push({
+      '@type': 'CreativeWork',
+      name: post.links.caseStudy,
+      url: `https://chestaa.com${ecosystemCaseStudyPath}`,
+    });
+  }
+  for (const relPost of ecosystemPostLinks) {
+    const relLocalePrefix = relPost.locale === 'en' ? '/en/blog/' : '/id/blog/';
+    mentionsList.push({
+      '@type': 'BlogPosting',
+      headline: relPost.title,
+      url: `https://chestaa.com${relLocalePrefix}${relPost.slug}`,
+    });
+  }
+
+  const articleJsonLdGraph = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BlogPosting',
+        '@id': `${canonicalUrl}#article`,
+        mainEntityOfPage: {
+          '@type': 'WebPage',
+          '@id': canonicalUrl,
+        },
+        headline: post.title,
+        name: post.seoTitle,
+        description: post.metaDescription,
+        inLanguage: isEn ? 'en-US' : 'id-ID',
+        datePublished: resolvedPublishedDate,
+        dateModified: resolvedModifiedDate,
+        wordCount: post.wordCount,
+        articleSection: post.category,
+        keywords: resolvedKeywordsList.join(', '),
+        ...(keyPointsItems.length > 0
+          ? { abstract: keyPointsItems.join(' ') }
+          : {}),
+        image: {
+          '@type': 'ImageObject',
+          url: `https://chestaa.com${post.ogImage}`,
+          caption: post.coverIdea || post.coverAlt,
+        },
+        author: {
+          '@type': 'Person',
+          name: authorProfile.name,
+          jobTitle: authorProfile.role,
+          url: `https://chestaa.com${authorTeamHref}`,
+        },
+        publisher: {
+          '@type': 'Organization',
+          '@id': 'https://chestaa.com/#organization',
+          name: 'CHESTAADOTCOM',
+          url: 'https://chestaa.com',
+        },
+        isPartOf: {
+          '@type': 'CollectionPage',
+          '@id': `https://chestaa.com${clusterHubHref}`,
+          name: clusterLabel,
+        },
+        mentions: mentionsList,
+        ...(post.sources && post.sources.length > 0
+          ? {
+              citation: post.sources.map((src) => ({
+                '@type': 'CreativeWork',
+                name: src.title,
+                url: src.url,
+                description: src.note,
+              })),
+            }
+          : {}),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${canonicalUrl}#breadcrumb`,
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: isEn ? 'Home' : 'Beranda',
+            item: `https://chestaa.com/${effectiveLocale}`,
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Blog',
+            item: `https://chestaa.com/${effectiveLocale}/blog`,
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: clusterLabel,
+            item: `https://chestaa.com${clusterHubHref}`,
+          },
+          {
+            '@type': 'ListItem',
+            position: 4,
+            name: post.title,
+            item: canonicalUrl,
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <div className="bg-[#FFFFFF] text-[#17122B] min-h-screen pt-28 pb-24">
       <SEOMetadata
         title={post.seoTitle}
         description={post.metaDescription}
+        keywords={resolvedKeywordsList.join(', ')}
         ogImage={`https://chestaa.com${post.ogImage}`}
+        imageAlt={post.coverIdea || post.coverAlt}
         preloadImage={post.coverImage}
         type="article"
         path={canonicalPath}
-        publishedTime={post.date}
-        modifiedTime={post.updatedAt || post.date}
+        publishedTime={resolvedPublishedDate}
+        modifiedTime={resolvedModifiedDate}
         author={authorProfile.name}
         articleSection={post.category}
-        articleTags={post.tags}
+        articleTags={resolvedKeywordsList}
+        jsonLd={articleJsonLdGraph}
       />
 
       {/* 1. THIN READING PROGRESS BAR (transform: scaleX only, never width) */}
@@ -787,16 +948,17 @@ export default function BlogPostPage() {
         </div>
 
         {/* 4. POIN UTAMA / KEY TAKEAWAYS (3 BULLETS HIGHLIGHT CARD) */}
-        {poinUtamaBlock && poinUtamaBlock.type === 'ul' && (
+        {keyPointsItems.length > 0 && (
           <div className="mb-10 p-6 md:p-7 rounded-[22px] bg-[#F8F6FE] border-2 border-[rgba(91,60,196,0.22)] shadow-[0_4px_24px_rgba(91,60,196,0.06)] max-w-4xl">
             <div className="flex items-center gap-2 mb-3.5">
               <Sparkles size={16} className="text-[#6A3FD0]" />
               <h2 className="font-mono text-[12px] md:text-[13px] uppercase tracking-[0.08em] text-[#6A3FD0] font-bold">
-                {poinUtamaBlock.title || (isEn ? 'Key takeaways' : 'Poin utama')}
+                {(poinUtamaBlock && poinUtamaBlock.type === 'ul' && poinUtamaBlock.title) ||
+                  (isEn ? 'Key takeaways' : 'Poin utama')}
               </h2>
             </div>
             <ul className="space-y-3 pl-5 list-disc marker:text-[#6A3FD0]">
-              {poinUtamaBlock.items.map((item, i) => (
+              {keyPointsItems.map((item, i) => (
                 <li key={i} className="pl-1 text-[#17122B] text-[15.5px] md:text-[16px] font-medium leading-[1.65]">
                   {renderInlineContent(item)}
                 </li>
@@ -1235,37 +1397,93 @@ export default function BlogPostPage() {
               </div>
             </Card>
 
-            {/* 10. RELEVANT SERVICE CTA CARD */}
-            <Card
-              variant="highlighted"
-              className="mt-8 flex flex-col sm:flex-row sm:items-center justify-between gap-5"
-            >
-              <div className="space-y-1.5">
-                <Badge variant="tint">
-                  {isEn
-                    ? 'RELATED CHESTAADOTCOM SERVICE'
-                    : 'LAYANAN TERKAIT CHESTAADOTCOM'}
-                </Badge>
-                <h3 className="text-[19px] md:text-[21px] font-semibold text-[#17122B]">
-                  {post.serviceLink.title}
-                </h3>
-                <p className="text-[14px] text-[#5B5675] leading-[1.65]">
-                  {post.serviceLink.description}
-                </p>
-              </div>
-              <Button
-                to={toLocalizedHref(
-                  post.serviceLink.href,
-                  effectiveLocale,
-                  prefixMode
-                )}
-                variant="primary"
-                className="shrink-0"
+            {/* 10. RELEVANT SERVICE CTA CARD & FRONTMATTER ECOSYSTEM LINKS (#baca-juga) */}
+            <section id="baca-juga" className="scroll-mt-28 mt-8 space-y-5">
+              <Card
+                variant="highlighted"
+                className="flex flex-col sm:flex-row sm:items-center justify-between gap-5"
               >
-                <span>{post.serviceLink.label}</span>
-                <ArrowRight size={15} />
-              </Button>
-            </Card>
+                <div className="space-y-1.5">
+                  <Badge variant="tint">
+                    {isEn
+                      ? 'RELATED CHESTAADOTCOM SERVICE'
+                      : 'LAYANAN TERKAIT CHESTAADOTCOM'}
+                  </Badge>
+                  <h3 className="text-[19px] md:text-[21px] font-semibold text-[#17122B]">
+                    {post.serviceLink.title}
+                  </h3>
+                  <p className="text-[14px] text-[#5B5675] leading-[1.65]">
+                    {post.serviceLink.description}
+                  </p>
+                  <div className="pt-2 flex flex-wrap items-center gap-3 text-[13px]">
+                    <Link
+                      to={ecosystemAreaPath}
+                      className="text-[#6A3FD0] font-medium underline underline-offset-4 hover:text-[#5230B0]"
+                    >
+                      {isEn
+                        ? `Service Area: ${ecosystemAreaSlug.replace(/-/g, ' ').toUpperCase()}`
+                        : `Area Layanan: ${ecosystemAreaSlug.replace(/-/g, ' ').toUpperCase()}`}
+                    </Link>
+                    {ecosystemCaseStudyPath && (
+                      <>
+                        <span aria-hidden="true" className="text-[#5B5675]">·</span>
+                        <Link
+                          to={ecosystemCaseStudyPath}
+                          className="text-[#6A3FD0] font-medium underline underline-offset-4 hover:text-[#5230B0]"
+                        >
+                          {isEn ? 'Related Case Study' : 'Studi Kasus Terkait'}
+                        </Link>
+                      </>
+                    )}
+                  </div>
+                </div>
+                <Button
+                  to={toLocalizedHref(
+                    post.serviceLink.href,
+                    effectiveLocale,
+                    prefixMode
+                  )}
+                  variant="primary"
+                  className="shrink-0"
+                >
+                  <span>{post.serviceLink.label}</span>
+                  <ArrowRight size={15} />
+                </Button>
+              </Card>
+            </section>
+
+            {/* 10B. OFFICIAL REFERENCE SOURCES (#sumber-rujukan) */}
+            {post.sources && post.sources.length > 0 && (
+              <section
+                id="sumber-rujukan"
+                aria-label={isEn ? 'Official Reference Sources' : 'Sumber Rujukan Resmi'}
+                className="scroll-mt-28 pt-8 mt-10 border-t border-[rgba(91,60,196,0.14)] space-y-4"
+              >
+                <div>
+                  <Tag>
+                    {isEn ? 'VERIFIED DOCUMENTATION' : 'DOKUMENTASI TERVERIFIKASI'}
+                  </Tag>
+                  <h2 className="mt-1 text-[20px] md:text-[23px] font-semibold text-[#17122B]">
+                    {isEn ? 'Official Reference Sources' : 'Sumber Rujukan Resmi'}
+                  </h2>
+                </div>
+                <ol className="space-y-3 pl-5 list-decimal marker:text-[#6A3FD0] marker:font-mono marker:font-semibold text-[14.5px] text-[#3E3954]">
+                  {post.sources.map((src, idx) => (
+                    <li key={idx} className="pl-1 leading-[1.65]">
+                      <a
+                        href={src.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[#6A3FD0] font-semibold underline decoration-[#6A3FD0]/40 underline-offset-4 hover:decoration-[#6A3FD0]"
+                      >
+                        {src.title}
+                      </a>
+                      <span> — {src.note}</span>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
 
             {/* 11. PREV / NEXT POST NAVIGATION */}
             {(prevPost || nextPost) && (

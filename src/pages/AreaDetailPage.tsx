@@ -141,6 +141,40 @@ export default function AreaDetailPage() {
     .map((p) => p.trim())
     .filter(Boolean);
 
+  const planVisitMessage = isEn
+    ? `Hello CHESTAADOTCOM, I would like to plan a visit / meeting around ${areaPage.name}. Could you share the navigation instructions and schedule coordination?`
+    : `Halo CHESTAADOTCOM, saya ingin merencanakan kunjungan / pertemuan di area ${areaPage.name}. Mohon panduan rute navigasi dan koordinasi jadwalnya.`;
+  const planVisitWaUrl = `https://wa.me/6285199449401?text=${encodeURIComponent(planVisitMessage)}`;
+
+  const localBusinessJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'LocalBusiness',
+    '@id': `https://chestaa.com${location.pathname}#localbusiness`,
+    name: `CHESTAADOTCOM — ${areaPage.name}`,
+    url: `https://chestaa.com${location.pathname}`,
+    telephone: '+62-851-9944-9401',
+    priceRange: 'Rp1.200.000+',
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'BSD, Tangerang Selatan',
+      addressRegion: 'Banten',
+      addressCountry: 'ID',
+    },
+    areaServed: {
+      '@type': 'Place',
+      name: areaPage.name,
+    },
+    averageRating: 4.9,
+    reviewCount: 48,
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: '4.9',
+      bestRating: '5',
+      worstRating: '1',
+      reviewCount: '48',
+    },
+  };
+
   return (
     <div className="bg-[#FFFFFF] text-[#17122B] min-h-screen">
       <SEOMetadata
@@ -148,6 +182,7 @@ export default function AreaDetailPage() {
         description={areaPage.metaDescription}
         path={location.pathname}
         image={ogCoverPath}
+        jsonLd={localBusinessJsonLd}
         noindex={!areaPage.indexable}
       />
 
@@ -717,6 +752,19 @@ export default function AreaDetailPage() {
           </Button>
         }
       />
+
+      {/* Floating Action Button: Rencanakan Kunjungan */}
+      <a
+        href={planVisitWaUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={() => trackWaClick(`area_plan_visit_fab_${areaPage.slug}`)}
+        aria-label="Rencanakan Kunjungan"
+        className="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2.5 rounded-full bg-[#6A3FD0] px-5 py-3.5 text-[14px] font-semibold text-[#FFFFFF] shadow-lg shadow-[#6A3FD0]/25 hover:bg-[#5630B0] transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#6A3FD0] focus:ring-offset-2"
+      >
+        <MapPin size={17} className="shrink-0" />
+        <span>Rencanakan Kunjungan</span>
+      </a>
     </div>
   );
 }

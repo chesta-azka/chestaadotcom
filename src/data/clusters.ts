@@ -219,6 +219,12 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'sistem-ai-internal-untuk-operasional-bisnis': 'agentic-ai',
   'internal-ai-system-for-business-operations': 'agentic-ai',
 
+  'mcp-dan-ai-agent-whatsapp-database-crm-bisnis': 'agentic-ai',
+  'mcp-and-whatsapp-ai-agent-database-crm-integration': 'agentic-ai',
+
+  'agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent': 'agentic-ai',
+  'agentic-commerce-preparing-business-websites-for-ai-agents': 'agentic-ai',
+
   // ============================================================================
   // CLUSTER 2: website-dan-performa
   // ============================================================================
@@ -252,6 +258,12 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'kenapa-landing-page-iklan-lambat-di-hp': 'website-dan-performa',
   'why-ad-landing-pages-load-slowly-on-mobile': 'website-dan-performa',
 
+  'form-estimasi-harga-di-website-bisnis': 'website-dan-performa',
+  'how-to-add-price-estimator-on-business-website': 'website-dan-performa',
+
+  'penyebab-iklan-meta-dan-google-ads-boncos': 'website-dan-performa',
+  'meta-and-google-ads-not-converting-fix-web-and-whatsapp': 'website-dan-performa',
+
   // ============================================================================
   // CLUSTER 3: seo-lokal-dan-geo
   // ============================================================================
@@ -274,6 +286,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
 
   'website-portofolio-untuk-kontraktor-dan-arsitek': 'seo-lokal-dan-geo',
   'portfolio-website-for-contractors-and-architects': 'seo-lokal-dan-geo',
+
+  'menghubungkan-google-maps-dengan-website-bisnis': 'seo-lokal-dan-geo',
+  'connect-google-business-profile-to-your-website': 'seo-lokal-dan-geo',
 
   // ============================================================================
   // CLUSTER 4: otomasi-dan-software
@@ -312,6 +327,12 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
 
   'sistem-internal-dan-website-pesantren-sekolah': 'otomasi-dan-software',
   'internal-systems-and-websites-for-schools': 'otomasi-dan-software',
+
+  'sistem-tagihan-dan-pengingat-sewa-kos-otomatis': 'otomasi-dan-software',
+  'automated-boarding-house-billing-and-rent-reminders': 'otomasi-dan-software',
+
+  'cara-merapikan-follow-up-chat-whatsapp-bisnis': 'otomasi-dan-software',
+  'how-to-organize-whatsapp-follow-ups-without-expensive-crms': 'otomasi-dan-software',
 
   // ============================================================================
   // CLUSTER 5: biaya-dan-memilih-vendor

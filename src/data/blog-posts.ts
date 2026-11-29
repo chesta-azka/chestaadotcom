@@ -65,6 +65,20 @@ import { BLOG_POSTS_47_ID_RAW } from './blog-posts-47-id';
 import { BLOG_POSTS_47_EN_RAW } from './blog-posts-47-en';
 import { BLOG_POSTS_48_ID_RAW } from './blog-posts-48-id';
 import { BLOG_POSTS_48_EN_RAW } from './blog-posts-48-en';
+import { BLOG_POSTS_49_ID_RAW } from './blog-posts-49-id';
+import { BLOG_POSTS_49_EN_RAW } from './blog-posts-49-en';
+import { BLOG_POSTS_50_ID_RAW } from './blog-posts-50-id';
+import { BLOG_POSTS_50_EN_RAW } from './blog-posts-50-en';
+import { BLOG_POSTS_51_ID_RAW } from './blog-posts-51-id';
+import { BLOG_POSTS_51_EN_RAW } from './blog-posts-51-en';
+import { BLOG_POSTS_52_ID_RAW } from './blog-posts-52-id';
+import { BLOG_POSTS_52_EN_RAW } from './blog-posts-52-en';
+import { BLOG_POSTS_53_ID_RAW } from './blog-posts-53-id';
+import { BLOG_POSTS_53_EN_RAW } from './blog-posts-53-en';
+import { BLOG_POSTS_54_ID_RAW } from './blog-posts-54-id';
+import { BLOG_POSTS_54_EN_RAW } from './blog-posts-54-en';
+import { BLOG_POSTS_55_ID_RAW } from './blog-posts-55-id';
+import { BLOG_POSTS_55_EN_RAW } from './blog-posts-55-en';
 
 export type BlogAuthorId = 'chesta' | 'zeeshan';
 
@@ -272,6 +286,19 @@ export interface BlogChangelogEntry {
   summary: string;
 }
 
+export interface BlogSourceItem {
+  title: string;
+  url: string;
+  note: string;
+}
+
+export interface BlogFrontmatterLinks {
+  service?: string;
+  area?: string;
+  caseStudy?: string;
+  posts?: string[];
+}
+
 export interface BlogPost {
   slug: string;
   alternateSlug?: string;
@@ -280,6 +307,13 @@ export interface BlogPost {
   clusterId: TopicClusterId;
   title: string;
   seoTitle: string;
+  primaryKeyword?: string;
+  datePublished?: string;
+  dateModified?: string;
+  coverIdea?: string;
+  keyPoints?: string[];
+  sources?: BlogSourceItem[];
+  links?: BlogFrontmatterLinks;
   excerpt: string;
   metaDescription: string;
   category: string;
@@ -769,6 +803,36 @@ export function defineBlogPost(raw: RawBlogPostInput): BlogPost {
     ];
   }
 
+  const extractedPoinBlock = sanitizedContent.find(
+    (b): b is Extract<BlogContentBlock, { type: 'ul' }> =>
+      b.type === 'ul' && Boolean(b.title && /poin utama|key takeaway/i.test(b.title))
+  );
+  const resolvedKeyPoints =
+    raw.keyPoints && raw.keyPoints.length > 0
+      ? raw.keyPoints.map(sanitizeNoEmDash)
+      : extractedPoinBlock
+        ? extractedPoinBlock.items
+        : undefined;
+
+  const resolvedSources =
+    raw.sources && raw.sources.length > 0
+      ? raw.sources.map((s) => ({
+          title: sanitizeNoEmDash(s.title),
+          url: s.url.trim(),
+          note: sanitizeNoEmDash(s.note),
+        }))
+      : undefined;
+
+  const resolvedLinks: BlogFrontmatterLinks = {
+    service: raw.links?.service || raw.serviceLink.slug,
+    area: raw.links?.area || 'bsd-city',
+    ...(raw.links?.caseStudy ? { caseStudy: raw.links.caseStudy } : {}),
+    posts:
+      raw.links?.posts && raw.links.posts.length > 0
+        ? raw.links.posts
+        : raw.relatedSlugs,
+  };
+
   return {
     ...raw,
     title: sanitizedTitle,
@@ -781,6 +845,15 @@ export function defineBlogPost(raw: RawBlogPostInput): BlogPost {
     categorySlug: unifiedCategorySlug,
     date: clampedDate,
     updatedAt: clampedUpdatedAt,
+    datePublished: raw.datePublished || clampedDate,
+    dateModified: raw.dateModified || clampedUpdatedAt,
+    primaryKeyword: raw.primaryKeyword
+      ? sanitizeNoEmDash(raw.primaryKeyword)
+      : sanitizedTags[0] || sanitizedTitle,
+    coverIdea: raw.coverIdea ? sanitizeNoEmDash(raw.coverIdea) : resolvedAlt,
+    keyPoints: resolvedKeyPoints,
+    sources: resolvedSources,
+    links: resolvedLinks,
     content: sanitizedContent,
     conclusion: sanitizedConclusion,
     locale,
@@ -2919,6 +2992,13 @@ function enrichClusterAndInternalLinks(
 }
 
 const RAW_INDONESIAN_BLOG_POSTS: BlogPost[] = [
+  ...BLOG_POSTS_55_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_54_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_53_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_52_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_51_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_50_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_49_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_48_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_47_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_46_ID_RAW.map(defineBlogPost),
@@ -2951,6 +3031,13 @@ const RAW_INDONESIAN_BLOG_POSTS: BlogPost[] = [
 ];
 
 const RAW_ENGLISH_BLOG_POSTS: BlogPost[] = [
+  ...BLOG_POSTS_55_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_54_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_53_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_52_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_51_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_50_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_49_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_48_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_47_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_46_EN_RAW.map(defineBlogPost),
