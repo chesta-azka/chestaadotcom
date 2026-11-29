@@ -79,6 +79,8 @@ import { BLOG_POSTS_54_ID_RAW } from './blog-posts-54-id';
 import { BLOG_POSTS_54_EN_RAW } from './blog-posts-54-en';
 import { BLOG_POSTS_55_ID_RAW } from './blog-posts-55-id';
 import { BLOG_POSTS_55_EN_RAW } from './blog-posts-55-en';
+import { BLOG_POSTS_56_ID_RAW } from './blog-posts-56-id';
+import { BLOG_POSTS_56_EN_RAW } from './blog-posts-56-en';
 
 export type BlogAuthorId = 'chesta' | 'zeeshan';
 
@@ -2992,6 +2994,7 @@ function enrichClusterAndInternalLinks(
 }
 
 const RAW_INDONESIAN_BLOG_POSTS: BlogPost[] = [
+  ...BLOG_POSTS_56_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_55_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_54_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_53_ID_RAW.map(defineBlogPost),
@@ -3031,6 +3034,7 @@ const RAW_INDONESIAN_BLOG_POSTS: BlogPost[] = [
 ];
 
 const RAW_ENGLISH_BLOG_POSTS: BlogPost[] = [
+  ...BLOG_POSTS_56_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_55_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_54_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_53_EN_RAW.map(defineBlogPost),

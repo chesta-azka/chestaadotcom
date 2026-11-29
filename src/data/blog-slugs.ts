@@ -63,7 +63,8 @@ export const BLOG_SLUGS_ID: readonly string[] = [
   "form-estimasi-harga-di-website-bisnis",
   "menghubungkan-google-maps-dengan-website-bisnis",
   "penyebab-iklan-meta-dan-google-ads-boncos",
-  "cara-merapikan-follow-up-chat-whatsapp-bisnis"
+  "cara-merapikan-follow-up-chat-whatsapp-bisnis",
+  "strategi-seo-geo-aeo-untuk-bisnis-lokal"
 ] as const;
 
 export const BLOG_SLUGS_EN: readonly string[] = [
@@ -126,7 +127,8 @@ export const BLOG_SLUGS_EN: readonly string[] = [
   "how-to-add-price-estimator-on-business-website",
   "connect-google-business-profile-to-your-website",
   "meta-and-google-ads-not-converting-fix-web-and-whatsapp",
-  "how-to-organize-whatsapp-follow-ups-without-expensive-crms"
+  "how-to-organize-whatsapp-follow-ups-without-expensive-crms",
+  "seo-geo-aeo-strategy-for-local-businesses"
 ] as const;
 
 export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
@@ -191,7 +193,8 @@ export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
   "form-estimasi-harga-di-website-bisnis": "how-to-add-price-estimator-on-business-website",
   "menghubungkan-google-maps-dengan-website-bisnis": "connect-google-business-profile-to-your-website",
   "penyebab-iklan-meta-dan-google-ads-boncos": "meta-and-google-ads-not-converting-fix-web-and-whatsapp",
-  "cara-merapikan-follow-up-chat-whatsapp-bisnis": "how-to-organize-whatsapp-follow-ups-without-expensive-crms"
+  "cara-merapikan-follow-up-chat-whatsapp-bisnis": "how-to-organize-whatsapp-follow-ups-without-expensive-crms",
+  "strategi-seo-geo-aeo-untuk-bisnis-lokal": "seo-geo-aeo-strategy-for-local-businesses"
 };
 
 export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
@@ -256,7 +259,8 @@ export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
   "how-to-add-price-estimator-on-business-website": "form-estimasi-harga-di-website-bisnis",
   "connect-google-business-profile-to-your-website": "menghubungkan-google-maps-dengan-website-bisnis",
   "meta-and-google-ads-not-converting-fix-web-and-whatsapp": "penyebab-iklan-meta-dan-google-ads-boncos",
-  "how-to-organize-whatsapp-follow-ups-without-expensive-crms": "cara-merapikan-follow-up-chat-whatsapp-bisnis"
+  "how-to-organize-whatsapp-follow-ups-without-expensive-crms": "cara-merapikan-follow-up-chat-whatsapp-bisnis",
+  "seo-geo-aeo-strategy-for-local-businesses": "strategi-seo-geo-aeo-untuk-bisnis-lokal"
 };
 
 export function isValidBlogSlug(slug: string): boolean {

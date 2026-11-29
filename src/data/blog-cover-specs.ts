@@ -989,6 +989,21 @@ const RAW_COVER_ENTRIES: RawCoverEntry[] = [
     altEn: 'Diagram of how to organize WhatsApp follow ups without expensive CRMs using automated lead reminders',
     legacyImagePath: '/images/blog/otomasi-workflow-n8n-make.svg',
   },
+  {
+    coverId: 'cover-56-seo-geo-aeo-local-business-strategy',
+    canonicalSlug: 'strategi-seo-geo-aeo-untuk-bisnis-lokal',
+    enSlug: 'seo-geo-aeo-strategy-for-local-businesses',
+    cluster: 'local-seo',
+    hero: 'schema-graph',
+    variant: 'A',
+    motif: 'schema-tree',
+    layoutVariant: 'D',
+    accentToken: 'emerald',
+    labels: ['LOCAL SEO', 'AEO ANSWER', 'GEO AI CITE'],
+    alt: 'Diagram strategi SEO GEO dan AEO untuk bisnis lokal agar muncul di Google, dikutip AI, dan chat WA',
+    altEn: 'Diagram of an SEO GEO and AEO strategy for local businesses to rank on Google and get cited by AI',
+    legacyImagePath: '/images/blog/geo-aeo-bisnis-lokal-ai.svg',
+  },
 ];
 
 export const ALL_CANONICAL_COVER_SPECS: CoverSpec[] = RAW_COVER_ENTRIES.map(

@@ -1,8 +1,9 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
-import { Calculator, TrendingUp, AlertTriangle, ShieldCheck, ArrowRight, CheckCircle2 } from 'lucide-react';
+import React, { useState, useEffect, useMemo } from 'react';
+import { Calculator, TrendingUp, AlertTriangle, ShieldCheck, ArrowRight, CheckCircle2, MessageCircle } from 'lucide-react';
 import toast from 'react-hot-toast';
+import { buildWhatsAppLink, buildWhatsAppMessage } from '../../lib/whatsapp';
 
 export default function RoiCalculator() {
   const [employees, setEmployees] = useState<number>(15);
@@ -33,6 +34,30 @@ export default function RoiCalculator() {
   const formatIDR = (val: number) => {
     return new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(val);
   };
+
+  const prefilledWaContext = useMemo(
+    () => ({
+      type: 'estimation-form' as const,
+      locale: 'id' as const,
+      estimationForm: {
+        primaryNeed: 'Otomasi Workflow & Konsolidasi Sistem Operasional',
+        businessLocation: location,
+        addonsSummary: `${employees} staf admin (rata-rata gaji ${formatIDR(salary)}/bln), ${saasCount} aplikasi SaaS aktif`,
+        estimatedPrice: `Proyeksi penghematan ${formatIDR(projectedSavingsAnnual)}/tahun`,
+      },
+    }),
+    [employees, salary, location, saasCount, projectedSavingsAnnual]
+  );
+
+  const prefilledWaMessage = useMemo(
+    () => buildWhatsAppMessage(prefilledWaContext, 'id'),
+    [prefilledWaContext]
+  );
+
+  const prefilledWaUrl = useMemo(
+    () => buildWhatsAppLink(prefilledWaContext, 'id'),
+    [prefilledWaContext]
+  );
 
   const handleLeadSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -174,6 +199,25 @@ export default function RoiCalculator() {
               <span>10 Apps</span>
               <span>20 Apps</span>
             </div>
+          </div>
+
+          {/* Pre-filled WhatsApp Message Preview */}
+          <div className="p-4 rounded-xl bg-white border border-slate-200 space-y-2">
+            <div className="text-xs font-mono uppercase tracking-wider text-slate-500 font-semibold">
+              Template Pesan WhatsApp Otomatis:
+            </div>
+            <pre className="text-xs text-slate-800 font-mono whitespace-pre-wrap break-words leading-relaxed">
+              {prefilledWaMessage}
+            </pre>
+            <a
+              href={prefilledWaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-2 w-full py-2.5 px-4 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-semibold text-xs flex items-center justify-center gap-2 transition-colors"
+            >
+              <MessageCircle size={15} />
+              <span>Kirim Rincian Estimasi ke WhatsApp Admin</span>
+            </a>
           </div>
 
         </div>

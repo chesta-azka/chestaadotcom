@@ -38,16 +38,65 @@ import {
   Breadcrumb,
 } from '../components/ui/DesignSystem';
 import { parseLocalizedPath, toLocalizedHref } from '../lib/i18n';
-import { buildWhatsAppLink, getWhatsAppCtaLabel } from '../lib/whatsapp';
+import {
+  buildWhatsAppLink,
+  buildWhatsAppMessage,
+  getWhatsAppCtaLabel,
+} from '../lib/whatsapp';
 import { trackWaClick } from '../lib/analytics';
 
 /**
- * Interactive Package Finder Component (<2KB gzip, progressive)
+ * Interactive Package Finder & Estimation Form Component (<2KB gzip, progressive)
  */
 function PackageFinder({ locale }: { locale: 'id' | 'en' }) {
   const isEn = locale === 'en';
   const [q1, setQ1] = useState<string>('fast');
   const [q2, setQ2] = useState<string>('chat');
+  const [area, setArea] = useState<string>('BSD / Tangerang Selatan');
+  const [extraPages, setExtraPages] = useState<number>(0);
+  const [includeSeoSchema, setIncludeSeoSchema] = useState<boolean>(true);
+  const [copiedPreview, setCopiedPreview] = useState<boolean>(false);
+
+  const q1Options = [
+    {
+      id: 'fast',
+      labelId: 'Halaman cepat untuk bisnis baru (Starter)',
+      labelEn: 'Fast landing page for a new business (Starter)',
+    },
+    {
+      id: 'ad',
+      labelId: 'Halaman untuk kampanye iklan atau promo (Growth)',
+      labelEn: 'Landing page for ad campaigns or promos (Growth)',
+    },
+    {
+      id: 'custom-web',
+      labelId: 'Website dengan banyak halaman atau fitur khusus (Custom Web)',
+      labelEn: 'Multi-page website or custom features (Custom Web)',
+    },
+    {
+      id: 'automation',
+      labelId: 'Mengurangi kerjaan berulang di tim',
+      labelEn: 'Reduce repetitive team workload',
+    },
+    {
+      id: 'software',
+      labelId: 'Sistem operasional, dashboard, atau aplikasi web custom',
+      labelEn: 'Operational system, dashboard, or custom web app',
+    },
+  ];
+
+  const q2Options = [
+    {
+      id: 'chat',
+      labelId: 'Membalas chat WhatsApp, booking, dan follow-up (AI Agent)',
+      labelEn: 'Replying to WhatsApp chats, bookings, follow-ups (AI Agent)',
+    },
+    {
+      id: 'data',
+      labelId: 'Memindahkan data antar aplikasi, spreadsheet & notifikasi (Otomasi Workflow)',
+      labelEn: 'Syncing data across apps, spreadsheets & notifications (Workflow Automation)',
+    },
+  ];
 
   // Determine recommended package based on radio selections
   const recommendedPackageId = useMemo(() => {
@@ -67,9 +116,14 @@ function PackageFinder({ locale }: { locale: 'id' | 'en' }) {
     [recommendedPackageId]
   );
 
+  const estimatedTotalFrom = useMemo(() => {
+    const addonPagesCost = extraPages * 450000;
+    return recommendedPkg.from + addonPagesCost;
+  }, [recommendedPkg, extraPages]);
+
   const formattedPrice = useMemo(
-    () => formatCurrency(recommendedPkg.from, locale),
-    [recommendedPkg, locale]
+    () => formatCurrency(estimatedTotalFrom, locale),
+    [estimatedTotalFrom, locale]
   );
 
   const reasonText = useMemo(() => {
@@ -106,30 +160,96 @@ function PackageFinder({ locale }: { locale: 'id' | 'en' }) {
     return '';
   }, [recommendedPackageId, isEn]);
 
-  const finderWaUrl = useMemo(() => {
+  const estimationContext = useMemo(() => {
     const pkgName = isEn ? recommendedPkg.nameEn : recommendedPkg.nameId;
-    const msg = isEn
-      ? `Hello CHESTAADOTCOM, I used the Package Finder on your site and got recommended the "${pkgName}" package (${formattedPrice}). I would like a free 30-minute audit.`
-      : `Halo CHESTAADOTCOM, saya mencoba Pencari Paket di website dan mendapat rekomendasi paket "${pkgName}" (${formattedPrice}). Saya ingin konsultasi audit gratis 30 menit.`;
-    return `https://wa.me/6282125447232?text=${encodeURIComponent(msg)}`;
-  }, [recommendedPkg, formattedPrice, isEn]);
+    const selectedQ1 = q1Options.find((o) => o.id === q1);
+    const primaryNeed = selectedQ1
+      ? isEn
+        ? selectedQ1.labelEn
+        : selectedQ1.labelId
+      : '';
+    const selectedQ2 = q2Options.find((o) => o.id === q2);
+    const subFocus =
+      q1 === 'automation' && selectedQ2
+        ? isEn
+          ? selectedQ2.labelEn
+          : selectedQ2.labelId
+        : undefined;
+
+    const addonItems: string[] = [];
+    if (extraPages > 0) {
+      addonItems.push(
+        isEn ? `+${extraPages} extra page(s)` : `+${extraPages} halaman tambahan`
+      );
+    }
+    if (includeSeoSchema) {
+      addonItems.push(
+        isEn
+          ? 'Local SEO, GEO & AEO structured data setup'
+          : 'Struktur SEO Lokal, GEO & AEO (Schema.org + FAQ)'
+      );
+    }
+
+    return {
+      type: 'estimation-form' as const,
+      locale,
+      estimationForm: {
+        packageName: pkgName,
+        estimatedPrice: formattedPrice,
+        primaryNeed,
+        subFocus,
+        businessLocation: area,
+        addonsSummary: addonItems.length > 0 ? addonItems.join(', ') : undefined,
+      },
+    };
+  }, [
+    isEn,
+    recommendedPkg,
+    q1,
+    q2,
+    extraPages,
+    includeSeoSchema,
+    formattedPrice,
+    area,
+    locale,
+  ]);
+
+  const finderWaMessage = useMemo(
+    () => buildWhatsAppMessage(estimationContext, locale),
+    [estimationContext, locale]
+  );
+
+  const finderWaUrl = useMemo(
+    () => buildWhatsAppLink(estimationContext, locale),
+    [estimationContext, locale]
+  );
+
+  const handleCopyPreview = async () => {
+    try {
+      await navigator.clipboard.writeText(finderWaMessage);
+      setCopiedPreview(true);
+      setTimeout(() => setCopiedPreview(false), 2000);
+    } catch {
+      // Ignore clipboard failures
+    }
+  };
 
   return (
     <div id="package-finder" className="p-6 sm:p-8 rounded-[28px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.18)]">
       <div className="flex items-center gap-2 mb-2">
         <Sparkles size={18} className="text-[#6A3FD0]" />
         <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
-          {isEn ? 'PACKAGE FINDER' : 'PENCARI PAKET'}
+          {isEn ? 'PACKAGE & COST ESTIMATOR' : 'FORM ESTIMASI & PENCARI PAKET'}
         </span>
       </div>
 
       <h3 className="font-display text-[22px] sm:text-[26px] font-semibold text-[#17122B]">
-        {isEn ? 'Find the package that fits your need' : 'Cari paket yang paling cocok'}
+        {isEn ? 'Estimate your budget & pre-fill WhatsApp' : 'Hitung estimasi & susun pesan WhatsApp otomatis'}
       </h3>
       <p className="mt-1 text-[14.5px] text-[#5B5675] mb-6">
         {isEn
-          ? 'Answer 1-2 quick questions to see our initial recommendation.'
-          : 'Jawab 1-2 pertanyaan singkat untuk melihat rekomendasi awal.'}
+          ? 'Select your needs below. Your choices automatically populate the WhatsApp draft for a faster audit.'
+          : 'Pilih kebutuhanmu di bawah. Pilihanmu otomatis menyusun draf pesan WhatsApp agar admin langsung memahami konteks bisnismu.'}
       </p>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -141,13 +261,7 @@ function PackageFinder({ locale }: { locale: 'id' | 'en' }) {
               {isEn ? '1. What do you need most right now?' : '1. Apa yang paling kamu butuhkan saat ini?'}
             </label>
             <div className="space-y-2">
-              {[
-                { id: 'fast', labelId: 'Halaman cepat untuk bisnis baru (Starter)', labelEn: 'Fast landing page for a new business (Starter)' },
-                { id: 'ad', labelId: 'Halaman untuk kampanye iklan atau promo (Growth)', labelEn: 'Landing page for ad campaigns or promos (Growth)' },
-                { id: 'custom-web', labelId: 'Website dengan banyak halaman atau fitur khusus (Custom Web)', labelEn: 'Multi-page website or custom features (Custom Web)' },
-                { id: 'automation', labelId: 'Mengurangi kerjaan berulang di tim', labelEn: 'Reduce repetitive team workload' },
-                { id: 'software', labelId: 'Sistem operasional, dashboard, atau aplikasi web custom', labelEn: 'Operational system, dashboard, or custom web app' },
-              ].map((opt) => (
+              {q1Options.map((opt) => (
                 <label
                   key={opt.id}
                   className={`flex items-center gap-3 p-3 rounded-[14px] border cursor-pointer transition-colors ${
@@ -179,10 +293,7 @@ function PackageFinder({ locale }: { locale: 'id' | 'en' }) {
                 {isEn ? '2. What type of repetitive work?' : '2. Kerja berulangnya berupa apa?'}
               </label>
               <div className="space-y-2">
-                {[
-                  { id: 'chat', labelId: 'Membalas chat WhatsApp, booking, dan follow-up (AI Agent)', labelEn: 'Replying to WhatsApp chats, bookings, follow-ups (AI Agent)' },
-                  { id: 'data', labelId: 'Memindahkan data antar aplikasi, spreadsheet & notifikasi (Otomasi Workflow)', labelEn: 'Syncing data across apps, spreadsheets & notifications (Workflow Automation)' },
-                ].map((opt) => (
+                {q2Options.map((opt) => (
                   <label
                     key={opt.id}
                     className={`flex items-center gap-3 p-3 rounded-[14px] border cursor-pointer transition-colors ${
@@ -207,13 +318,72 @@ function PackageFinder({ locale }: { locale: 'id' | 'en' }) {
               </div>
             </div>
           )}
+
+          {/* Question 3: Location & Scope Customizer */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div>
+              <label
+                htmlFor="estimator-area"
+                className="block text-[13.5px] font-semibold text-[#17122B] mb-1.5"
+              >
+                {isEn ? 'Business Location / Area' : 'Area Operasional Bisnis'}
+              </label>
+              <select
+                id="estimator-area"
+                value={area}
+                onChange={(e) => setArea(e.target.value)}
+                className="w-full px-3.5 py-2.5 rounded-[12px] bg-[#FFFFFF] border border-[rgba(91,60,196,0.2)] text-[13.5px] text-[#17122B] focus:outline-none focus:border-[#6A3FD0]"
+              >
+                <option value="BSD / Tangerang Selatan">BSD / Tangerang Selatan</option>
+                <option value="Bintaro / Jurang Mangu">Bintaro / Jurang Mangu</option>
+                <option value="Alam Sutera / Gading Serpong">Alam Sutera / Gading Serpong</option>
+                <option value="Pamulang / Ciputat">Pamulang / Ciputat</option>
+                <option value="Lebak Bulus / Jakarta Selatan">Lebak Bulus / Jakarta Selatan</option>
+                <option value="Jabodetabek / Lainnya">Jabodetabek / Lainnya</option>
+              </select>
+            </div>
+
+            <div>
+              <label
+                htmlFor="estimator-extra-pages"
+                className="block text-[13.5px] font-semibold text-[#17122B] mb-1.5"
+              >
+                {isEn ? 'Additional Web Pages (+Rp450k/page)' : 'Tambahan Halaman (+Rp450rb/hal)'}
+              </label>
+              <select
+                id="estimator-extra-pages"
+                value={extraPages}
+                onChange={(e) => setExtraPages(Number(e.target.value))}
+                className="w-full px-3.5 py-2.5 rounded-[12px] bg-[#FFFFFF] border border-[rgba(91,60,196,0.2)] text-[13.5px] text-[#17122B] focus:outline-none focus:border-[#6A3FD0]"
+              >
+                <option value={0}>{isEn ? '0 extra pages (Base scope)' : '0 halaman tambahan (Sesuai paket)'}</option>
+                <option value={1}>{isEn ? '+1 extra page' : '+1 halaman tambahan'}</option>
+                <option value={2}>{isEn ? '+2 extra pages' : '+2 halaman tambahan'}</option>
+                <option value={3}>{isEn ? '+3 extra pages' : '+3 halaman tambahan'}</option>
+              </select>
+            </div>
+          </div>
+
+          <label className="flex items-center gap-3 p-3 rounded-[14px] bg-[#FFFFFF] border border-[rgba(91,60,196,0.16)] cursor-pointer">
+            <input
+              type="checkbox"
+              checked={includeSeoSchema}
+              onChange={(e) => setIncludeSeoSchema(e.target.checked)}
+              className="accent-[#6A3FD0] w-4 h-4 rounded"
+            />
+            <span className="text-[13px] font-medium text-[#17122B]">
+              {isEn
+                ? 'Include Local SEO, GEO & AEO readiness (Schema.org LocalBusiness + Direct Answer FAQs)'
+                : 'Sertakan kesiapan SEO Lokal, GEO & AEO (Schema.org LocalBusiness + FAQ Jawaban Langsung)'}
+            </span>
+          </label>
         </div>
 
-        {/* Result Card Column */}
+        {/* Result Card Column with Pre-filled WhatsApp Template Preview */}
         <div className="lg:col-span-5">
           <div className="p-6 rounded-[20px] bg-[#FFFFFF] border border-[rgba(91,60,196,0.2)] shadow-[0_10px_30px_-10px_rgba(106,63,208,0.12)] space-y-4">
             <span className="font-mono text-[11px] uppercase tracking-[0.08em] font-semibold text-[#6A3FD0] bg-[#EFEAFB] px-2.5 py-1 rounded-full border border-[rgba(91,60,196,0.14)] inline-block">
-              {isEn ? 'RECOMMENDED PACKAGE' : 'REKOMENDASI PAKET'}
+              {isEn ? 'ESTIMATED PACKAGE & DRAFT' : 'ESTIMASI PAKET & DRAF WA'}
             </span>
 
             <div>
@@ -222,9 +392,9 @@ function PackageFinder({ locale }: { locale: 'id' | 'en' }) {
               </h4>
               <div className="flex items-baseline gap-1 mt-1">
                 <span className="text-[12px] font-mono text-[#5B5675] uppercase">
-                  {isEn ? 'Starting' : 'Mulai'}
+                  {isEn ? 'Estimated from' : 'Estimasi mulai'}
                 </span>
-                <span className="font-display text-[24px] font-semibold text-[#6A3FD0] tracking-tight">
+                <span className="font-display text-[24px] font-semibold text-[#6A3FD0] tracking-tight tabular-nums">
                   {formattedPrice}
                 </span>
               </div>
@@ -234,6 +404,31 @@ function PackageFinder({ locale }: { locale: 'id' | 'en' }) {
               {reasonText}
             </p>
 
+            {/* Pre-filled WhatsApp Message Preview */}
+            <div className="p-3.5 rounded-[14px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)] space-y-1.5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="font-mono text-[10.5px] uppercase tracking-wider text-[#5B5675] font-semibold">
+                  {isEn ? 'Auto-Filled WhatsApp Message:' : 'Template Pesan WA Otomatis:'}
+                </span>
+                <button
+                  type="button"
+                  onClick={handleCopyPreview}
+                  className="text-[11.5px] font-medium text-[#6A3FD0] hover:underline cursor-pointer"
+                >
+                  {copiedPreview
+                    ? isEn
+                      ? 'Copied!'
+                      : 'Tersalin!'
+                    : isEn
+                    ? 'Copy draft'
+                    : 'Salin draf'}
+                </button>
+              </div>
+              <pre className="text-[12px] text-[#17122B] font-mono whitespace-pre-wrap break-words leading-relaxed">
+                {finderWaMessage}
+              </pre>
+            </div>
+
             <a
               href={finderWaUrl}
               target="_blank"
@@ -242,13 +437,17 @@ function PackageFinder({ locale }: { locale: 'id' | 'en' }) {
               className="w-full min-h-[44px] px-4 py-2.5 rounded-full bg-[#6A3FD0] hover:bg-[#5230B0] text-[#FFFFFF] font-semibold text-[14px] flex items-center justify-center gap-2 transition-colors cursor-pointer"
             >
               <MessageCircle size={16} />
-              <span>{isEn ? `Inquire about ${recommendedPkg.nameEn}` : `Tanya paket ${recommendedPkg.nameId}`}</span>
+              <span>
+                {isEn
+                  ? `Send Estimate to WhatsApp`
+                  : `Kirim Estimasi Ini ke WhatsApp`}
+              </span>
             </a>
 
             <p className="text-[11.5px] text-[#5B5675] text-center italic">
               {isEn
-                ? 'Initial recommendation. Final recommendation confirmed during free audit.'
-                : 'Rekomendasi awal. Rekomendasi final dipastikan saat audit gratis.'}
+                ? 'Initial estimate. Final scope and pricing are locked transparently after a free 30-minute audit.'
+                : 'Estimasi awal. Ruang lingkup dan angka final dikunci transparan setelah audit gratis 30 menit.'}
             </p>
           </div>
         </div>

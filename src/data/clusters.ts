@@ -290,6 +290,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'menghubungkan-google-maps-dengan-website-bisnis': 'seo-lokal-dan-geo',
   'connect-google-business-profile-to-your-website': 'seo-lokal-dan-geo',
 
+  'strategi-seo-geo-aeo-untuk-bisnis-lokal': 'seo-lokal-dan-geo',
+  'seo-geo-aeo-strategy-for-local-businesses': 'seo-lokal-dan-geo',
+
   // ============================================================================
   // CLUSTER 4: otomasi-dan-software
   // ============================================================================

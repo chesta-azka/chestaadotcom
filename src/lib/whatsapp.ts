@@ -10,6 +10,7 @@ export type WhatsAppPageType =
   | 'blog'
   | 'case-study'
   | 'audit-composed'
+  | 'estimation-form'
   | 'audit'
   | 'home'
   | 'about'
@@ -43,6 +44,16 @@ export interface WhatsAppContext {
     business?: string;
     need?: string;
     story?: string;
+  };
+  /** Pre-filled estimation form selections */
+  estimationForm?: {
+    packageName?: string;
+    estimatedPrice?: string;
+    primaryNeed?: string;
+    subFocus?: string;
+    businessLocation?: string;
+    addonsSummary?: string;
+    notes?: string;
   };
 }
 
@@ -95,6 +106,53 @@ export function buildWhatsAppMessage(
   const locale: SupportedLocale = explicitLocale || context.locale || 'id';
   const type: WhatsAppPageType = context.type || 'default';
   const pageUrl = cleanWhatsAppPageUrl(context.url || context.pageUrl);
+
+  if (type === 'estimation-form') {
+    const est = context.estimationForm || {};
+    const packageName = est.packageName?.trim();
+    const estimatedPrice = est.estimatedPrice?.trim();
+    const primaryNeed = est.primaryNeed?.trim();
+    const subFocus = est.subFocus?.trim();
+    const businessLocation = est.businessLocation?.trim();
+    const addonsSummary = est.addonsSummary?.trim();
+    const notes = est.notes?.trim();
+
+    if (locale === 'en') {
+      const lines: string[] = [
+        'Hello CHESTAADOTCOM, I completed the estimation form on your website and would like to book a free 30-minute audit.',
+      ];
+      if (packageName) {
+        lines.push(
+          `Recommended Package: ${packageName}${estimatedPrice ? ` (Starting from ${estimatedPrice})` : ''}`,
+        );
+      } else if (estimatedPrice) {
+        lines.push(`Estimated Range: ${estimatedPrice}`);
+      }
+      if (primaryNeed) lines.push(`Primary Need: ${primaryNeed}`);
+      if (subFocus) lines.push(`Workflow / Focus: ${subFocus}`);
+      if (businessLocation) lines.push(`Business Location: ${businessLocation}`);
+      if (addonsSummary) lines.push(`Selected Add-ons / Scope: ${addonsSummary}`);
+      if (notes) lines.push(`Additional Details: ${notes}`);
+      return lines.join('\n');
+    }
+
+    const lines: string[] = [
+      'Halo CHESTAADOTCOM, saya sudah mengisi form estimasi di website dan ingin jadwal audit gratis 30 menit.',
+    ];
+    if (packageName) {
+      lines.push(
+        `Paket Rekomendasi: ${packageName}${estimatedPrice ? ` (Mulai ${estimatedPrice})` : ''}`,
+      );
+    } else if (estimatedPrice) {
+      lines.push(`Kisaran Estimasi: ${estimatedPrice}`);
+    }
+    if (primaryNeed) lines.push(`Kebutuhan Utama: ${primaryNeed}`);
+    if (subFocus) lines.push(`Fokus Alur Kerja: ${subFocus}`);
+    if (businessLocation) lines.push(`Lokasi Bisnis: ${businessLocation}`);
+    if (addonsSummary) lines.push(`Tambahan / Ruang Lingkup: ${addonsSummary}`);
+    if (notes) lines.push(`Rincian Tambahan: ${notes}`);
+    return lines.join('\n');
+  }
 
   if (type === 'audit-composed') {
     const name = (context.auditForm?.name ?? context.name)?.trim();
