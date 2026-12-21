@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
 
-const PROD_BASE_URL = 'https://chestaa.com';
+const PROD_BASE_URL = 'https://www.chestaa.com';
 const BANNED_STRINGS = [
   'Principal Architecture',
   'Autonomous AI Systems',

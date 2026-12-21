@@ -37,6 +37,46 @@ export interface PortfolioItem {
 
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
+    id: 'rumah-tropis',
+    slug: 'rumah-tropis',
+    title: 'Rumah Tropis (PropTech Web Architecture)',
+    category: 'High-Performance Web',
+    industry: 'Real Estate / Developer Property',
+    metrics: ['LOAD TIME: <2s', 'CLS: 0.00', 'LEADS: WHATSAPP-FIRST'],
+    description: 'Manfaat & Dampak Operasional: Waktu muat halaman tetap instan (<2 detik), pengalaman eksplorasi katalog rumah menjadi sangat mulus, dan alur akuisisi prospek (leads) properti berjalan jauh lebih efisien.',
+    challenge: 'Tantangan Bisnis Awal: Pengembang properti membutuhkan etalase katalog rumah dan arsitektur yang mampu memuat foto resolusi tinggi tanpa mengorbankan kecepatan di perangkat mobile calon pembeli.',
+    architecture: 'Arsitektur & Solusi chestaadotcom: Merancang arsitektur web modern dengan optimasi gambar dinamis, layout responsif yang bersih, dan alur navigasi langsung menuju konsultasi WhatsApp.',
+    coverType: 'isometric',
+    isometricBg: 'from-emerald-950 via-slate-900 to-indigo-950',
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'SoftwareApplication',
+      name: 'Rumah Tropis PropTech Architecture',
+      applicationCategory: 'WebApplication',
+      operatingSystem: 'Web',
+      description: 'Arsitektur web katalog properti dan hunian dengan optimasi gambar dinamis (<2 detik) dan alur konversi prospek langsung ke WhatsApp.',
+      offers: {
+        '@type': 'Offer',
+        priceCurrency: 'IDR',
+        price: '0'
+      }
+    },
+    schemaData: {
+      '@context': 'https://schema.org',
+      '@type': 'SoftwareApplication',
+      name: 'Rumah Tropis PropTech Architecture',
+      applicationCategory: 'WebApplication',
+      operatingSystem: 'Web',
+      description: 'Arsitektur web katalog properti dan hunian dengan optimasi gambar dinamis (<2 detik) dan alur konversi prospek langsung ke WhatsApp.',
+      image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop',
+      offers: {
+        '@type': 'Offer',
+        priceCurrency: 'IDR',
+        price: '0'
+      }
+    }
+  },
+  {
     id: 'b2b-ai-integrated-website',
     slug: 'b2b-ai-integrated-website',
     title: 'B2B AI-Integrated Website Architecture',
@@ -58,7 +98,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       offers: {
         '@type': 'Offer',
         priceCurrency: 'IDR',
-        price: '1850000'
+        price: '0'
       }
     },
     schemaData: {
@@ -69,15 +109,10 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       operatingSystem: 'Cloud',
       description: 'Autonomous B2B website infrastructure integrated with AI lead qualification.',
       image: 'https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1200&auto=format&fit=crop',
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '124'
-      },
       offers: {
         '@type': 'Offer',
         priceCurrency: 'IDR',
-        price: '1850000'
+        price: '0'
       }
     }
   },
@@ -103,7 +138,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       offers: {
         '@type': 'Offer',
         priceCurrency: 'IDR',
-        price: '150000000'
+        price: '0'
       }
     },
     schemaData: {
@@ -114,60 +149,10 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       operatingSystem: 'All',
       description: 'AI-powered SEO automation and schema injection engine developed by Chestaa.',
       image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop',
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '124'
-      },
       offers: {
         '@type': 'Offer',
         priceCurrency: 'IDR',
-        price: '150000000'
-      }
-    }
-  },
-  {
-    id: 'rumah-tropis',
-    slug: 'rumah-tropis',
-    title: 'Rumah Tropis (PropTech Web Architecture)',
-    category: 'High-Performance Web',
-    industry: 'Real Estate / Developer Property',
-    metrics: ['LCP: <0.8s', 'CLS: 0.00', 'OPTIMIZATION: DYNAMIC'],
-    description: 'Arsitektur platform properti digital (PropTech) untuk pengembang perumahan elit dengan pemuatan aset visual 4K di bawah 1 detik.',
-    challenge: 'Luxury property buyers abandoned slow-loading image galleries, resulting in lost high-ticket conversions and poor mobile engagement.',
-    architecture: 'Engineered with React 19 and Framer Motion featuring progressive blur-up image loading, edge caching, and an asynchronous asymmetrical grid layout.',
-    coverType: 'isometric',
-    isometricBg: 'from-emerald-950 via-slate-900 to-indigo-950',
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'SoftwareApplication',
-      name: 'Rumah Tropis PropTech Architecture',
-      applicationCategory: 'WebApplication',
-      operatingSystem: 'Web',
-      description: 'High-performance real estate digital showcase platform.',
-      offers: {
-        '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '45000000'
-      }
-    },
-    schemaData: {
-      '@context': 'https://schema.org',
-      '@type': 'SoftwareApplication',
-      name: 'Rumah Tropis PropTech Architecture',
-      applicationCategory: 'WebApplication',
-      operatingSystem: 'Web',
-      description: 'High-performance real estate digital showcase platform.',
-      image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop',
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '124'
-      },
-      offers: {
-        '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '45000000'
+        price: '0'
       }
     }
   },
@@ -193,7 +178,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       offers: {
         '@type': 'Offer',
         priceCurrency: 'IDR',
-        price: '120000000'
+        price: '0'
       }
     },
     schemaData: {
@@ -204,15 +189,10 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       operatingSystem: 'Cloud',
       description: 'Autonomous B2B CRM powered by AI agents and real-time Firestore sync.',
       image: 'https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1200&auto=format&fit=crop',
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '124'
-      },
       offers: {
         '@type': 'Offer',
         priceCurrency: 'IDR',
-        price: '120000000'
+        price: '0'
       }
     }
   },
@@ -238,7 +218,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       offers: {
         '@type': 'Offer',
         priceCurrency: 'IDR',
-        price: '175000000'
+        price: '0'
       }
     },
     schemaData: {
@@ -249,15 +229,10 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       operatingSystem: 'Cloud',
       description: 'Enterprise ERP and billing automation system for creative agencies.',
       image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop',
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '124'
-      },
       offers: {
         '@type': 'Offer',
         priceCurrency: 'IDR',
-        price: '175000000'
+        price: '0'
       }
     }
   },
@@ -283,7 +258,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       offers: {
         '@type': 'Offer',
         priceCurrency: 'IDR',
-        price: '135000000'
+        price: '0'
       }
     },
     schemaData: {
@@ -294,15 +269,10 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       operatingSystem: 'Cloud',
       description: 'AI-powered HR talent parsing and interview scheduling engine.',
       image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop',
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '124'
-      },
       offers: {
         '@type': 'Offer',
         priceCurrency: 'IDR',
-        price: '135000000'
+        price: '0'
       }
     }
   }

@@ -604,7 +604,7 @@ async function main() {
   for (const route of allRoutes) {
     const meta = getMetaTagsForUrl(route.path);
     const ogUrl = meta.image;
-    if (!ogUrl.startsWith('https://chestaa.com/images/og/') || !ogUrl.endsWith('.png')) {
+    if (!ogUrl.startsWith('https://www.chestaa.com/images/og/') || !ogUrl.endsWith('.png')) {
       errors.push(`[OG Format Gate] ${route.path} og:image is not a /images/og/...png URL: "${ogUrl}"`);
       continue;
     }

@@ -18,8 +18,8 @@ const CANONICAL_SERVICES = getAllServices();
 export const CHESTAA_FACTS = {
   brandName: SITE_METADATA.brandName,
   siteUrl: SITE_METADATA.siteUrl,
-  startingPriceRp: 1200000,
-  startingPriceFormatted: 'Rp1.200.000',
+  startingPriceRp: 0,
+  startingPriceFormatted: 'Solusi Terukur Sesuai Skala Bisnis',
   founders: [
     {
       name: 'Muhammadabid',
@@ -43,7 +43,7 @@ export const CHESTAA_FACTS = {
     id: s.slug,
     slugId: s.slug,
     slugEn: s.enSlug,
-    startingPrice: s.pricingNote?.startingPriceNumeric || 1200000,
+    startingPrice: s.pricingNote?.startingPriceNumeric || 0,
   })),
   /**
    * Verified core stack offered and documented by CHESTAADOTCOM in official service specs.

@@ -1,15 +1,12 @@
-import React, { useState, useMemo } from 'react';
+import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   CheckCircle2,
-  ArrowUpRight,
   Clock,
-  Sparkles,
-  Copy,
-  Check,
   MapPin,
-  ShieldCheck,
   ChevronRight,
+  MessageCircle,
+  ArrowUpRight,
 } from 'lucide-react';
 import { SEO } from '../components/SEO';
 import {
@@ -21,250 +18,262 @@ import {
   Subheadline,
   FAQAccordion,
 } from '../components/ui/DesignSystem';
-import { WhatsAppButton } from '../components/atoms/WhatsAppButton';
 import TrustStrip from '../components/atoms/TrustStrip';
-import { useLocale } from '../hooks/useLocale';
+import { WhatsAppAuditConfigurator } from '../components/organisms/WhatsAppAuditConfigurator';
 import {
-  buildWhatsAppLink,
-  buildWhatsAppMessage,
-  getWhatsAppCtaLabel,
-} from '../lib/whatsapp';
-import { trackAuditFormCompose, trackWaClick } from '../lib/analytics';
+  DesktopWhatsAppBridge,
+  isDesktopViewport,
+} from '../components/molecules/DesktopWhatsAppBridge';
+import { AUDIT_FAQ_CAPSULES } from '../data/faq';
+import { useLocale } from '../hooks/useLocale';
+import { buildWhatsAppLink, getWhatsAppCtaLabel } from '../lib/whatsapp';
+import { trackWaClick } from '../lib/analytics';
 
 export default function FreeAuditPage() {
   const { locale, t, localizePath } = useLocale();
   const isEn = locale === 'en';
-
-  const [name, setName] = useState('');
-  const [business, setBusiness] = useState('');
-  const [need, setNeed] = useState(
-    isEn ? 'AI Agent & WhatsApp Automation' : 'AI Agent & Otomasi WhatsApp'
-  );
-  const [story, setStory] = useState('');
-  const [submittedLink, setSubmittedLink] = useState<string | null>(null);
-  const [copied, setCopied] = useState(false);
   const [zeeshanImgError, setZeeshanImgError] = useState(false);
+  const [heroBridgeOpen, setHeroBridgeOpen] = useState(false);
 
-  const needOptions = isEn
-    ? [
-        'AI Agent & WhatsApp Automation',
-        'High-Conversion Website & Landing Page',
-        'Custom Software & Operational Dashboard',
-        'Local SEO & GEO Optimization',
-        'Not sure yet — help me map it out',
-      ]
-    : [
-        'AI Agent & Otomasi WhatsApp',
-        'Website & Landing Page Konversi Tinggi',
-        'Software Kustom & Dashboard Operasional',
-        'SEO Lokal & Optimasi GEO',
-        'Belum yakin — bantu petakan dulu',
-      ];
+  const canonicalUrl = isEn
+    ? 'https://www.chestaa.com/en/free-audit'
+    : 'https://www.chestaa.com/id/audit-gratis';
 
-  const composedContext = useMemo(
-    () => ({
-      type: 'audit-composed' as const,
-      name: name.trim() || undefined,
-      business: business.trim() || undefined,
-      need: need.trim() || undefined,
-      story: story.trim() || undefined,
-      pageUrl: isEn
-        ? 'https://chestaa.com/en/free-audit'
-        : 'https://chestaa.com/id/audit-gratis',
-    }),
-    [name, business, need, story, isEn]
+  const heroWaUrl = useMemo(
+    () =>
+      buildWhatsAppLink(
+        {
+          type: 'default',
+          pageUrl: canonicalUrl,
+        },
+        locale
+      ),
+    [canonicalUrl, locale]
   );
 
-  const composedWaUrl = useMemo(
-    () => buildWhatsAppLink(composedContext, locale),
-    [composedContext, locale]
+  const heroSummaryText = useMemo(
+    () =>
+      isEn
+        ? 'Hello CHESTAADOTCOM team, our company would like to schedule a Free 30-Minute Workflow Audit (Tailored to Business Scale).'
+        : 'Halo tim CHESTAADOTCOM, perusahaan kami ingin menjadwalkan Audit Gratis 30 Menit untuk mendiskusikan kebutuhan sistem B2B (Solusi Terukur Sesuai Skala Bisnis).',
+    [isEn]
   );
 
-  const composedPreviewMessage = useMemo(
-    () => buildWhatsAppMessage(composedContext, locale),
-    [composedContext, locale]
-  );
-
-  const handleComposeSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    trackAuditFormCompose(need, Boolean(story.trim()), locale);
-    trackWaClick('audit-composed', 'audit_form_submit', locale);
-    setSubmittedLink(composedWaUrl);
-    if (typeof window !== 'undefined') {
-      window.open(composedWaUrl, '_blank', 'noopener');
-    }
-  };
-
-  const handleCopyMessage = async () => {
-    try {
-      await navigator.clipboard.writeText(composedPreviewMessage);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2500);
-    } catch {
-      // Ignore clipboard failures
+  const handleHeroWaClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    trackWaClick({
+      page: canonicalUrl,
+      locale,
+      context: 'audit_hero_primary',
+    });
+    if (isDesktopViewport()) {
+      e.preventDefault();
+      setHeroBridgeOpen(true);
     }
   };
 
   const whatYouGet = isEn
     ? [
         {
-          title: 'A map of repetitive tasks in your business',
-          desc: 'We trace where your team loses hours every day on manual chat replies, data entry, or spreadsheet copy-pasting.',
+          title: 'A diagnostic map of repetitive operational bottlenecks',
+          desc: 'We trace precisely where your team loses productive hours every day across manual WhatsApp replies, fragmented invoice entry, or slow mobile acquisition pages.',
         },
         {
-          title: 'Honest recommendation: what is worth building or automating, and what is not',
-          desc: 'If a simple tool or process tweak solves your problem without custom code, we will tell you upfront.',
+          title: 'Objective engineering advice: what to build vs. what to simplify',
+          desc: 'If a targeted process adjustment resolves your bottleneck without custom software engineering, we advise you candidly during the session.',
         },
         {
-          title: 'Cost and timeline estimate before you pay anything',
-          desc: 'Clear scope, realistic timeline, and transparent investment range so you can decide calmly with zero pressure.',
+          title: 'Scope roadmap and investment framework before any commitment',
+          desc: 'Under our Tailored to Business Scale model, your scope and milestone schedule are calculated transparently after the free 30-minute audit.',
         },
       ]
     : [
         {
-          title: 'Peta tugas berulang di bisnismu',
-          desc: 'Kita telusuri di bagian mana timmu habis waktu setiap hari karena balas chat manual, rekap data, atau pindah-pindah spreadsheet.',
+          title: 'Peta diagnostik titik bocor operasional perusahaan Anda',
+          desc: 'Kami menelusuri bagian operasional tempat tim Anda kehilangan jam kerja produktif akibat rekap chat manual, entri faktur berulang, atau halaman web seluler yang lambat.',
         },
         {
-          title: 'Rekomendasi jujur: mana yang layak dibuat atau diotomasi, mana yang tidak',
-          desc: 'Kalau masalahmu sebenarnya cukup diselesaikan dengan perbaikan alur sederhana tanpa bikin sistem mahal, kami bilang apa adanya.',
+          title: 'Rekomendasi teknis objektif: mana yang layak dibangun dan mana yang disederhanakan',
+          desc: 'Apabila kendala operasional perusahaan Anda cukup diselesaikan melalui perbaikan alur kerja tanpa pengembangan sistem kompleks, kami sampaikan secara jujur sejak awal.',
         },
         {
-          title: 'Perkiraan biaya dan waktu sebelum kamu membayar apa pun',
-          desc: 'Ruang lingkup jelas, estimasi waktu pengerjaan realistis, dan kisaran biaya transparan supaya kamu bisa menimbang dengan tenang.',
+          title: 'Peta prioritas fase pertama sebelum komitmen pembayaran apa pun',
+          desc: 'Melalui pendekatan Solusi Terukur Sesuai Skala Bisnis, estimasi dan ruang lingkup dihitung secara transparan sesuai kebutuhan perusahaan Anda setelah audit gratis 30 menit.',
         },
       ];
 
   const rightForList = isEn
     ? [
-        'Clinics & healthcare practices',
-        'Cafes & restaurants (F&B)',
-        'Property & boarding houses (kos-kosan)',
-        'Professional services & agencies',
-        'Established SMEs (UMKM yang sudah berjalan)',
+        'Clinics & multi-branch healthcare operators',
+        'F&B groups, distributors & commissary kitchens',
+        'Property developers, architecture studios & design-build firms',
+        'Professional B2B services & logistics warehouses',
+        'Established SMEs and growing corporate teams',
       ]
     : [
-        'Klinik',
-        'Kafe dan restoran',
-        'Properti dan kos-kosan',
-        'Jasa profesional',
-        'UMKM yang sudah berjalan',
+        'Klinik dan operator layanan kesehatan multi-cabang',
+        'Bisnis F&B, distributor, dan dapur produksi terpusat',
+        'Pengembang properti, biro arsitektur, dan kontraktor desain-bangun',
+        'Perusahaan jasa B2B dan pengelola gudang logistik',
+        'UMKM menengah hingga korporasi yang sedang berkembang',
       ];
 
   const howItWorksSteps = isEn
     ? [
         {
           step: '01',
-          title: 'You fill in a short summary or chat directly',
-          desc: 'Use the summary composer below or click the WhatsApp button right away if you prefer to talk directly.',
+          title: 'Configure your consultation brief in 60 seconds',
+          desc: 'Select your primary business need, operational area, and discussion preference below without creating an account or storing server records.',
         },
         {
           step: '02',
-          title: 'We meet online or in person in the South Tangerang area by agreement',
-          desc: 'A focused 30-minute session via Google Meet or face-to-face around BSD, Alam Sutera, Bintaro, or Gading Serpong.',
+          title: 'Meet directly with our co-founders online or in South Tangerang',
+          desc: 'Join a focused 30-minute diagnostic session via Google Meet or schedule a face-to-face meeting around BSD City, Alam Sutera, Bintaro, or Serpong.',
         },
         {
           step: '03',
-          title: 'You receive recommendations and estimates, with no obligation to proceed',
-          desc: 'You keep the workflow diagnosis, priority roadmap, and budget range whether we work together or not.',
+          title: 'Receive a clear architecture blueprint with zero obligation',
+          desc: 'Your company retains the workflow diagnosis, priority roadmap, and scoped proposal terms with full ownership of every recommended asset.',
         },
       ]
     : [
         {
           step: '01',
-          title: 'Kamu mengisi ringkasan singkat atau chat langsung',
-          desc: 'Isi ringkasan singkat di bawah agar obrolan lebih terarah, atau langsung klik tombol WhatsApp kalau kamu lebih suka cerita langsung.',
+          title: 'Susun ringkasan kebutuhan perusahaan Anda dalam 60 detik',
+          desc: 'Pilih prioritas solusi, area operasional, dan preferensi pertemuan pada konfigurator di bawah tanpa login maupun penyimpanan data di server.',
         },
         {
           step: '02',
-          title: 'Kita bertemu online atau tatap muka di area Tangerang Selatan sesuai kesepakatan',
-          desc: 'Sesi fokus 30 menit lewat Google Meet atau ketemu langsung di sekitar BSD, Alam Sutera, Bintaro, atau Gading Serpong.',
+          title: 'Diskusi langsung bersama Co-Founder secara online atau tatap muka di Tangerang Selatan',
+          desc: 'Sesi terarah berdurasi 30 menit melalui Google Meet atau pertemuan tatap muka terjadwal di area BSD City, Alam Sutera, Bintaro, dan Serpong.',
         },
         {
           step: '03',
-          title: 'Kamu menerima rekomendasi dan perkiraan, tanpa kewajiban lanjut',
-          desc: 'Hasil pemetaan alur, prioritas perbaikan, dan kisaran biaya jadi milikmu sepenuhnya tanpa paksaan untuk lanjut proyek.',
+          title: 'Terima peta rancangan arsitektur dan estimasi ruang lingkup tanpa ikatan',
+          desc: 'Perusahaan Anda memperoleh hasil pemetaan alur kerja, prioritas implementasi fase pertama, serta proposal ruang lingkup tanpa kewajiban melanjutkan kontrak.',
         },
       ];
 
   const prepareChecklist = isEn
     ? [
-        'An overview of the repetitive work that takes the most time',
-        'The apps or spreadsheets you currently use',
-        'Sample conversations or data (with sensitive information redacted)',
-        'The outcome you want to achieve',
+        'Overview of repetitive administrative tasks consuming the most staff hours',
+        'Current spreadsheets, internal software, or WhatsApp tools used daily',
+        'Sample invoices or inquiry workflows (with sensitive client data redacted)',
+        'Measurable operational outcomes your management team aims to achieve',
       ]
     : [
-        'Gambaran kerjaan berulang yang paling menyita waktu',
-        'Aplikasi atau spreadsheet yang sekarang dipakai',
-        'Contoh percakapan atau data (informasi sensitif disamarkan)',
-        'Hasil yang kamu inginkan',
+        'Gambaran pekerjaan administratif berulang yang paling menyita waktu tim',
+        'Daftar spreadsheet, sistem internal, atau saluran WhatsApp yang digunakan harian',
+        'Contoh faktur pemasok atau alur pesan masuk (informasi sensitif disamarkan)',
+        'Target efisiensi atau kecepatan layanan yang ingin dicapai perusahaan Anda',
       ];
 
-  const faqs = isEn
-    ? [
-        {
-          q: 'Is this 30-minute audit really free with no hidden commitment?',
-          a: 'Yes, 100% free. We use this 30-minute session to understand your operational bottleneck and give you an honest assessment. You are under no obligation to hire us afterward.',
-        },
-        {
-          q: 'Who will I be speaking with during the audit session?',
-          a: 'You speak directly with our co-founders and engineers, Chesta Azka or Zeeshan—not a sales representative reading from a script.',
-        },
-        {
-          q: 'Do I have to prepare technical documents before our call?',
-          a: 'No technical specs needed. Just bring a rough picture of your daily workflow, the spreadsheets or apps you currently use, and the bottleneck you want to fix.',
-        },
-        {
-          q: 'Can we meet in person in BSD or South Tangerang?',
-          a: 'Yes. We are based in BSD, South Tangerang. We can meet online via Google Meet or in person around BSD, Alam Sutera, Gading Serpong, or Bintaro by appointment.',
-        },
-      ]
-    : [
-        {
-          q: 'Apakah audit 30 menit ini benar-benar gratis tanpa ikatan?',
-          a: 'Ya, 100% gratis. Sesi 30 menit ini kami gunakan untuk membedah alur kerjamu secara jujur. Kamu tidak punya kewajiban apa pun untuk lanjut membayar proyek setelah sesi selesai.',
-        },
-        {
-          q: 'Siapa yang akan berdiskusi langsung dengan saya?',
-          a: 'Kamu akan langsung berdiskusi dengan co-founder sekaligus engineer kami, Chesta Azka atau Zeeshan—bukan tim sales yang hanya membaca skrip penawaran.',
-        },
-        {
-          q: 'Apakah saya harus menyiapkan dokumen teknis sebelum diskusi?',
-          a: 'Sama sekali tidak perlu. Cukup ceritakan gambaran kerjaan harian yang paling bikin capek, aplikasi atau spreadsheet yang sekarang dipakai, serta hasil yang kamu harapkan.',
-        },
-        {
-          q: 'Apakah bisa ketemu tatap muka di area BSD atau Tangerang Selatan?',
-          a: 'Bisa. Kami berbasis di BSD, Tangerang Selatan. Pertemuan bisa dilakukan online via Google Meet atau tatap muka di area BSD, Alam Sutera, Gading Serpong, maupun Bintaro sesuai kesepakatan.',
-        },
-      ];
+  const faqs = useMemo(
+    () =>
+      AUDIT_FAQ_CAPSULES.map((item) => ({
+        q: isEn ? item.questionEn : item.questionId,
+        a: isEn ? item.answerEn : item.answerId,
+      })),
+    [isEn]
+  );
 
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map((item) => ({
-      '@type': 'Question',
-      name: item.q,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.a,
-      },
-    })),
-  };
+  const schemaGraph = useMemo(() => {
+    const homeUrl = isEn ? 'https://www.chestaa.com/en' : 'https://www.chestaa.com/id';
+    const serviceName = isEn
+      ? 'Free 30-Minute Business Workflow & AI Audit'
+      : 'Audit Gratis 30 Menit Alur Kerja & Sistem B2B';
+
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Service',
+          '@id': `${canonicalUrl}#service`,
+          name: serviceName,
+          serviceType: isEn
+            ? 'B2B Technology Architecture & Workflow Audit'
+            : 'Audit Arsitektur Web, Internal AI & Otomasi Workflow B2B',
+          description: isEn
+            ? 'Free 30-minute diagnostic consultation with CHESTAADOTCOM co-founders Chesta Azka and Zeeshan covering sub-2-second B2B websites, HITL Internal AI guardrails, custom software, and workflow automation.'
+            : 'Sesi audit diagnostik gratis 30 menit bersama co-founder CHESTAADOTCOM (Chesta Azka dan Zeeshan) mencakup arsitektur web <2 detik, Internal AI dengan guardrails HITL, software custom, dan otomasi workflow.',
+          url: canonicalUrl,
+          provider: {
+            '@type': 'Organization',
+            '@id': 'https://www.chestaa.com/#organization',
+            name: 'CHESTAADOTCOM',
+            url: 'https://www.chestaa.com',
+            email: 'chestacode@gmail.com',
+            telephone: '+62-821-2544-7232',
+            sameAs: ['https://instagram.com/chestaadotcom'],
+            address: {
+              '@type': 'PostalAddress',
+              addressLocality: 'BSD, Tangerang Selatan',
+              addressRegion: 'Banten',
+              addressCountry: 'ID',
+            },
+          },
+          areaServed: [
+            { '@type': 'City', name: 'Tangerang Selatan' },
+            { '@type': 'Place', name: 'BSD City' },
+            { '@type': 'Place', name: 'Alam Sutera' },
+            { '@type': 'Place', name: 'Bintaro' },
+            { '@type': 'City', name: 'Jakarta Selatan' },
+            { '@type': 'AdministrativeArea', name: 'Jabodetabek' },
+          ],
+          offers: {
+            '@type': 'Offer',
+            name: isEn
+              ? 'Tailored to Business Scale — Scoped after free 30-minute audit'
+              : 'Solusi Terukur Sesuai Skala Bisnis — Dihitung sesuai ruang lingkup setelah audit gratis 30 menit',
+            url: canonicalUrl,
+          },
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': `${canonicalUrl}#faq`,
+          mainEntity: faqs.map((item) => ({
+            '@type': 'Question',
+            name: item.q,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: item.a,
+            },
+          })),
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': `${canonicalUrl}#breadcrumb`,
+          itemListElement: [
+            {
+              '@type': 'ListItem',
+              position: 1,
+              name: isEn ? 'Home' : 'Beranda',
+              item: homeUrl,
+            },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: isEn ? 'Free 30-Minute Audit' : 'Audit Gratis 30 Menit',
+              item: canonicalUrl,
+            },
+          ],
+        },
+      ],
+    };
+  }, [canonicalUrl, faqs, isEn]);
 
   return (
     <PageShell>
       <SEO
         title={t(
-          'Audit Gratis 30 Menit Alur Kerja & Otomasi Bisnis | CHESTAADOTCOM',
-          'Free 30-Minute Business Workflow & AI Audit | CHESTAADOTCOM'
+          'Audit Gratis 30 Menit Alur Kerja & Otomasi B2B | CHESTAADOTCOM',
+          'Free 30-Minute B2B Workflow & AI Audit | CHESTAADOTCOM'
         )}
         description={t(
-          'Ceritakan kerjaan berulang yang paling bikin capek di bisnismu. Dapatkan peta alur kerja, rekomendasi jujur, dan perkiraan biaya gratis dalam 30 menit.',
-          'Tell us the repetitive work tiring your team. Get a workflow map, honest recommendation, and transparent cost estimate in a free 30-minute audit.'
+          'Jadwalkan audit gratis 30 menit bersama Co-Founder CHESTAADOTCOM untuk arsitektur web <2 detik, Internal AI HITL, dan otomasi workflow B2B di Tangsel.',
+          'Book a free 30-minute workflow audit with CHESTAADOTCOM co-founders for sub-2s websites, HITL Internal AI, and B2B automation in South Tangerang.'
         )}
         path={isEn ? '/en/free-audit' : '/id/audit-gratis'}
-        schemas={[faqSchema]}
+        schemas={[schemaGraph]}
         breadcrumbs={[
           { name: t('Beranda', 'Home'), url: localizePath('/') },
           {
@@ -281,43 +290,44 @@ export default function FreeAuditPage() {
             <Clock className="w-3.5 h-3.5" />
             <span>
               {t(
-                'SESI KONSULTASI & PEMETAAN · TANPA KEWAJIBAN LANJUT',
-                'WORKFLOW & AUTOMATION AUDIT · NO OBLIGATION'
+                'AUDIT ARSITEKTUR & ALUR KERJA 30 MENIT · TANPA IKATAN',
+                '30-MINUTE ARCHITECTURE & WORKFLOW AUDIT · NO OBLIGATION'
               )}
             </span>
           </div>
 
           <Headline as="h1" className="mb-6">
             {t(
-              'Audit gratis 30 menit untuk alur kerja bisnismu',
-              'Free 30-minute audit for your business workflow'
+              'Audit gratis 30 menit untuk alur kerja perusahaan Anda',
+              'Free 30-minute audit for your company workflow'
             )}
           </Headline>
 
           <Subheadline className="mb-9 max-w-2xl text-[18px] md:text-[20px] leading-[1.6] text-[var(--ink-muted)]">
             {t(
-              'Ceritakan kerjaan yang paling bikin capek. Kami bilang jujur apakah bisa dikerjakan, dan berapa kira-kira biayanya.',
-              "Tell us the work that tires your team the most. We'll tell you honestly whether it can be built or automated, and roughly what it will cost."
+              'Diskusikan hambatan operasional tim Anda langsung bersama pendiri kami. Dapatkan rancangan sistem Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit.',
+              'Discuss your team’s operational bottlenecks directly with our co-founders. Receive a Tailored to Business Scale blueprint scoped after your free 30-minute audit.'
             )}
           </Subheadline>
 
           <div className="flex flex-wrap items-center gap-4">
-            <WhatsAppButton
-              context={{
-                type: 'default',
-                pageUrl: isEn
-                  ? 'https://chestaa.com/en/free-audit'
-                  : 'https://chestaa.com/id/audit-gratis',
-              }}
-              location="audit_hero_primary"
-              variant="primary"
-              size="lg"
-            />
+            <a
+              href={heroWaUrl}
+              target="_blank"
+              rel="noopener"
+              onClick={handleHeroWaClick}
+              className="inline-flex items-center justify-center gap-2 h-[52px] px-7 rounded-[12px] bg-[#6A3FD0] text-white hover:bg-[#532FB0] shadow-[0_8px_20px_-4px_rgba(106,63,208,0.28)] text-[16px] font-medium transition-all duration-150 cursor-pointer"
+            >
+              <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>{getWhatsAppCtaLabel(locale)}</span>
+              <ArrowUpRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+            </a>
+
             <a
               href="#susun-ringkasan"
               className="inline-flex items-center justify-center rounded-full px-6 py-3.5 text-[15px] font-medium text-[var(--ink)] bg-white border border-[var(--line-strong)] hover:border-[var(--purple-600)] hover:text-[var(--purple-700)] transition-colors"
             >
-              {t('Atau isi ringkasan 1 menit', 'Or fill a 1-minute summary')}
+              {t('Susun ringkasan B2B 1 menit', 'Configure 1-minute B2B brief')}
             </a>
           </div>
         </Container>
@@ -326,17 +336,17 @@ export default function FreeAuditPage() {
       {/* Trust Strip */}
       <TrustStrip locale={locale} />
 
-      {/* YANG KAMU DAPAT & COCOK UNTUK */}
+      {/* YANG PERUSAHAAN ANDA DAPAT & COCOK UNTUK */}
       <Section className="py-16 md:py-24 border-b border-[var(--line)]">
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <div className="lg:col-span-7">
               <Eyebrow className="mb-3">
-                {t('YANG KAMU DAPAT', 'WHAT YOU GET')}
+                {t('MANFAAT SESI DIAGNOSTIK', 'WHAT YOUR COMPANY RECEIVES')}
               </Eyebrow>
               <Headline as="h2" className="text-[28px] md:text-[36px] mb-8">
                 {t(
-                  'Tiga hal konkret dari sesi 30 menit',
+                  'Tiga keluaran konkret dari sesi audit 30 menit',
                   'Three concrete takeaways from 30 minutes'
                 )}
               </Headline>
@@ -366,18 +376,18 @@ export default function FreeAuditPage() {
             <div className="lg:col-span-5">
               <div className="p-7 md:p-8 rounded-[24px] bg-white border border-[var(--line-strong)] shadow-[0_12px_32px_-16px_rgba(23,18,43,0.06)]">
                 <Eyebrow className="mb-3">
-                  {t('COCOK UNTUK', 'RIGHT FOR')}
+                  {t('PROFIL MITRA TEPAT', 'RIGHT FOR')}
                 </Eyebrow>
                 <h2 className="text-[22px] font-semibold text-[var(--ink)] mb-4 leading-snug">
                   {t(
-                    'Bisnis yang sudah jalan dan mulai kewalahan urusan operasional harian',
-                    'Operating businesses that are outgrowing manual daily workflows'
+                    'Perusahaan dan UMKM mapan yang siap mengganti alur kerja manual',
+                    'Operating businesses outgrowing manual daily workflows'
                   )}
                 </h2>
                 <p className="text-[15px] text-[var(--ink-muted)] mb-6 leading-relaxed">
                   {t(
-                    'Audit ini paling bermanfaat untuk pemilik usaha atau tim operasional di:',
-                    'This audit is most valuable for business owners and operations teams in:'
+                    'Sesi ini paling relevan bagi pimpinan operasional dan pengambil keputusan pada sektor:',
+                    'This audit is most valuable for managing directors and operations leads in:'
                   )}
                 </p>
 
@@ -397,8 +407,8 @@ export default function FreeAuditPage() {
                   <MapPin className="w-4 h-4 text-[#6A3FD0] shrink-0 mt-0.5" />
                   <span>
                     {t(
-                      'Berbasis di BSD, Tangerang Selatan. Melayani diskusi online seluruh Indonesia atau tatap muka di area Tangsel.',
-                      'Based in BSD, South Tangerang. Available online across Indonesia or in person around South Tangerang.'
+                      'Berbasis di BSD, Tangerang Selatan. Melayani pertemuan online seluruh Jabodetabek serta tatap muka terjadwal di area Tangerang Selatan.',
+                      'Based in BSD, South Tangerang. Available online across Greater Jakarta or via scheduled in-person meetings in South Tangerang.'
                     )}
                   </span>
                 </div>
@@ -417,8 +427,8 @@ export default function FreeAuditPage() {
             </Eyebrow>
             <Headline as="h2" className="text-[28px] md:text-[36px]">
               {t(
-                'Sederhana, langsung ke inti masalah',
-                'Simple, direct, and focused on your bottleneck'
+                'Sederhana, terstruktur, dan berfokus pada solusi operasional',
+                'Simple, structured, and focused on operational execution'
               )}
             </Headline>
           </div>
@@ -449,18 +459,18 @@ export default function FreeAuditPage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-5">
                 <Eyebrow className="mb-2">
-                  {t('SIAPKAN INI', 'PREPARE THIS')}
+                  {t('PERSIAPAN RINGKAS', 'PREPARE THIS')}
                 </Eyebrow>
                 <h3 className="text-[22px] md:text-[26px] font-semibold text-[var(--ink)] mb-3 leading-snug">
                   {t(
-                    'Empat hal sederhana agar sesi 30 menit kita maksimal',
-                    'Four simple things to make the most of our 30 minutes'
+                    'Empat poin sederhana agar sesi 30 menit berjalan optimal',
+                    'Four simple points to maximize our 30 minutes'
                   )}
                 </h3>
                 <p className="text-[15px] text-[var(--ink-muted)] leading-relaxed">
                   {t(
-                    'Tidak perlu membuat dokumen rapi. Cukup siapkan bayangan singkat tentang empat poin ini:',
-                    'No need to write a formal document. Just have a rough idea of these four points:'
+                    'Perusahaan Anda tidak perlu menyusun dokumen teknis formal. Cukup siapkan gambaran ringkas mengenai empat aspek berikut:',
+                    'Your team does not need to prepare formal technical specs. Simply bring an overview of these four items:'
                   )}
                 </p>
               </div>
@@ -482,201 +492,14 @@ export default function FreeAuditPage() {
         </Container>
       </Section>
 
-      {/* COMPOSE-ONLY FORM */}
-      <Section id="susun-ringkasan" className="py-16 md:py-24 border-b border-[var(--line)]">
-        <Container className="max-w-4xl">
-          <div className="mb-10">
-            <Eyebrow className="mb-3">
-              {t('SUSUN PESAN AUDIT', 'COMPOSE YOUR AUDIT SUMMARY')}
-            </Eyebrow>
-            <Headline as="h2" className="text-[28px] md:text-[36px] mb-3">
-              {t(
-                'Isi ringkasan singkat (atau langsung chat)',
-                'Fill in a short summary (or chat directly)'
-              )}
-            </Headline>
-            <p className="text-[16px] text-[var(--ink-muted)] max-w-2xl">
-              {t(
-                'Formulir ini tidak menyimpan data ke server atau memasang cookie. Saat kamu klik tombol WhatsApp di bawah, ringkasanmu langsung tersusun rapi di aplikasi WhatsApp-mu.',
-                'This form stores nothing on a server and sets no cookies. When you click the WhatsApp button below, your summary is neatly prefilled inside your WhatsApp app.'
-              )}
-            </p>
-          </div>
-
-          <form
-            onSubmit={handleComposeSubmit}
-            className="p-7 md:p-10 rounded-[24px] bg-[#F8F6FE] border border-[var(--line-strong)] space-y-6"
-          >
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div>
-                <label
-                  htmlFor="audit-name"
-                  className="block text-[14px] font-medium text-[var(--ink)] mb-2"
-                >
-                  {t('Nama panggilanmu', 'Your name')}{' '}
-                  <span className="text-[var(--ink-muted)] font-normal">
-                    ({t('opsional', 'optional')})
-                  </span>
-                </label>
-                <input
-                  id="audit-name"
-                  type="text"
-                  value={name}
-                  onChange={(e) => setName(e.target.value)}
-                  placeholder={t('Contoh: Budi', 'e.g. Alex')}
-                  className="w-full px-4 py-3 rounded-xl bg-white border border-[var(--line-strong)] text-[15px] text-[var(--ink)] placeholder:text-[var(--ink-muted)]/60 focus:outline-none focus:border-[#6A3FD0]"
-                />
-              </div>
-
-              <div>
-                <label
-                  htmlFor="audit-business"
-                  className="block text-[14px] font-medium text-[var(--ink)] mb-2"
-                >
-                  {t('Jenis usaha / bidang', 'Business type / industry')}{' '}
-                  <span className="text-[var(--ink-muted)] font-normal">
-                    ({t('opsional', 'optional')})
-                  </span>
-                </label>
-                <input
-                  id="audit-business"
-                  type="text"
-                  value={business}
-                  onChange={(e) => setBusiness(e.target.value)}
-                  placeholder={t(
-                    'Contoh: Klinik gigi di BSD / Kafe di Bintaro',
-                    'e.g. Dental clinic in BSD / Cafe in Bintaro'
-                  )}
-                  className="w-full px-4 py-3 rounded-xl bg-white border border-[var(--line-strong)] text-[15px] text-[var(--ink)] placeholder:text-[var(--ink-muted)]/60 focus:outline-none focus:border-[#6A3FD0]"
-                />
-              </div>
-            </div>
-
-            <div>
-              <label
-                htmlFor="audit-need"
-                className="block text-[14px] font-medium text-[var(--ink)] mb-2"
-              >
-                {t('Kebutuhan utama saat ini', 'Primary focus area')}
-              </label>
-              <select
-                id="audit-need"
-                value={need}
-                onChange={(e) => setNeed(e.target.value)}
-                className="w-full px-4 py-3 rounded-xl bg-white border border-[var(--line-strong)] text-[15px] text-[var(--ink)] focus:outline-none focus:border-[#6A3FD0]"
-              >
-                {needOptions.map((opt) => (
-                  <option key={opt} value={opt}>
-                    {opt}
-                  </option>
-                ))}
-              </select>
-            </div>
-
-            <div>
-              <label
-                htmlFor="audit-story"
-                className="block text-[14px] font-medium text-[var(--ink)] mb-2"
-              >
-                {t(
-                  'Cerita singkat kerjaan berulang yang ingin dibereskan',
-                  'Short note on the repetitive task or bottleneck you want to fix'
-                )}{' '}
-                <span className="text-[var(--ink-muted)] font-normal">
-                  ({t('opsional', 'optional')})
-                </span>
-              </label>
-              <textarea
-                id="audit-story"
-                rows={4}
-                value={story}
-                onChange={(e) => setStory(e.target.value)}
-                placeholder={t(
-                  'Contoh: Admin kami setiap hari kewalahan balas chat jadwal reservasi di WhatsApp dan harus pindahin manual ke Google Sheet...',
-                  'e.g. Our admin spends hours every day replying to booking chats on WhatsApp and copying them into Google Sheets...'
-                )}
-                className="w-full px-4 py-3 rounded-xl bg-white border border-[var(--line-strong)] text-[15px] text-[var(--ink)] placeholder:text-[var(--ink-muted)]/60 focus:outline-none focus:border-[#6A3FD0]"
-              />
-            </div>
-
-            {/* Live message preview */}
-            <div className="p-4 rounded-xl bg-white border border-[var(--line)]">
-              <div className="flex items-center justify-between gap-2 mb-1.5">
-                <span className="text-[12px] font-mono uppercase tracking-wider text-[var(--ink-muted)]">
-                  {t('Pratinjau pesan WhatsApp:', 'WhatsApp message preview:')}
-                </span>
-                <button
-                  type="button"
-                  onClick={handleCopyMessage}
-                  className="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#6A3FD0] hover:text-[#5B32B8]"
-                >
-                  {copied ? (
-                    <>
-                      <Check className="w-3.5 h-3.5" />
-                      <span>{t('Tersalin', 'Copied')}</span>
-                    </>
-                  ) : (
-                    <>
-                      <Copy className="w-3.5 h-3.5" />
-                      <span>{t('Salin teks', 'Copy text')}</span>
-                    </>
-                  )}
-                </button>
-              </div>
-              <p className="text-[14px] text-[var(--ink)] font-mono break-words">
-                {composedPreviewMessage}
-              </p>
-            </div>
-
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
-              <div className="flex items-center gap-2 text-[13px] text-[var(--ink-muted)]">
-                <ShieldCheck className="w-4 h-4 text-[#6A3FD0] shrink-0" />
-                <span>
-                  {t(
-                    'Tanpa database · Tanpa spam · Langsung ke WhatsApp kamu',
-                    'No database · No spam · Opens directly in your WhatsApp'
-                  )}
-                </span>
-              </div>
-
-              <div className="flex flex-wrap items-center gap-3">
-                <button
-                  type="submit"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--purple-600)] text-white px-7 py-3.5 text-[15px] font-medium hover:bg-[var(--purple-700)] transition-colors cursor-pointer"
-                >
-                  <span>{getWhatsAppCtaLabel(locale)}</span>
-                  <ArrowUpRight className="w-4 h-4" />
-                </button>
-              </div>
-            </div>
-
-            {/* Inline fallback after submit AND plain progressive-enhancement anchor */}
-            <div className="pt-4 border-t border-[var(--line)] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-[13px] text-[var(--ink-muted)]">
-              <span>
-                {submittedLink
-                  ? t(
-                      'Tab WhatsApp sudah dibuka. Jika belum terbuka otomatis, gunakan tautan langsung ini:',
-                      'WhatsApp opened in a new tab. If it was blocked by your browser, use this direct link:'
-                    )
-                  : t(
-                      'Ingin langsung membuka tautan tanpa tombol kirim?',
-                      'Prefer to open the direct WhatsApp link right away?'
-                    )}
-              </span>
-              <a
-                href={composedWaUrl}
-                target="_blank"
-                rel="noopener"
-                onClick={() =>
-                  trackWaClick('audit-composed', 'audit_form_direct_link', locale)
-                }
-                className="inline-flex items-center gap-1.5 font-medium text-[#6A3FD0] hover:underline shrink-0"
-              >
-                <span>{getWhatsAppCtaLabel(locale)}</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
-              </a>
-            </div>
-          </form>
+      {/* INTERACTIVE WHATSAPP AUDIT CONFIGURATOR (AGENDA 30 MENIT + KONFIGURATOR B2B) */}
+      <Section className="py-16 md:py-24 border-b border-[var(--line)] bg-[#FFFFFF]">
+        <Container className="max-w-5xl">
+          <WhatsAppAuditConfigurator
+            locale={locale}
+            id="susun-ringkasan"
+            pageUrl={canonicalUrl}
+          />
         </Container>
       </Section>
 
@@ -696,11 +519,11 @@ export default function FreeAuditPage() {
               </h3>
               <p className="text-[15px] text-[var(--ink-muted)] leading-relaxed">
                 {t(
-                  'Di CHESTAADOTCOM, orang yang berdiskusi denganmu saat audit adalah orang yang sama yang merancang arsitektur dan menulis kodenya.',
-                  'At CHESTAADOTCOM, the people you speak with during the audit are the exact same engineers who design the architecture and write the code.'
+                  'Di CHESTAADOTCOM, pendiri yang berdiskusi dengan perusahaan Anda pada sesi audit adalah praktisi yang sama yang merancang arsitektur, guardrails AI, dan mengawal implementasinya—terbukti melalui studi kasus Rumah Tropis serta tiga sistem berlabel Proyek nyata · klien dirahasiakan.',
+                  'At CHESTAADOTCOM, the co-founders you meet during the audit are the exact builders designing your web architecture, AI guardrails, and operational software—backed by our Rumah Tropis case study and three systems labeled Real project · client kept confidential.'
                 )}
               </p>
-              <div className="pt-2">
+              <div className="pt-2 flex flex-wrap items-center gap-5">
                 <Link
                   to={localizePath('/about')}
                   className="inline-flex items-center gap-1.5 text-[14px] font-medium text-[#6A3FD0] hover:text-[#5B32B8]"
@@ -710,6 +533,15 @@ export default function FreeAuditPage() {
                       'Kenali profil & prinsip kerja kami',
                       'Read our story & working principles'
                     )}
+                  </span>
+                  <ChevronRight className="w-4 h-4" />
+                </Link>
+                <Link
+                  to={localizePath('/portfolio/rumah-tropis')}
+                  className="inline-flex items-center gap-1.5 text-[14px] font-medium text-[#6A3FD0] hover:text-[#5B32B8]"
+                >
+                  <span>
+                    {t('Lihat studi kasus Rumah Tropis', 'View Rumah Tropis case study')}
                   </span>
                   <ChevronRight className="w-4 h-4" />
                 </Link>
@@ -745,7 +577,7 @@ export default function FreeAuditPage() {
               </div>
               <div className="text-[13px]">
                 <div className="font-semibold text-[var(--ink)]">
-                  Chesta Azka & Zeeshan
+                  Chesta Azka &amp; Zeeshan
                 </div>
                 <div className="text-[var(--ink-muted)]">
                   Co-founders · BSD, Tangerang Selatan
@@ -763,7 +595,7 @@ export default function FreeAuditPage() {
             <Eyebrow className="mb-3">{t('PERTANYAAN UMUM', 'FAQ')}</Eyebrow>
             <Headline as="h2" className="text-[28px] md:text-[36px]">
               {t(
-                'Hal yang sering ditanyakan sebelum sesi audit',
+                'Pertanyaan yang sering diajukan sebelum sesi audit',
                 'Common questions before booking the audit'
               )}
             </Headline>
@@ -773,6 +605,21 @@ export default function FreeAuditPage() {
           />
         </Container>
       </Section>
+
+      <DesktopWhatsAppBridge
+        isOpen={heroBridgeOpen}
+        onClose={() => setHeroBridgeOpen(false)}
+        waUrl={heroWaUrl}
+        summaryText={heroSummaryText}
+        locale={locale}
+        onLaunchWeb={() =>
+          trackWaClick({
+            page: canonicalUrl,
+            locale,
+            context: 'audit_hero_desktop_bridge',
+          })
+        }
+      />
     </PageShell>
   );
 }

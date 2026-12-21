@@ -468,13 +468,13 @@ export default function BlogTopicClusterPage() {
           }
           description={
             isEn
-              ? 'Start with a free 30-minute workflow and technical audit via WhatsApp with Chesta Azka & Zeeshan. Websites start at IDR 1,200,000.'
-              : 'Mulai dari audit alur kerja dan teknis gratis 30 menit via WhatsApp bersama Chesta Azka & Zeeshan. Website mulai Rp1.200.000.'
+              ? 'Start with a free 30-minute workflow and technical audit via WhatsApp with Chesta Azka & Zeeshan. Tailored to your business scale.'
+              : 'Mulai dari audit alur kerja dan teknis gratis 30 menit via WhatsApp bersama Chesta Azka & Zeeshan. Solusi terukur sesuai skala bisnis.'
           }
           whatsappMessage={
             isEn
-              ? `Hi Chesta & Zeeshan, I explored the "${clusterTitle}" topic hub on chestaa.com and would like to consult for my business.`
-              : `Halo Chesta & Zeeshan, saya membaca klaster topik "${clusterTitle}" di chestaa.com dan ingin berkonsultasi untuk bisnis saya.`
+              ? `Hi Chesta & Zeeshan, I explored the "${clusterTitle}" topic hub on www.chestaa.com and would like to consult for my business.`
+              : `Halo Chesta & Zeeshan, saya membaca klaster topik "${clusterTitle}" di www.chestaa.com dan ingin berkonsultasi untuk bisnis saya.`
           }
         />
       </Container>

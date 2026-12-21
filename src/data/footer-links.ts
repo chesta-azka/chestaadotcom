@@ -269,9 +269,9 @@ export const HOME_ENGLISH_FAQS = [
       'A standard chatbot only replies with pre-written FAQ text. An AI agent understands free-form conversation, uses real tools like your calendar, spreadsheets, and database, completes tasks from start to finish (such as booking a slot or logging a lead), and reports back to your team.',
   },
   {
-    question: 'How much does it cost to build an AI agent?',
+    question: 'How is the investment for a website or AI agent calculated?',
     answer:
-      'AI agent pricing depends on the number of connected tools and the complexity of your business rules, so we calculate the exact figure after a free 30-minute audit. For landing pages and business websites, pricing starts from IDR 1,200,000.',
+      'Investment depends on your page architecture, number of connected tools, and the complexity of your business rules, so we calculate the exact figure after a free 30-minute audit. Every solution is tailored to your business scale with a written proposal before any work begins.',
   },
   {
     question: 'What happens if a customer asks something outside our SOP?',

@@ -2,6 +2,7 @@ import type { AreaSlug } from './areas';
 import type {
   RegionGroupSlug,
   RegionGroupDefinition,
+  LocalB2BContext,
   UnifiedAreaSeed,
   UnifiedAreaQualityGateResult,
   UnifiedAreaPageResolved,
@@ -14,6 +15,7 @@ import { UNIFIED_AREAS_GREATER_B } from './unified-areas-greater-b';
 export type {
   RegionGroupSlug,
   RegionGroupDefinition,
+  LocalB2BContext,
   UnifiedAreaSeed,
   UnifiedAreaQualityGateResult,
   UnifiedAreaPageResolved,
@@ -183,18 +185,18 @@ export function normalizeUnifiedAreaMetaDescription(
     return trimmed;
   }
   if (locale === 'id') {
-    const base = `Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di ${areaName}. Mulai Rp1.200.000 dengan audit gratis.`;
+    const base = `Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di ${areaName}. Solusi B2B & UMKM dengan audit gratis.`;
     if (base.length >= 140 && base.length <= 160) return base;
     if (base.length < 140) {
-      const padded = `Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di ${areaName}. Mulai Rp1.200.000, audit gratis 30 menit.`;
+      const padded = `Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di ${areaName}. Solusi B2B & UMKM, audit gratis 30 menit.`;
       return padded.slice(0, 160);
     }
     return base.slice(0, 159) + '.';
   } else {
-    const base = `Website development, WhatsApp AI agents, custom software, and workflow automation for businesses in ${areaName}. From IDR 1.2M with a free 30-minute audit.`;
+    const base = `Website development, WhatsApp AI agents, custom software, and workflow automation for businesses in ${areaName}. Tailored to business scale with free audit.`;
     if (base.length >= 140 && base.length <= 160) return base;
     if (base.length < 140) {
-      const padded = `Website development, WhatsApp AI agents, custom software, and workflow automation for businesses in ${areaName}. Starting at IDR 1.2M with a free audit.`;
+      const padded = `Website development, WhatsApp AI agents, custom software, and workflow automation for businesses in ${areaName}. Tailored to scale with a free 30-min audit.`;
       return padded.slice(0, 160);
     }
     return base.slice(0, 159) + '.';
@@ -227,7 +229,7 @@ function buildServicesSectionExtendedParagraphs(
 
     return [
       seed.servicesIntroId,
-      `Pertama, layanan Pembuatan Website di ${seed.nameId} dimulai dari Rp1.200.000 dengan estimasi pengerjaan 1 sampai 3 minggu untuk menghasilkan halaman web yang ringan dibuka di perangkat seluler, memiliki struktur heading dan SEO teknis yang bersih, serta tombol konversi langsung ke WhatsApp bisnismu. Kedua, layanan AI Agent membantu pemilik usaha di ${seed.nameId} merespons pertanyaan pelanggan 24/7 di WhatsApp sesuai dokumen aturan resmi bisnis, mencatat jadwal janji temu, dan meneruskan percakapan kompleks ke admin manusia. Ketiga, layanan Software Custom membangun aplikasi web operasional yang mengikuti alur kerja nyata timmu—seperti pencatatan stok, suhu penyimpanan, pembukuan barang, maupun pelacakan barang gagal. Keempat, layanan Otomasi Workflow menghubungkan formulir web, WhatsApp, kalender, dan spreadsheet agar timmu di ${seed.nameId} tidak perlu menyalin data berulang kali.`,
+      `Pertama, layanan Pembuatan Website di ${seed.nameId} merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi pengerjaan 1 sampai 3 minggu untuk menghasilkan halaman web berkecepatan di bawah 2 detik pada jaringan seluler, memiliki struktur heading dan SEO teknis yang bersih, serta tombol konversi langsung ke WhatsApp resmi perusahaan Anda. Kedua, layanan AI Agent membantu tim Anda di ${seed.nameId} merespons pertanyaan pelanggan 24/7 di WhatsApp sesuai dokumen aturan resmi bisnis, mencatat jadwal janji temu, dan meneruskan percakapan kompleks ke admin manusia. Ketiga, layanan Software Custom membangun aplikasi web operasional yang mengikuti alur kerja nyata tim Anda—seperti pencatatan stok, suhu penyimpanan, pembukuan barang, maupun pelacakan barang gagal. Keempat, layanan Otomasi Workflow menghubungkan formulir web, WhatsApp, kalender, dan spreadsheet agar tim Anda di ${seed.nameId} tidak perlu menyalin data berulang kali.`,
       serviceAreaNote,
     ];
   } else {
@@ -237,7 +239,7 @@ function buildServicesSectionExtendedParagraphs(
 
     return [
       seed.servicesIntroEn,
-      `First, Website Development for businesses in ${seed.nameEn} starts at IDR 1,200,000 with a 1-to-3-week delivery timeline, producing fast mobile-ready webpages, clean technical SEO and heading structures, and direct WhatsApp conversion actions. Second, AI Agent services help business owners in ${seed.nameEn} reply to customer questions 24/7 on WhatsApp strictly from official business rules, book appointment slots, and escalate complex inquiries to human staff. Third, Custom Software builds operational web applications tailored to your team’s real SOPs—such as stock tracking, storage temperature logs, inventory bookkeeping, and spoilage tracking. Fourth, Workflow Automation connects web forms, WhatsApp, calendars, and spreadsheets so your team in ${seed.nameEn} no longer copies data manually across tools.`,
+      `First, Website Development for businesses in ${seed.nameEn} is scoped to your scale with a 1-to-3-week delivery timeline, producing fast mobile-ready webpages, clean technical SEO and heading structures, and direct WhatsApp conversion actions. Second, AI Agent services help business owners in ${seed.nameEn} reply to customer questions 24/7 on WhatsApp strictly from official business rules, book appointment slots, and escalate complex inquiries to human staff. Third, Custom Software builds operational web applications tailored to your team’s real SOPs—such as stock tracking, storage temperature logs, inventory bookkeeping, and spoilage tracking. Fourth, Workflow Automation connects web forms, WhatsApp, calendars, and spreadsheets so your team in ${seed.nameEn} no longer copies data manually across tools.`,
       serviceAreaNote,
     ];
   }
@@ -531,6 +533,7 @@ export function resolveUnifiedAreaPage(
     nearbySlugs: seed.nearbySlugs,
     ctaHeading: locale === 'id' ? seed.ctaHeadingId : seed.ctaHeadingEn,
     ctaBody: locale === 'id' ? seed.ctaBodyId : seed.ctaBodyEn,
+    localB2BContext: seed.localB2BContext,
     qualityGate,
   };
 }

@@ -44,16 +44,16 @@ const app = express();
 app.use(compression());
 app.use(express.json());
 
-// Canonical www -> non-www 301 redirect (canonical domain: https://chestaa.com)
-// Resolve legacy/root redirects in the same hop so www.chestaa.com/ redirects in 1 hop to https://chestaa.com/id
+// Canonical non-www -> www 301 redirect (canonical domain: https://www.chestaa.com)
+// Resolve legacy/root redirects in the same hop so chestaa.com/ redirects in 1 hop to https://www.chestaa.com/id
 app.use((req, res, next) => {
   const rawHost = (req.headers["x-forwarded-host"] || req.headers.host || "")
     .toString()
     .split(",")[0]
     .trim()
     .toLowerCase();
-  if (rawHost.startsWith("www.")) {
-    const cleanHost = rawHost.replace(/^www\./, "").replace(/:\d+$/, "");
+  const cleanHost = rawHost.replace(/:\d+$/, "");
+  if (cleanHost === "chestaa.com") {
     const proto = (req.headers["x-forwarded-proto"] || req.protocol || "https")
       .toString()
       .split(",")[0]
@@ -61,7 +61,7 @@ app.use((req, res, next) => {
     const resolvedTarget = resolveRedirectTarget(req.path || "/");
     const targetPath =
       resolvedTarget && resolvedTarget !== req.path ? resolvedTarget : req.originalUrl;
-    return res.redirect(301, `${proto}://${cleanHost}${targetPath}`);
+    return res.redirect(301, `${proto}://www.chestaa.com${targetPath}`);
   }
   next();
 });
@@ -407,7 +407,7 @@ Konteks Diskusi: ${systemContext || 'Executive Strategic Consultation'}`;
     if (!replyText) {
       const q = lastMsg.toLowerCase();
       if (/(harga|biaya|price|pricing|paket|promo|diskon|tarif|cost|budget|murah|investasi)/.test(q)) {
-        replyText = "Investasi pembuatan website profesional kami dirancang dengan prinsip transparansi penuh tanpa biaya sewa platform tersembunyi. Untuk inisiasi awal UMKM, kami menyediakan paket promo seharga 540 ribu rupiah all-in mencakup domain dot com 1 tahun, hosting cloud kilat, dan serah terima kepemilikan source code penuh dalam satu hingga tiga hari kerja. Untuk skala bisnis yang memerlukan integrasi database produk, automasi WhatsApp, atau payment gateway, alokasi investasi berkisar mulai dari 2.5 juta rupiah hingga 8 juta rupiah ke atas tergantung pada kompleksitas sistem yang dirancang.\n\n<opsi>📅 Jadwal Discovery Call</opsi>\n<opsi>✨ Klaim Audit Arsitektur</opsi>";
+        replyText = "Investasi pembuatan website dan sistem otomasi kami dirancang sebagai solusi terukur sesuai skala bisnis dengan prinsip transparansi penuh tanpa biaya sewa platform tersembunyi. Setiap proyek diawali dengan sesi audit gratis 30 menit via WhatsApp bersama co-founder untuk memetakan ruang lingkup infrastruktur web berkecepatan tinggi (<2 detik), AI agent WhatsApp, atau otomasi workflow internal yang paling berdampak pada efisiensi perusahaan Anda.\n\n<opsi>📅 Jadwal Discovery Call</opsi>\n<opsi>✨ Klaim Audit Arsitektur</opsi>";
       } else if (/(audit|analisis|cek|review|performa|speed|kecepatan|vitals|seo)/.test(q)) {
         replyText = "Kami menyediakan sesi audit teknis arsitektur dan SEO lokal komprehensif tanpa biaya komitmen. Evaluasi berfokus pada audit skor Core Web Vitals untuk mencapai waktu muat sub-detik, verifikasi Schema Markup terstruktur untuk dominasi Google Search kawasan Tangerang dan BSD City, serta identifikasi titik kebocoran konversi pada alur kontak bisnis Anda.\n\n<opsi>✨ Jadwalkan Audit Gratis</opsi>\n<opsi>💰 Estimasi Biaya Web</opsi>";
       } else {
@@ -695,19 +695,19 @@ app.get("/api/ai/insights", async (req, res) => {
     {
       title: "Adopsi AI Tingkatkan Efisiensi UMKM",
       description: "Penggunaan alat AI generatif untuk pemasaran dan layanan pelanggan terbukti memangkas biaya operasional UMKM hingga 30% di kuartal terakhir.",
-      link: "https://chestaa.com/services",
+      link: "https://www.chestaa.com/services",
       date: "Tren Terkini"
     },
     {
       title: "Dominasi Local SEO di 2026",
       description: "Google semakin memprioritaskan hasil pencarian berbasis lokasi. Optimasi presisi pada profil bisnis lokal menjadi kunci akuisisi pelanggan baru.",
-      link: "https://chestaa.com/blog",
+      link: "https://www.chestaa.com/blog",
       date: "Tren Terkini"
     },
     {
       title: "Arsitektur Web Mobile-First",
       description: "Lebih dari 80% traksi digital UMKM Indonesia berasal dari perangkat mobile. Kecepatan muat (Core Web Vitals) kini menjadi faktor konversi utama.",
-      link: "https://chestaa.com/projects",
+      link: "https://www.chestaa.com/projects",
       date: "Tren Terkini"
     }
   ];
@@ -1950,7 +1950,7 @@ app.get("/api/og", (req, res) => {
   <line x1="96" y1="470" x2="1104" y2="470" stroke="#6A3FD0" stroke-opacity="0.16" stroke-width="2" />
   <circle cx="110" cy="520" r="8" fill="#6A3FD0" />
   <text x="130" y="527" fill="#17122B" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700">CHESTAADOTCOM</text>
-  <text x="1104" y="527" text-anchor="end" fill="#5B5675" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="500">chestaa.com · BSD, Tangerang Selatan &amp; Jabodetabek</text>
+  <text x="1104" y="527" text-anchor="end" fill="#5B5675" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="500">www.chestaa.com · BSD, Tangerang Selatan &amp; Jabodetabek</text>
 </svg>`;
 
   res.setHeader("Content-Type", "image/svg+xml; charset=utf-8");

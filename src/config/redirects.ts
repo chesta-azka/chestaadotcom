@@ -36,6 +36,7 @@ export const LEGACY_SERVICE_REDIRECT_MAP: Record<string, string> = {
   'arsitektur-headless-ecommerce': 'pembuatan-website',
   'dominasi-pencarian-seo-aeo': 'pembuatan-website',
   'website-development': 'pembuatan-website',
+  'web-development': 'pembuatan-website',
   'ai-integration': 'ai-agent',
   'whatsapp-ai-agent': 'ai-agent',
   'karyawan-digital-ai': 'ai-agent',
@@ -452,6 +453,56 @@ export function resolveRedirectTarget(rawPathname: string): string | null {
   const portfolioMatch = barePath.match(/^\/(portfolio|proyek|projects)\/([^/]+)$/i);
   if (portfolioMatch) {
     const rawProjSlug = portfolioMatch[2].toLowerCase().trim();
+
+    const realProjectCanonicalMap: Record<string, { id: string; en: string }> = {
+      'sistem-pencatatan-brand-minuman': {
+        id: 'sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman',
+        en: 'beverage-cold-chain-temperature-inventory-defect-tracking',
+      },
+      'beverage-brand-recording-system': {
+        id: 'sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman',
+        en: 'beverage-cold-chain-temperature-inventory-defect-tracking',
+      },
+      'sistem-pencatatan-suhu-stok-barang-gagal': {
+        id: 'sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman',
+        en: 'beverage-cold-chain-temperature-inventory-defect-tracking',
+      },
+      'sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman': {
+        id: 'sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman',
+        en: 'beverage-cold-chain-temperature-inventory-defect-tracking',
+      },
+      'beverage-cold-chain-temperature-inventory-defect-tracking': {
+        id: 'sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman',
+        en: 'beverage-cold-chain-temperature-inventory-defect-tracking',
+      },
+      'sistem-pondok-pesantren': {
+        id: 'sistem-pondok-pesantren',
+        en: 'islamic-boarding-school-system',
+      },
+      'islamic-boarding-school-system': {
+        id: 'sistem-pondok-pesantren',
+        en: 'islamic-boarding-school-system',
+      },
+      'sistem-gudang-logistik': {
+        id: 'sistem-gudang-logistik',
+        en: 'logistics-warehouse-system',
+      },
+      'logistics-warehouse-system': {
+        id: 'sistem-gudang-logistik',
+        en: 'logistics-warehouse-system',
+      },
+    };
+
+    if (rawProjSlug in realProjectCanonicalMap) {
+      const mapped = realProjectCanonicalMap[rawProjSlug];
+      const canonicalRealSlug = locale === 'en' ? mapped.en : mapped.id;
+      const expectedRealPath = `${targetPrefix}/portfolio/${canonicalRealSlug}`;
+      if (cleanPath !== expectedRealPath) {
+        return expectedRealPath;
+      }
+      return null;
+    }
+
     const canonicalProjSlug = legacyProjectAndCaseStudySlugMap[rawProjSlug] || rawProjSlug;
     const expectedPortfolioPath = `${targetPrefix}/portfolio/${canonicalProjSlug}`;
     if (cleanPath !== expectedPortfolioPath) {

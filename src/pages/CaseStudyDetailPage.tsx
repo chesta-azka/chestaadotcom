@@ -280,7 +280,7 @@ export default function CaseStudyDetailPage() {
     locale,
     prefixMode
   );
-  const canonicalUrl = `https://chestaa.com${studyPath}`;
+  const canonicalUrl = `https://www.chestaa.com${studyPath}`;
   const metaDescription = study.seo.description;
 
   const jsonLdGraph = {
@@ -291,7 +291,7 @@ export default function CaseStudyDetailPage() {
         '@id': `${canonicalUrl}#article`,
         headline: study.title,
         description: metaDescription,
-        image: `https://chestaa.com${coverAsset.src}`,
+        image: `https://www.chestaa.com${coverAsset.src}`,
         datePublished: study.publishedAt,
         dateModified: study.updatedAt,
         inLanguage: isEn ? 'en' : 'id-ID',
@@ -303,13 +303,13 @@ export default function CaseStudyDetailPage() {
           '@type': 'Person',
           name: study.author,
           jobTitle: study.authorRole,
-          url: `https://chestaa.com${toLocalizedHref('/about', locale, prefixMode)}`,
+          url: `https://www.chestaa.com${toLocalizedHref('/about', locale, prefixMode)}`,
         },
         publisher: {
           '@type': 'Organization',
-          '@id': 'https://chestaa.com/#org',
+          '@id': 'https://www.chestaa.com/#org',
           name: 'CHESTAADOTCOM',
-          url: 'https://chestaa.com',
+          url: 'https://www.chestaa.com',
         },
         about: [
           {
@@ -330,13 +330,13 @@ export default function CaseStudyDetailPage() {
             '@type': 'ListItem',
             position: 1,
             name: isEn ? 'Home' : 'Beranda',
-            item: `https://chestaa.com${toLocalizedHref('/', locale, prefixMode)}`,
+            item: `https://www.chestaa.com${toLocalizedHref('/', locale, prefixMode)}`,
           },
           {
             '@type': 'ListItem',
             position: 2,
             name: isEn ? 'Case Studies' : 'Studi Kasus',
-            item: `https://chestaa.com${caseStudiesHref}`,
+            item: `https://www.chestaa.com${caseStudiesHref}`,
           },
           {
             '@type': 'ListItem',

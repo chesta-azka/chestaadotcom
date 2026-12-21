@@ -17,9 +17,9 @@ export function generateDynamicCopy(industryParam: string, cityParam: string): D
     industry,
     city,
     title: `Jasa Web & AI Khusus ${industry} di ${city} | Chestaa`,
-    description: `Jujurly, kompetisi bisnis ${industry} di ${city} lagi red ocean banget. Kalau lo masih pakai cara manual, operasional lo literally bakal boncos. Waktunya migrasi ke sistem otonom.`,
-    hook: `Jujurly, kompetisi bisnis ${industry} di ${city} lagi red ocean banget. Kalau lo masih pakai cara manual, operasional lo literally bakal boncos. Waktunya migrasi ke sistem otonom.`,
-    body: `Chestaa menghadirkan arsitektur digital Next.js berkecepatan sub-detik dan otomatisasi AI khusus untuk mengembangkan bisnis ${industry} di ${city}. Tidak ada lagi ketergantungan pada agensi lambat atau vendor yang tidak transparan.`,
+    description: `Persaingan bisnis ${industry} di ${city} menuntut efisiensi tinggi. Tinggalkan proses administrasi manual dan beralihlah ke infrastruktur web cepat (<2 detik) serta sistem otomasi terintegrasi.`,
+    hook: `Persaingan bisnis ${industry} di ${city} menuntut kecepatan dan kredibilitas. Infrastruktur web yang lambat dan rekap data manual menghambat pertumbuhan konversi perusahaan Anda.`,
+    body: `Chestaa menghadirkan arsitektur digital berkecepatan tinggi (<2 detik) dan otomatisasi workflow khusus untuk mendukung pertumbuhan bisnis ${industry} di ${city}. Seluruh domain, server, dan basis data tetap 100% menjadi milik perusahaan Anda.`,
     metric: "Hingga 5.2x",
     metricLabel: `Peningkatan efisiensi operasional dan ROAS ${industry} di ${city}`
   };
@@ -33,7 +33,7 @@ export function generateServiceMetadata(industry: string, city: string) {
     openGraph: {
       title: copy.title,
       description: copy.description,
-      url: `https://chestaa.com/services/${industry}/${city}`,
+      url: `https://www.chestaa.com/services/${industry}/${city}`,
       type: 'website',
       images: [
         {

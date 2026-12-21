@@ -2,7 +2,6 @@ export interface ServiceSchemaInput {
   name: string;
   description: string;
   url: string;
-  priceRange?: string;
   providerName?: string;
 }
 
@@ -15,24 +14,23 @@ export function generateServiceSchema(input: ServiceSchemaInput) {
     "url": input.url,
     "provider": {
       "@type": "ProfessionalService",
+      "@id": "https://www.chestaa.com/#organization",
       "name": input.providerName || "CHESTAADOTCOM",
+      "url": "https://www.chestaa.com",
+      "email": "chestacode@gmail.com",
+      "telephone": "+62-821-2544-7232",
+      "sameAs": ["https://instagram.com/chestaadotcom"],
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "BSD City & Tangerang",
+        "addressLocality": "BSD, Tangerang Selatan",
+        "addressRegion": "Banten",
         "addressCountry": "ID"
       }
     },
     "areaServed": {
       "@type": "Country",
       "name": "Indonesia"
-    },
-    ...(input.priceRange && {
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "IDR",
-        "price": input.priceRange
-      }
-    })
+    }
   };
 }
 

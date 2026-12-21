@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import HeroAgentGraph from '../components/organisms/HeroAgentGraph';
 import AgentSimulationSection from '../components/organisms/AgentSimulationSection';
+import WhatsAppAuditConfigurator from '../components/organisms/WhatsAppAuditConfigurator';
 import { PROCESS_PHASES } from '../data/process';
 import {
   HOME_LATEST_BLOG_POSTS,
@@ -221,7 +222,7 @@ export default function HomePage() {
     {
       question: 'Berapa biaya bikin AI agent?',
       answer:
-        'Biaya AI agent bergantung pada jumlah tool yang disambungkan dan kompleksitas aturan bisnis. Angka pastinya dihitung setelah audit gratis 30 menit. Untuk landing page dan website, harga mulai dari Rp1.200.000.',
+        'Biaya AI agent bergantung pada jumlah tool yang disambungkan dan kompleksitas aturan bisnis. Estimasi ruang lingkup dan investasi dihitung secara transparan setelah audit gratis 30 menit sesuai skala operasional perusahaan Anda.',
     },
     {
       question: 'Kalau agent salah jawab bagaimana?',
@@ -336,8 +337,8 @@ export default function HomePage() {
 
               <p className="font-mono text-[11px] md:text-[12px] text-[#5B5675]">
                 {isEn
-                  ? 'Websites from IDR 1,200,000 · AI agents and custom systems scoped after a free audit.'
-                  : 'Web mulai Rp1.200.000 · AI agent dan sistem custom dihitung setelah audit gratis.'}
+                  ? 'High-speed web infrastructure (<2s) · Internal AI & workflow automation scoped after a free 30-minute audit.'
+                  : 'Infrastruktur web berkecepatan tinggi (<2 detik) · Internal AI & otomasi workflow dihitung setelah audit gratis 30 menit.'}
               </p>
             </div>
 
@@ -817,8 +818,8 @@ export default function HomePage() {
                   </h3>
                   <p className="mt-2 text-[15px] text-[#5B5675] leading-[1.65]">
                     {isEn
-                      ? 'Connects Google Sheets, calendars, invoice generation, and team notifications without manual copying.'
-                      : 'Menyambungkan Google Sheets, kalender, pembuatan invoice, dan notifikasi tim tanpa salin manual.'}
+                      ? 'Internal AI & Workflow Automation: automates prospect data recaps to spreadsheets/databases, extracts documents/invoices automatically, and provides internal SOP search to cut repetitive admin hours and human error.'
+                      : 'Internal AI & Workflow Automation: otomatisasi rekap data prospek ke spreadsheet/database, ekstraksi dokumen/invoice otomatis, serta asisten pencarian SOP internal perusahaan untuk memangkas jam kerja admin repetitif dan meminimalkan human error.'}
                   </p>
 
                   <div className="mt-6 flex items-center justify-between font-mono text-[11px] text-[#17122B] bg-[#F8F6FE] p-3 rounded-[14px] border border-[rgba(91,60,196,0.14)]">
@@ -860,7 +861,7 @@ export default function HomePage() {
                       <Zap size={20} />
                     </div>
                     <Badge variant="tint">
-                      {isEn ? 'From IDR 1,200,000' : 'Mulai Rp1.200.000'}
+                      {isEn ? 'Tailored to Business Scale' : 'Solusi Terukur Sesuai Skala Bisnis'}
                     </Badge>
                   </div>
 
@@ -877,8 +878,8 @@ export default function HomePage() {
                   </h3>
                   <p className="mt-2 text-[15px] text-[#5B5675] leading-[1.65]">
                     {isEn
-                      ? 'Loads fast on mobile networks, presents a clear offer structure, and is ready for Google or Meta Ads.'
-                      : 'Cepat dibuka di jaringan seluler, struktur penawaran jelas, dan siap dipasangi iklan Google atau Meta Ads.'}
+                      ? 'High-speed web infrastructure (<2 seconds) that keeps ad spend efficient and builds prospect trust before they contact your team.'
+                      : 'Infrastruktur web berkecepatan tinggi (<2 detik) yang menjaga biaya iklan tetap efisien dan meningkatkan kepercayaan calon klien sebelum mereka menghubungi tim Anda.'}
                   </p>
 
                   <div className="mt-6 flex flex-wrap items-center gap-2 font-mono text-[11px] text-[#17122B]">
@@ -1310,20 +1311,17 @@ export default function HomePage() {
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
               <Card variant="soft" className="pricing-card-item h-full flex flex-col justify-between">
                 <div>
-                  <Tag>{isEn ? 'Fast Package' : 'Paket Cepat'}</Tag>
-                  <h3 className="mt-1">Landing Page</h3>
+                  <Tag>{isEn ? 'Fast Web Infrastructure' : 'Infrastruktur Web Cepat'}</Tag>
+                  <h3 className="mt-1">Landing Page &amp; Company Profile</h3>
                   <div className="mt-4 flex items-baseline gap-1.5">
-                    <span className="font-mono text-[12px] text-[#5B5675]">
-                      {isEn ? 'from' : 'mulai'}
-                    </span>
-                    <span className="font-display text-[28px] font-semibold text-[#6A3FD0] tracking-tight">
-                      {isEn ? 'IDR 1,200,000' : 'Rp1.200.000'}
+                    <span className="font-display text-[22px] font-semibold text-[#6A3FD0] tracking-tight">
+                      {isEn ? 'Tailored to Business Scale' : 'Solusi Terukur Sesuai Skala Bisnis'}
                     </span>
                   </div>
                   <p className="mt-2 text-[14px] text-[#5B5675]">
                     {isEn
-                      ? 'For ad campaigns, concise company profiles, and conversion-focused offer pages.'
-                      : 'Untuk kampanye iklan, profil bisnis ringkas, dan halaman penawaran fokus konversi.'}
+                      ? 'High-speed web infrastructure (<2s) for ad efficiency, B2B credibility, and conversion-focused offer pages.'
+                      : 'Infrastruktur web berkecepatan tinggi (<2 detik) untuk efisiensi iklan, kredibilitas B2B, dan halaman penawaran fokus konversi.'}
                   </p>
 
                   <ul className="mt-6 space-y-2.5 text-[14px] text-[#17122B]">
@@ -1331,16 +1329,16 @@ export default function HomePage() {
                       <Check size={16} className="text-[#6A3FD0] shrink-0" />
                       <span>
                         {isEn
-                          ? 'Fast mobile-first design'
-                          : 'Desain mobile-first cepat'}
+                          ? 'Fast mobile-first design (<2 seconds)'
+                          : 'Desain mobile-first cepat (<2 detik)'}
                       </span>
                     </li>
                     <li className="flex items-center gap-2.5">
                       <Check size={16} className="text-[#6A3FD0] shrink-0" />
                       <span>
                         {isEn
-                          ? 'SEO structure & JSON-LD Schema'
-                          : 'Struktur SEO & Schema JSON-LD'}
+                          ? 'SEO, GEO & JSON-LD Schema structure'
+                          : 'Struktur SEO, GEO & Schema JSON-LD'}
                       </span>
                     </li>
                     <li className="flex items-center gap-2.5">
@@ -1358,14 +1356,14 @@ export default function HomePage() {
                   <Button
                     href={buildWaUrl(
                       isEn
-                        ? 'Hello Chesta & Zeeshan, I want to order a Landing Page (starting from IDR 1,200,000).'
-                        : 'Halo Chesta & Zeeshan, saya ingin pesan Landing Page (mulai Rp1.200.000).'
+                        ? 'Hello chestaadotcom team, I would like to discuss building a high-speed website / landing page for our company.'
+                        : 'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan website / landing page berkecepatan tinggi untuk perusahaan kami.'
                     )}
                     variant="secondary"
                     fullWidth
                   >
                     <span>
-                      {isEn ? 'Order Landing Page' : 'Pesan Landing Page'}
+                      {isEn ? 'Consult & Estimate on WhatsApp' : 'Konsultasi & Estimasi via WhatsApp'}
                     </span>
                     <ArrowUpRight size={14} />
                   </Button>
@@ -1419,14 +1417,14 @@ export default function HomePage() {
                   <Button
                     href={buildWaUrl(
                       isEn
-                        ? 'Hello Chesta & Zeeshan, I would like to consult on building a custom Web App & Dashboard.'
-                        : 'Halo Chesta & Zeeshan, saya ingin konsultasi pembuatan Web App & Dashboard custom.'
+                        ? 'Hello chestaadotcom team, I would like to discuss building a custom Web App & Dashboard for our company.'
+                        : 'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan Web App & Dashboard custom untuk perusahaan kami.'
                     )}
                     variant="primary"
                     fullWidth
                   >
                     <span>
-                      {isEn ? 'Consult on Scope' : 'Konsultasi Lingkup Kerja'}
+                      {isEn ? 'Discuss Project on WhatsApp' : 'Diskusikan Proyek di WhatsApp'}
                     </span>
                     <ArrowUpRight size={14} />
                   </Button>
@@ -1478,14 +1476,14 @@ export default function HomePage() {
                   <Button
                     href={buildWaUrl(
                       isEn
-                        ? 'Hello Chesta & Zeeshan, I would like to schedule a free 30-minute audit for an AI agent.'
-                        : 'Halo Chesta & Zeeshan, saya ingin jadwalkan audit gratis 30 menit untuk AI agent.'
+                        ? 'Hello chestaadotcom team, I would like to schedule a free 30-minute audit for Internal AI & workflow automation.'
+                        : 'Halo tim chestaadotcom, saya ingin menjadwalkan audit gratis 30 menit mengenai Internal AI & sistem otomasi bisnis untuk perusahaan kami.'
                     )}
                     variant="secondary"
                     fullWidth
                   >
                     <span>
-                      {isEn ? 'Schedule Free Audit' : 'Jadwalkan Audit Gratis'}
+                      {isEn ? 'Schedule Free Web Audit (WA)' : 'Jadwalkan Audit Web Gratis (WA)'}
                     </span>
                     <ArrowUpRight size={14} />
                   </Button>
@@ -1649,6 +1647,23 @@ export default function HomePage() {
               ))}
             </div>
           </Reveal>
+        </Container>
+      </section>
+
+      {/* =====================================================
+          14B. AGENDA 30 MENIT & KONFIGURATOR AUDIT WHATSAPP B2B
+          ===================================================== */}
+      <section
+        id="audit-gratis"
+        className="py-16 md:py-24 bg-[#FFFFFF] border-b border-[rgba(91,60,196,0.14)] cv-auto"
+      >
+        <Container className="max-w-5xl">
+          <WhatsAppAuditConfigurator
+            locale={locale}
+            id="susun-ringkasan-home"
+            pageUrl={isEn ? 'https://www.chestaa.com/en' : 'https://www.chestaa.com/id'}
+            embedded
+          />
         </Container>
       </section>
 

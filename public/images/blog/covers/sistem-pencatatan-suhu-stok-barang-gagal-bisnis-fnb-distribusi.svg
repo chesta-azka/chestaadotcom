@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none" role="img" aria-label="Diagram sistem pencatatan suhu pendingin, mutasi stok, dan barang gagal berbasis web mobile untuk F&amp;B dan distribusi">
+  <defs>
+    <pattern id="grid64" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#17122B" stroke-width="1" stroke-opacity="0.04" />
+    </pattern>
+    <radialGradient id="purpleGlow" cx="800" cy="700" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B9A2F2" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#EFEAFB" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F8F6FE" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#F8F6FE" />
+  <rect width="1600" height="900" fill="url(#purpleGlow)" />
+  <rect width="1600" height="900" fill="url(#grid64)" />
+  <g key="anchor-0">
+        <rect x="96" y="558" width="260" height="160" rx="14" fill="#17122B" stroke="#DED8F2" stroke-width="1" />
+        <rect x="114" y="578" width="200" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="114" y="598" width="160" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<g key="anchor-1">
+        <rect x="1230" y="158" width="240" height="130" rx="14" fill="#B9A2F2" stroke="#DED8F2" stroke-width="1" />
+        <rect x="1248" y="178" width="180" height="10" rx="5" fill="#5230B0" />
+             <rect x="1248" y="198" width="140" height="8" rx="4" fill="#17122B" fill-opacity="0.25" />
+      </g>
+<g key="anchor-2">
+        <rect x="668" y="64" width="340" height="48" rx="14" fill="#2B1763" stroke="#DED8F2" stroke-width="1" />
+        <rect x="686" y="84" width="280" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="686" y="104" width="240" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<line x1="177" y1="244" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="1411" y1="235" x2="1040" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<line x1="184" y1="665" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<g>
+        <circle cx="177" cy="244" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="177" cy="244" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="1411" cy="235" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1411" cy="235" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="184" cy="665" r="20" fill="#6A3FD0" stroke="#17122B" stroke-width="1" />
+        <circle cx="184" cy="665" r="4" fill="#FFFFFF" />
+      </g>
+  <g transform="rotate(2 800 450)">
+    <g>
+        <!-- Connecting Spine Pipeline -->
+        <rect x="330" y="438" width="940" height="24" rx="12" fill="#B9A2F2" />
+
+        <!-- Stage 1: Mobile Browser Input (<2s) -->
+        <rect x="240" y="210" width="230" height="480" rx="28" fill="#17122B" />
+        <rect x="272" y="252" width="166" height="72" rx="14" fill="#6A3FD0" />
+        <rect x="272" y="346" width="166" height="52" rx="10" fill="#FFFFFF" />
+        <rect x="272" y="416" width="166" height="52" rx="10" fill="#EFEAFB" />
+        <rect x="272" y="486" width="166" height="52" rx="10" fill="#B9A2F2" />
+        <rect x="292" y="576" width="126" height="72" rx="16" fill="#9E7BF0" />
+
+        <!-- Stage 2: Cold-Storage Temp + Server Timestamp Gate -->
+        <rect x="520" y="175" width="250" height="240" rx="24" fill="#FFFFFF" stroke="#17122B" stroke-width="4" />
+        <circle cx="595" cy="295" r="52" fill="#6A3FD0" />
+        <circle cx="595" cy="295" r="24" fill="#FFFFFF" />
+        <rect x="668" y="232" width="74" height="36" rx="8" fill="#17122B" />
+        <rect x="668" y="284" width="74" height="28" rx="8" fill="#B9A2F2" />
+        <rect x="668" y="328" width="74" height="36" rx="8" fill="#2B1763" />
+
+        <!-- Stage 2 Lower: Threshold Alert Band -->
+        <rect x="520" y="485" width="250" height="205" rx="24" fill="#2B1763" />
+        <rect x="554" y="525" width="182" height="44" rx="10" fill="#FFFFFF" />
+        <rect x="554" y="590" width="118" height="62" rx="12" fill="#7C54E0" />
+        <circle cx="710" cy="621" r="28" fill="#D8C8FF" />
+
+        <!-- Stage 3: Stock Ledger & Categorized Defect Photo Proof -->
+        <rect x="820" y="175" width="255" height="515" rx="24" fill="#EFEAFB" stroke="#6A3FD0" stroke-width="4" />
+        <rect x="854" y="216" width="187" height="122" rx="16" fill="#5230B0" />
+        <circle cx="947" cy="277" r="34" fill="#FFFFFF" />
+        <rect x="854" y="366" width="187" height="48" rx="10" fill="#17122B" />
+        <rect x="854" y="434" width="187" height="48" rx="10" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="2" />
+        <rect x="854" y="502" width="187" height="48" rx="10" fill="#B9A2F2" />
+        <rect x="854" y="570" width="187" height="82" rx="14" fill="#6A3FD0" />
+
+        <!-- Stage 4: RBAC Shield & Executive Audit Dashboard -->
+        <rect x="1125" y="210" width="235" height="480" rx="28" fill="#6A3FD0" />
+        <polygon points="1242,250 1320,286 1320,368 1242,422 1164,368 1164,286" fill="#17122B" />
+        <circle cx="1242" cy="332" r="32" fill="#FFFFFF" />
+        <rect x="1160" y="456" width="165" height="54" rx="12" fill="#FFFFFF" />
+        <rect x="1160" y="530" width="165" height="120" rx="16" fill="#2B1763" />
+        <rect x="1186" y="562" width="44" height="62" rx="8" fill="#B9A2F2" />
+        <rect x="1244" y="548" width="56" height="76" rx="8" fill="#FFFFFF" />
+      </g>
+  </g>
+  <g transform="translate(365, 112)">
+    <rect width="147" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="74" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">SUHU &amp; STOK</text>
+  </g>
+<g transform="translate(739, 802)">
+    <rect width="122" height="26" rx="6" fill="#2B1763" stroke="#6A3FD0" stroke-width="1" />
+    <text x="61" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#FFFFFF">BARANG GAGAL</text>
+  </g>
+<g transform="translate(1105, 112)">
+    <rect width="114" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="57" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">RBAC &lt;2S</text>
+  </g>
+</svg>

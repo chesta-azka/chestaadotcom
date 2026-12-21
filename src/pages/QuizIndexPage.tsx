@@ -57,7 +57,7 @@ export default function QuizIndexPage() {
           { name: 'Academy', item: '/academy' }, 
           { name: 'Technical Quiz', item: '/academy/quiz' }
         ]}
-        schemaString={JSON.stringify(generateQuizSchema('Modern Web Architecture Assessment', 'Uji pemahaman Anda terhadap arsitektur web modern', 'https://chestaa.com/academy/quiz'))}
+        schemaString={JSON.stringify(generateQuizSchema('Modern Web Architecture Assessment', 'Uji pemahaman Anda terhadap arsitektur web modern', 'https://www.chestaa.com/academy/quiz'))}
       />
       
       <div className="max-w-4xl mx-auto px-6">

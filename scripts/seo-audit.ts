@@ -270,8 +270,8 @@ async function main() {
   console.log(' CHESTAADOTCOM — FULL-SITE SEO, HOST, OG PNG, LINK & INTEGRITY AUDIT');
   console.log('======================================================================\n');
 
-  if (SITE_URL !== 'https://chestaa.com') {
-    errors.push(`SITE_URL must be "https://chestaa.com", got "${SITE_URL}".`);
+  if (SITE_URL !== 'https://www.chestaa.com') {
+    errors.push(`SITE_URL must be "https://www.chestaa.com", got "${SITE_URL}".`);
   }
 
   const routes = getAllSitemapRoutes();
@@ -298,8 +298,8 @@ async function main() {
     if (!meta.url.startsWith(`${SITE_URL}/`)) {
       errors.push(`[${route.path}] Canonical URL does not use ${SITE_URL}: "${meta.url}"`);
     }
-    if (meta.url.includes('://www.chestaa.com')) {
-      errors.push(`[${route.path}] Canonical URL uses www host: "${meta.url}"`);
+    if (meta.url.includes('://chestaa.com')) {
+      errors.push(`[${route.path}] Canonical URL uses non-www host: "${meta.url}"`);
     }
 
     // 2. Hreflang reciprocity & Host Consistency
@@ -311,7 +311,7 @@ async function main() {
         meta.alternates.enUrl,
         meta.alternates.xDefaultUrl,
       ]) {
-        if (!altUrl.startsWith(`${SITE_URL}/`) || altUrl.includes('://www.chestaa.com')) {
+        if (!altUrl.startsWith(`${SITE_URL}/`) || altUrl.includes('://chestaa.com')) {
           errors.push(`[${route.path}] Hreflang URL does not use ${SITE_URL}: "${altUrl}"`);
         }
       }
@@ -525,12 +525,12 @@ async function main() {
     ['llms.txt', llmsTxt],
     ['llms-full.txt', llmsFullTxt],
   ] as const) {
-    if (content.includes('://www.chestaa.com')) {
-      errors.push(`[${docName}] Contains non-canonical host "www.chestaa.com".`);
+    if (content.includes('://chestaa.com')) {
+      errors.push(`[${docName}] Contains non-canonical non-www host "chestaa.com".`);
     }
   }
 
-  if (!sitemapXml.includes('<image:loc>https://chestaa.com/images/og/')) {
+  if (!sitemapXml.includes('<image:loc>https://www.chestaa.com/images/og/')) {
     errors.push('[sitemap.xml] Missing <image:image><image:loc> PNG entries.');
   }
   if (!rssXml.includes('type="image/png"')) {
@@ -575,7 +575,8 @@ async function main() {
   }
 
   // 10. Verify 30 Unified Area Pages Quality Gate & Publishing Waves
-  const areaGates = evaluateAllUnifiedAreaQualityGates(MAX_BUILD_DATE);
+  const areaGateMap = evaluateAllUnifiedAreaQualityGates(MAX_BUILD_DATE);
+  const areaGates = Array.from(areaGateMap.values());
   const allIdAreas = getAllUnifiedAreaPages('id', MAX_BUILD_DATE);
   const allEnAreas = getAllUnifiedAreaPages('en', MAX_BUILD_DATE);
   const indexableIdAreas = getIndexableUnifiedAreaPages('id', MAX_BUILD_DATE);
@@ -599,55 +600,55 @@ async function main() {
   ];
 
   areaGates.forEach((gate, idx) => {
-    const idPage = allIdAreas.find((p) => p.areaSlug === gate.areaSlug)!;
-    const enPage = allEnAreas.find((p) => p.areaSlug === gate.areaSlug)!;
+    const idPage = allIdAreas.find((p) => p.slug === gate.slug)!;
+    const enPage = allEnAreas.find((p) => p.slug === gate.slug)!;
 
     if (gate.wordCountId < 700) {
       errors.push(
-        `[UnifiedArea ${gate.areaSlug}] Indonesian word count is ${gate.wordCountId} (must be >= 700).`
+        `[UnifiedArea ${gate.slug}] Indonesian word count is ${gate.wordCountId} (must be >= 700).`
       );
     }
-    if (gate.maxSimilarity >= 0.8) {
+    if (gate.maxSimilarityId >= 0.8) {
       errors.push(
-        `[UnifiedArea ${gate.areaSlug}] Body similarity ${gate.maxSimilarity} >= 0.80 with ${gate.mostSimilarSlug}.`
+        `[UnifiedArea ${gate.slug}] Body similarity ${gate.maxSimilarityId} >= 0.80 with ${gate.mostSimilarSlugId}.`
       );
     }
     if (!gate.uniqueTitle || !gate.uniqueH1 || !gate.uniqueDescription) {
       errors.push(
-        `[UnifiedArea ${gate.areaSlug}] Non-unique title/H1/description detected.`
+        `[UnifiedArea ${gate.slug}] Non-unique title/H1/description detected.`
       );
     }
-    if (gate.inlinksCount < 3 || gate.clickDepth > 3) {
+    if (gate.inlinkCount < 3 || gate.clickDepth > 3) {
       errors.push(
-        `[UnifiedArea ${gate.areaSlug}] Insufficient inlinks (${gate.inlinksCount}) or click depth (${gate.clickDepth} > 3).`
+        `[UnifiedArea ${gate.slug}] Insufficient inlinks (${gate.inlinkCount}) or click depth (${gate.clickDepth} > 3).`
       );
     }
 
     // Verify scheduled wave pages render noindex,follow and are not in sitemap.xml
-    const idPath = getUnifiedAreaPath(gate.areaSlug, 'id');
-    const enPath = getUnifiedAreaPath(gate.areaSlug, 'en');
+    const idPath = getUnifiedAreaPath(gate.slug, 'id');
+    const enPath = getUnifiedAreaPath(gate.slug, 'en');
     if (!gate.isPublished) {
       const scheduledMeta = getMetaTagsForUrl(idPath);
       if (scheduledMeta.robots !== 'noindex,follow') {
         errors.push(
-          `[UnifiedArea ${gate.areaSlug}] Future wave (${gate.publishAt}) must return robots="noindex,follow", got "${scheduledMeta.robots}".`
+          `[UnifiedArea ${gate.slug}] Future wave (${idPage.publishAt}) must return robots="noindex,follow", got "${scheduledMeta.robots}".`
         );
       }
       if (sitemapXml.includes(`${SITE_URL}${idPath}</loc>`)) {
         errors.push(
-          `[UnifiedArea ${gate.areaSlug}] Future wave (${gate.publishAt}) must NOT appear in sitemap.xml before publishAt.`
+          `[UnifiedArea ${gate.slug}] Future wave (${idPage.publishAt}) must NOT appear in sitemap.xml before publishAt.`
         );
       }
-    } else if (gate.isIndexable) {
+    } else if (gate.indexable) {
       if (!sitemapXml.includes(`${SITE_URL}${idPath}</loc>`) || !sitemapXml.includes(`${SITE_URL}${enPath}</loc>`)) {
         errors.push(
-          `[UnifiedArea ${gate.areaSlug}] Live indexable area (${gate.publishAt}) missing from sitemap.xml.`
+          `[UnifiedArea ${gate.slug}] Live indexable area (${idPage.publishAt}) missing from sitemap.xml.`
         );
       }
     }
 
     gateReportLines.push(
-      `| ${idx + 1} | \`${gate.areaSlug}\` | ${idPage.regionName} | Wave ${gate.wave} | ${gate.publishAt} | ${gate.wordCountId} | ${enPage.wordCount} | ${gate.maxSimilarity.toFixed(3)} | \`${gate.mostSimilarSlug}\` | ${gate.inlinksCount} | ${gate.clickDepth} | ${gate.passesContentGate ? 'PASS' : 'FAIL'} | ${gate.isIndexable ? 'INDEX,FOLLOW (Live)' : `NOINDEX,FOLLOW (Scheduled ${gate.publishAt})`} |`
+      `| ${idx + 1} | \`${gate.slug}\` | ${idPage.regionLabel} | Wave ${idPage.wave} | ${idPage.publishAt} | ${gate.wordCountId} | ${enPage.qualityGate.wordCountEn} | ${gate.maxSimilarityId.toFixed(3)} | \`${gate.mostSimilarSlugId}\` | ${gate.inlinkCount} | ${gate.clickDepth} | ${gate.passesQualityGate ? 'PASS' : 'FAIL'} | ${gate.indexable ? 'INDEX,FOLLOW (Live)' : `NOINDEX,FOLLOW (Scheduled ${idPage.publishAt})`} |`
     );
   });
 

@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: ['/', '/blog', '/insights', '/services', '/portfolio', '/case-studies', '/area', '/kamus-ai-teknologi', '/about', '/workflow', '/trust'],
       disallow: ['/admin', '/portal', '/workspace', '/client', '/api/'],
     },
-    sitemap: 'https://chestaa.com/sitemap.xml',
+    sitemap: 'https://www.chestaa.com/sitemap.xml',
   };
 }

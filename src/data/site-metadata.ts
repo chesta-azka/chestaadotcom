@@ -16,45 +16,57 @@ export interface SiteMetadata {
 
 export const SITE_METADATA: SiteMetadata = {
   siteName: 'CHESTAADOTCOM',
-  siteUrl: 'https://chestaa.com',
+  siteUrl: 'https://www.chestaa.com',
   author: 'Chesta Azka Sofyan',
   defaultTitle: 'Jasa Website, AI Agent, dan Software Custom di Tangsel | CHESTAADOTCOM',
-  defaultDescription: 'Jasa pembuatan website, AI agent WhatsApp, dan software custom di BSD, Tangerang Selatan & Jabodetabek. Performa cepat, harga transparan mulai Rp1.200.000.',
-  ogImage: 'https://chestaa.com/og-image.jpg',
-  twitterHandle: '@chestaa_dev',
+  defaultDescription: 'Infrastruktur website cepat (<2 detik), AI agent WhatsApp, otomasi workflow internal, dan software custom untuk efisiensi bisnis di BSD, Tangsel & Jabodetabek.',
+  ogImage: 'https://www.chestaa.com/og-image.jpg',
+  twitterHandle: '@chestaadotcom',
   socials: {
     github: 'https://github.com/chestacode',
     linkedin: 'https://linkedin.com/in/chesta-azka',
-    instagram: 'https://instagram.com/softwaredev.aiagentic.agency',
+    instagram: 'https://instagram.com/chestaadotcom',
     whatsapp: 'https://wa.me/6282125447232'
   }
 };
 
 export const GLOBAL_JSON_LD = {
   "@context": "https://schema.org",
-  "@type": "SoftwareCompany",
+  "@type": ["Organization", "ProfessionalService"],
+  "@id": "https://www.chestaa.com/#organization",
   "name": SITE_METADATA.siteName,
   "url": SITE_METADATA.siteUrl,
-  "logo": "https://chestaa.com/icon.png",
-  "founder": {
-    "@type": "Person",
-    "name": SITE_METADATA.author
-  },
+  "logo": "https://www.chestaa.com/favicon.svg",
+  "email": "chestacode@gmail.com",
+  "telephone": "+62-821-2544-7232",
+  "founder": [
+    {
+      "@type": "Person",
+      "name": "Chesta Azka",
+      "jobTitle": "Co-Founder — Arsitektur, Produk, Teknologi"
+    },
+    {
+      "@type": "Person",
+      "name": "Zeeshan",
+      "jobTitle": "Co-Founder — Operasional & Client Success"
+    }
+  ],
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Cisauk, BSD City",
-    "addressRegion": "Tangerang",
+    "addressLocality": "BSD, Tangerang Selatan",
+    "addressRegion": "Banten",
     "addressCountry": "ID"
   },
   "contactPoint": {
     "@type": "ContactPoint",
     "telephone": "+62-821-2544-7232",
-    "contactType": "customer service"
+    "email": "chestacode@gmail.com",
+    "contactType": "customer service",
+    "areaServed": "ID",
+    "availableLanguage": ["id", "en"]
   },
   "sameAs": [
-    SITE_METADATA.socials.github,
-    SITE_METADATA.socials.linkedin,
-    SITE_METADATA.socials.instagram
+    "https://instagram.com/chestaadotcom"
   ]
 };
 

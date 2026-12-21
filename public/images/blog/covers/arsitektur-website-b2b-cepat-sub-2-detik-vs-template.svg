@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none" role="img" aria-label="Perbandingan teknis arsitektur website B2B cepat sub-2 detik berbasis SSR melawan template berat pada Core Web Vitals">
+  <defs>
+    <pattern id="grid64" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#17122B" stroke-width="1" stroke-opacity="0.04" />
+    </pattern>
+    <radialGradient id="purpleGlow" cx="360" cy="670" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B9A2F2" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#EFEAFB" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F8F6FE" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#F8F6FE" />
+  <rect width="1600" height="900" fill="url(#purpleGlow)" />
+  <rect width="1600" height="900" fill="url(#grid64)" />
+  <g key="anchor-0">
+        <rect x="1168" y="600" width="260" height="165" rx="14" fill="#17122B" stroke="#DED8F2" stroke-width="1" />
+        <rect x="1186" y="620" width="200" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="1186" y="640" width="160" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<g key="anchor-1">
+        <rect x="134" y="130" width="230" height="145" rx="14" fill="#6A3FD0" stroke="#DED8F2" stroke-width="1" />
+        <rect x="152" y="150" width="170" height="10" rx="5" fill="#5230B0" />
+             <rect x="152" y="170" width="130" height="8" rx="4" fill="#17122B" fill-opacity="0.25" />
+      </g>
+<g key="anchor-2">
+        <rect x="1388" y="445" width="140" height="210" rx="14" fill="#17122B" stroke="#DED8F2" stroke-width="1" />
+        <rect x="1406" y="465" width="80" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="1406" y="485" width="40" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<line x1="1416" y1="668" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="301" y1="153" x2="1040" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<line x1="1312" y1="143" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="319" y1="731" x2="1040" y2="570" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<line x1="1323" y1="732" x2="560" y2="570" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="163" y1="272" x2="1040" y2="570" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<g>
+        <circle cx="1416" cy="668" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1416" cy="668" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="301" cy="153" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="301" cy="153" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="1312" cy="143" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1312" cy="143" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="319" cy="731" r="20" fill="#6A3FD0" stroke="#17122B" stroke-width="1" />
+        <circle cx="319" cy="731" r="4" fill="#FFFFFF" />
+      </g>
+<g>
+        <circle cx="1323" cy="732" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1323" cy="732" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="163" cy="272" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="163" cy="272" r="4" fill="#6A3FD0" />
+      </g>
+  <g transform="translate(1600, 0) scale(-1, 1) rotate(-5 800 450)">
+    <g>
+        <!-- Left Dark Heavy-Template Waterfall Tower -->
+        <rect x="275" y="185" width="335" height="535" rx="26" fill="#17122B" />
+        <rect x="315" y="235" width="255" height="62" rx="12" fill="#5230B0" />
+        <rect x="315" y="320" width="210" height="54" rx="12" fill="#2B1763" stroke="#9E7BF0" stroke-width="3" />
+        <rect x="315" y="396" width="245" height="54" rx="12" fill="#6A3FD0" />
+        <rect x="315" y="472" width="180" height="54" rx="12" fill="#FFFFFF" />
+        <rect x="315" y="548" width="255" height="125" rx="16" fill="#9E7BF0" />
+
+        <!-- Center High-Contrast Speed Bridge Chevron -->
+        <polygon points="650,350 755,450 650,550 650,492 700,450 650,408" fill="#6A3FD0" />
+
+        <!-- Right Light Sub-2s SSR + Edge + Schema Architecture -->
+        <rect x="780" y="185" width="545" height="250" rx="26" fill="#FFFFFF" stroke="#17122B" stroke-width="4" />
+        <rect x="820" y="230" width="175" height="160" rx="18" fill="#6A3FD0" />
+        <circle cx="907" cy="310" r="46" fill="#FFFFFF" />
+        <rect x="1025" y="230" width="260" height="44" rx="10" fill="#17122B" />
+        <rect x="1025" y="294" width="210" height="36" rx="10" fill="#B9A2F2" />
+        <rect x="1025" y="348" width="240" height="42" rx="10" fill="#EFEAFB" stroke="#6A3FD0" stroke-width="3" />
+
+        <!-- Lower-Right 3 Bold Core Web Vitals Nodes (LCP / INP / CLS) -->
+        <circle cx="870" cy="590" r="95" fill="#2B1763" />
+        <circle cx="870" cy="590" r="48" fill="#FFFFFF" />
+        <circle cx="1075" cy="590" r="82" fill="#EFEAFB" stroke="#17122B" stroke-width="4" />
+        <rect x="1038" y="562" width="74" height="56" rx="12" fill="#6A3FD0" />
+        <rect x="1185" y="485" width="140" height="210" rx="24" fill="#6A3FD0" />
+        <rect x="1212" y="520" width="86" height="60" rx="12" fill="#FFFFFF" />
+        <rect x="1212" y="602" width="86" height="60" rx="12" fill="#17122B" />
+      </g>
+  </g>
+  <g transform="translate(402, 112)">
+    <rect width="106" height="26" rx="6" fill="#2B1763" stroke="#6A3FD0" stroke-width="1" />
+    <text x="53" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#FFFFFF">SUB-2S SSR</text>
+  </g>
+<g transform="translate(743, 802)">
+    <rect width="114" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="57" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">VS TEMPLATE</text>
+  </g>
+<g transform="translate(1092, 112)">
+    <rect width="106" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="53" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">SCHEMA GEO</text>
+  </g>
+</svg>

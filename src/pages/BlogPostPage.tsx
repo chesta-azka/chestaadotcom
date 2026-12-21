@@ -23,6 +23,7 @@ import {
 } from 'lucide-react';
 import SEOMetadata from '../components/atoms/SEOMetadata';
 import MobileDefectStockSimulator from '../components/blog/MobileDefectStockSimulator';
+import RelatedLocalContextBlock from '../components/organisms/RelatedLocalContextBlock';
 import {
   getBlogPostBySlug,
   getAuthorProfile,
@@ -605,8 +606,8 @@ export default function BlogPostPage() {
 
   const canonicalUrl =
     effectiveLocale === 'en'
-      ? `https://chestaa.com/en/blog/${post.slug}`
-      : `https://chestaa.com/id/blog/${post.slug}`;
+      ? `https://www.chestaa.com/en/blog/${post.slug}`
+      : `https://www.chestaa.com/id/blog/${post.slug}`;
 
   const shareWhatsAppUrl = `https://wa.me/?text=${encodeURIComponent(
     isEn
@@ -667,19 +668,19 @@ export default function BlogPostPage() {
     {
       '@type': 'Service',
       name: post.serviceLink.title,
-      url: `https://chestaa.com${ecosystemServicePath}`,
+      url: `https://www.chestaa.com${ecosystemServicePath}`,
     },
     {
       '@type': 'Place',
       name: ecosystemAreaSlug.replace(/-/g, ' ').toUpperCase(),
-      url: `https://chestaa.com${ecosystemAreaPath}`,
+      url: `https://www.chestaa.com${ecosystemAreaPath}`,
     },
   ];
   if (ecosystemCaseStudyPath && post.links?.caseStudy) {
     mentionsList.push({
       '@type': 'CreativeWork',
       name: post.links.caseStudy,
-      url: `https://chestaa.com${ecosystemCaseStudyPath}`,
+      url: `https://www.chestaa.com${ecosystemCaseStudyPath}`,
     });
   }
   for (const relPost of ecosystemPostLinks) {
@@ -687,7 +688,7 @@ export default function BlogPostPage() {
     mentionsList.push({
       '@type': 'BlogPosting',
       headline: relPost.title,
-      url: `https://chestaa.com${relLocalePrefix}${relPost.slug}`,
+      url: `https://www.chestaa.com${relLocalePrefix}${relPost.slug}`,
     });
   }
 
@@ -715,24 +716,24 @@ export default function BlogPostPage() {
           : {}),
         image: {
           '@type': 'ImageObject',
-          url: `https://chestaa.com${post.ogImage}`,
+          url: `https://www.chestaa.com${post.ogImage}`,
           caption: post.coverIdea || post.coverAlt,
         },
         author: {
           '@type': 'Person',
           name: authorProfile.name,
           jobTitle: authorProfile.role,
-          url: `https://chestaa.com${authorTeamHref}`,
+          url: `https://www.chestaa.com${authorTeamHref}`,
         },
         publisher: {
           '@type': 'Organization',
-          '@id': 'https://chestaa.com/#organization',
+          '@id': 'https://www.chestaa.com/#organization',
           name: 'CHESTAADOTCOM',
-          url: 'https://chestaa.com',
+          url: 'https://www.chestaa.com',
         },
         isPartOf: {
           '@type': 'CollectionPage',
-          '@id': `https://chestaa.com${clusterHubHref}`,
+          '@id': `https://www.chestaa.com${clusterHubHref}`,
           name: clusterLabel,
         },
         mentions: mentionsList,
@@ -755,19 +756,19 @@ export default function BlogPostPage() {
             '@type': 'ListItem',
             position: 1,
             name: isEn ? 'Home' : 'Beranda',
-            item: `https://chestaa.com/${effectiveLocale}`,
+            item: `https://www.chestaa.com/${effectiveLocale}`,
           },
           {
             '@type': 'ListItem',
             position: 2,
             name: 'Blog',
-            item: `https://chestaa.com/${effectiveLocale}/blog`,
+            item: `https://www.chestaa.com/${effectiveLocale}/blog`,
           },
           {
             '@type': 'ListItem',
             position: 3,
             name: clusterLabel,
-            item: `https://chestaa.com${clusterHubHref}`,
+            item: `https://www.chestaa.com${clusterHubHref}`,
           },
           {
             '@type': 'ListItem',
@@ -786,7 +787,7 @@ export default function BlogPostPage() {
         title={post.seoTitle}
         description={post.metaDescription}
         keywords={resolvedKeywordsList.join(', ')}
-        ogImage={`https://chestaa.com${post.ogImage}`}
+        ogImage={`https://www.chestaa.com${post.ogImage}`}
         imageAlt={post.coverIdea || post.coverAlt}
         preloadImage={post.coverImage}
         type="article"
@@ -1483,6 +1484,12 @@ export default function BlogPostPage() {
               </Card>
             </section>
 
+            {/* 10A. STRUCTURED LOCAL CONTEXT & FLAGSHIP CASE STUDY MESH */}
+            <RelatedLocalContextBlock
+              clusterId={post.clusterId}
+              locale={effectiveLocale}
+            />
+
             {/* 10B. OFFICIAL REFERENCE SOURCES (#sumber-rujukan) */}
             {post.sources && post.sources.length > 0 && (
               <section
@@ -1622,8 +1629,8 @@ export default function BlogPostPage() {
               </h3>
               <p className="text-[14px] text-[#5B5675] leading-[1.65]">
                 {isEn
-                  ? 'We help businesses in BSD City, Alam Sutera, Bintaro, Gading Serpong, and Greater Jakarta build reliable systems. Websites start at IDR 1,200,000.'
-                  : 'Kami bantu bisnis di BSD City, Alam Sutera, Bintaro, Gading Serpong, dan Jabodetabek membangun sistem yang rapi. Web mulai Rp1.200.000.'}
+                  ? 'We help businesses in BSD City, Alam Sutera, Bintaro, Gading Serpong, and Greater Jakarta build reliable systems tailored to your business scale.'
+                  : 'Kami bantu bisnis di BSD City, Alam Sutera, Bintaro, Gading Serpong, dan Jabodetabek membangun sistem yang rapi dan terukur sesuai skala bisnis.'}
               </p>
               <Button
                 href={consultWaUrl}
@@ -1749,8 +1756,8 @@ export default function BlogPostPage() {
             }
             description={
               isEn
-                ? 'Discuss your landing page, custom software, or AI agent needs directly with Chesta Azka & Zeeshan. Websites start at IDR 1,200,000.'
-                : 'Diskusikan kebutuhan landing page, website custom, atau AI agent bisnismu bersama Chesta Azka & Zeeshan. Web mulai Rp1.200.000.'
+                ? 'Discuss your landing page, custom software, or AI agent needs directly with Chesta Azka & Zeeshan. Every solution is scoped to your business scale.'
+                : 'Diskusikan kebutuhan landing page, website custom, atau AI agent bisnismu bersama Chesta Azka & Zeeshan. Solusi terukur sesuai skala bisnis.'
             }
             whatsappContext={{
               type: 'article',

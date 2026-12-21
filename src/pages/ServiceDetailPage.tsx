@@ -19,6 +19,11 @@ import LocationGeoFaqSection, {
 } from '../components/seo/LocationGeoFaqSection';
 import FlowIllustration from '../components/atoms/FlowIllustration';
 import MobileDefectStockSimulator from '../components/blog/MobileDefectStockSimulator';
+import B2BProofSandbox from '../components/organisms/B2BProofSandbox';
+import WhatsAppDesktopBridge, {
+  extractBriefFromWaUrl,
+  isDesktopViewport,
+} from '../components/molecules/WhatsAppDesktopBridge';
 import {
   getAdjacentServices,
   getServicePath,
@@ -99,6 +104,19 @@ export default function ServiceDetailPage() {
   const [activeIndustryTab, setActiveIndustryTab] = useState(0);
   const [jsTabsReady, setJsTabsReady] = useState(false);
   const [activeProcessStep, setActiveProcessStep] = useState(0);
+  const [waBridgeState, setWaBridgeState] = useState<{
+    isOpen: boolean;
+    waUrl: string;
+    briefSummary: string;
+    contextTitle: string;
+    source: string;
+  }>({
+    isOpen: false,
+    waUrl: '',
+    briefSummary: '',
+    contextTitle: '',
+    source: 'service_hero',
+  });
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const processLineRef = useRef<SVGLineElement | null>(null);
   const stepCardsRef = useRef<Array<HTMLDivElement | null>>([]);
@@ -215,6 +233,37 @@ export default function ServiceDetailPage() {
   );
   const waCtaLabel = getWhatsAppCtaLabel(locale);
 
+  const openDesktopBridge = (
+    url: string,
+    brief: string,
+    title: string,
+    source: string
+  ) => {
+    setWaBridgeState({
+      isOpen: true,
+      waUrl: url,
+      briefSummary: brief,
+      contextTitle: title,
+      source,
+    });
+  };
+
+  const handlePrimaryWaClick =
+    (source: string) => (e: React.MouseEvent<HTMLElement>) => {
+      trackWaClick('service', source, locale);
+      if (isDesktopViewport()) {
+        e.preventDefault();
+        openDesktopBridge(
+          primaryWaUrl,
+          extractBriefFromWaUrl(primaryWaUrl),
+          isEn
+            ? `Consult on ${service.title}`
+            : `Konsultasi Layanan ${service.title}`,
+          source
+        );
+      }
+    };
+
   const scrollToSection = (id: string) => (e: React.MouseEvent<HTMLElement>) => {
     e.preventDefault();
     const el = document.getElementById(id);
@@ -289,11 +338,12 @@ export default function ServiceDetailPage() {
     '@graph': [
       {
         '@type': 'LocalBusiness',
-        '@id': `https://chestaa.com${location.pathname}#localbusiness`,
+        '@id': `https://www.chestaa.com${location.pathname}#localbusiness`,
         name: `CHESTAADOTCOM — ${service.title}`,
-        url: `https://chestaa.com${location.pathname}`,
-        telephone: '+62-851-9944-9401',
-        priceRange: 'Rp1.200.000+',
+        url: `https://www.chestaa.com${location.pathname}`,
+        telephone: '+62-821-2544-7232',
+        email: 'chestacode@gmail.com',
+        sameAs: ['https://instagram.com/chestaadotcom'],
         description: service.seo.description,
         address: {
           '@type': 'PostalAddress',
@@ -360,7 +410,7 @@ export default function ServiceDetailPage() {
       },
       {
         '@type': 'FAQPage',
-        '@id': `https://chestaa.com${location.pathname}#faq`,
+        '@id': `https://www.chestaa.com${location.pathname}#faq`,
         mainEntity: combinedServiceFaqs.map((faqItem) => ({
           '@type': 'Question',
           name: faqItem.question,
@@ -425,7 +475,7 @@ export default function ServiceDetailPage() {
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
                 <Button
                   href={primaryWaUrl}
-                  onClick={() => trackWaClick('service', 'service_hero', locale)}
+                  onClick={handlePrimaryWaClick('service_hero')}
                   variant="primary"
                 >
                   <MessageCircle size={16} />
@@ -476,7 +526,7 @@ export default function ServiceDetailPage() {
             href={primaryWaUrl}
             target="_blank"
             rel="noopener"
-            onClick={() => trackWaClick('service', 'service_sticky_bar', locale)}
+            onClick={handlePrimaryWaClick('service_sticky_bar')}
             className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.08em] font-semibold text-[#6A3FD0] hover:underline shrink-0"
           >
             <span>{waCtaLabel}</span>
@@ -1045,6 +1095,18 @@ export default function ServiceDetailPage() {
           {service.slug === 'software-custom' && (
             <MobileDefectStockSimulator isEn={isEn} />
           )}
+
+          {(service.slug === 'ai-agent' ||
+            service.slug === 'otomasi-workflow' ||
+            service.slug === 'pembuatan-website') && (
+            <B2BProofSandbox
+              serviceSlug={service.slug}
+              isEn={isEn}
+              onRequestWhatsAppBridge={(url, brief, title) =>
+                openDesktopBridge(url, brief, title, `sandbox_${service.slug}`)
+              }
+            />
+          )}
         </Container>
       </section>
 
@@ -1485,6 +1547,18 @@ export default function ServiceDetailPage() {
           />
         </Container>
       </section>
+
+      <WhatsAppDesktopBridge
+        isOpen={waBridgeState.isOpen}
+        onClose={() => setWaBridgeState((prev) => ({ ...prev, isOpen: false }))}
+        waUrl={waBridgeState.waUrl || primaryWaUrl}
+        briefSummary={waBridgeState.briefSummary}
+        locale={locale}
+        contextTitle={waBridgeState.contextTitle}
+        onOpenWhatsApp={() =>
+          trackWaClick('service', `${waBridgeState.source}_desktop_web`, locale)
+        }
+      />
     </div>
   );
 }

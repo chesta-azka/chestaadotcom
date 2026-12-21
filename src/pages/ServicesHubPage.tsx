@@ -189,19 +189,19 @@ export default function ServicesHubPage() {
     '@graph': [
       {
         '@type': 'CollectionPage',
-        '@id': 'https://chestaa.com/layanan#collection',
-        url: 'https://chestaa.com/layanan',
-        name: 'Layanan Software Custom, Landing Page & AI Agent | CHESTAADOTCOM',
+        '@id': 'https://www.chestaa.com/layanan#collection',
+        url: 'https://www.chestaa.com/layanan',
+        name: 'Layanan Software Custom, Website Cepat & AI Agent | CHESTAADOTCOM',
         description:
-          'Daftar layanan rekayasa software custom, pembuatan landing page mulai Rp1.200.000, AI agent WhatsApp & CRM, serta otomasi workflow untuk bisnis di BSD City, Tangerang Selatan, dan Jabodetabek.',
+          'Daftar layanan rekayasa software custom, infrastruktur website cepat (<2 detik), Internal AI & Workflow Automation untuk bisnis di BSD City, Tangerang Selatan, dan Jabodetabek.',
         inLanguage: 'id-ID',
-        isPartOf: { '@id': 'https://chestaa.com/#website' },
+        isPartOf: { '@id': 'https://www.chestaa.com/#website' },
         mainEntity: {
           '@type': 'ItemList',
           itemListElement: SERVICES_DATA.map((s, idx) => ({
             '@type': 'ListItem',
             position: idx + 1,
-            url: `https://chestaa.com/layanan/${s.slug}`,
+            url: `https://www.chestaa.com/layanan/${s.slug}`,
             name: s.title,
             description: s.summary,
           })),
@@ -209,19 +209,19 @@ export default function ServicesHubPage() {
       },
       {
         '@type': 'BreadcrumbList',
-        '@id': 'https://chestaa.com/layanan#breadcrumb',
+        '@id': 'https://www.chestaa.com/layanan#breadcrumb',
         itemListElement: [
           {
             '@type': 'ListItem',
             position: 1,
             name: 'Beranda',
-            item: 'https://chestaa.com',
+            item: 'https://www.chestaa.com',
           },
           {
             '@type': 'ListItem',
             position: 2,
             name: 'Layanan',
-            item: 'https://chestaa.com/layanan',
+            item: 'https://www.chestaa.com/layanan',
           },
         ],
       },
@@ -232,7 +232,7 @@ export default function ServicesHubPage() {
     <div className="bg-[#FFFFFF] text-[#17122B] min-h-screen">
       <SEOMetadata
         title="Layanan Software Custom, Web & AI Agent BSD | CHESTAADOTCOM"
-        description="Pilih layanan untuk bisnismu di BSD & Tangsel: Landing Page (mulai Rp1.200.000), AI Agent WhatsApp/CRM, Software Custom, dan Otomasi Workflow."
+        description="Pilih solusi terukur untuk bisnismu di BSD & Tangsel: Infrastruktur Website Cepat (<2 detik), Internal AI & Workflow Automation, dan Software Custom."
         path="/layanan"
         jsonLd={collectionSchema}
       />
@@ -527,21 +527,21 @@ export default function ServicesHubPage() {
                   </tr>
                   <tr>
                     <td className="p-4 md:p-5 font-mono text-[11px] uppercase tracking-[0.08em] text-[#5B5675] font-semibold">
-                      Mulai Dari
+                      Model Estimasi
                     </td>
                     <td className="p-4 md:p-5">
                       <span className="inline-block px-3 py-1 rounded-full bg-[#EFEAFB] text-[#6A3FD0] font-semibold text-[13px]">
-                        Mulai Rp1.200.000
+                        Solusi Terukur Sesuai Skala Bisnis
                       </span>
                     </td>
                     <td className="p-4 md:p-5 text-[#17122B] font-medium">
-                      Dihitung setelah audit gratis
+                      Konsultasi &amp; Estimasi via WhatsApp
                     </td>
                     <td className="p-4 md:p-5 text-[#17122B] font-medium bg-[#F8F6FE]">
-                      Dihitung setelah audit gratis
+                      Konsultasi &amp; Estimasi via WhatsApp
                     </td>
                     <td className="p-4 md:p-5 text-[#17122B] font-medium">
-                      Dihitung setelah audit gratis
+                      Konsultasi &amp; Estimasi via WhatsApp
                     </td>
                   </tr>
                   <tr>
@@ -680,8 +680,8 @@ export default function ServicesHubPage() {
           <CTABlock
             title="Belum yakin layanan mana yang paling pas?"
             description="Ceritakan alur bisnismu hari ini selama 30 menit bersama Chesta & Zeeshan. Gratis, tanpa komitmen, dan langsung dapat gambaran solusinya."
-            buttonLabel="Konsultasi gratis via WhatsApp"
-            whatsappMessage="Halo Chesta & Zeeshan, saya baru melihat halaman /layanan dan ingin diskusi layanan mana yang paling cocok untuk bisnis saya."
+            buttonLabel="Konsultasi Kebutuhan via WhatsApp"
+            whatsappMessage="Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan website / sistem otomasi bisnis yang paling cocok untuk perusahaan kami."
           />
         </Container>
       </section>

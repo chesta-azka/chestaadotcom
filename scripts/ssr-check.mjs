@@ -375,7 +375,7 @@ for (const test of TEST_PAGES) {
   if (test.url === '/id') {
     const keyPhrases = [
       'audit gratis 30 menit',
-      'rp1.200.000',
+      'chestaadotcom',
       'chesta azka',
       'zeeshan',
       'tahap 01',

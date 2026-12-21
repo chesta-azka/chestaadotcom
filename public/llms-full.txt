@@ -1,25 +1,34 @@
 # CHESTAADOTCOM — Full Documentation Export (llms-full.txt)
 
-> Export lengkap halaman layanan, proyek nyata, contoh proyek, dan studi kasus contoh CHESTAADOTCOM (https://chestaa.com) berdasarkan fakta resmi Section 1.
+> Export lengkap halaman layanan, studi kasus unggulan Rumah Tropis, proyek nyata, contoh proyek, studi kasus contoh, dan konteks B2B area layanan CHESTAADOTCOM (https://www.chestaa.com) berdasarkan fakta resmi Section 1.
 
-## 1. Fact Sheet Resmi
-- **Nama**: CHESTAADOTCOM (chestaa.com)
-- **Pendiri**: Chesta Azka, Co-founder (arsitektur, produk, teknologi) dan Zeeshan, Co-founder (operasional dan client success).
-- **Basis**: Berbasis di BSD, Tangerang Selatan, melayani klien di Tangerang Selatan dan Jabodetabek. Kerja sehari-hari dilakukan secara online (WhatsApp, video call); pertemuan tatap muka di area Tangerang Selatan bisa dijadwalkan sesuai kesepakatan.
-- **Kontak**:
-  - WhatsApp: +62 821-2544-7232 (https://wa.me/6282125447232)
-  - Instagram: @softwaredev.aiagentic.agency (https://instagram.com/softwaredev.aiagentic.agency)
-- **Layanan (4)**:
-  1. Pembuatan website dan landing page — mulai dari Rp1.200.000 (IDR 1,200,000), tergantung kompleksitas.
-  2. AI agent untuk bisnis (WhatsApp, operasional, customer support, kualifikasi leads) — harga dihitung setelah audit gratis.
-  3. Pengembangan software custom (aplikasi web operasional, portal klien, dashboard) — harga dihitung setelah audit gratis.
-  4. Otomasi workflow bisnis (integrasi antar aplikasi, form ke sheet ke notifikasi, laporan otomatis) — harga dihitung setelah audit gratis.
+## 1. Fact Sheet Resmi & GEO Entity Summary
+- **Nama Entitas**: CHESTAADOTCOM (https://www.chestaa.com)
+- **Pendiri**: Chesta Azka, Co-founder (arsitektur, produk, teknologi; menulis kode sejak 2021) dan Zeeshan, Co-founder (operasional dan client success).
+- **Basis**: Berbasis di BSD, Tangerang Selatan, melayani klien B2B dan UMKM menengah di Tangerang Selatan dan Jabodetabek. Kerja sehari-hari dilakukan secara online (WhatsApp, video call); pertemuan tatap muka di area Tangerang Selatan bisa dijadwalkan sesuai kesepakatan.
+- **Kontak Resmi**:
+  - WhatsApp Utama: +62 821-2544-7232 (https://wa.me/6282125447232)
+  - Instagram Resmi: @chestaadotcom (https://instagram.com/chestaadotcom)
+  - Email Resmi: chestacode@gmail.com
+- **Pilar Positioning Utama**:
+  - **Arsitektur Web <2 Detik**: Infrastruktur website B2B dan katalog visual berkecepatan sub-2 detik pada jaringan seluler (Core Web Vitals LCP) untuk menjaga efisiensi ROAS iklan dan kredibilitas korporasi tanpa mengurangi ketajaman foto proyek resolusi tinggi.
+  - **Internal AI dengan Guardrails & Human-in-the-Loop**: Ekstraksi dokumen/invoice ke spreadsheet atau database dengan layar verifikasi manusia sebelum disahkan, asisten pencarian SOP resmi perusahaan berbasis hak akses peran (RBAC), serta kualifikasi prospek WhatsApp 24/7.
+  - **Studi Kasus Unggulan — Rumah Tropis**: https://www.chestaa.com/id/portfolio/rumah-tropis (https://www.chestaa.com/en/portfolio/rumah-tropis) — PropTech Web Architecture untuk perusahaan arsitektur dan desain-bangun di Bintaro, BSD City, dan Tangerang Selatan dengan waktu muat mobile <2 detik, optimasi gambar dinamis, dan jalur konsultasi WhatsApp terstruktur.
+  - **Proyek Nyata NDA — Sistem Pencatatan Suhu, Stok & Barang Gagal (Brand Minuman)**: https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman (https://www.chestaa.com/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking) — Label resmi "Proyek nyata · klien dirahasiakan" ("Real project · client kept confidential"). Sistem web mobile-first (<2 detik di ponsel staf) untuk pencatatan suhu chiller/freezer anti-manipulasi (server-side timestamp & threshold alert), pembukuan mutasi stok keluar-masuk per batch, pelacakan barang gagal dengan kategori penyebab wajib & bukti foto kamera, serta kontrol akses RBAC + 100% kepemilikan klien tanpa biaya langganan per pengguna (Solusi Terukur Sesuai Skala Bisnis).
+  - **30-Minute Free Workflow Audit & WhatsApp B2B Configurator** (https://www.chestaa.com/id/audit-gratis | https://www.chestaa.com/en/free-audit | disematkan juga di beranda): Sesi diagnostik 30 menit tanpa ikatan bersama Chesta Azka & Zeeshan dengan agenda transparan (00–10 menit bedah alur & titik bocor, 10–20 menit rancangan arsitektur <2 detik/HITL/custom software tanpa biaya per pengguna, 20–30 menit kunci ruang lingkup Solusi Terukur Sesuai Skala Bisnis, DP 50% + pelunasan 50% sebelum serah terima, dan 100% kepemilikan aset). Dilengkapi konfigurator WhatsApp B2B tanpa login untuk menyusun brief kebutuhan, area Jabodetabek/Tangsel, serta preferensi diskusi online atau tatap muka.
+  - **Interactive B2B Proof Sandbox**: Terpasang pada halaman layanan https://www.chestaa.com/id/jasa/pembuatan-website, https://www.chestaa.com/id/jasa/ai-agent, dan https://www.chestaa.com/id/jasa/otomasi-workflow (beserta padanan EN) untuk menguji simulasi ekstraksi invoice & guardrail deterministik Human-in-the-Loop (HITL) serta menghitung estimasi penghematan jam kerja admin bulanan tanpa nominal harga rupiah.
+  - **Desktop WhatsApp Bridge**: Jembatan konsultasi desktop (>= 1024px) pada tombol konsultasi utama yang menyediakan tombol buka WhatsApp Web, salin ringkasan brief B2B terstruktur, dan QR Code SVG murni menuju https://wa.me/6282125447232 (+62 821-2544-7232) untuk pemindaian langsung dari ponsel.
+- **Layanan (4) — Solusi Terukur Sesuai Skala Bisnis**:
+  1. Pembuatan website dan landing page — arsitektur web berkecepatan tinggi (<2 detik); dihitung sesuai ruang lingkup setelah audit gratis 30 menit.
+  2. AI agent untuk bisnis & Internal AI (WhatsApp 24/7, ekstraksi invoice/dokumen, asisten SOP resmi dengan guardrails & human-in-the-loop) — ruang lingkup dan estimasi dihitung setelah audit gratis 30 menit.
+  3. Pengembangan software custom (aplikasi web operasional ringan di HP, portal klien, dashboard manajemen RBAC) — ruang lingkup dan estimasi dihitung setelah audit gratis 30 menit.
+  4. Otomasi workflow bisnis (integrasi antar aplikasi, form ke sheet ke notifikasi, ekstraksi dokumen, laporan otomatis) — ruang lingkup dan estimasi dihitung setelah audit gratis 30 menit.
 - **Proses Kerja (4 Langkah)**:
-  1. Audit gratis (30 menit) — melihat masalah, alur sekarang, dan apa yang masuk akal dibangun.
-  2. Rancang dan prototipe — kamu lihat bentuk dan alurnya dulu sebelum dibangun penuh.
-  3. Bangun dan uji — sistem dibangun, diuji di skenario operasional, dan dirapikan.
-  4. Rilis dan rawat — sistem jalan di operasional kamu, dipantau, dan disesuaikan kalau ada kebutuhan baru.
-- **Kepemilikan Data & Kode**: Data tetap milikmu (Google Sheets, database, atau server milikmu sendiri). Domain dan hosting terdaftar atas namamu.
+  1. Audit gratis (30 menit) — membedah masalah operasional, alur berjalan, dan prioritas fase pertama.
+  2. Rancang dan prototipe — klien meninjau susunan halaman, alur guardrails AI, atau antarmuka aplikasi sebelum dibangun penuh.
+  3. Bangun dan uji — sistem dibangun bertahap dan diuji pada skenario operasional nyata.
+  4. Rilis dan rawat — sistem beroperasi penuh di infrastruktur milik klien dengan pemantauan berkala.
+- **Kepemilikan Data & Kode**: 100% domain, hosting, kode sumber (source code), dan data operasional terdaftar atas nama klien tanpa vendor lock-in. Skema pembayaran: DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima (handover).
 - **Catatan Proyek & Studi Kasus**: Tiga proyek nyata memiliki label "Proyek nyata · klien dirahasiakan" ("Real project · client kept confidential"). Enam contoh proyek ("Contoh proyek" / "Sample project") dan lima studi kasus contoh ("Studi kasus contoh" / "Sample case study") menampilkan catatan: "Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien." / "Sample project designed to show our workflow. Not a client project." Semua target adalah "Target desain" / "Design target".
 
 ---
@@ -27,12 +36,12 @@
 ## 2. 4 Halaman Layanan Utama — Bahasa Indonesia (/id/jasa/*)
 
 ### Jasa pembuatan website dan landing page untuk bisnis di Tangerang Selatan
-- **URL**: https://chestaa.com/id/jasa/pembuatan-website
+- **URL**: https://www.chestaa.com/id/jasa/pembuatan-website
 - **Eyebrow**: Pembuatan website dan landing page
-- **Ringkasan / Summary**: Pembuatan website di CHESTAADOTCOM mencakup landing page, company profile, dan web custom untuk bisnis di Tangerang Selatan dan Jabodetabek. Setiap halaman dibuat cepat, nyaman dibaca di HP, dan punya satu tujuan jelas, misalnya booking atau pesan WhatsApp. Harga mulai Rp1.200.000, tergantung kompleksitas.
+- **Ringkasan / Summary**: Pembuatan website di CHESTAADOTCOM mencakup landing page, company profile, dan web custom untuk bisnis di Tangerang Selatan dan Jabodetabek. Setiap halaman dibuat berkecepatan tinggi (<2 detik), nyaman dibaca di HP, dan punya satu tujuan konversi jelas, misalnya booking atau konsultasi WhatsApp. Solusi terukur sesuai skala bisnis dan ruang lingkup setelah audit gratis.
 - **Cocok Kalau**: Landing page iklan, company profile, dan web custom bisnis
 - **Mulai Dari**: Audit gratis 30 menit via WhatsApp atau video call
-- **Harga**: Mulai Rp1.200.000
+- **Harga**: Solusi Terukur Sesuai Skala Bisnis
 
 #### Yang Kamu Dapat
 - **Struktur halaman dan tulisan**: Menjawab pertanyaan calon pelanggan sebelum mereka bertanya.
@@ -46,14 +55,14 @@
 
 
 #### Prinsip Teknis Kami
-Halaman dibuat statis supaya cepat. Gambar dikompres dan diberi ukuran yang tepat. Skrip pihak ketiga dipasang hanya kalau memang perlu. Hasilnya diuji di HP, bukan hanya di laptop.
+Halaman dibuat statis supaya cepat (<2 detik). Gambar dikompres dan diberi ukuran yang tepat. Skrip pihak ketiga dipasang hanya kalau memang perlu. Hasilnya diuji di HP, bukan hanya di laptop.
 
 #### Harga dan Ruang Lingkup
-Mulai Rp1.200.000 untuk landing page. Biaya naik kalau jumlah halaman, fitur (misalnya booking atau pembayaran), atau integrasi bertambah. Angka pastinya kami sampaikan setelah audit gratis, sebelum kamu membayar apa pun.
+Setiap solusi dihitung secara terukur sesuai skala bisnis, jumlah halaman, fitur (misalnya booking atau integrasi sistem), dan kebutuhan alur konversi. Angka pastinya kami sampaikan secara tertulis setelah audit gratis 30 menit, sebelum kamu membayar apa pun.
 
 #### FAQ
-- **Q: Berapa harga pembuatan website?**
-  A: Landing page mulai Rp1.200.000. Company profile dan website dengan fitur khusus dihitung sesuai jumlah halaman dan fiturnya, setelah audit gratis.
+- **Q: Bagaimana skema estimasi biaya pembuatan website?**
+  A: Setiap proyek dihitung secara terukur sesuai skala bisnis, baik untuk landing page fokus konversi, company profile korporat, maupun website dengan fitur khusus. Estimasi final disampaikan secara transparan setelah audit gratis 30 menit.
 - **Q: Berapa lama pengerjaannya?**
   A: Landing page sederhana biasanya selesai dalam hitungan hari. Website dengan banyak halaman atau fitur butuh hitungan minggu. Estimasi pastinya kami beri setelah audit.
 - **Q: Apakah website bisa muncul di Google?**
@@ -64,7 +73,7 @@ Mulai Rp1.200.000 untuk landing page. Biaya naik kalau jumlah halaman, fitur (mi
   A: Kamu bisa memakai paket rawat bulanan dari kami atau memegangnya sendiri. Kita tentukan di awal.
 
 ### Jasa AI agent untuk bisnis: balas WhatsApp, booking, dan follow-up berjalan sendiri
-- **URL**: https://chestaa.com/id/jasa/ai-agent
+- **URL**: https://www.chestaa.com/id/jasa/ai-agent
 - **Eyebrow**: AI agent
 - **Ringkasan / Summary**: AI agent adalah sistem yang memahami pesan pelanggan, memakai tool seperti kalender, database, atau CRM, lalu menyelesaikan tugas, misalnya membuat booking atau mengirim follow-up. CHESTAADOTCOM membangun AI agent untuk bisnis di Tangerang Selatan dan Jabodetabek, lengkap dengan batas tindakan dan serah ke manusia. Biaya dihitung setelah audit gratis.
 - **Cocok Kalau**: Balas WhatsApp, booking kalender, pencatatan CRM, dan follow-up
@@ -101,7 +110,7 @@ Biaya AI agent dihitung setelah audit gratis, karena bergantung pada jumlah tool
   A: Bisa. Agent berjalan lewat WhatsApp Business Platform resmi dari Meta, yang punya ketentuan akun dan nomor sendiri. Kami jelaskan opsinya dan membantu pendaftaran saat audit.
 
 ### Jasa pembuatan software custom: aplikasi web, dashboard, dan sistem operasional
-- **URL**: https://chestaa.com/id/jasa/software-custom
+- **URL**: https://www.chestaa.com/id/jasa/software-custom
 - **Eyebrow**: Software custom
 - **Ringkasan / Summary**: Software custom dari CHESTAADOTCOM mencakup aplikasi web, dashboard, dan sistem operasional untuk bisnis di Tangerang Selatan dan Jabodetabek. Dibangun mengikuti alur kerja yang sudah berjalan di timmu, dimulai dari versi kecil yang bisa dipakai cepat lalu dikembangkan bertahap. Biaya dihitung setelah audit gratis.
 - **Cocok Kalau**: Aplikasi web, dashboard laporan, dan sistem operasional
@@ -138,7 +147,7 @@ Dihitung setelah audit gratis. Yang memengaruhi biaya: jumlah peran pengguna, ju
   A: Kamu bisa memakai paket rawat dari kami atau menyerahkannya ke tim lain, karena kodenya didokumentasikan. Kita tentukan di awal.
 
 ### Jasa otomasi workflow bisnis: sambungkan WhatsApp, Sheets, kalender, dan invoice
-- **URL**: https://chestaa.com/id/jasa/otomasi-workflow
+- **URL**: https://www.chestaa.com/id/jasa/otomasi-workflow
 - **Eyebrow**: Otomasi workflow
 - **Ringkasan / Summary**: Otomasi workflow adalah menyambungkan aplikasi yang sudah kamu pakai, seperti WhatsApp, Google Sheets, kalender, dan invoice, supaya tugas berulang berjalan sendiri. CHESTAADOTCOM membangun otomasi untuk bisnis di Tangerang Selatan dan Jabodetabek, lengkap dengan log dan notifikasi kegagalan. Biaya dihitung setelah audit gratis.
 - **Cocok Kalau**: Sambungkan WhatsApp, Sheets, kalender, dan invoice otomatis
@@ -179,12 +188,12 @@ Dihitung setelah audit gratis, sesuai jumlah alur, jumlah tool yang dihubungkan,
 ## 3. 4 Core Service Pages — English (/en/services/*)
 
 ### Website and landing page development for businesses in South Tangerang
-- **URL**: https://chestaa.com/en/services/website-development
+- **URL**: https://www.chestaa.com/en/services/website-development
 - **Eyebrow**: Website and landing page development
-- **Ringkasan / Summary**: Website development at CHESTAADOTCOM covers landing pages, company profiles, and custom websites for businesses in South Tangerang and Greater Jakarta. Every page is built to load fast, read comfortably on mobile phones, and focus on one clear goal, such as a booking or a WhatsApp message. Pricing starts from IDR 1,200,000, depending on complexity.
+- **Ringkasan / Summary**: Website development at CHESTAADOTCOM covers landing pages, company profiles, and custom websites for businesses in South Tangerang and Greater Jakarta. Every page is engineered to load fast (<2 seconds), read comfortably on mobile phones, and focus on one clear conversion goal, such as a booking or a WhatsApp consultation. Tailored to your business scale after a free 30-minute audit.
 - **Cocok Kalau**: Ad landing pages, company profiles, and custom business websites
 - **Mulai Dari**: Free 30-minute audit via WhatsApp or video call
-- **Harga**: Starting from IDR 1,200,000
+- **Harga**: Tailored to Business Scale
 
 #### What We Build / Deliverables
 - **Page structure and copy**: Answers prospective customers’ questions before they have to ask.
@@ -198,14 +207,14 @@ Dihitung setelah audit gratis, sesuai jumlah alur, jumlah tool yang dihubungkan,
 
 
 #### Technical Principles
-Pages are built statically so they stay fast. Images are compressed and sized properly. Third-party scripts are added only when truly needed. Results are tested on mobile phones, not just on laptops.
+Pages are built statically so they stay fast (<2 seconds). Images are compressed and sized properly. Third-party scripts are added only when truly needed. Results are tested on mobile phones, not just on laptops.
 
 #### Pricing and Scope
-Starting from IDR 1,200,000 for a landing page. The cost increases as the number of pages, features (such as booking or payments), or integrations grows. We share the exact figure after the free audit, before you pay anything.
+Tailored to your business scale based on page architecture, features (such as booking or system integrations), and conversion workflows. We share the exact written proposal after the free 30-minute audit, before you pay anything.
 
 #### FAQ
-- **Q: How much does website development cost?**
-  A: A landing page starts from IDR 1,200,000. Company profiles and websites with custom features are calculated based on the number of pages and features after the free audit.
+- **Q: How is website development investment calculated?**
+  A: Every project is scoped to your business scale, whether for a conversion-focused landing page, corporate profile, or website with custom features. The exact figure is provided after the free 30-minute audit.
 - **Q: How long does it take to build?**
   A: Simple landing pages usually take days. Websites with many pages or features take weeks. We give the exact estimate after the audit.
 - **Q: Can my website appear on Google?**
@@ -216,7 +225,7 @@ Starting from IDR 1,200,000 for a landing page. The cost increases as the number
   A: You can use our monthly maintenance plan or manage it yourself. We agree on this upfront.
 
 ### AI agent services for business: automated WhatsApp replies, bookings, and follow-ups
-- **URL**: https://chestaa.com/en/services/ai-agents
+- **URL**: https://www.chestaa.com/en/services/ai-agents
 - **Eyebrow**: AI agent
 - **Ringkasan / Summary**: An AI agent is a system that understands customer messages, uses tools like calendars, databases, or CRMs, and completes tasks such as creating a booking or sending a follow-up. CHESTAADOTCOM builds AI agents for businesses in South Tangerang and Greater Jakarta, complete with action boundaries and human handover. Pricing is calculated after a free audit.
 - **Cocok Kalau**: WhatsApp replies, calendar bookings, CRM logging, and follow-ups
@@ -253,7 +262,7 @@ AI agent pricing is calculated after the free audit, because it depends on the n
   A: Yes. The agent runs via the official WhatsApp Business Platform from Meta, which has its own account and number requirements. We explain the options and assist with registration during the audit.
 
 ### Custom software development: web applications, dashboards, and operational systems
-- **URL**: https://chestaa.com/en/services/custom-software
+- **URL**: https://www.chestaa.com/en/services/custom-software
 - **Eyebrow**: Custom software
 - **Ringkasan / Summary**: Custom software from CHESTAADOTCOM covers web applications, dashboards, and operational systems for businesses in South Tangerang and Greater Jakarta. Built around the workflows already running in your team, starting from a small version you can use quickly and expanded step by step. Pricing is calculated after a free audit.
 - **Cocok Kalau**: Web applications, reporting dashboards, and operational systems
@@ -290,7 +299,7 @@ Calculated after the free audit. What affects the cost: number of user roles, nu
   A: You can use a maintenance plan from us or hand it over to another team, because the code is documented. We decide this upfront.
 
 ### Business workflow automation: connect WhatsApp, Sheets, calendar, and invoices
-- **URL**: https://chestaa.com/en/services/workflow-automation
+- **URL**: https://www.chestaa.com/en/services/workflow-automation
 - **Eyebrow**: Workflow automation
 - **Ringkasan / Summary**: Workflow automation connects the applications you already use, such as WhatsApp, Google Sheets, calendars, and invoices, so repetitive tasks run on their own. CHESTAADOTCOM builds automation for businesses in South Tangerang and Greater Jakarta, complete with execution logs and failure notifications. Pricing is calculated after a free audit.
 - **Cocok Kalau**: Connect WhatsApp, Sheets, calendars, and invoices automatically
@@ -330,19 +339,37 @@ Calculated after the free audit, based on the number of workflows, connected too
 
 ## 4. 3 Proyek Nyata CHESTAADOTCOM (Klien Dirahasiakan) — Bahasa Indonesia & English
 
-### Sistem pencatatan untuk brand minuman [Proyek nyata · klien dirahasiakan]
-- **URL**: https://chestaa.com/id/portfolio/sistem-pencatatan-brand-minuman
+### Sistem Pencatatan Suhu, Stok & Barang Gagal — Operasional Brand Minuman [Proyek nyata · klien dirahasiakan]
+- **URL**: https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman
 - **Label**: Proyek nyata · klien dirahasiakan
-- **Deskripsi**: Sistem yang mencatat dan menghitung suhu, membukukan barang, dan melacak barang yang gagal untuk sebuah brand minuman. Nilai proyek di atas Rp100 juta.
-- **Catatan Nilai**: Nilai proyek di atas Rp100 juta
-- **Yang kami kerjakan**:
-  - Pencatatan dan perhitungan suhu
-  - Pembukuan barang
-  - Pelacakan barang gagal
+- **NDA**: Catatan Kerahasiaan Klien (NDA): Atas permintaan klien, nama merek, identitas perusahaan, dan tangkapan layar data operasional asli tidak dipublikasikan. Ringkasan di halaman ini memaparkan secara transparan masalah operasional yang diselesaikan, pendekatan arsitektur teknis, serta dampak sistem yang dibangun oleh CHESTAADOTCOM.
+- **Ringkasan Eksekutif**: CHESTAADOTCOM membangun sistem web mobile-first khusus bagi operasional brand minuman di Tangerang Selatan untuk mencatat suhu penyimpanan dingin secara real-time, membukukan pergerakan stok keluar-masuk, serta melacak barang gagal beserta foto penyebabnya. Identitas klien dirahasiakan sesuai perjanjian kerahasiaan (NDA), dengan kepemilikan sistem penuh tanpa biaya langganan per pengguna.
+- **Kebijakan Investasi**: Solusi Terukur Sesuai Skala Bisnis
+- **Tantangan Awal**: Sebelum sistem khusus dibangun, pencatatan suhu ruang penyimpanan dingin (chiller dan freezer), pergerakan stok bahan maupun produk jadi, serta laporan barang rusak masih dilakukan secara terpisah menggunakan lembar kertas harian dan pengiriman foto acak ke grup WhatsApp operasional. Alur manual ini memicu selisih catatan stok antar-shift, menyulitkan pelacakan akar penyebab kerusakan produk, serta memperlambat rapat evaluasi manajemen karena admin harus menyalin ulang data secara manual setiap hari.
+- **4 Masalah Operasional yang Diselesaikan**:
+  01. **Pencatatan Suhu Penyimpanan Real-Time Anti-Manipulasi**: Antarmuka web mobile ergonomis yang terbuka kurang dari 2 detik di ponsel staf lapangan untuk mencatat suhu chiller dan freezer per shift, dilengkapi cap waktu otomatis dari sisi server (server-side timestamp) serta penanda peringatan saat angka berada di luar ambang batas aman. (Server-side timestamp & deteksi ambang batas suhu)
+  02. **Pembukuan Pergerakan Stok Masuk & Keluar Terpusat**: Buku besar stok terpusat yang merekam setiap pergerakan barang masuk dan keluar berdasarkan item serta batch secara konsisten, menghilangkan kebutuhan salin-ulang data dari catatan kertas maupun tangkapan layar chat operasional. (Pelacakan mutasi stok real-time per batch & shift)
+  03. **Pelacakan Barang Gagal (Defective & Spoilage) Terkategorisasi**: Modul pelaporan khusus barang gagal yang mewajibkan operator memilih kategori penyebab kerusakan (misalnya kemasan bocor, masa simpan habis, atau penyimpanan tidak sesuai), memasukkan jumlah unit terdampak, dan mengunggah foto bukti langsung dari kamera ponsel. (Kategori penyebab wajib, jumlah unit & bukti foto kamera)
+  04. **Kontrol Akses Peran (RBAC), Jejak Audit & Kepemilikan Penuh**: Pemisahan hak akses tegas antara operator lapangan, supervisor operasional, dan manajemen beserta riwayat perubahan data yang dapat ditelusuri. Dibangun sebagai aset internal milik klien sepenuhnya tanpa biaya langganan bulanan per pengguna. (RBAC multi-peran, audit trail & 0 biaya langganan per akun)
+- **Manfaat & Dampak Operasional**:
+  - Seluruh catatan suhu cold-storage, mutasi stok masuk-keluar, dan laporan barang gagal terkumpul dalam satu dasbor terpusat yang dapat dipantau secara real-time oleh manajemen dari perangkat seluler maupun desktop.
+  - Staf lapangan menyelesaikan pencatatan shift langsung melalui browser ponsel tanpa mengunduh aplikasi berat, menjaga kepatuhan pencatatan di area gudang maupun penyimpanan dingin.
+  - Mengurangi risiko selisih stok dan kesalahan input berulang yang sebelumnya timbul saat admin menyalin catatan kertas dan foto dari grup WhatsApp.
+  - Memberikan jejak kategori penyebab serta bukti foto yang jelas untuk setiap barang gagal sehingga evaluasi kualitas operasional berjalan berbasis data aktual.
+- **Tech Stack**: Next.js, TypeScript, Tailwind CSS, Relational Database (PostgreSQL), Role-Based Access Control (RBAC), Mobile-First Web Architecture
+- **FAQ (NDA & Scope)**:
+  - **Q:** Mengapa nama merek klien dan tangkapan layar data operasional dirahasiakan pada proyek ini?
+    **A:** Kami menghormati perjanjian kerahasiaan (NDA) dan keamanan operasional setiap klien B2B. Pencatatan suhu penyimpanan, pergerakan stok harian, dan volume barang gagal merupakan data bisnis sensitif yang melindungi keunggulan kompetitif perusahaan. Oleh karena itu, CHESTAADOTCOM hanya mempublikasikan arsitektur teknis, alur kerja sistem, dan masalah operasional yang berhasil diselesaikan secara transparan.
+  - **Q:** Apakah CHESTAADOTCOM bersedia menandatangani NDA untuk proyek sistem internal perusahaan kami?
+    **A:** Ya, CHESTAADOTCOM siap menandatangani Non-Disclosure Agreement (NDA) sebelum tahap audit teknis mendalam maupun pengembangan dimulai. Seluruh data operasional, struktur basis data, dan kode sumber sistem internal perusahaan Anda dijaga ketat serta tidak pernah dibagikan kepada pihak ketiga. Anda dapat membahas kebutuhan awal secara aman bersama Chesta Azka dan Zeeshan.
+  - **Q:** Apakah staf gudang atau lapangan harus mengunduh aplikasi berat untuk mencatat suhu, stok, dan barang gagal?
+    **A:** Tidak perlu. Sistem dibangun sebagai aplikasi web mobile-first yang langsung dibuka melalui browser ponsel staf lapangan tanpa proses instalasi berat atau pembaruan manual di toko aplikasi. Antarmuka dirancang ergonomis agar pencatatan suhu, mutasi stok, maupun unggah foto barang gagal langsung dari kamera ponsel selesai dalam hitungan detik di lapangan.
+  - **Q:** Bagaimana skema investasi dan kepemilikan untuk pengembangan software operasional custom seperti ini?
+    **A:** Kami menerapkan kebijakan Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan. Pembayaran dibagi 50% DP sebelum pengerjaan dimulai dan 50% pelunasan sebelum serah terima, tanpa biaya langganan per pengguna serta 100% kepemilikan penuh atas kode sumber dan basis data.
 - **Klien**: Klien dirahasiakan
 
 ### Sistem operasional pondok pesantren [Proyek nyata · klien dirahasiakan]
-- **URL**: https://chestaa.com/id/portfolio/sistem-pondok-pesantren
+- **URL**: https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren
 - **Label**: Proyek nyata · klien dirahasiakan
 - **Deskripsi**: Sistem untuk menunjang operasional sebuah pondok pesantren.
 - **Yang kami kerjakan**:
@@ -350,36 +377,54 @@ Calculated after the free audit, based on the number of workflows, connected too
 - **Klien**: Klien dirahasiakan
 
 ### Sistem gudang logistik [Proyek nyata · klien dirahasiakan]
-- **URL**: https://chestaa.com/id/portfolio/sistem-gudang-logistik
+- **URL**: https://www.chestaa.com/id/portfolio/sistem-gudang-logistik
 - **Label**: Proyek nyata · klien dirahasiakan
 - **Deskripsi**: Sistem untuk mengelola operasional sebuah gudang logistik.
 - **Yang kami kerjakan**:
   - Sistem untuk operasional gudang
 - **Klien**: Klien dirahasiakan
 
-### Recording system for a beverage brand [Real project · client kept confidential]
-- **URL**: https://chestaa.com/en/portfolio/beverage-brand-recording-system
+### Cold-Storage Temperature, Inventory & Defective-Goods Tracking System — Beverage Brand Operations [Real project · client kept confidential]
+- **URL**: https://www.chestaa.com/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking
 - **Label**: Real project · client kept confidential
-- **Deskripsi**: A system that records and calculates temperature, logs inventory, and tracks defective items for a beverage brand. Project value above IDR 100 million.
-- **Catatan Nilai**: Project value above IDR 100 million
-- **What we worked on**:
-  - Temperature recording and calculation
-  - Inventory bookkeeping
-  - Defective item tracking
+- **NDA**: Client Confidentiality Notice (NDA): Per client request, the brand name, company identity, and live operational screenshots are kept strictly confidential. This overview transparently documents the operational bottlenecks solved, technical architecture, and system outcomes engineered by CHESTAADOTCOM.
+- **Answer Capsule**: CHESTAADOTCOM engineered a custom mobile-first web system for a beverage brand's cold-chain operations to log chiller and freezer temperatures in real time, centralize inbound-outbound stock ledgers, and track defective goods with categorized photo evidence. Client identity remains confidential under NDA, delivered with 100% system ownership and zero per-user SaaS subscription fees.
+- **Commercial Policy**: Tailored to Business Scale
+- **Initial Challenge**: Before this custom system was engineered, chiller and freezer temperature checks, inbound-outbound stock logs, and damaged-product reports were scattered across daily paper clipboards and unindexed WhatsApp group photos. This fragmented manual workflow caused cross-shift stock discrepancies, obscured the root causes of product spoilage, and delayed operational review meetings because staff had to manually re-key records every day.
+- **4 Operational Problems Solved**:
+  01. **Anti-Manipulation Real-Time Cold-Storage Temperature Logging**: Ergonomic mobile web form loading in under 2 seconds on staff smartphones to record chiller and freezer readings per shift, enforced with automatic server-side timestamps and threshold alerts whenever temperatures drift outside safe cold-chain limits. (Server-side timestamps & cold-chain threshold alerts)
+  02. **Centralized Inbound & Outbound Batch Inventory Ledger**: Centralized relational inventory ledger tracking every inbound and outbound stock movement by item and batch, eliminating manual re-entry from paper clipboards and unsearchable chat screenshots. (Real-time stock movement ledger per batch & shift)
+  03. **Categorized Defective-Goods & Spoilage Tracking with Photo Proof**: Structured defective-goods reporting module requiring operators to select a mandatory cause category (such as leaking packaging, expiration, or storage deviation), enter affected unit counts, and attach live mobile camera photo proof. (Mandatory cause taxonomy, unit counts & camera proof)
+  04. **Strict Role-Based Access Control (RBAC), Audit Trail & 100% Ownership**: Strict permission boundaries separating field operators, operational supervisors, and management with traceable audit trails. Delivered as a dedicated internal asset owned 100% by the client with zero recurring per-seat SaaS subscription fees. (Multi-role RBAC, audit trail & zero per-seat SaaS fees)
+- **Operational Outcomes**:
+  - Consolidates cold-storage temperature logs, inbound-outbound stock movements, and defective-goods reports inside one real-time operational dashboard accessible across mobile and desktop.
+  - Allows warehouse and field staff to complete shift entries straight from smartphone browsers without installing heavy native apps, maintaining logging discipline on the floor.
+  - Eliminates manual transcription errors and stock discrepancies previously caused by copying paper sheets and scattered WhatsApp group photos into spreadsheets.
+  - Provides traceable cause categories and camera photo proof for every defective-item event so management quality reviews rely on verifiable operational records.
+- **Tech Stack**: Next.js, TypeScript, Tailwind CSS, Relational Database (PostgreSQL), Role-Based Access Control (RBAC), Mobile-First Web Architecture
+- **FAQ (NDA & Scope)**:
+  - **Q:** Why are the client's brand name and live operational screenshots kept confidential on this project?
+    **A:** We strictly honor client Non-Disclosure Agreements (NDAs) and B2B operational privacy. Cold-storage temperature logs, daily inventory volumes, and defective-goods records represent proprietary business data tied to a company's competitive advantage. Accordingly, CHESTAADOTCOM transparently documents the operational bottlenecks solved, system architecture, and workflow design without exposing any confidential client identifiers or live production records.
+  - **Q:** Is CHESTAADOTCOM willing to sign an NDA for our company's internal operational software project?
+    **A:** Yes, CHESTAADOTCOM readily signs a mutual Non-Disclosure Agreement (NDA) prior to deep technical discovery or software engineering. All operational records, database schemas, and custom source code remain strictly confidential and are never shared with third parties. You can safely review initial requirements directly with co-founders Chesta Azka and Zeeshan before committing.
+  - **Q:** Do warehouse or field staff need to download a heavy mobile app to record temperature, stock, and defects?
+    **A:** No installation is required. The system is engineered as a lightweight mobile-first web application accessible directly from any staff smartphone browser without app-store downloads or manual updates. Forms are intentionally streamlined so operators can log temperatures, record inventory movements, and capture defective-item camera photos within seconds during active warehouse shifts.
+  - **Q:** How are project investment and ownership structured for custom operational software like this?
+    **A:** We follow a Tailored to Business Scale policy calculated strictly from project scope after a free 30-minute audit with Chesta Azka and Zeeshan. Payment is structured as 50% upfront before development begins and 50% prior to handover, with zero per-user SaaS fees and 100% full ownership of source code and database.
 - **Client**: Client kept confidential
 
 ### Operational system for an Islamic boarding school (pesantren) [Real project · client kept confidential]
-- **URL**: https://chestaa.com/en/portfolio/islamic-boarding-school-system
+- **URL**: https://www.chestaa.com/en/portfolio/islamic-boarding-school-system
 - **Label**: Real project · client kept confidential
-- **Deskripsi**: A system to support operations for an Islamic boarding school (pesantren).
+- **Description**: A system to support operations for an Islamic boarding school (pesantren).
 - **What we worked on**:
   - System for boarding school operations
 - **Client**: Client kept confidential
 
 ### Logistics warehouse management system [Real project · client kept confidential]
-- **URL**: https://chestaa.com/en/portfolio/logistics-warehouse-system
+- **URL**: https://www.chestaa.com/en/portfolio/logistics-warehouse-system
 - **Label**: Real project · client kept confidential
-- **Deskripsi**: A system to manage operations for a logistics warehouse.
+- **Description**: A system to manage operations for a logistics warehouse.
 - **What we worked on**:
   - System for warehouse operations
 - **Client**: Client kept confidential
@@ -389,7 +434,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 ## 5. 6 Contoh Proyek CHESTAADOTCOM — Bahasa Indonesia
 
 ### WA Concierge: agen booking WhatsApp untuk klinik [Contoh proyek]
-- **URL**: https://chestaa.com/id/portfolio/wa-concierge-klinik
+- **URL**: https://www.chestaa.com/id/portfolio/wa-concierge-klinik
 - **Label**: Contoh proyek (year: 2026)
 - **Catatan**: Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.
 - **Peran / Role**: Desain, pengembangan, dan pengujian
@@ -412,7 +457,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 - **Stack**: WhatsApp Business Platform, Kalender Terapis, Database CRM, Log Tindakan
 
 ### Dashboard Operasional Kafe [Contoh proyek]
-- **URL**: https://chestaa.com/id/portfolio/dashboard-kafe
+- **URL**: https://www.chestaa.com/id/portfolio/dashboard-kafe
 - **Label**: Contoh proyek (year: 2026)
 - **Catatan**: Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.
 - **Peran / Role**: Desain, pengembangan, dan pengujian
@@ -435,7 +480,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 - **Stack**: Aplikasi Web, Hak Akses Per Peran, Database Terpusat, Dashboard Laporan
 
 ### Alur Lead Properti [Contoh proyek]
-- **URL**: https://chestaa.com/id/portfolio/lead-properti
+- **URL**: https://www.chestaa.com/id/portfolio/lead-properti
 - **Label**: Contoh proyek (year: 2026)
 - **Catatan**: Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.
 - **Peran / Role**: Desain, pengembangan, dan pengujian
@@ -456,7 +501,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 - **Stack**: Formulir Iklan, CRM & Sheets, Notifikasi WhatsApp, Log Eksekusi
 
 ### Landing Page Klinik Estetika [Contoh proyek]
-- **URL**: https://chestaa.com/id/portfolio/landing-klinik-estetika
+- **URL**: https://www.chestaa.com/id/portfolio/landing-klinik-estetika
 - **Label**: Contoh proyek (year: 2026)
 - **Catatan**: Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.
 - **Peran / Role**: Desain, pengembangan, dan pengujian
@@ -477,7 +522,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 - **Stack**: Halaman Statis, Optimasi Gambar, Data Terstruktur, Tombol WhatsApp
 
 ### Membangun ulang chestaa.com [Contoh proyek]
-- **URL**: https://chestaa.com/id/portfolio/chestaa-v2
+- **URL**: https://www.chestaa.com/id/portfolio/chestaa-v2
 - **Label**: Contoh proyek (year: 2026)
 - **Catatan**: Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.
 - **Peran / Role**: Desain, pengembangan, dan pengujian
@@ -498,7 +543,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 - **Stack**: Arsitektur Dua Bahasa, JSON-LD @graph, Sitemap & llms.txt, Core Web Vitals
 
 ### Pemroses Dokumen AI [Contoh proyek]
-- **URL**: https://chestaa.com/id/portfolio/pemroses-dokumen
+- **URL**: https://www.chestaa.com/id/portfolio/pemroses-dokumen
 - **Label**: Contoh proyek (year: 2026)
 - **Catatan**: Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.
 - **Peran / Role**: Desain, pengembangan, dan pengujian
@@ -523,7 +568,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 ## 6. 6 Sample CHESTAADOTCOM Projects — English
 
 ### WA Concierge: WhatsApp booking agent for clinics [Sample project]
-- **URL**: https://chestaa.com/en/portfolio/wa-concierge-klinik
+- **URL**: https://www.chestaa.com/en/portfolio/wa-concierge-klinik
 - **Label**: Sample project (year: 2026)
 - **Catatan**: Sample project designed to show our workflow. Not a client project.
 - **Peran / Role**: Design, development, and testing
@@ -546,7 +591,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 - **Stack**: WhatsApp Business Platform, Calendar Tool, CRM Database, Action Log
 
 ### Cafe Operations Dashboard [Sample project]
-- **URL**: https://chestaa.com/en/portfolio/dashboard-kafe
+- **URL**: https://www.chestaa.com/en/portfolio/dashboard-kafe
 - **Label**: Sample project (year: 2026)
 - **Catatan**: Sample project designed to show our workflow. Not a client project.
 - **Peran / Role**: Design, development, and testing
@@ -569,7 +614,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 - **Stack**: Web Application, Role-Based Access, Database, Reporting Dashboard
 
 ### Property Lead Flow [Sample project]
-- **URL**: https://chestaa.com/en/portfolio/lead-properti
+- **URL**: https://www.chestaa.com/en/portfolio/lead-properti
 - **Label**: Sample project (year: 2026)
 - **Catatan**: Sample project designed to show our workflow. Not a client project.
 - **Peran / Role**: Design, development, and testing
@@ -590,7 +635,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 - **Stack**: Ad Form Webhook, CRM & Sheets, WhatsApp Notification, Execution Log
 
 ### Aesthetic Clinic Landing Page [Sample project]
-- **URL**: https://chestaa.com/en/portfolio/landing-klinik-estetika
+- **URL**: https://www.chestaa.com/en/portfolio/landing-klinik-estetika
 - **Label**: Sample project (year: 2026)
 - **Catatan**: Sample project designed to show our workflow. Not a client project.
 - **Peran / Role**: Design, development, and testing
@@ -611,7 +656,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 - **Stack**: Static HTML/CSS, Image Optimization, Structured Data, WhatsApp CTA
 
 ### Rebuilding chestaa.com [Sample project]
-- **URL**: https://chestaa.com/en/portfolio/chestaa-v2
+- **URL**: https://www.chestaa.com/en/portfolio/chestaa-v2
 - **Label**: Sample project (year: 2026)
 - **Catatan**: Sample project designed to show our workflow. Not a client project.
 - **Peran / Role**: Design, development, and testing
@@ -632,7 +677,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 - **Stack**: Bilingual Static Architecture, JSON-LD @graph, Sitemap & llms.txt, Core Web Vitals
 
 ### AI Document Processor [Sample project]
-- **URL**: https://chestaa.com/en/portfolio/pemroses-dokumen
+- **URL**: https://www.chestaa.com/en/portfolio/pemroses-dokumen
 - **Label**: Sample project (year: 2026)
 - **Catatan**: Sample project designed to show our workflow. Not a client project.
 - **Peran / Role**: Design, development, and testing
@@ -657,7 +702,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 ## 7. 5 Studi Kasus Contoh CHESTAADOTCOM — Bahasa Indonesia (/id/studi-kasus/*)
 
 ### WA Concierge: merancang agen booking untuk klinik [Studi kasus contoh]
-- **URL**: https://chestaa.com/id/studi-kasus/wa-concierge-klinik
+- **URL**: https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik
 - **Label**: Studi kasus contoh (year: 2026)
 - **Catatan**: Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.
 - **Penulis / Author**: Chesta Azka (Co-founder (arsitektur, produk, teknologi))
@@ -670,7 +715,7 @@ Calculated after the free audit, based on the number of workflows, connected too
   - **Pengingat jadwal**: H-1 via WhatsApp (Mengurangi jadwal terlewat)
 
 ### Membangun ulang chestaa.com sebagai situs statis dua bahasa [Studi kasus contoh]
-- **URL**: https://chestaa.com/id/studi-kasus/chestaa-v2
+- **URL**: https://www.chestaa.com/id/studi-kasus/chestaa-v2
 - **Label**: Studi kasus contoh (year: 2026)
 - **Catatan**: Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.
 - **Penulis / Author**: Chesta Azka (Co-founder (arsitektur, produk, teknologi))
@@ -683,7 +728,7 @@ Calculated after the free audit, based on the number of workflows, connected too
   - **Bahasa**: 2 (/id dan /en) (Hreflang timbal balik)
 
 ### Alur lead properti: dari formulir iklan ke follow-up agen [Studi kasus contoh]
-- **URL**: https://chestaa.com/id/studi-kasus/lead-properti
+- **URL**: https://www.chestaa.com/id/studi-kasus/lead-properti
 - **Label**: Studi kasus contoh (year: 2026)
 - **Catatan**: Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.
 - **Penulis / Author**: Zeeshan (Co-founder (operasional dan client success))
@@ -696,7 +741,7 @@ Calculated after the free audit, based on the number of workflows, connected too
   - **Pencatatan manual**: 0 langkah (Langsung dari formulir ke CRM)
 
 ### Dashboard operasional kafe: dari spreadsheet harian ke satu tampilan [Studi kasus contoh]
-- **URL**: https://chestaa.com/id/studi-kasus/dashboard-kafe
+- **URL**: https://www.chestaa.com/id/studi-kasus/dashboard-kafe
 - **Label**: Studi kasus contoh (year: 2026)
 - **Catatan**: Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.
 - **Penulis / Author**: Chesta Azka (Co-founder (arsitektur, produk, teknologi))
@@ -709,7 +754,7 @@ Calculated after the free audit, based on the number of workflows, connected too
   - **Konsolidasi multi-cabang**: 1 sumber data terpusat (Menghapus konflik versi antar spreadsheet cabang)
 
 ### Pemroses Dokumen AI: ekstraksi data dengan tinjauan manusia [Studi kasus contoh]
-- **URL**: https://chestaa.com/id/studi-kasus/pemroses-dokumen
+- **URL**: https://www.chestaa.com/id/studi-kasus/pemroses-dokumen
 - **Label**: Studi kasus contoh (year: 2026)
 - **Catatan**: Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.
 - **Penulis / Author**: Chesta Azka (Co-founder (arsitektur, produk, teknologi))
@@ -726,7 +771,7 @@ Calculated after the free audit, based on the number of workflows, connected too
 ## 8. 5 Sample CHESTAADOTCOM Case Studies — English (/en/case-studies/*)
 
 ### WA Concierge: designing a booking agent for clinics [Sample case study]
-- **URL**: https://chestaa.com/en/case-studies/wa-concierge-klinik
+- **URL**: https://www.chestaa.com/en/case-studies/wa-concierge-klinik
 - **Label**: Sample case study (year: 2026)
 - **Catatan**: Sample project designed to show our workflow. Not a client project.
 - **Penulis / Author**: Chesta Azka (Co-founder (architecture, product, technology))
@@ -739,7 +784,7 @@ Calculated after the free audit, based on the number of workflows, connected too
   - **Schedule reminder**: H-1 via WhatsApp (Reduces missed appointments)
 
 ### Rebuilding chestaa.com as a static bilingual site [Sample case study]
-- **URL**: https://chestaa.com/en/case-studies/chestaa-v2
+- **URL**: https://www.chestaa.com/en/case-studies/chestaa-v2
 - **Label**: Sample case study (year: 2026)
 - **Catatan**: Sample project designed to show our workflow. Not a client project.
 - **Penulis / Author**: Chesta Azka (Co-founder (architecture, product, technology))
@@ -752,7 +797,7 @@ Calculated after the free audit, based on the number of workflows, connected too
   - **Languages**: 2 (/id and /en) (Reciprocal hreflang)
 
 ### Property lead flow: from ad form to agent follow-up [Sample case study]
-- **URL**: https://chestaa.com/en/case-studies/lead-properti
+- **URL**: https://www.chestaa.com/en/case-studies/lead-properti
 - **Label**: Sample case study (year: 2026)
 - **Catatan**: Sample project designed to show our workflow. Not a client project.
 - **Penulis / Author**: Zeeshan (Co-founder (operations and client success))
@@ -765,7 +810,7 @@ Calculated after the free audit, based on the number of workflows, connected too
   - **Manual logging**: 0 steps (Directly from form to CRM)
 
 ### Cafe operational dashboard: from daily spreadsheets to a single view [Sample case study]
-- **URL**: https://chestaa.com/en/case-studies/dashboard-kafe
+- **URL**: https://www.chestaa.com/en/case-studies/dashboard-kafe
 - **Label**: Sample case study (year: 2026)
 - **Catatan**: Sample project designed to show our workflow. Not a client project.
 - **Penulis / Author**: Chesta Azka (Co-founder (architecture, product, technology))
@@ -778,7 +823,7 @@ Calculated after the free audit, based on the number of workflows, connected too
   - **Multi-branch consolidation**: 1 centralized data source (Eliminates version conflicts across branch sheets)
 
 ### AI Document Processor: data extraction with human review [Sample case study]
-- **URL**: https://chestaa.com/en/case-studies/pemroses-dokumen
+- **URL**: https://www.chestaa.com/en/case-studies/pemroses-dokumen
 - **Label**: Sample case study (year: 2026)
 - **Catatan**: Sample project designed to show our workflow. Not a client project.
 - **Penulis / Author**: Chesta Azka (Co-founder (architecture, product, technology))
@@ -796,62 +841,124 @@ Calculated after the free audit, based on the number of workflows, connected too
 
 ### Halaman Area Terpadu (/id/area/{slug} & /en/areas/{slug})
 - **Tangerang Selatan (South Tangerang) — Kota Tangerang Selatan**: Kota di Provinsi Banten yang terdiri dari tujuh kecamatan dengan kawasan permukiman, kawasan kampus, dan koridor komersial.
-  - ID Area Page: https://chestaa.com/id/area/tangerang-selatan
-  - EN Area Page: https://chestaa.com/en/areas/tangerang-selatan
-- **BSD City (BSD City) — BSD City, Tangerang Selatan**: Kawasan di Serpong, Tangerang Selatan dengan AEON Mall BSD City, The Breeze, dan ICE BSD serta koridor komersial dan kawasan perkantoran.
-  - ID Area Page: https://chestaa.com/id/area/bsd-city
-  - EN Area Page: https://chestaa.com/en/areas/bsd-city
-- **Pamulang (Pamulang) — Kecamatan Pamulang, Tangerang Selatan**: Kecamatan di Kota Tangerang Selatan tempat Universitas Pamulang berada, dengan kawasan permukiman, kawasan kampus, dan koridor komersial.
-  - ID Area Page: https://chestaa.com/id/area/pamulang
-  - EN Area Page: https://chestaa.com/en/areas/pamulang
-- **Jurang Mangu (Jurang Mangu) — Kelurahan Jurang Mangu, Pondok Aren, Tangerang Selatan**: Kelurahan di Kecamatan Pondok Aren, Kota Tangerang Selatan dengan kawasan permukiman dan usaha harian warga.
-  - ID Area Page: https://chestaa.com/id/area/jurang-mangu
-  - EN Area Page: https://chestaa.com/en/areas/jurang-mangu
-- **Serpong (Serpong) — Kecamatan Serpong, Tangerang Selatan**: Kecamatan di Kota Tangerang Selatan yang mencakup kawasan permukiman dan koridor komersial.
-  - ID Area Page: https://chestaa.com/id/area/serpong
-  - EN Area Page: https://chestaa.com/en/areas/serpong
+  - ID Area Page: https://www.chestaa.com/id/area/tangerang-selatan
+  - EN Area Page: https://www.chestaa.com/en/areas/tangerang-selatan
+- **BSD City (BSD City) — BSD City, Tangerang Selatan**: Hub perkantoran B2B, pengembangan properti, dan basis operasional CHESTAADOTCOM di BSD, Tangerang Selatan dengan titik aktivitas AEON Mall BSD City, The Breeze, dan ICE BSD.
+  - Konteks B2B Lokal: Perusahaan properti, kantor pusat B2B, dan firma konsultan di BSD City memerlukan arsitektur website di bawah 2 detik untuk menjaga konversi iklan seluler sekaligus implementasi Internal AI guna merapikan administrasi SOP dan prospek pasca-pameran.
+  - Referensi Rumah Tropis: Studi kasus Rumah Tropis (/id/portfolio/rumah-tropis) di koridor Bintaro–BSD City membuktikan bagaimana arsitektur web modern menjaga kecepatan muat katalog arsitektur di bawah 2 detik pada jaringan seluler menuju konsultasi WhatsApp resmi.
+  - ID Area Page: https://www.chestaa.com/id/area/bsd-city
+  - EN Area Page: https://www.chestaa.com/en/areas/bsd-city
+- **Pamulang (Pamulang) — Kecamatan Pamulang, Tangerang Selatan**: Kecamatan padat di Tangerang Selatan sekitar koridor Universitas Pamulang yang menjadi pusat bisnis jasa lapangan, F&B multi-gerai, serta pengelola hunian sewa dan kos-kosan.
+  - Konteks B2B Lokal: Pemilik bisnis jasa lapangan, F&B multi-gerai, dan pengelola hunian sewa di Pamulang memerlukan modul laporan operasional mobile untuk memantau setoran, bukti kerja, dan keterisian unit dari ponsel sekaligus otomasi pengingat WhatsApp.
+  - Referensi Rumah Tropis: Standar performa sub-2 detik dari studi kasus Rumah Tropis (/id/portfolio/rumah-tropis) kami terapkan pada halaman katalog hunian sewa dan profil jasa lapangan di Pamulang agar calon pelanggan seluler langsung terkonversi ke WhatsApp.
+  - ID Area Page: https://www.chestaa.com/id/area/pamulang
+  - EN Area Page: https://www.chestaa.com/en/areas/pamulang
+- **Jurang Mangu (Jurang Mangu) — Kelurahan Jurang Mangu, Pondok Aren, Tangerang Selatan**: Kelurahan strategis di Kecamatan Pondok Aren, Tangerang Selatan yang berkembang dengan lembaga pendidikan, pesantren, dan UMKM jasa bertumbuh di perbatasan koridor Bintaro.
+  - Konteks B2B Lokal: Pengurus pesantren, sekolah swasta, dan UMKM jasa bertumbuh di Jurang Mangu memerlukan sistem administrasi terpusat yang menggantikan rekap kertas dan spreadsheet terpecah—termasuk pengelolaan data siswa/santri, pendaftaran PPDB/PSB, dan pembayaran SPP.
+  - Referensi Rumah Tropis: Selain rekam jejak sistem administrasi pesantren (Proyek nyata · klien dirahasiakan), standar arsitektur website sub-2 detik pada studi kasus Rumah Tropis (/id/portfolio/rumah-tropis) memastikan profil lembaga dan UMKM jasa di Jurang Mangu tampil cepat dan kredibel di ponsel.
+  - ID Area Page: https://www.chestaa.com/id/area/jurang-mangu
+  - EN Area Page: https://www.chestaa.com/en/areas/jurang-mangu
+- **Serpong (Serpong) — Kecamatan Serpong, Tangerang Selatan**: Kecamatan strategis di Tangerang Selatan dengan pusat pergudangan, distribusi rantai dingin, dapur produksi, dan fasilitas manufaktur skala menengah.
+  - Konteks B2B Lokal: Operator gudang, distributor bahan pangan rantai dingin, dan unit produksi di Serpong menghadapi kebocoran margin akibat pencatatan suhu chiller manual, selisih stok antar-shift, serta keterlambatan laporan barang gagal (spoilage/reject).
+  - Referensi Rumah Tropis: Didukung pengalaman proyek nyata sistem pencatatan suhu, stok, dan barang rusak (Proyek nyata · klien dirahasiakan) serta standar kecepatan web sub-2 detik pada studi kasus Rumah Tropis (/id/portfolio/rumah-tropis) untuk katalog distributor B2B di Serpong.
+  - ID Area Page: https://www.chestaa.com/id/area/serpong
+  - EN Area Page: https://www.chestaa.com/en/areas/serpong
 - **Ciputat (Ciputat) — Kecamatan Ciputat, Tangerang Selatan**: Kecamatan di Kota Tangerang Selatan dengan kawasan permukiman dan usaha harian warga.
-  - ID Area Page: https://chestaa.com/id/area/ciputat
-  - EN Area Page: https://chestaa.com/en/areas/ciputat
+  - ID Area Page: https://www.chestaa.com/id/area/ciputat
+  - EN Area Page: https://www.chestaa.com/en/areas/ciputat
 - **Pondok Aren (Pondok Aren) — Kecamatan Pondok Aren, Tangerang Selatan**: Kecamatan di Kota Tangerang Selatan yang mencakup kawasan permukiman dan koridor komersial.
-  - ID Area Page: https://chestaa.com/id/area/pondok-aren
-  - EN Area Page: https://chestaa.com/en/areas/pondok-aren
-- **Alam Sutera (Alam Sutera) — Kawasan di perbatasan Tangerang Selatan dan Kota Tangerang**: Kawasan di perbatasan Tangerang Selatan dan Kota Tangerang dengan koridor komersial dan kawasan permukiman.
-  - ID Area Page: https://chestaa.com/id/area/alam-sutera
-  - EN Area Page: https://chestaa.com/en/areas/alam-sutera
-- **Bintaro (Bintaro) — Kawasan di perbatasan Tangerang Selatan dan Jakarta Selatan**: Kawasan di perbatasan Tangerang Selatan dan Jakarta Selatan dengan kawasan permukiman dan koridor komersial.
-  - ID Area Page: https://chestaa.com/id/area/bintaro
-  - EN Area Page: https://chestaa.com/en/areas/bintaro
+  - ID Area Page: https://www.chestaa.com/id/area/pondok-aren
+  - EN Area Page: https://www.chestaa.com/en/areas/pondok-aren
+- **Alam Sutera (Alam Sutera) — Kawasan di perbatasan Tangerang Selatan dan Kota Tangerang**: Koridor komersial strategis di perbatasan Tangerang Selatan dan Kota Tangerang yang padat dengan distributor B2B, showroom material dan interior, serta gedung perkantoran.
+  - Konteks B2B Lokal: Distributor B2B, showroom material/interior, dan kantor komersial di Alam Sutera menghadapi dua hambatan utama: katalog visual berat yang menggerus konversi iklan di ponsel serta tingginya jam kerja manual untuk input invoice supplier dan surat jalan.
+  - Referensi Rumah Tropis: Studi kasus Rumah Tropis (/id/portfolio/rumah-tropis) menjadi acuan performa katalog visual <2 detik bagi showroom dan studio interior di Alam Sutera, dilengkapi arsitektur ekstraksi invoice human-in-the-loop untuk tim back-office.
+  - ID Area Page: https://www.chestaa.com/id/area/alam-sutera
+  - EN Area Page: https://www.chestaa.com/en/areas/alam-sutera
+- **Bintaro (Bintaro) — Kawasan di perbatasan Tangerang Selatan dan Jakarta Selatan**: Kawasan matang di perbatasan Tangerang Selatan dan Jakarta Selatan yang menjadi pusat klinik kesehatan/estetika, firma arsitektur & desain-bangun, serta lembaga pendidikan unggulan.
+  - Konteks B2B Lokal: Klinik kesehatan/estetika, firma arsitektur, dan lembaga pendidikan di Bintaro membutuhkan portofolio visual sub-2 detik, kualifikasi prospek WhatsApp 24/7 di luar jam kerja, serta konsolidasi laporan operasional lintas cabang.
+  - Referensi Rumah Tropis: Studi kasus unggulan kami Rumah Tropis (/id/portfolio/rumah-tropis) secara langsung melayani koridor Bintaro dan Tangerang Selatan—membuktikan kecepatan muat katalog arsitektur <2 detik di ponsel yang terhubung ke konsultasi WhatsApp resmi.
+  - ID Area Page: https://www.chestaa.com/id/area/bintaro
+  - EN Area Page: https://www.chestaa.com/en/areas/bintaro
 - **Gading Serpong (Gading Serpong) — Gading Serpong, Kabupaten Tangerang**: Kawasan di Kabupaten Tangerang yang berdekatan dengan Serpong dan BSD City, mencakup koridor komersial dan kawasan permukiman.
-  - ID Area Page: https://chestaa.com/id/area/gading-serpong
-  - EN Area Page: https://chestaa.com/en/areas/gading-serpong
-- **Lebak Bulus (Lebak Bulus) — Lebak Bulus, Jakarta Selatan**: Kawasan di Jakarta Selatan tempat beroperasinya Stasiun MRT Lebak Bulus yang menghubungkan koridor komersial dan kawasan permukiman sekitar.
-  - ID Area Page: https://chestaa.com/id/area/lebak-bulus
-  - EN Area Page: https://chestaa.com/en/areas/lebak-bulus
+  - ID Area Page: https://www.chestaa.com/id/area/gading-serpong
+  - EN Area Page: https://www.chestaa.com/en/areas/gading-serpong
+- **Lebak Bulus (Lebak Bulus) — Lebak Bulus, Jakarta Selatan**: Gerbang koridor perkantoran Jakarta Selatan di sekitar Stasiun MRT Lebak Bulus dan TB Simatupang yang dihuni firma jasa profesional, kantor korporasi, serta perusahaan B2B.
+  - Konteks B2B Lokal: Firma jasa dan kantor korporasi di Lebak Bulus menghadapi tingginya biaya iklan digital di Jakarta Selatan sekaligus beban SOP administrasi internal yang menyita waktu konsultan dan staf pendukung.
+  - Referensi Rumah Tropis: Standar arsitektur web sub-2 detik yang dibuktikan pada studi kasus Rumah Tropis (/id/portfolio/rumah-tropis) membantu firma jasa dan properti di koridor Lebak Bulus–TB Simatupang memaksimalkan efisiensi ROAS iklan seluler menuju konsultasi WhatsApp resmi.
+  - ID Area Page: https://www.chestaa.com/id/area/lebak-bulus
+  - EN Area Page: https://www.chestaa.com/en/areas/lebak-bulus
 
 ### Halaman Layanan x Area (/id/jasa/{service}/{area} & /en/services/{service}/{area})
 - **Tangerang Selatan (South Tangerang)**: Kota di Provinsi Banten yang terdiri dari tujuh kecamatan dengan kawasan permukiman, kawasan kampus, dan koridor komersial.
-  - ID Website: https://chestaa.com/id/jasa/pembuatan-website/tangerang-selatan
-  - ID AI Agent: https://chestaa.com/id/jasa/ai-agent/tangerang-selatan
-  - EN Website: https://chestaa.com/en/services/website-development/tangerang-selatan
-  - EN AI Agent: https://chestaa.com/en/services/ai-agents/tangerang-selatan
+  - ID Website: https://www.chestaa.com/id/jasa/pembuatan-website/tangerang-selatan
+  - ID AI Agent: https://www.chestaa.com/id/jasa/ai-agent/tangerang-selatan
+  - EN Website: https://www.chestaa.com/en/services/website-development/tangerang-selatan
+  - EN AI Agent: https://www.chestaa.com/en/services/ai-agents/tangerang-selatan
 - **BSD City (BSD City)**: Kawasan di Serpong, Tangerang Selatan dengan AEON Mall BSD City, The Breeze, dan ICE BSD serta koridor komersial dan kawasan perkantoran.
-  - ID Website: https://chestaa.com/id/jasa/pembuatan-website/bsd-city
-  - ID AI Agent: https://chestaa.com/id/jasa/ai-agent/bsd-city
-  - EN Website: https://chestaa.com/en/services/website-development/bsd-city
-  - EN AI Agent: https://chestaa.com/en/services/ai-agents/bsd-city
+  - ID Website: https://www.chestaa.com/id/jasa/pembuatan-website/bsd-city
+  - ID AI Agent: https://www.chestaa.com/id/jasa/ai-agent/bsd-city
+  - EN Website: https://www.chestaa.com/en/services/website-development/bsd-city
+  - EN AI Agent: https://www.chestaa.com/en/services/ai-agents/bsd-city
 - **Pamulang (Pamulang)**: Kecamatan di Kota Tangerang Selatan tempat Universitas Pamulang berada, dengan kawasan permukiman, kawasan kampus, dan koridor komersial.
-  - ID Website: https://chestaa.com/id/jasa/pembuatan-website/pamulang
-  - ID AI Agent: https://chestaa.com/id/jasa/ai-agent/pamulang
-  - EN Website: https://chestaa.com/en/services/website-development/pamulang
-  - EN AI Agent: https://chestaa.com/en/services/ai-agents/pamulang
+  - ID Website: https://www.chestaa.com/id/jasa/pembuatan-website/pamulang
+  - ID AI Agent: https://www.chestaa.com/id/jasa/ai-agent/pamulang
+  - EN Website: https://www.chestaa.com/en/services/website-development/pamulang
+  - EN AI Agent: https://www.chestaa.com/en/services/ai-agents/pamulang
 - **Jurang Mangu (Jurang Mangu)**: Kelurahan di Kecamatan Pondok Aren, Kota Tangerang Selatan dengan kawasan permukiman dan usaha harian warga.
-  - ID Website: https://chestaa.com/id/jasa/pembuatan-website/jurang-mangu
-  - ID AI Agent: https://chestaa.com/id/jasa/ai-agent/jurang-mangu
-  - EN Website: https://chestaa.com/en/services/website-development/jurang-mangu
-  - EN AI Agent: https://chestaa.com/en/services/ai-agents/jurang-mangu
+  - ID Website: https://www.chestaa.com/id/jasa/pembuatan-website/jurang-mangu
+  - ID AI Agent: https://www.chestaa.com/id/jasa/ai-agent/jurang-mangu
+  - EN Website: https://www.chestaa.com/en/services/website-development/jurang-mangu
+  - EN AI Agent: https://www.chestaa.com/en/services/ai-agents/jurang-mangu
 - **Lebak Bulus (Lebak Bulus)**: Kelurahan di Jakarta Selatan tempat Stasiun MRT Lebak Bulus berada, berbatasan dekat dengan Tangerang Selatan.
-  - ID Website: https://chestaa.com/id/jasa/pembuatan-website/lebak-bulus
-  - ID AI Agent: https://chestaa.com/id/jasa/ai-agent/lebak-bulus
-  - EN Website: https://chestaa.com/en/services/website-development/lebak-bulus
-  - EN AI Agent: https://chestaa.com/en/services/ai-agents/lebak-bulus
+  - ID Website: https://www.chestaa.com/id/jasa/pembuatan-website/lebak-bulus
+  - ID AI Agent: https://www.chestaa.com/id/jasa/ai-agent/lebak-bulus
+  - EN Website: https://www.chestaa.com/en/services/website-development/lebak-bulus
+  - EN AI Agent: https://www.chestaa.com/en/services/ai-agents/lebak-bulus
+
+---
+
+## 10. Matriks Diferensiasi 3 Pilar & 5 Kapsul Jawaban AEO/GEO Resmi (ID & EN)
+
+### Matriks Diferensiasi 3 Pilar Utama CHESTAADOTCOM
+| Aspek Kemitraan | Vendor Template / SaaS Umum | Pendekatan Rekayasa CHESTAADOTCOM |
+| --- | --- | --- |
+| Kecepatan & Kesiapan Akuisisi B2B | Website template berat 4–6 detik dengan DOM kompleks dan markup generik. | Arsitektur web berkecepatan <2 detik pada perangkat seluler, HTML semantik, dan Schema.org siap dikutip Google & AI (terbukti pada Rumah Tropis). |
+| Keamanan AI & Akurasi Administrasi | Chatbot teks bebas tanpa batas tindakan atau AI publik tanpa isolasi SOP. | AI operasional berpagar SOP resmi perusahaan, guardrails deterministik, kontrol akses peran, dan verifikasi human-in-the-loop. |
+| Struktur Biaya Jangka Panjang & Kepemilikan Aset | Biaya langganan per pengguna (per-seat SaaS) yang terus naik serta ketergantungan vendor. | Solusi Terukur Sesuai Skala Bisnis (dihitung sesuai ruang lingkup setelah audit gratis 30 menit), tanpa biaya sewa per pengguna, serta kepemilikan penuh atas domain, hosting, kode sumber, dan data di tangan klien. |
+| Keterlibatan Tim & Proses Awal | Penyerahan daftar fitur kaku oleh admin penjualan tanpa membedah alur operasional. | Audit gratis 30 menit langsung bersama Chesta Azka dan Zeeshan via WhatsApp, video call, atau pertemuan tatap muka di Tangerang Selatan sesuai kesepakatan. |
+
+### 5 Kapsul Jawaban AEO & GEO (Bahasa Indonesia)
+1. **Apa itu CHESTAADOTCOM dan layanan apa saja yang disediakan untuk bisnis B2B?**
+   CHESTAADOTCOM (https://www.chestaa.com) adalah studio rekayasa teknologi B2B berbasis di BSD, Tangerang Selatan, yang didirikan oleh Chesta Azka dan Zeeshan. Kami membangun arsitektur website cepat di bawah dua detik, sistem AI operasional dengan guardrails dan human-in-the-loop, software operasional custom tanpa biaya per pengguna, serta otomasi workflow bagi perusahaan di Jabodetabek.
+2. **Mengapa arsitektur website B2B CHESTAADOTCOM menargetkan kecepatan muat di bawah dua detik?**
+   Kecepatan muat di bawah dua detik pada jaringan seluler menjaga efisiensi belanja iklan serta kredibilitas perusahaan di mata tim pengadaan korporasi. Melalui rendering sisi server, optimasi aset visual modern, dan struktur Schema.org bersih—seperti yang dibuktikan pada studi kasus Rumah Tropis—halaman katalog Anda terbuka seketika sekaligus lebih mudah dikutip mesin pencari dan AI.
+3. **Bagaimana cara kerja AI operasional dengan guardrails dan human-in-the-loop di CHESTAADOTCOM?**
+   AI operasional kami hanya membaca basis pengetahuan SOP resmi perusahaan Anda secara terisolasi dan memeriksa setiap hasil ekstraksi dokumen terhadap aturan bisnis deterministik. Sebelum nominal invoice disahkan atau pesan penting dikirim, sistem menyajikan layar tinjauan human-in-the-loop kepada staf berwenang sehingga perusahaan memperoleh kecepatan otomatis tanpa kehilangan kendali keputusan.
+4. **Bagaimana skema biaya, termin pembayaran, dan kepemilikan aset proyek di CHESTAADOTCOM?**
+   CHESTAADOTCOM menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan. Pembayaran berjalan dengan skema DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima, dengan kepemilikan penuh atas domain, hosting, kode sumber, dan data di tangan klien.
+5. **Siapa saja yang dapat bermitra dengan CHESTAADOTCOM dan bagaimana cara memulai konsultasi?**
+   Kami bermitra dengan UMKM menengah, distributor, klinik, kontraktor, institusi pendidikan, hingga perusahaan B2B di BSD City, Bintaro, Alam Sutera, Serpong, Pamulang, Jurang Mangu, Lebak Bulus, dan Jabodetabek. Pengalaman kami mencakup studi kasus Rumah Tropis serta tiga sistem operasional nyata dengan label Proyek nyata · klien dirahasiakan; hubungi WhatsApp +62 821-2544-7232.
+
+### 5 AEO & GEO Answer Capsules (English)
+1. **What is CHESTAADOTCOM and what B2B technology services does it provide?**
+   CHESTAADOTCOM (https://www.chestaa.com) is a B2B software engineering studio based in BSD, South Tangerang, led by co-founders Chesta Azka and Zeeshan. We build sub-2-second websites, operational AI systems with deterministic guardrails and human-in-the-loop review, custom operational software without per-user fees, and workflow automation for companies across Greater Jakarta.
+2. **Why does CHESTAADOTCOM engineer B2B websites for sub-2-second mobile load speeds?**
+   Sub-2-second mobile load speeds protect advertising efficiency and reinforce corporate credibility during vendor evaluation. By pairing server-side rendering, modern image compression, and clean Schema.org markup—as proven in our Rumah Tropis architecture—high-resolution product catalogs open instantaneously for mobile decision-makers while remaining cleanly readable for Google Search and AI answer engines.
+3. **How does operational AI with guardrails and human-in-the-loop verification work at CHESTAADOTCOM?**
+   Our operational AI reads exclusively from your company isolated SOP repository and validates extracted invoice or operational figures against deterministic business rules. Before finalizing financial entries or critical responses, the system routes flagged items to authorized staff for human-in-the-loop approval, combining automation speed with verifiable human accountability.
+4. **How do pricing, payment terms, and asset ownership work at CHESTAADOTCOM?**
+   CHESTAADOTCOM follows a Tailored to Business Scale model scoped after a free 30-minute audit directly with co-founders Chesta Azka and Zeeshan. Projects run on transparent milestones—50% upfront deposit and 50% settlement before handover—with no recurring per-seat licensing fees and full client ownership of domain, hosting, source code, and data.
+5. **Which businesses partner with CHESTAADOTCOM and how do we initiate a consultation?**
+   We serve mid-sized SMEs, distributors, clinics, contractors, educational institutions, and B2B enterprises across BSD City, Bintaro, Alam Sutera, Serpong, Pamulang, Jurang Mangu, Lebak Bulus, and Greater Jakarta. Our portfolio spans the Rumah Tropis case study and three operational systems labeled Real project · client kept confidential; schedule your free audit via +62 821-2544-7232.
+
+### Agenda Transparan & FAQ Audit Gratis 30 Menit (ID & EN)
+- **URL Resmi Audit**: https://www.chestaa.com/id/audit-gratis | https://www.chestaa.com/en/free-audit
+- **Agenda 30 Menit**: Menit 00–10 (Bedah Alur & Titik Bocor) · Menit 10–20 (Rancangan Arsitektur <2 Detik, Internal AI Guardrails HITL, & Software Operasional Custom) · Menit 20–30 (Kunci Ruang Lingkup Solusi Terukur Sesuai Skala Bisnis, DP 50% + Pelunasan 50% sebelum handover, 100% kepemilikan aset klien).
+- **Q (ID)**: Apakah sesi audit gratis 30 menit ini benar-benar tanpa ikatan kontrak? — **A**: Ya, sesi audit alur kerja berdurasi 30 menit di CHESTAADOTCOM sepenuhnya gratis tanpa kewajiban melanjutkan proyek. Dalam sesi ini, Anda bersama co-founder kami menelusuri hambatan operasional, mengevaluasi kelayakan arsitektur website atau otomasi AI, serta memperoleh peta prioritas solusi yang objektif sebelum mengambil keputusan bisnis.
+- **Q (ID)**: Siapa yang akan berdiskusi langsung bersama perusahaan Anda saat sesi audit? — **A**: Perusahaan Anda berdiskusi langsung dengan kedua co-founder CHESTAADOTCOM, yaitu Chesta Azka (Arsitektur, Produk, Teknologi; menulis kode sejak 2021) dan Zeeshan (Operasional dan Client Success). Pendekatan langsung tanpa perantara tenaga penjualan memastikan diagnosa teknis website cepat, guardrails AI, hingga estimasi ruang lingkup akurat sejak menit pertama.
+- **Q (ID)**: Apa yang perlu disiapkan dan bisakah bertemu tatap muka di BSD atau Tangerang Selatan? — **A**: Anda tidak perlu menyiapkan dokumen teknis maupun melakukan login apa pun. Cukup sampaikan alur operasional yang paling menyita waktu staf atau aplikasi berjalan saat ini. Pertemuan berlangsung fleksibel secara online via Google Meet, maupun tatap muka terjadwal di area BSD City, Alam Sutera, Bintaro, dan Tangerang Selatan.
+- **Q (ID)**: Bagaimana penentuan investasi proyek, termin pembayaran, dan kepemilikan aset sistem? — **A**: CHESTAADOTCOM menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit, tanpa biaya langganan per pengguna. Pembayaran berjalan transparan melalui DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima, dengan kepemilikan penuh domain, hosting, kode sumber, serta data klien.
+- **Q (EN)**: Is this 30-minute audit session truly free with no contract obligation? — **A**: Yes, our 30-minute business workflow audit at CHESTAADOTCOM is completely free with zero obligation to proceed. During this focused session, you and our co-founders map operational bottlenecks, evaluate website speed or operational AI feasibility, and receive an objective implementation roadmap tailored to your company before making any commitment.
+- **Q (EN)**: Who will speak directly with our company during the audit session? — **A**: Your company speaks directly with CHESTAADOTCOM co-founders Chesta Azka (Architecture, Product, Technology; coding since 2021) and Zeeshan (Operations and Client Success). Working directly without intermediary sales representatives guarantees accurate technical diagnostics across high-speed web architecture, deterministic AI guardrails, and realistic project scoping from the very first conversation.
+- **Q (EN)**: What should we prepare and can we meet in person in BSD or South Tangerang? — **A**: You do not need technical specifications or account logins beforehand. Simply outline the daily operational bottlenecks draining staff time alongside the spreadsheets or applications currently in use. Sessions run flexibly via Google Meet or scheduled face-to-face meetings around BSD City, Alam Sutera, Bintaro, and South Tangerang.
+- **Q (EN)**: How are project investment, payment milestones, and asset ownership structured? — **A**: CHESTAADOTCOM applies a Tailored to Business Scale model scoped after a free 30-minute audit, free from recurring per-user seat fees. Payments follow transparent terms: 50% upfront deposit before development and 50% settlement prior to handover, while your company retains 100% ownership of domains, hosting, source code, and data.

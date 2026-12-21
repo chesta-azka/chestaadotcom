@@ -947,7 +947,7 @@ export default function BotAdminDashboard() {
                   rows={5}
                   value={qaAnswer}
                   onChange={(e) => setQaAnswer(e.target.value)}
-                  placeholder="Contoh: Pembuatan website dan landing page di CHESTAADOTCOM dimulai dari Rp1.200.000 dengan domain atas nama klien..."
+                  placeholder="Contoh: Pembuatan website dan landing page di CHESTAADOTCOM dirancang sebagai solusi terukur sesuai skala bisnis dengan domain atas nama klien..."
                   className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white focus:outline-none focus:border-indigo-500 leading-relaxed"
                 />
               </div>
@@ -1168,7 +1168,7 @@ export default function BotAdminDashboard() {
                 rows={12}
                 value={batchText}
                 onChange={(e) => setBatchText(e.target.value)}
-                placeholder={`/train Berapa harga pembuatan website? | Pembuatan website dan landing page mulai dari Rp1.200.000, angka final ditentukan setelah sesi audit gratis 30 menit.\n/train Bagaimana sistem pembayarannya? | DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover).\n/learn Domain dan hosting didaftarkan penuh atas nama klien.\n/learn Co-founder CHESTAADOTCOM adalah Chesta Azka (arsitektur, produk, teknologi) dan Zeeshan (operasional & client success).`}
+                placeholder={`/train Bagaimana estimasi biaya pembuatan website? | Pembuatan website dan landing page dihitung sebagai solusi terukur sesuai skala bisnis setelah sesi audit gratis 30 menit.\n/train Bagaimana sistem pembayarannya? | DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover).\n/learn Domain dan hosting didaftarkan penuh atas nama klien.\n/learn Co-founder CHESTAADOTCOM adalah Chesta Azka (arsitektur, produk, teknologi) dan Zeeshan (operasional & client success).`}
                 className="w-full p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-slate-200 focus:outline-none focus:border-indigo-500 leading-relaxed"
               />
 

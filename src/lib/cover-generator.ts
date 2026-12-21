@@ -963,6 +963,87 @@ function renderHeroScene(spec: CoverSpec): string {
       </g>`;
     }
 
+    case 'sub2s-benchmark': {
+      // Asymmetric Sub-2-Second SSR Pipeline vs Heavy 4-6s Template Waterfall
+      return `<g>
+        <!-- Left Dark Heavy-Template Waterfall Tower -->
+        <rect x="275" y="185" width="335" height="535" rx="26" fill="${COVER_TOKENS.ink}" />
+        <rect x="315" y="235" width="255" height="62" rx="12" fill="${COVER_TOKENS.purple700}" />
+        <rect x="315" y="320" width="210" height="54" rx="12" fill="${COVER_TOKENS.purple900}" stroke="${COVER_TOKENS.purple400}" stroke-width="3" />
+        <rect x="315" y="396" width="245" height="54" rx="12" fill="${COVER_TOKENS.purple600}" />
+        <rect x="315" y="472" width="180" height="54" rx="12" fill="${COVER_TOKENS.white}" />
+        <rect x="315" y="548" width="255" height="125" rx="16" fill="${COVER_TOKENS.purple400}" />
+
+        <!-- Center High-Contrast Speed Bridge Chevron -->
+        <polygon points="650,350 755,450 650,550 650,492 700,450 650,408" fill="${COVER_TOKENS.purple600}" />
+
+        <!-- Right Light Sub-2s SSR + Edge + Schema Architecture -->
+        <rect x="780" y="185" width="545" height="250" rx="26" fill="${COVER_TOKENS.white}" stroke="${COVER_TOKENS.ink}" stroke-width="4" />
+        <rect x="820" y="230" width="175" height="160" rx="18" fill="${COVER_TOKENS.purple600}" />
+        <circle cx="907" cy="310" r="46" fill="${COVER_TOKENS.white}" />
+        <rect x="1025" y="230" width="260" height="44" rx="10" fill="${COVER_TOKENS.ink}" />
+        <rect x="1025" y="294" width="210" height="36" rx="10" fill="${COVER_TOKENS.purple300}" />
+        <rect x="1025" y="348" width="240" height="42" rx="10" fill="${COVER_TOKENS.bgTint}" stroke="${COVER_TOKENS.purple600}" stroke-width="3" />
+
+        <!-- Lower-Right 3 Bold Core Web Vitals Nodes (LCP / INP / CLS) -->
+        <circle cx="870" cy="590" r="95" fill="${COVER_TOKENS.purple900}" />
+        <circle cx="870" cy="590" r="48" fill="${COVER_TOKENS.white}" />
+        <circle cx="1075" cy="590" r="82" fill="${COVER_TOKENS.bgTint}" stroke="${COVER_TOKENS.ink}" stroke-width="4" />
+        <rect x="1038" y="562" width="74" height="56" rx="12" fill="${COVER_TOKENS.purple600}" />
+        <rect x="1185" y="485" width="140" height="210" rx="24" fill="${COVER_TOKENS.purple600}" />
+        <rect x="1212" y="520" width="86" height="60" rx="12" fill="${COVER_TOKENS.white}" />
+        <rect x="1212" y="602" width="86" height="60" rx="12" fill="${COVER_TOKENS.ink}" />
+      </g>`;
+    }
+
+    case 'cold-chain-4stage': {
+      // 4-Stage Cold-Chain Mobile-First Operational Flow (Temperature, Stock, Defect Photo, RBAC Audit)
+      return `<g>
+        <!-- Connecting Spine Pipeline -->
+        <rect x="330" y="438" width="940" height="24" rx="12" fill="${COVER_TOKENS.purple300}" />
+
+        <!-- Stage 1: Mobile Browser Input (<2s) -->
+        <rect x="240" y="210" width="230" height="480" rx="28" fill="${COVER_TOKENS.ink}" />
+        <rect x="272" y="252" width="166" height="72" rx="14" fill="${COVER_TOKENS.purple600}" />
+        <rect x="272" y="346" width="166" height="52" rx="10" fill="${COVER_TOKENS.white}" />
+        <rect x="272" y="416" width="166" height="52" rx="10" fill="${COVER_TOKENS.bgTint}" />
+        <rect x="272" y="486" width="166" height="52" rx="10" fill="${COVER_TOKENS.purple300}" />
+        <rect x="292" y="576" width="126" height="72" rx="16" fill="${COVER_TOKENS.purple400}" />
+
+        <!-- Stage 2: Cold-Storage Temp + Server Timestamp Gate -->
+        <rect x="520" y="175" width="250" height="240" rx="24" fill="${COVER_TOKENS.white}" stroke="${COVER_TOKENS.ink}" stroke-width="4" />
+        <circle cx="595" cy="295" r="52" fill="${COVER_TOKENS.purple600}" />
+        <circle cx="595" cy="295" r="24" fill="${COVER_TOKENS.white}" />
+        <rect x="668" y="232" width="74" height="36" rx="8" fill="${COVER_TOKENS.ink}" />
+        <rect x="668" y="284" width="74" height="28" rx="8" fill="${COVER_TOKENS.purple300}" />
+        <rect x="668" y="328" width="74" height="36" rx="8" fill="${COVER_TOKENS.purple900}" />
+
+        <!-- Stage 2 Lower: Threshold Alert Band -->
+        <rect x="520" y="485" width="250" height="205" rx="24" fill="${COVER_TOKENS.purple900}" />
+        <rect x="554" y="525" width="182" height="44" rx="10" fill="${COVER_TOKENS.white}" />
+        <rect x="554" y="590" width="118" height="62" rx="12" fill="${COVER_TOKENS.purple500}" />
+        <circle cx="710" cy="621" r="28" fill="${COVER_TOKENS.purple200}" />
+
+        <!-- Stage 3: Stock Ledger & Categorized Defect Photo Proof -->
+        <rect x="820" y="175" width="255" height="515" rx="24" fill="${COVER_TOKENS.bgTint}" stroke="${COVER_TOKENS.purple600}" stroke-width="4" />
+        <rect x="854" y="216" width="187" height="122" rx="16" fill="${COVER_TOKENS.purple700}" />
+        <circle cx="947" cy="277" r="34" fill="${COVER_TOKENS.white}" />
+        <rect x="854" y="366" width="187" height="48" rx="10" fill="${COVER_TOKENS.ink}" />
+        <rect x="854" y="434" width="187" height="48" rx="10" fill="${COVER_TOKENS.white}" stroke="${COVER_TOKENS.lineStrong}" stroke-width="2" />
+        <rect x="854" y="502" width="187" height="48" rx="10" fill="${COVER_TOKENS.purple300}" />
+        <rect x="854" y="570" width="187" height="82" rx="14" fill="${COVER_TOKENS.purple600}" />
+
+        <!-- Stage 4: RBAC Shield & Executive Audit Dashboard -->
+        <rect x="1125" y="210" width="235" height="480" rx="28" fill="${COVER_TOKENS.purple600}" />
+        <polygon points="1242,250 1320,286 1320,368 1242,422 1164,368 1164,286" fill="${COVER_TOKENS.ink}" />
+        <circle cx="1242" cy="332" r="32" fill="${COVER_TOKENS.white}" />
+        <rect x="1160" y="456" width="165" height="54" rx="12" fill="${COVER_TOKENS.white}" />
+        <rect x="1160" y="530" width="165" height="120" rx="16" fill="${COVER_TOKENS.purple900}" />
+        <rect x="1186" y="562" width="44" height="62" rx="8" fill="${COVER_TOKENS.purple300}" />
+        <rect x="1244" y="548" width="56" height="76" rx="8" fill="${COVER_TOKENS.white}" />
+      </g>`;
+    }
+
     case 'vendor-matrix':
     default: {
       // Automation / Vendor Decision Matrix (4 quadrant comparison)

@@ -15,145 +15,145 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
     hasServiceAreaPages: false,
     nearbySlugs: ['serpong', 'bsd-city', 'gading-serpong', 'tangerang-selatan'],
     factsSummaryId:
-      'Kawasan di perbatasan Tangerang Selatan dan Kota Tangerang dengan koridor komersial dan kawasan permukiman.',
+      'Koridor komersial strategis di perbatasan Tangerang Selatan dan Kota Tangerang yang padat dengan distributor B2B, showroom material dan interior, serta gedung perkantoran.',
     factsSummaryEn:
-      'An area on the border of South Tangerang and Tangerang City featuring commercial corridors and residential neighborhoods.',
+      'A strategic commercial corridor bordering South Tangerang and Tangerang City dense with B2B distributors, building material and interior showrooms, and corporate offices.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Alam Sutera. Cepat dibuka di HP, mulai Rp1.200.000, audit gratis.',
+      'Jasa website katalog visual <2 detik, ekstraksi invoice AI, dan otomasi B2B di Alam Sutera. Solusi terukur sesuai skala bisnis dengan audit gratis 30 menit.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and business automation in Alam Sutera. Fast mobile pages from IDR 1.2M, free 30m audit.',
+      'Sub-2s visual catalog websites, human-in-the-loop invoice AI, and B2B automation in Alam Sutera. Tailored to business scale with a free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di kawasan Alam Sutera di perbatasan Tangerang Selatan dan Kota Tangerang. Cocok bagi klinik, kafe dan restoran, properti, kontraktor, maupun jasa profesional. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis.',
+      'CHESTAADOTCOM membangun website katalog visual berkecepatan di bawah 2 detik, ekstraksi invoice dan faktur human-in-the-loop, AI agent WhatsApp, serta otomasi B2B bagi distributor, showroom material/interior, dan kantor komersial di Alam Sutera. Seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in the Alam Sutera area on the border of South Tangerang and Tangerang City. Built for clinics, cafes and restaurants, property, contractors, and professional services. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM engineers sub-2-second visual catalog websites, human-in-the-loop invoice extraction, WhatsApp AI agents, and B2B workflow automation for distributors, material/interior showrooms, and commercial offices in Alam Sutera. Every engagement is Tailored to Business Scale and scoped after a free 30-minute audit.',
     cekCepatId: {
       cocokKalau:
-        'Bisnismu di kawasan Alam Sutera membutuhkan halaman web yang rapi untuk menerima trafik iklan, ingin menanggapi chat reservasi pelanggan lebih sigap, atau merapikan pencatatan operasional.',
+        'Showroom material, studio interior, distributor B2B, atau kantor komersial Anda di Alam Sutera membutuhkan katalog foto resolusi tinggi yang cepat di ponsel serta ekstraksi invoice otomatis dengan tinjauan staf.',
       mulaiDari:
-        'Audit gratis 30 menit untuk mengecek halaman web, alur pesan WhatsApp, dan proses kerja harian timmu sebelum kamu membayar apa pun.',
+        'Audit gratis 30 menit untuk memeriksa bobot halaman katalog, alur prospek iklan digital, serta tumpukan input invoice atau purchase order manual tim keuangan Anda.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai jumlah halaman, aturan AI agent, dan integrasi sistem.',
+        'Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit sesuai jumlah SKU katalog, alur ekstraksi dokumen, dan integrasi sistem.',
     },
     cekCepatEn: {
       cocokKalau:
-        'Your business in the Alam Sutera area needs a clean webpage for ad traffic, wants faster customer reservation chat handling, or needs structured operational records.',
+        'Your building material showroom, interior studio, B2B distributor, or commercial office in Alam Sutera needs a fast high-resolution catalog plus human-reviewed invoice extraction.',
       mulaiDari:
-        'A free 30-minute audit to inspect your existing webpages, WhatsApp inquiry flow, and daily team processes before you pay anything.',
+        'A free 30-minute audit to inspect catalog page weight, paid ad landing speed, and manual invoice or purchase-order entry backlogs across your finance team.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page count, AI agent rules, and system integrations.',
+        'Tailored to Business Scale, scoped after a free 30-minute audit based on catalog SKU complexity, document extraction rules, and ERP/sheet integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Alam Sutera butuh ini',
     whyNeedHeadingEn: 'Why businesses in Alam Sutera need this',
     whyNeedParagraphsId: [
-      'Alam Sutera merupakan kawasan yang berada di perbatasan Tangerang Selatan dan Kota Tangerang, dengan perpaduan koridor komersial, kawasan perkantoran, dan kawasan permukiman. Di kawasan ini, umumnya beroperasi beragam usaha seperti klinik perawatan, kafe dan restoran, jasa profesional, agen properti, kontraktor interior, hingga toko online.',
-      'Calon pelanggan yang mencari layanan di Alam Sutera biasanya membandingkan beberapa penyedia jasa melalui pencarian Google atau iklan media sosial di layar HP. Apabila halaman tujuan lambat dimuat atau tidak mencantumkan penjelasan paket, kisaran harga awal, dan langkah pemesanan yang jelas, pengunjung umumnya berpindah ke penyedia lain.',
-      'Di sisi operasional, bisnis di koridor komersial Alam Sutera biasanya menghadapi lonjakan pesan WhatsApp pada jam makan siang, sore hari, dan akhir pekan. Menghubungkan halaman web yang ringan dengan AI agent, software pencatatan custom, atau otomasi workflow membantu timmu melayani prospek dengan cepat sekaligus menjaga akurasi jadwal.',
+      'Kawasan Alam Sutera di perbatasan Tangerang Selatan dan Kota Tangerang dikenal sebagai koridor utama showroom material bangunan, galeri furnitur dan interior, distributor B2B, serta kantor komersial modern. Perusahaan di kawasan ini umumnya mengandalkan visual produk yang tajam untuk memikat arsitek, kontraktor, maupun pemilik properti sebelum mereka menjadwalkan kunjungan showroom.',
+      'Masalah yang paling sering terjadi adalah halaman katalog yang dipenuhi foto resolusi tinggi tanpa optimasi arsitektur modern sehingga membutuhkan lebih dari 4 detik untuk terbuka di jaringan seluler. Akibatnya, anggaran iklan digital terbuang sebelum calon pembeli sempat melihat detail tekstur material atau menekan tombol konsultasi WhatsApp.',
+      'Sementara itu, di bagian back-office distributor dan kantor komersial Alam Sutera, staf administrasi sering menghabiskan belasan jam setiap minggu hanya untuk menyalin ratusan baris invoice supplier, surat jalan, dan faktur pajak secara manual. Penerapan ekstraksi invoice berbasis Internal AI dengan persetujuan manusia (human-in-the-loop) mempercepat proses pembukuan tanpa mengorbankan ketelitian audit.',
     ],
     whyNeedParagraphsEn: [
-      'Alam Sutera is an area located on the border of South Tangerang and Tangerang City, blending commercial corridors, office districts, and residential neighborhoods. Businesses operating here commonly include care clinics, cafes and restaurants, professional services, property agencies, interior contractors, and online shops.',
-      'Prospective customers searching for services in Alam Sutera usually compare several providers through Google search or social media ads on their phones. When a landing page loads slowly or fails to outline package details, starting prices, and clear booking steps, visitors typically move on to another provider.',
-      'On the operational side, businesses along Alam Sutera’s commercial corridors usually face spikes in WhatsApp inquiries during lunch hours, evenings, and weekends. Pairing a fast website with an AI agent, custom tracking software, or workflow automation helps your team serve prospects promptly while keeping schedules accurate.',
+      'Alam Sutera on the South Tangerang–Tangerang City border is a major hub for building material showrooms, interior and furniture galleries, B2B distributors, and modern commercial offices. Businesses here rely heavily on sharp product visuals to convince architects, contractors, and property owners before booking a showroom visit.',
+      'A frequent revenue leak occurs when visual catalog pages serve unoptimized high-resolution photos that take over 4 seconds to render on cellular networks. Paid search and social ad budgets erode rapidly when prospects bounce before seeing material finishes or tapping the official WhatsApp inquiry button.',
+      'Inside the back office of Alam Sutera distributors and commercial offices, finance staff routinely spend dozens of hours each week re-typing supplier invoices, delivery notes, and tax receipts into spreadsheets. Deploying human-in-the-loop Internal AI invoice extraction accelerates reconciliation while keeping human verification over every financial entry.',
     ],
     typicalBusinessMixId: [
-      'Klinik kesehatan, gigi, dan estetika di koridor komersial Alam Sutera',
-      'Kafe dan restoran yang membutuhkan halaman menu, reservasi meja, dan pesanan acara',
-      'Jasa profesional, kantor konsultan, dan agen properti di kawasan perkantoran',
-      'Kontraktor renovasi, studio interior, dan toko online di sekitar kawasan permukiman',
+      'Showroom material bangunan, keramik, marmer, pencahayaan, dan furnitur di koridor Alam Sutera',
+      'Distributor B2B alat teknik, perlengkapan komersial, dan grosir proyek konstruksi',
+      'Studio desain interior, kontraktor fit-out, dan agensi properti komersial Alam Sutera',
+      'Kantor komersial dan perusahaan perdagangan menengah dengan volume invoice harian tinggi',
     ],
     typicalBusinessMixEn: [
-      'Health, dental, and aesthetic clinics along Alam Sutera commercial corridors',
-      'Cafes and restaurants needing menu pages, table reservations, and event booking flows',
-      'Professional services, consulting offices, and property agencies in office districts',
-      'Renovation contractors, interior studios, and online shops around residential neighborhoods',
+      'Building material, marble, lighting, sanitary, and furniture showrooms along Alam Sutera',
+      'B2B technical equipment distributors, commercial suppliers, and construction wholesalers',
+      'Interior design studios, commercial fit-out contractors, and property brokerages in Alam Sutera',
+      'Commercial offices and mid-sized trading firms processing high daily supplier invoice volumes',
     ],
     scenarios: [
       {
         serviceSlug: 'pembuatan-website',
         serviceLabelId: 'Pembuatan Website',
         serviceLabelEn: 'Website Development',
-        titleId: 'Website katalog layanan dan konsultasi awal untuk studio desain interior',
-        titleEn: 'Service catalog and initial consultation website for an interior studio',
-        businessTypeId: 'Kontraktor dan studio interior di Alam Sutera',
-        businessTypeEn: 'Contractor and interior studio in Alam Sutera',
+        titleId: 'Website katalog visual <2 detik untuk showroom material dan studio interior',
+        titleEn: 'Sub-2-second visual catalog website for material showrooms and interior studios',
+        businessTypeId: 'Showroom material & interior di Alam Sutera',
+        businessTypeEn: 'Material & interior showroom in Alam Sutera',
         narrativeId:
-          'Pemilik rumah dan ruang usaha di Alam Sutera biasanya ingin mempelajari alur kerja desain, cakupan pengerjaan, dan estimasi anggaran awal sebelum menjadwalkan diskusi. Kami membangun website yang cepat di HP dengan ringkasan tahapan kerja dan tombol konsultasi WhatsApp.',
+          'Arsitek dan pemilik properti perlu melihat tekstur produk, dimensi spesifikasi, serta inspirasi aplikasi ruang secara jernih di layar ponsel. Kami merancang katalog visual sub-2 detik dengan optimasi aset dinamis yang langsung menghubungkan setiap SKU atau koleksi ke pesan konsultasi WhatsApp tim sales Anda.',
         narrativeEn:
-          'Home and business owners in Alam Sutera usually want to review design workflows, work scopes, and initial budget ranges before scheduling a discussion. We build a fast mobile website outlining work stages and a direct WhatsApp consultation button.',
-      },
-      {
-        serviceSlug: 'ai-agent',
-        serviceLabelId: 'AI Agent',
-        serviceLabelEn: 'AI Agent',
-        titleId: 'Pencatatan jadwal perawatan klinik dan pengingat otomatis pasien',
-        titleEn: 'Clinic treatment scheduling and automated patient reminders',
-        businessTypeId: 'Klinik di koridor komersial Alam Sutera',
-        businessTypeEn: 'Clinic in an Alam Sutera commercial corridor',
-        narrativeId:
-          'Pasien sering mengirim pesan di luar jam operasional untuk menanyakan ketersediaan slot tindakan akhir pekan. AI agent WhatsApp menjelaskan pilihan perawatan, mengecek kalender klinik, mencatat booking pasien, dan menyerahkan konsultasi khusus ke admin manusia.',
-        narrativeEn:
-          'Patients often message after hours to check weekend treatment slot availability. A WhatsApp AI agent explains treatment options, checks the clinic calendar, records the booking, and hands specialized questions over to human staff.',
-      },
-      {
-        serviceSlug: 'software-custom',
-        serviceLabelId: 'Software Custom',
-        serviceLabelEn: 'Custom Software',
-        titleId: 'Sistem pelacakan komisi dan tahapan prospek untuk agensi properti',
-        titleEn: 'Commission and lead stage tracker for a property agency',
-        businessTypeId: 'Properti di Alam Sutera',
-        businessTypeEn: 'Property agency in Alam Sutera',
-        narrativeId:
-          'Ketika beberapa agen pemasaran menangani puluhan prospek survei unit secara bersamaan, catatan tindak lanjut di spreadsheet pribadi sering tumpang tindih. Kami merancang web app terpusat untuk memantau status tiap calon pembeli, jadwal survei, dan perhitungan bagi hasil.',
-        narrativeEn:
-          'When multiple marketing agents handle dozens of unit viewing prospects simultaneously, follow-up notes in personal spreadsheets easily overlap. We build a centralized web app to track buyer stages, viewing schedules, and commission calculations.',
+          'Architects and property owners need crystal-clear material textures, dimensional specs, and project galleries on their phones. We build sub-2-second visual catalogs with adaptive image pipelines linking every SKU or collection directly into pre-formatted WhatsApp consultations.',
       },
       {
         serviceSlug: 'otomasi-workflow',
         serviceLabelId: 'Otomasi Workflow',
         serviceLabelEn: 'Workflow Automation',
-        titleId: 'Otomasi reservasi grup restoran ke lembar persiapan dapur',
-        titleEn: 'Automated group dining reservations synced to kitchen prep sheets',
-        businessTypeId: 'Kafe dan restoran di Alam Sutera',
-        businessTypeEn: 'Cafe and restaurant in Alam Sutera',
+        titleId: 'Ekstraksi invoice dan surat jalan human-in-the-loop untuk distributor B2B',
+        titleEn: 'Human-in-the-loop invoice and delivery-note extraction for B2B distributors',
+        businessTypeId: 'Distributor B2B & kantor komersial di Alam Sutera',
+        businessTypeEn: 'B2B distributor & commercial office in Alam Sutera',
         narrativeId:
-          'Pesanan meja untuk acara kantor atau keluarga biasanya disertai pilihan menu pre-order yang harus disalin manual oleh kasir ke bagian dapur. Otomasi workflow merekap daftar menu pilihan tamu secara otomatis ke lembar kerja dapur begitu uang muka terkonfirmasi.',
+          'Alih-alih mengetik ulang nomor faktur, daftar SKU, nominal tagihan, dan tanggal jatuh tempo dari PDF atau foto surat jalan, sistem Internal AI mengekstrak seluruh kolom ke tampilan verifikasi. Staf keuangan Anda cukup memeriksa angka yang ditandai lalu menyetujui sinkronisasi otomatis ke lembar pembukuan.',
         narrativeEn:
-          'Group table bookings for office or family gatherings usually include pre-order menu selections that cashiers must copy manually for the kitchen. Workflow automation compiles guest menu choices directly into the kitchen prep sheet once the deposit is confirmed.',
+          'Instead of manually re-keying invoice numbers, SKU tables, totals, and due dates from PDFs or delivery-note photos, an Internal AI pipeline extracts every field into a review screen. Your finance staff simply verify flagged items and approve one-click ledger posting.',
+      },
+      {
+        serviceSlug: 'ai-agent',
+        serviceLabelId: 'AI Agent',
+        serviceLabelEn: 'AI Agent',
+        titleId: 'Asisten WhatsApp cek stok SKU showroom dan jadwal kunjungan klien B2B',
+        titleEn: 'WhatsApp assistant for showroom SKU stock checks and B2B appointment booking',
+        businessTypeId: 'Showroom & distributor di Alam Sutera',
+        businessTypeEn: 'Showroom & distributor in Alam Sutera',
+        narrativeId:
+          'Pertanyaan kontraktor mengenai ketersediaan stok material, ukuran kemasan, atau jadwal kunjungan showroom sering masuk di luar jam kerja. AI agent WhatsApp membaca daftar produk resmi, menjawab spesifikasi teknis sesuai dokumen katalog, dan mengunci jadwal kunjungan bersama sales representatif Anda.',
+        narrativeEn:
+          'Contractor questions about material stock, packaging dimensions, or showroom viewing slots frequently arrive after hours. A WhatsApp AI agent references official catalog sheets, answers verified technical specs, and schedules showroom visits directly with your sales representatives.',
+      },
+      {
+        serviceSlug: 'software-custom',
+        serviceLabelId: 'Software Custom',
+        serviceLabelEn: 'Custom Software',
+        titleId: 'Portal pemantauan penawaran proyek, termin pembayaran, dan komisi tim sales',
+        titleEn: 'Project quotation, payment milestone, and sales commission tracking portal',
+        businessTypeId: 'Kantor komersial & agensi B2B di Alam Sutera',
+        businessTypeEn: 'Commercial office & B2B agency in Alam Sutera',
+        narrativeId:
+          'Ketika beberapa sales eksekutif menangani puluhan penawaran proyek sekaligus, pelacakan revisi kuotasi dan termin penagihan di spreadsheet terpisah rawan tumpang tindih. Kami merancang aplikasi web terpusat agar manajemen memantau pipeline penawaran, status pengiriman, dan rekap komisi secara transparan.',
+        narrativeEn:
+          'When multiple sales executives manage dozens of commercial quotations simultaneously, tracking quote revisions and payment milestones across personal spreadsheets leads to errors. We build a centralized web portal giving management live visibility into pipeline stages, dispatch statuses, and commissions.',
       },
     ],
     howWeWorkHeadingId: 'Cara kami bekerja dengan klien di Alam Sutera',
     howWeWorkHeadingEn: 'How we work with clients in Alam Sutera',
     howWeWorkParagraphsId: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan. Diskusi harian, peninjauan prototipe, dan pengujian sistem bersama klien di kawasan Alam Sutera dijalankan secara online melalui WhatsApp dan video call.',
-      'Untuk klien di sekitar perbatasan Tangerang Selatan, pertemuan tatap muka di area Tangerang Selatan juga dapat dijadwalkan sesuai kesepakatan bersama. Empat langkah kerja kami menjaga pengerjaan tetap transparan dari awal hingga rilis.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan yang terhubung langsung dengan koridor Alam Sutera. Diskusi arsitektur katalog, pengujian akurasi ekstraksi invoice, dan tinjauan prototipe dijalankan secara efisien lewat WhatsApp dan video call.',
+      'Apabila tim manajemen atau showroom Anda memerlukan pertemuan tatap muka di area Tangerang Selatan untuk membedah alur dokumen dan katalog produk, jadwal dapat disepakati bersama. Chesta Azka dan Zeeshan menangani langsung keempat tahapan kerja berikut.',
     ],
     howWeWorkParagraphsEn: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang. Daily discussions, prototype reviews, and system testing with clients in the Alam Sutera area run online via WhatsApp and video call.',
-      'For clients near the South Tangerang border, in-person meetings in the South Tangerang area can also be scheduled by agreement. Our four-step process keeps development transparent from start to launch.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang, directly connected to the Alam Sutera corridor. Catalog architecture reviews, invoice extraction accuracy tests, and prototype demos run smoothly via WhatsApp and video call.',
+      'Whenever your showroom or commercial leadership prefers an in-person scoping meeting in South Tangerang to examine product catalogs and document workflows, sessions can be scheduled by agreement. Chesta Azka and Zeeshan lead all four stages directly.',
     ],
     processStepsId: [
       {
         stepNumber: '1',
         title: 'Audit gratis (30 menit)',
         sentence:
-          'Kami membedah kebutuhan website atau kendala operasional bisnismu di Alam Sutera sebelum kamu membayar apa pun.',
+          'Kami memeriksa kecepatan halaman katalog visual, alur prospek showroom, atau volume input invoice manual perusahaan Anda di Alam Sutera tanpa biaya awal.',
       },
       {
         stepNumber: '2',
         title: 'Rancang dan prototipe',
         sentence:
-          'Kamu meninjau susunan halaman, alur percakapan AI agent, atau tampilan layar sistem sebelum dibangun penuh.',
+          'Tim Anda meninjau struktur navigasi katalog, skema kolom ekstraksi invoice, serta titik persetujuan manusia sebelum pembangunan penuh.',
       },
       {
         stepNumber: '3',
         title: 'Bangun dan uji',
         sentence:
-          'Sistem dibangun dan diuji langsung di layar HP serta skenario kerja nyata bersama timmu.',
+          'Sistem dibangun dan diuji langsung menggunakan sampel foto produk dan sampel invoice nyata bersama tim pemasaran serta keuangan Anda.',
       },
       {
         stepNumber: '4',
-        title: 'Rilis dan rawat',
+        title: 'Rilis dan serah terima',
         sentence:
-          'Halaman atau aplikasi tayang di atas domain dan akun milikmu sendiri, disertai opsi pemantauan berkala.',
+          'Website dan alur otomasi tayang di atas domain serta infrastruktur milik perusahaan Anda sendiri disertai dokumentasi lengkap.',
       },
     ],
     processStepsEn: [
@@ -161,71 +161,99 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
         stepNumber: '1',
         title: 'Free audit (30 minutes)',
         sentence:
-          'We review your website needs or operational bottlenecks in Alam Sutera before you pay anything.',
+          'We inspect your visual catalog speed, showroom lead capture, or manual invoice processing volume in Alam Sutera at zero upfront cost.',
       },
       {
         stepNumber: '2',
         title: 'Design and prototype',
         sentence:
-          'You review the page structure, AI agent conversation flow, or system screen designs before full build begins.',
+          'Your team reviews catalog taxonomy, invoice extraction field mapping, and human-approval checkpoints before full development begins.',
       },
       {
         stepNumber: '3',
         title: 'Build and test',
         sentence:
-          'The system is built and tested directly on mobile screens and practical daily scenarios with your team.',
+          'We engineer and validate the platform using real product photography and sample supplier invoices alongside your sales and finance teams.',
       },
       {
         stepNumber: '4',
-        title: 'Launch and maintain',
+        title: 'Launch and handover',
         sentence:
-          'Your website or app launches on your own domain and accounts, with optional ongoing monitoring.',
+          'Your catalog website and automation pipelines launch on your own domain and accounts complete with practical documentation.',
       },
     ],
     servicesIntroId:
-      'Empat layanan yang dapat disesuaikan dengan prioritas bisnismu di kawasan Alam Sutera:',
+      'Empat layanan utama yang dirancang khusus untuk kebutuhan distributor B2B, showroom material/interior, dan kantor komersial di kawasan Alam Sutera:',
     servicesIntroEn:
-      'Four services tailored to your business priorities in the Alam Sutera area:',
+      'Four core services built specifically for B2B distributors, material/interior showrooms, and commercial offices in Alam Sutera:',
     faqsId: [
       {
-        question: 'Apakah CHESTAADOTCOM memiliki kantor cabang di Alam Sutera?',
+        question: 'Bagaimana showroom material dan studio interior di Alam Sutera menjaga foto katalog tetap tajam sekaligus muat di bawah 2 detik?',
         answer:
-          'Tidak, CHESTAADOTCOM berbasis di BSD, Tangerang Selatan. Kami melayani bisnis di Alam Sutera secara online lewat WhatsApp dan video call, serta dapat bertemu tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+          'Kami menerapkan kompresi format modern, ukuran responsif per layar ponsel, dan prioritas gambar utama agar foto tekstur material tetap tajam tanpa membebani jaringan seluler. Teknik ini kami uraikan pada panduan website katalog visual cepat untuk bisnis B2B serta dibuktikan pada studi kasus Rumah Tropis untuk meningkatkan konversi konsultasi WhatsApp.',
+        linkLabel: 'Baca panduan website katalog visual <2 detik',
+        linkHref: '/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b',
       },
       {
-        question: 'Berapa biaya pembuatan website dibanding pembuatan AI agent di Alam Sutera?',
+        question: 'Apakah sistem ekstraksi invoice AI aman digunakan oleh tim keuangan distributor B2B di Alam Sutera?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit sesuai tool dan aturan bisnismu.',
+          'Ya, karena kami menerapkan prinsip human-in-the-loop secara ketat. Sistem Internal AI mengekstrak nomor faktur, baris barang, dan nominal dari PDF atau foto dokumen ke draf validasi, lalu staf keuangan Anda memverifikasi sebelum data masuk pembukuan. Arsitektur pengamanannya dijelaskan lengkap pada panduan Internal AI otomasi administrasi dan SOP kami.',
+        linkLabel: 'Pelajari panduan Internal AI & ekstraksi invoice',
+        linkHref: '/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis',
       },
       {
-        question: 'Apakah saya bisa mengelola konten atau melihat log AI agent sendiri nantinya?',
+        question: 'Bagaimana estimasi biaya dan acuan studi kasus nyata untuk bisnis komersial di koridor Alam Sutera?',
         answer:
-          'Bisa. Seluruh akses domain, hosting, dan log tindakan sistem berada di bawah kendalimu sendiri, dan kami menyertakan panduan pemakaian saat serah terima.',
+          'Seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan. Perusahaan properti, interior, dan showroom di Alam Sutera dapat meninjau studi kasus Rumah Tropis sebagai acuan performa kecepatan halaman visual serta integrasi konsultasi WhatsApp resmi.',
+        linkLabel: 'Lihat studi kasus Rumah Tropis',
+        linkHref: '/id/portfolio/rumah-tropis',
       },
     ],
     faqsEn: [
       {
-        question: 'Does CHESTAADOTCOM have a branch office in Alam Sutera?',
+        question: 'How can material showrooms and interior studios in Alam Sutera keep high-resolution catalogs loading under 2 seconds?',
         answer:
-          'No, CHESTAADOTCOM is based in BSD, South Tangerang. We serve businesses in Alam Sutera online via WhatsApp and video call, and can meet in person in the South Tangerang area by agreement.',
+          'We combine next-generation image compression, responsive mobile viewports, and Largest Contentful Paint prioritization so material textures stay crisp without slowing cellular connections. Detailed in our sub-2-second visual catalog guide and demonstrated by the Rumah Tropis case study, this architecture prevents paid ad drop-offs and guides buyers straight into WhatsApp consultations.',
+        linkLabel: 'Read our sub-2-second visual catalog guide',
+        linkHref: '/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b',
       },
       {
-        question: 'How does website pricing compare to AI agent pricing in Alam Sutera?',
+        question: 'Is AI invoice extraction safe for B2B distributor finance teams operating in Alam Sutera?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit based on your tools and business rules.',
+          'Yes, because every pipeline enforces strict human-in-the-loop verification. Our Internal AI extracts invoice numbers, line items, and totals from supplier PDFs or photos into a structured review queue, where your finance team approves entries before ledger posting. Full guardrails are explained in our Internal AI admin and invoice automation guide.',
+        linkLabel: 'Read our Internal AI & invoice automation guide',
+        linkHref: '/en/blog/internal-ai-for-admin-invoice-and-sop-automation',
       },
       {
-        question: 'Can I manage my content or inspect AI agent logs myself after launch?',
+        question: 'How are scope estimation and real benchmark references structured for commercial firms in Alam Sutera?',
         answer:
-          'Yes. All domain access, hosting accounts, and system action logs remain under your control, and we provide clear usage guidance at handoff.',
+          'Every project is Tailored to Business Scale, with exact deliverables and milestones scoped after a free 30-minute audit directly with Chesta Azka and Zeeshan. Commercial offices, interior studios, and showrooms in Alam Sutera can review our Rumah Tropis case study as a live benchmark for sub-2-second visual catalog architecture.',
+        linkLabel: 'Explore the Rumah Tropis case study',
+        linkHref: '/en/portfolio/rumah-tropis',
       },
     ],
-    ctaHeadingId: 'Mulai dengan audit gratis 30 menit untuk bisnismu di Alam Sutera',
-    ctaHeadingEn: 'Start with a free 30-minute audit for your business in Alam Sutera',
+    ctaHeadingId: 'Mulai dengan audit gratis 30 menit untuk showroom atau kantor B2B Anda di Alam Sutera',
+    ctaHeadingEn: 'Start with a free 30-minute audit for your Alam Sutera showroom or B2B office',
     ctaBodyId:
-      'Ceritakan kebutuhan website, AI agent, atau sistem operasional bisnismu di Alam Sutera lewat WhatsApp bersama Chesta Azka dan Zeeshan.',
+      'Hubungi kami lewat WhatsApp untuk memetakan katalog visual sub-2 detik, ekstraksi invoice human-in-the-loop, atau otomasi B2B perusahaan Anda di Alam Sutera.',
     ctaBodyEn:
-      'Tell us about your website, AI agent, or operational software needs in Alam Sutera via WhatsApp with Chesta Azka and Zeeshan.',
+      'Reach out on WhatsApp to scope a sub-2-second visual catalog, human-in-the-loop invoice extraction, or B2B automation for your Alam Sutera business.',
+    localB2BContext: {
+      corridorFocusId:
+        'Koridor bisnis perbatasan Tangerang Selatan–Kota Tangerang di Alam Sutera yang dipenuhi distributor B2B, showroom material bangunan dan interior, serta kantor komersial',
+      corridorFocusEn:
+        'Commercial corridors on the South Tangerang–Tangerang City border in Alam Sutera dense with B2B distributors, building material and interior showrooms, and commercial offices',
+      industryScenarioId:
+        'Distributor B2B, showroom material/interior, dan kantor komersial di Alam Sutera menghadapi dua hambatan utama: katalog visual berat yang menggerus konversi iklan di ponsel serta tingginya jam kerja manual untuk input invoice supplier dan surat jalan.',
+      industryScenarioEn:
+        'B2B distributors, material/interior showrooms, and commercial offices in Alam Sutera face two primary hurdles: heavy visual catalogs eroding mobile ad ROI and heavy manual admin hours spent re-typing supplier invoices and delivery notes.',
+      rumahTropisReferenceId:
+        'Studi kasus Rumah Tropis (/id/portfolio/rumah-tropis) menjadi acuan performa katalog visual <2 detik bagi showroom dan studio interior di Alam Sutera, dilengkapi arsitektur ekstraksi invoice human-in-the-loop untuk tim back-office.',
+      rumahTropisReferenceEn:
+        'The Rumah Tropis case study (/en/portfolio/rumah-tropis) provides a live sub-2-second visual catalog benchmark for Alam Sutera showrooms and interior studios, paired with human-in-the-loop invoice extraction for back-office teams.',
+      primaryCaseStudySlug: 'rumah-tropis',
+      recommendedServices: ['pembuatan-website', 'otomasi-workflow', 'ai-agent'],
+    },
   },
 
   // 9. BINTARO (Kawasan perbatasan Tangsel & Jaksel, Wave 1 Live)
@@ -242,145 +270,145 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
     hasServiceAreaPages: false,
     nearbySlugs: ['pondok-aren', 'jurang-mangu', 'ciputat', 'lebak-bulus', 'tangerang-selatan'],
     factsSummaryId:
-      'Kawasan di perbatasan Tangerang Selatan dan Jakarta Selatan dengan kawasan permukiman dan koridor komersial.',
+      'Kawasan matang di perbatasan Tangerang Selatan dan Jakarta Selatan yang menjadi pusat klinik kesehatan/estetika, firma arsitektur & desain-bangun, serta lembaga pendidikan unggulan.',
     factsSummaryEn:
-      'An area on the border of South Tangerang and South Jakarta with residential neighborhoods and commercial corridors.',
+      'An established corridor bordering South Tangerang and South Jakarta home to health and aesthetic clinics, architecture and design-build firms, and premier educational institutions.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di kawasan Bintaro. Cepat di HP, mulai Rp1.200.000, audit gratis 30 menit.',
+      'Jasa website arsitektur <2 detik, kualifikasi WhatsApp 24/7, dan laporan cabang di Bintaro. Solusi terukur sesuai skala bisnis dengan audit gratis 30 menit.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and business automation in the Bintaro area. Fast mobile pages from IDR 1.2M, free 30m audit.',
+      'Sub-2s architecture & clinic websites, 24/7 WhatsApp qualification, and branch reporting in Bintaro. Tailored to business scale with a free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di kawasan Bintaro di perbatasan Tangerang Selatan dan Jakarta Selatan. Cocok bagi klinik, kafe dan restoran, kontraktor, bimbel, properti, maupun jasa profesional. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM membangun website portofolio sub-2 detik bergaya Rumah Tropis, kualifikasi prospek WhatsApp 24/7, dan sistem laporan cabang terpusat bagi klinik kesehatan/estetika, firma arsitek/desain-bangun, serta lembaga pendidikan di Bintaro. Seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in the Bintaro area on the border of South Tangerang and South Jakarta. Built for clinics, cafes and restaurants, contractors, tutoring centers, property, and professional services. Websites start at IDR 1,200,000.',
+      'Operating from BSD, South Tangerang, CHESTAADOTCOM delivers Rumah Tropis-grade sub-2-second websites, 24/7 WhatsApp lead qualification, and centralized multi-branch reporting for health and aesthetic clinics, architecture and design-build firms, and educational institutions across Bintaro. Every engagement is Tailored to Business Scale and scoped after a free 30-minute audit.',
     cekCepatId: {
       cocokKalau:
-        'Bisnismu di kawasan Bintaro ingin mengubah pengunjung pencari lokal menjadi pesan WhatsApp yang terarah, mengotomasi penjadwalan janji temu, atau merapikan pencatatan tim.',
+        'Klinik kesehatan/estetika, firma arsitektur & desain-bangun, atau lembaga pendidikan Anda di Bintaro membutuhkan portofolio cepat di ponsel, penyaringan chat WhatsApp 24/7, serta laporan operasional lintas cabang.',
       mulaiDari:
-        'Audit gratis 30 menit untuk memetakan halaman web yang ada dan alur kerja harian yang masih dikerjakan secara manual.',
+        'Audit gratis 30 menit untuk mengevaluasi kecepatan website, rasio respons chat di luar jam operasional, dan rekap kinerja cabang tim Anda.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai kompleksitas fitur, jumlah tool, dan aturan operasional.',
+        'Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit sesuai jumlah layanan, cabang, dan aturan kualifikasi AI.',
     },
     cekCepatEn: {
       cocokKalau:
-        'Your business in the Bintaro area wants to turn local search visitors into structured WhatsApp inquiries, automate appointment scheduling, or clean up team records.',
+        'Your health/aesthetic clinic, architecture/design-build studio, or school in Bintaro needs a crisp mobile portfolio, 24/7 WhatsApp lead qualification, and consolidated branch reporting.',
       mulaiDari:
-        'A free 30-minute audit to map out your existing webpages and daily workflows that are still handled manually.',
+        'A free 30-minute audit to evaluate website load times, after-hours WhatsApp response speed, and multi-branch reporting gaps across your team.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on feature complexity, connected tools, and operational rules.',
+        'Tailored to Business Scale, scoped after a free 30-minute audit based on service pages, branch count, and AI qualification guardrails.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Bintaro butuh ini',
     whyNeedHeadingEn: 'Why businesses in Bintaro need this',
     whyNeedParagraphsId: [
-      'Bintaro merupakan kawasan yang membentang di perbatasan Tangerang Selatan dan Jakarta Selatan, memadukan kawasan permukiman yang matang dengan koridor komersial. Di kawasan ini, umumnya beroperasi beragam klinik kesehatan dan perawatan, kafe dan restoran, kontraktor renovasi, bimbel, jasa profesional, agen properti, serta toko online.',
-      'Warga di kawasan permukiman Bintaro biasanya mengutamakan kenyamanan dan kejelasan informasi saat mencari penyedia jasa lewat HP. Ketika sebuah klinik, studio kontraktor, atau tempat kursus memiliki halaman web yang cepat dibuka dan mencantumkan penjelasan layanan serta kisaran biaya dengan jujur, calon pelanggan umumnya lebih yakin untuk langsung menghubungi.',
-      'Selain itu, banyak usaha di Bintaro biasanya menerima chat pelanggan di jam pulang kerja atau akhir pekan. Menerapkan AI agent WhatsApp untuk menjawab pertanyaan berulang dan mencatat jadwal ke kalender, ditambah otomasi workflow untuk rekap harian, membantu tim melayani pelanggan tanpa ada pesan yang terlewat.',
+      'Kawasan Bintaro yang membentang di perbatasan Tangerang Selatan dan Jakarta Selatan memiliki segmen pelanggan berstandar tinggi yang rutin memilih klinik kesehatan dan estetika, firma arsitektur serta desain-bangun (design-build), maupun lembaga pendidikan terkemuka. Kepercayaan awal terhadap kualitas layanan di Bintaro sangat dipengaruhi oleh kecepatan dan kerapian presentasi digital saat diakses lewat ponsel.',
+      'Pada studi kasus unggulan kami Rumah Tropis yang melayani koridor Bintaro dan Tangerang Selatan, kami membuktikan bahwa katalog hunian dan karya arsitektur beresolusi tinggi tetap dapat terbuka di bawah 2 detik tanpa mengurangi ketajaman visual. Ketika calon klien atau pasien sudah yakin dari halaman web, tantangan berikutnya adalah menangani pertanyaan jadwal tindakan, survei proyek, atau pendaftaran kelas yang kerap masuk di malam hari dan akhir pekan.',
+      'Menggabungkan arsitektur web cepat dengan AI agent kualifikasi WhatsApp 24/7 serta modul laporan cabang terpusat memungkinkan manajemen klinik, studio arsitektur, dan yayasan pendidikan di Bintaro menangkap setiap prospek bernilai tinggi sekaligus memantau kinerja harian seluruh unit usaha dari satu layar.',
     ],
     whyNeedParagraphsEn: [
-      'Bintaro is an area spanning the border of South Tangerang and South Jakarta, combining established residential neighborhoods with active commercial corridors. Businesses operating here commonly include healthcare and aesthetic clinics, cafes and restaurants, renovation contractors, tutoring centers, professional services, property agencies, and online shops.',
-      'Residents across Bintaro neighborhoods typically prioritize clarity and convenience when searching for service providers on their phones. When a clinic, contractor studio, or course center has a fast webpage presenting clear service details and honest starting price ranges, prospective customers are much more confident to reach out.',
-      'Additionally, many businesses in Bintaro receive customer messages during evening commute hours or over the weekend. Deploying a WhatsApp AI agent to answer recurring questions and book calendar slots, paired with workflow automation for daily summaries, helps your team serve customers without dropping inquiries.',
+      'Spanning the border of South Tangerang and South Jakarta, Bintaro serves discerning residents and corporate families seeking specialist health and aesthetic clinics, architecture and design-build studios, and leading educational institutions. First impressions in Bintaro depend heavily on how fast and refined your digital presence feels on a smartphone.',
+      'In our flagship Rumah Tropis case study serving the Bintaro and South Tangerang corridor, we demonstrated that high-resolution residential and architectural galleries can load under 2 seconds on cellular networks without compromising visual clarity. Once prospects are convinced on the page, the next hurdle is capturing treatment, site-survey, or enrollment chats arriving after hours and on weekends.',
+      'Pairing sub-2-second web engineering with 24/7 WhatsApp qualification AI agents and centralized branch reporting lets Bintaro clinic directors, architecture partners, and school administrators capture high-intent inquiries continuously while monitoring multi-branch performance on one screen.',
     ],
     typicalBusinessMixId: [
-      'Klinik kesehatan, gigi, dan perawatan di kawasan permukiman serta koridor komersial Bintaro',
-      'Kafe, restoran, dan toko roti/kuliner yang melayani pesanan warga sekitar',
-      'Kontraktor renovasi rumah, studio arsitektur, dan agen properti di Bintaro',
-      'Bimbel, kursus privat, jasa profesional, dan toko online',
+      'Klinik kesehatan spesialis, klinik gigi keluarga, dan klinik estetika multi-cabang di Bintaro',
+      'Firma arsitektur, kontraktor desain-bangun (design-build), dan studio interior hunian',
+      'Sekolah swasta, lembaga pendidikan terpadu, dan pusat kursus unggulan di koridor Bintaro',
+      'Kantor jasa profesional dan perusahaan pengelola properti di perbatasan Tangsel–Jakarta Selatan',
     ],
     typicalBusinessMixEn: [
-      'Health, dental, and care clinics across Bintaro residential areas and commercial corridors',
-      'Cafes, restaurants, and food businesses serving neighborhood dine-in and delivery orders',
-      'Home renovation contractors, architecture studios, and property agencies in Bintaro',
-      'Tutoring centers, private courses, professional services, and online shops',
+      'Specialist medical, family dental, and multi-branch aesthetic clinics across Bintaro',
+      'Architecture firms, design-build contractors, and residential interior studios',
+      'Private schools, integrated educational foundations, and premier learning centers in Bintaro',
+      'Professional service offices and property management firms on the South Tangerang–South Jakarta border',
     ],
     scenarios: [
       {
         serviceSlug: 'pembuatan-website',
         serviceLabelId: 'Pembuatan Website',
         serviceLabelEn: 'Website Development',
-        titleId: 'Website jadwal praktik dan rincian layanan untuk klinik gigi keluarga',
-        titleEn: 'Practice schedule and treatment guide website for a family dental clinic',
-        businessTypeId: 'Klinik di kawasan Bintaro',
-        businessTypeEn: 'Clinic in the Bintaro area',
+        titleId: 'Portofolio arsitektur dan layanan klinik sub-2 detik bergaya Rumah Tropis',
+        titleEn: 'Rumah Tropis-grade sub-2-second portfolio and clinic treatment website',
+        businessTypeId: 'Firma arsitek & klinik estetika di Bintaro',
+        businessTypeEn: 'Architecture firm & aesthetic clinic in Bintaro',
         narrativeId:
-          'Keluarga di kawasan permukiman Bintaro umumnya mencari informasi jadwal dokter gigi, penjelasan tindakan perawatan anak maupun dewasa, serta kisaran biaya sebelum membuat janji. Kami merancang website statis yang ringan di HP dengan tombol booking WhatsApp per jenis perawatan.',
+          'Calon klien desain-bangun maupun pasien klinik estetika di Bintaro ingin meninjau dokumentasi karya, profil dokter atau arsitek, serta tahapan layanan secara instan di ponsel. Kami membangun arsitektur web sub-2 detik dengan navigasi yang bersih dan tombol konsultasi WhatsApp resmi per kategori layanan.',
         narrativeEn:
-          'Families in Bintaro residential neighborhoods usually look up dentist hours, child and adult treatment explanations, and fee ranges before booking. We build a fast mobile website with direct WhatsApp booking buttons per treatment type.',
+          'Design-build clients and aesthetic clinic patients in Bintaro expect instant mobile access to project galleries, doctor or architect profiles, and clear treatment pathways. We build sub-2-second websites with refined navigation and dedicated official WhatsApp consultation triggers per service line.',
       },
       {
         serviceSlug: 'ai-agent',
         serviceLabelId: 'AI Agent',
         serviceLabelEn: 'AI Agent',
-        titleId: 'Asisten WhatsApp untuk pemesanan kue custom dan reservasi kafe',
-        titleEn: 'WhatsApp assistant for custom cake orders and cafe reservations',
-        businessTypeId: 'Kafe dan kuliner di Bintaro',
-        businessTypeEn: 'Cafe and bakery business in Bintaro',
+        titleId: 'Kualifikasi prospek WhatsApp 24/7 untuk booking klinik dan survei desain-bangun',
+        titleEn: '24/7 WhatsApp lead qualification for clinic bookings and design-build surveys',
+        businessTypeId: 'Klinik kesehatan/estetika & studio arsitek di Bintaro',
+        businessTypeEn: 'Health/aesthetic clinic & architecture studio in Bintaro',
         narrativeId:
-          'Usaha kuliner dan kafe sering menghabiskan waktu panjang di chat untuk menanyakan tanggal ambil pesanan, ukuran, serta tulisan kartu ucapan. AI agent mengumpulkan seluruh detail pesanan secara berurutan, mengecek kuota produksi harian di tabel, dan meneruskan pesanan siap bayar ke kasir.',
+          'Pesan pasien menanyakan jadwal dokter akhir pekan atau calon klien menanyakan alur renovasi rumah sering masuk setelah jam kerja resepsionis berakhir. AI agent WhatsApp menyaring kebutuhan utama, mengecek ketersediaan jadwal kalender, dan menyerahkan ringkasan prospek terverifikasi kepada tim Anda pada pagi hari.',
         narrativeEn:
-          'Cafes and bakeries often spend long chat threads asking for pickup dates, sizes, and greeting card notes. An AI agent gathers all order details step by step, checks daily production quotas on the sheet, and forwards ready-to-pay orders to the cashier.',
+          'Patient messages about weekend doctor slots or homeowner inquiries for renovation surveys routinely arrive after reception closes. A WhatsApp AI agent qualifies core requirements, checks live calendar openings, and hands verified prospect briefs to your front desk or senior architect.',
       },
       {
         serviceSlug: 'software-custom',
         serviceLabelId: 'Software Custom',
         serviceLabelEn: 'Custom Software',
-        titleId: 'Aplikasi pemantauan tiket perbaikan dan jadwal teknisi properti',
-        titleEn: 'Maintenance ticket and technician dispatch app for property management',
-        businessTypeId: 'Properti dan kontraktor di Bintaro',
-        businessTypeEn: 'Property and maintenance contractor in Bintaro',
+        titleId: 'Dashboard laporan cabang terpusat untuk klinik multi-lokasi dan lembaga pendidikan',
+        titleEn: 'Centralized multi-branch reporting dashboard for clinics and schools',
+        businessTypeId: 'Klinik multi-cabang & lembaga pendidikan di Bintaro',
+        businessTypeEn: 'Multi-branch clinic & educational institution in Bintaro',
         narrativeId:
-          'Pengelola hunian sewa atau kontraktor pemeliharaan sering kewalahan melacak laporan perbaikan dari penghuni jika hanya mengandalkan grup chat. Kami membangun web app khusus untuk mencatat tiket keluhan, menugaskan teknisi, dan menyimpan foto sebelum-sesudah pengerjaan.',
+          'Ketika klinik atau lembaga pendidikan memiliki lebih dari satu cabang di Bintaro dan Jakarta Selatan, menyatukan laporan kunjungan harian, okupansi ruangan, serta realisasi pembayaran dari spreadsheet terpisah memakan waktu. Kami membangun aplikasi web laporan cabang agar direksi memantau metrik lintas lokasi secara real-time.',
         narrativeEn:
-          'Rental property managers and maintenance contractors easily lose track of tenant repair requests when relying only on chat groups. We build a custom web app to log maintenance tickets, assign technicians, and store before-and-after repair photos.',
+          'When clinics or schools operate multiple branches across Bintaro and South Jakarta, consolidating daily visits, room utilization, and tuition or billing totals from separate spreadsheets slows decisions. We build a unified branch reporting web app so directors review real-time metrics across every location.',
       },
       {
         serviceSlug: 'otomasi-workflow',
         serviceLabelId: 'Otomasi Workflow',
         serviceLabelEn: 'Workflow Automation',
-        titleId: 'Otomasi pengiriman pengingat kelas dan invoice bulanan kursus',
-        titleEn: 'Automated class reminders and monthly invoice delivery for courses',
-        businessTypeId: 'Bimbel dan kursus di Bintaro',
-        businessTypeEn: 'Tutoring and course center in Bintaro',
+        titleId: 'Otomasi pengingat kontrol pasien, jadwal presentasi desain, dan tagihan berkala',
+        titleEn: 'Automated patient follow-up reminders, design review alerts, and recurring billing',
+        businessTypeId: 'Klinik, firma arsitek, & lembaga pendidikan di Bintaro',
+        businessTypeEn: 'Clinics, architecture firms, & schools in Bintaro',
         narrativeId:
-          'Setiap awal bulan, admin tempat kursus biasanya membuat dan mengirim pesan tagihan satu per satu ke orang tua murid. Otomasi workflow membaca data kehadiran dari spreadsheet, menerbitkan rincian tagihan bulanan, dan mengirimkan pengingat WhatsApp secara otomatis.',
+          'Menjaga tingkat kehadiran pasien kontrol ulang, ketepatan jadwal presentasi klien desain, dan keteraturan tagihan bulanan membutuhkan tindak lanjut konsisten. Otomasi workflow mengirim pengingat WhatsApp terjadwal dari basis data operasional Anda serta menyusun ringkasan status kehadiran harian bagi kepala cabang.',
         narrativeEn:
-          'At the start of each month, course admins typically draft and send tuition messages one by one to parents. Workflow automation reads attendance data from the spreadsheet, generates monthly billing details, and sends WhatsApp reminders automatically.',
+          'Sustaining patient follow-up attendance, punctual design review meetings, and timely monthly tuition collection demands reliable reminders. Workflow automation dispatches scheduled WhatsApp alerts directly from your operational database and compiles daily attendance summaries for branch leads.',
       },
     ],
     howWeWorkHeadingId: 'Cara kami bekerja dengan klien di Bintaro',
     howWeWorkHeadingEn: 'How we work with clients in Bintaro',
     howWeWorkParagraphsId: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan. Koordinasi pengerjaan proyek bersama klien di kawasan Bintaro berlangsung secara online melalui WhatsApp dan video call agar praktis bagi waktumu.',
-      'Untuk pertemuan tatap muka di wilayah Tangerang Selatan, jadwal dapat disepakati bersama apabila kamu ingin membedah alur operasional secara langsung. Setiap proyek dijalankan bersama Chesta Azka dan Zeeshan melalui empat langkah berikut.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan yang berdekatan langsung dengan koridor Bintaro. Koordinasi harian, tinjauan prototipe visual, dan pengujian alur kualifikasi WhatsApp berjalan praktis lewat WhatsApp dan video call.',
+      'Untuk pembahasan mendalam bersama pimpinan klinik, principal arsitek, atau pengurus lembaga pendidikan di Tangerang Selatan, pertemuan tatap muka dapat dijadwalkan sesuai kesepakatan. Setiap proyek dikerjakan langsung bersama Chesta Azka dan Zeeshan dalam empat tahapan terstruktur.',
     ],
     howWeWorkParagraphsEn: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang. Project coordination with clients in the Bintaro area runs online via WhatsApp and video call so it fits conveniently into your day.',
-      'For in-person meetings within the South Tangerang area, sessions can be scheduled by agreement whenever you want to walk through operational workflows together. Every project runs with Chesta Azka and Zeeshan across four steps.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang, right next to the Bintaro corridor. Daily coordination, visual prototype reviews, and WhatsApp qualification testing run seamlessly via WhatsApp and video call.',
+      'For deeper scoping sessions with clinic directors, principal architects, or school leadership in South Tangerang, in-person meetings can be scheduled by mutual agreement. Chesta Azka and Zeeshan lead every stage directly across four milestones.',
     ],
     processStepsId: [
       {
         stepNumber: '1',
         title: 'Audit gratis (30 menit)',
         sentence:
-          'Kami membedah kebutuhan website atau alur kerja harian bisnismu di Bintaro sebelum kamu mengeluarkan biaya apa pun.',
+          'Kami meninjau kecepatan portofolio atau website klinik, alur chat WhatsApp luar jam kerja, dan kebutuhan laporan cabang Anda di Bintaro tanpa biaya awal.',
       },
       {
         stepNumber: '2',
         title: 'Rancang dan prototipe',
         sentence:
-          'Kamu meninjau susunan halaman, aturan tindakan AI agent, atau rancangan layar aplikasi sebelum dibangun penuh.',
+          'Tim Anda memverifikasi tata letak visual, skrip pagar aturan AI agent, serta indikator dashboard cabang sebelum pembangunan dimulai.',
       },
       {
         stepNumber: '3',
         title: 'Bangun dan uji',
         sentence:
-          'Sistem dibangun dan diuji langsung di layar HP serta skenario operasional nyata bersama timmu.',
+          'Sistem dibangun dan diuji coba langsung di perangkat seluler serta alur kerja resepsionis atau admin cabang Anda.',
       },
       {
         stepNumber: '4',
-        title: 'Rilis dan rawat',
+        title: 'Rilis dan serah terima',
         sentence:
-          'Halaman atau sistem tayang di atas domain dan akun milikmu sendiri, disertai opsi perawatan berkala.',
+          'Seluruh aset diluncurkan pada domain dan akun milik organisasi Anda sendiri lengkap dengan pelatihan ringkas serta opsi perawatan berkala.',
       },
     ],
     processStepsEn: [
@@ -388,71 +416,99 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
         stepNumber: '1',
         title: 'Free audit (30 minutes)',
         sentence:
-          'We review your website or daily workflow needs in Bintaro before you spend anything.',
+          'We evaluate your clinic or studio website speed, after-hours WhatsApp response flow, and branch reporting needs in Bintaro at no upfront cost.',
       },
       {
         stepNumber: '2',
         title: 'Design and prototype',
         sentence:
-          'You review the page layout, AI agent action rules, or application screen wireframes before full build begins.',
+          'Your leadership verifies visual wireframes, AI agent guardrails, and branch dashboard KPIs before full engineering begins.',
       },
       {
         stepNumber: '3',
         title: 'Build and test',
         sentence:
-          'The system is built and tested directly on mobile screens and practical operational scenarios with your team.',
+          'We build and test the platform on mobile devices and against real reception and branch administration scenarios.',
       },
       {
         stepNumber: '4',
-        title: 'Launch and maintain',
+        title: 'Launch and handover',
         sentence:
-          'Your website or system goes live on your own domain and accounts, with optional ongoing maintenance.',
+          'Everything deploys on your organization’s own domain and accounts complete with handover training and optional maintenance.',
       },
     ],
     servicesIntroId:
-      'Empat layanan utama yang dapat kamu pilih untuk mendukung bisnismu di kawasan Bintaro:',
+      'Empat layanan utama yang dapat Anda pilih untuk memperkuat akuisisi prospek dan kendali operasional cabang di kawasan Bintaro:',
     servicesIntroEn:
-      'Four core services you can choose to support your business in the Bintaro area:',
+      'Four core services designed to strengthen lead acquisition and multi-branch operational control in the Bintaro area:',
     faqsId: [
       {
-        question: 'Apakah CHESTAADOTCOM melayani bisnis di Bintaro sisi Tangerang Selatan maupun Jakarta Selatan?',
+        question: 'Apakah CHESTAADOTCOM memiliki studi kasus arsitektur web cepat di koridor Bintaro?',
         answer:
-          'Ya, dari basis kami di BSD, Tangerang Selatan, kami melayani pelaku usaha di seluruh kawasan Bintaro. Koordinasi harian berjalan online via WhatsApp dan video call, dan pertemuan tatap muka di area Tangerang Selatan bisa dijadwalkan sesuai kesepakatan.',
+          'Ya. Studi kasus unggulan kami Rumah Tropis secara langsung melayani koridor Bintaro dan Tangerang Selatan dengan arsitektur web sub-2 detik pada jaringan seluler. Pendekatan ini menjaga foto karya arsitektur dan proyek desain-bangun tetap tajam di ponsel sekaligus mengarahkan calon klien langsung ke sesi konsultasi WhatsApp resmi.',
+        linkLabel: 'Lihat studi kasus Rumah Tropis',
+        linkHref: '/id/portfolio/rumah-tropis',
       },
       {
-        question: 'Berapa kisaran biaya pembuatan website untuk bisnis di Bintaro?',
+        question: 'Bagaimana kualifikasi WhatsApp 24/7 membantu klinik estetika dan firma jasa di Bintaro tanpa menurunkan kualitas layanan?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'AI agent WhatsApp yang kami bangun bekerja dengan batas aturan resmi untuk menjawab informasi jadwal tindakan, estimasi tahapan survei, dan ketersediaan slot secara instan di luar jam operasional. Seperti dijelaskan pada panduan AI agent bisnis lokal kami, pertanyaan medis sensitif atau negosiasi proyek langsung dialihkan ke staf manusia Anda beserta ringkasannya.',
+        linkLabel: 'Baca panduan AI agent praktis bisnis lokal',
+        linkHref: '/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna',
       },
       {
-        question: 'Apakah ada biaya langganan wajib ke CHESTAADOTCOM setelah website selesai?',
+        question: 'Bagaimana klinik multi-cabang dan lembaga pendidikan di Bintaro menyatukan laporan harian beserta estimasi biayanya?',
         answer:
-          'Tidak wajib. Domain dan hosting terdaftar atas namamu sendiri, dan setelah website rilis kamu bebas memilih apakah ingin mengelola sendiri atau memakai opsi paket rawat dari kami.',
+          'Kami merancang modul laporan cabang yang terhubung langsung ke ponsel direksi sesuai pola pada panduan dashboard operasional dari HP kami, sehingga kunjungan, pembayaran, dan agenda cabang terpantau real-time. Seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan.',
+        linkLabel: 'Pelajari panduan dashboard operasional dari HP',
+        linkHref: '/id/blog/dashboard-pantau-operasional-bisnis-dari-hp',
       },
     ],
     faqsEn: [
       {
-        question: 'Does CHESTAADOTCOM serve businesses on both the South Tangerang and South Jakarta sides of Bintaro?',
+        question: 'Does CHESTAADOTCOM have a live high-speed web architecture case study serving the Bintaro corridor?',
         answer:
-          'Yes, from our base in BSD, South Tangerang, we serve business owners across the entire Bintaro area. Daily coordination runs online via WhatsApp and video call, and in-person meetings in the South Tangerang area can be scheduled by agreement.',
+          'Yes. Our flagship Rumah Tropis case study directly serves the Bintaro and South Tangerang corridor with sub-2-second mobile load architecture. It demonstrates how architecture firms, design-build contractors, and aesthetic clinics preserve crisp project photography on cellular networks while routing qualified buyers directly into structured official WhatsApp consultations.',
+        linkLabel: 'View the Rumah Tropis case study',
+        linkHref: '/en/portfolio/rumah-tropis',
       },
       {
-        question: 'What is the price range for website development in Bintaro?',
+        question: 'How does 24/7 WhatsApp qualification support Bintaro clinics and studios without compromising service quality?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Our guardrailed WhatsApp AI agents answer recurring inquiries about treatment schedules, site survey steps, and appointment slots instantly after hours using verified business rules. As outlined in our practical AI agents guide, sensitive clinical questions or bespoke architectural negotiations escalate immediately to your human specialists with a concise conversation brief.',
+        linkLabel: 'Read our practical AI agents guide',
+        linkHref: '/en/blog/practical-ai-agents-for-local-businesses-what-actually-works',
       },
       {
-        question: 'Is there a mandatory monthly subscription to CHESTAADOTCOM after the website launches?',
+        question: 'How do multi-branch clinics and schools in Bintaro unify daily reporting, and how is scope estimated?',
         answer:
-          'No. Your domain and hosting are registered under your own name, and once launched you are free to manage it yourself or opt into a maintenance plan with us.',
+          'We engineer centralized branch reporting dashboards modeled on our mobile operations reporting guide so leadership tracks visits, utilization, and billing across Bintaro and South Jakarta locations in real time. Every engagement is Tailored to Business Scale, with transparent deliverables scoped after a free 30-minute audit with Chesta Azka and Zeeshan.',
+        linkLabel: 'Explore our mobile operations reporting guide',
+        linkHref: '/en/blog/track-daily-business-operations-and-reports-on-mobile',
       },
     ],
-    ctaHeadingId: 'Jadwalkan audit gratis 30 menit untuk bisnismu di Bintaro',
-    ctaHeadingEn: 'Schedule a free 30-minute audit for your business in Bintaro',
+    ctaHeadingId: 'Jadwalkan audit gratis 30 menit untuk klinik, studio, atau lembaga Anda di Bintaro',
+    ctaHeadingEn: 'Schedule a free 30-minute audit for your Bintaro clinic, studio, or school',
     ctaBodyId:
-      'Hubungi kami lewat WhatsApp untuk mendiskusikan kebutuhan website, AI agent, atau otomasi kerja usahamu di Bintaro.',
+      'Hubungi kami lewat WhatsApp untuk memetakan website sub-2 detik, kualifikasi WhatsApp 24/7, atau sistem laporan cabang organisasi Anda di Bintaro.',
     ctaBodyEn:
-      'Reach out via WhatsApp to discuss your website, AI agent, or workflow automation needs in Bintaro.',
+      'Connect via WhatsApp to scope a sub-2-second website, 24/7 WhatsApp qualification, or multi-branch reporting system for your Bintaro organization.',
+    localB2BContext: {
+      corridorFocusId:
+        'Koridor matang Bintaro di perbatasan Tangerang Selatan–Jakarta Selatan yang dihuni klinik kesehatan/estetika, firma arsitektur & desain-bangun, serta lembaga pendidikan unggulan',
+      corridorFocusEn:
+        'Established Bintaro corridor bordering South Tangerang and South Jakarta home to health/aesthetic clinics, architecture & design-build firms, and premier schools',
+      industryScenarioId:
+        'Klinik kesehatan/estetika, firma arsitektur, dan lembaga pendidikan di Bintaro membutuhkan portofolio visual sub-2 detik, kualifikasi prospek WhatsApp 24/7 di luar jam kerja, serta konsolidasi laporan operasional lintas cabang.',
+      industryScenarioEn:
+        'Health/aesthetic clinics, architecture firms, and educational institutions in Bintaro need sub-2-second visual portfolios, 24/7 after-hours WhatsApp qualification, and consolidated multi-branch operational reporting.',
+      rumahTropisReferenceId:
+        'Studi kasus unggulan kami Rumah Tropis (/id/portfolio/rumah-tropis) secara langsung melayani koridor Bintaro dan Tangerang Selatan—membuktikan kecepatan muat katalog arsitektur <2 detik di ponsel yang terhubung ke konsultasi WhatsApp resmi.',
+      rumahTropisReferenceEn:
+        'Our flagship Rumah Tropis case study (/en/portfolio/rumah-tropis) directly serves the Bintaro and South Tangerang corridor—proving sub-2-second architectural catalog loading on mobile routed straight into official WhatsApp consultations.',
+      primaryCaseStudySlug: 'rumah-tropis',
+      recommendedServices: ['pembuatan-website', 'ai-agent', 'software-custom'],
+    },
   },
 
   // 10. SERPONG UTARA (Kecamatan di Tangsel, Wave 2 Scheduled)
@@ -473,20 +529,20 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'A district in South Tangerang City with residential neighborhoods and commercial corridors.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Serpong Utara, Tangerang Selatan. Mulai Rp1.200.000, audit gratis.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Serpong Utara, Tangerang Selatan. Solusi B2B & UMKM, audit gratis.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and business automation in North Serpong, South Tangerang. From IDR 1.2M, free 30m audit.',
+      'Website development, WhatsApp AI agents, custom software, and business automation in North Serpong, South Tangerang. Tailored scope, free 30-min audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kecamatan Serpong Utara, Tangerang Selatan. Dirancang untuk klinik, kafe dan restoran, toko online, kontraktor, maupun jasa profesional. Website mulai Rp1.200.000, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kecamatan Serpong Utara, Tangerang Selatan. Dirancang untuk klinik, kafe dan restoran, toko online, kontraktor, maupun jasa profesional. Solusi sesuai skala bisnis, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in North Serpong District, South Tangerang. Built for clinics, cafes and restaurants, online shops, contractors, and professional services. Websites start at IDR 1,200,000, with systems quoted after a free audit.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in North Serpong District, South Tangerang. Built for clinics, cafes and restaurants, online shops, contractors, and professional services. Solutions fit your business scale, with systems quoted after a free audit.',
     cekCepatId: {
       cocokKalau:
         'Usahamu di Kecamatan Serpong Utara membutuhkan halaman web yang ringan di HP, ingin merespons chat pelanggan secara konsisten, atau merapikan pencatatan transaksi dan stok.',
       mulaiDari:
         'Audit gratis 30 menit untuk meninjau halaman web atau proses operasional yang sedang berjalan sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis berdasarkan cakupan fitur dan integrasi yang diperlukan.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis berdasarkan cakupan fitur dan integrasi yang diperlukan.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -494,7 +550,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to review your current webpages or operational processes before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on feature scope and required integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on feature scope and required integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Serpong Utara butuh ini',
     whyNeedHeadingEn: 'Why businesses in North Serpong need this',
@@ -649,7 +705,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya awal pembuatan website untuk usaha di Serpong Utara?',
         answer:
-          'Pembuatan website dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Apakah saya tetap memegang akses penuh atas website dan data usaha saya?',
@@ -666,7 +722,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       {
         question: 'What is the starting cost for website development in North Serpong?',
         answer:
-          'Website development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Website development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
       },
       {
         question: 'Do I retain full access to my website and business data?',
@@ -700,20 +756,20 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'A district in South Tangerang City with residential neighborhoods, contractors, and daily businesses.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Kecamatan Setu, Tangerang Selatan. Mulai Rp1.200.000, audit gratis.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Kecamatan Setu, Tangerang Selatan. Solusi B2B & UMKM, audit gratis.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and business automation in Setu District, South Tangerang. From IDR 1.2M, free 30m audit.',
+      'Website development, WhatsApp AI agents, custom software, and business automation in Setu District, South Tangerang. Tailored scope, free 30-min audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kecamatan Setu, Tangerang Selatan. Cocok bagi kontraktor, toko online, kos-kosan, kafe dan restoran, klinik, maupun jasa profesional. Website mulai Rp1.200.000, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kecamatan Setu, Tangerang Selatan. Cocok bagi kontraktor, toko online, kos-kosan, kafe dan restoran, klinik, maupun jasa profesional. Solusi sesuai skala bisnis, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Setu District, South Tangerang. Built for contractors, online shops, boarding houses, cafes and restaurants, clinics, and professional services. Websites start at IDR 1,200,000, with systems quoted after a free audit.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Setu District, South Tangerang. Built for contractors, online shops, boarding houses, cafes and restaurants, clinics, and professional services. Solutions fit your business scale, with systems quoted after a free audit.',
     cekCepatId: {
       cocokKalau:
         'Usahamu di Kecamatan Setu ingin memiliki halaman web yang mudah ditemukan pelanggan di HP, merapikan balasan chat pesanan, atau mencatat keluar-masuk barang secara tertib.',
       mulaiDari:
         'Audit gratis 30 menit untuk memeriksa alur kerja atau materi halaman usahamu sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai jumlah halaman, fitur aplikasi, dan tool yang dihubungkan.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai jumlah halaman, fitur aplikasi, dan tool yang dihubungkan.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -721,7 +777,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to review your current workflow or page materials before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on pages, app features, and connected tools.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on pages, app features, and connected tools.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Setu butuh ini',
     whyNeedHeadingEn: 'Why businesses in Setu need this',
@@ -876,7 +932,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website untuk usaha di Kecamatan Setu?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Layanan AI agent, software custom, dan otomasi workflow dihitung setelah sesi audit gratis.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Layanan AI agent, software custom, dan otomasi workflow dihitung setelah sesi audit gratis.',
       },
       {
         question: 'Apakah kita bisa menjadwalkan pertemuan tatap muka di area Setu?',
@@ -893,7 +949,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       {
         question: 'How much does website development cost for a business in Setu District?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. AI agents, custom software, and workflow automation are quoted after the free audit session.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. AI agents, custom software, and workflow automation are quoted after the free audit session.',
       },
       {
         question: 'Can we schedule an in-person meeting in the Setu area?',
@@ -927,20 +983,20 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'A district in South Tangerang City bordering closely with South Jakarta.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Ciputat Timur, Tangerang Selatan. Mulai Rp1.200.000, audit gratis.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Ciputat Timur, Tangerang Selatan. Solusi B2B & UMKM, audit gratis.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and business automation in East Ciputat, South Tangerang. From IDR 1.2M, free 30m audit.',
+      'Website development, WhatsApp AI agents, custom software, and business automation in East Ciputat, South Tangerang. Tailored scope, free 30-min audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kecamatan Ciputat Timur, Tangerang Selatan. Cocok bagi kos-kosan, bimbel, klinik, kafe dan restoran, toko online, maupun jasa profesional. Website mulai Rp1.200.000, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kecamatan Ciputat Timur, Tangerang Selatan. Cocok bagi kos-kosan, bimbel, klinik, kafe dan restoran, toko online, maupun jasa profesional. Solusi sesuai skala bisnis, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in East Ciputat District, South Tangerang. Built for boarding houses, tutoring centers, clinics, cafes and restaurants, online shops, and professional services. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in East Ciputat District, South Tangerang. Built for boarding houses, tutoring centers, clinics, cafes and restaurants, online shops, and professional services. Solutions fit your business scale.',
     cekCepatId: {
       cocokKalau:
         'Usahamu di Kecamatan Ciputat Timur melayani warga maupun komuter perbatasan Jakarta Selatan dan butuh halaman web yang jelas atau balasan chat yang otomatis.',
       mulaiDari:
         'Audit gratis 30 menit untuk memeriksa halaman yang sudah ada dan alur kerja harian yang masih menyita waktu admin.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan integrasi tool.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan integrasi tool.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -948,7 +1004,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to inspect your existing pages and daily workflows that still take up admin time.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page scope, AI agent rules, and tool integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page scope, AI agent rules, and tool integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Ciputat Timur butuh ini',
     whyNeedHeadingEn: 'Why businesses in East Ciputat need this',
@@ -1098,7 +1154,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website untuk usaha di Ciputat Timur?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Apakah proses pengerjaan mengharuskan saya datang ke BSD?',
@@ -1115,7 +1171,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       {
         question: 'How much does website development cost for a business in East Ciputat?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
       },
       {
         question: 'Does the development process require me to travel to BSD?',
@@ -1154,20 +1210,20 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'A subdistrict in Pamulang District, South Tangerang City with residential neighborhoods and local businesses.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Pondok Cabe, Pamulang. Mulai Rp1.200.000 dengan audit gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Pondok Cabe, Pamulang. Solusi B2B & UMKM dengan audit gratis 30 menit.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and business automation in Pondok Cabe, Pamulang. From IDR 1.2M with a free 30-minute audit.',
+      'Website development, WhatsApp AI agents, custom software, and business automation in Pondok Cabe, Pamulang. Tailored B2B scope with free 30-min audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kelurahan Pondok Cabe, Kecamatan Pamulang, Tangerang Selatan. Cocok bagi toko online, kontraktor, kafe dan restoran, bimbel, klinik, maupun kos-kosan. Website mulai Rp1.200.000, sedangkan layanan sistem lainnya dihitung setelah audit gratis.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kelurahan Pondok Cabe, Kecamatan Pamulang, Tangerang Selatan. Cocok bagi toko online, kontraktor, kafe dan restoran, bimbel, klinik, maupun kos-kosan. Solusi sesuai skala bisnis, sedangkan layanan sistem lainnya dihitung setelah audit gratis.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Pondok Cabe Subdistrict, Pamulang, South Tangerang. Built for online shops, contractors, cafes and restaurants, tutoring centers, clinics, and boarding houses. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Pondok Cabe Subdistrict, Pamulang, South Tangerang. Built for online shops, contractors, cafes and restaurants, tutoring centers, clinics, and boarding houses. Solutions fit your business scale.',
     cekCepatId: {
       cocokKalau:
         'Usahamu di Pondok Cabe ingin tampil rapi saat dicari pelanggan di HP, membalas chat pertanyaan harga dengan cepat, atau menertibkan pencatatan pesanan dan stok.',
       mulaiDari:
         'Audit gratis 30 menit untuk membedah kebutuhan halaman web atau proses kerja manual di usahamu sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai cakupan halaman, fitur aplikasi, dan tool yang dihubungkan.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai cakupan halaman, fitur aplikasi, dan tool yang dihubungkan.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -1175,7 +1231,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to review your website needs or manual operational workflows before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page scope, app features, and connected tools.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page scope, app features, and connected tools.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Pondok Cabe butuh ini',
     whyNeedHeadingEn: 'Why businesses in Pondok Cabe need this',
@@ -1325,7 +1381,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya awal pembuatan website untuk usaha di Pondok Cabe?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Apakah tim CHESTAADOTCOM bisa diajak berdiskusi tatap muka?',
@@ -1342,7 +1398,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       {
         question: 'What is the starting cost for website development in Pondok Cabe?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
       },
       {
         question: 'Can we schedule an in-person discussion with CHESTAADOTCOM?',
@@ -1381,20 +1437,20 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'A subdistrict in East Ciputat District, South Tangerang City with residential neighborhoods.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Pondok Ranji, Ciputat Timur. Mulai Rp1.200.000, audit gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Pondok Ranji, Ciputat Timur. Solusi B2B & UMKM, audit gratis 30 menit.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and business automation in Pondok Ranji, East Ciputat. From IDR 1.2M, free 30-minute audit.',
+      'Website development, WhatsApp AI agents, custom software, and business automation in Pondok Ranji, East Ciputat. Tailored scope, free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kelurahan Pondok Ranji, Kecamatan Ciputat Timur, Tangerang Selatan. Cocok bagi kafe dan restoran, kos-kosan, klinik, bimbel, toko online, maupun jasa profesional. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kelurahan Pondok Ranji, Kecamatan Ciputat Timur, Tangerang Selatan. Cocok bagi kafe dan restoran, kos-kosan, klinik, bimbel, toko online, maupun jasa profesional. Solusi sesuai skala bisnis, lainnya dihitung setelah audit gratis.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Pondok Ranji Subdistrict, East Ciputat, South Tangerang. Built for cafes and restaurants, boarding houses, clinics, tutoring centers, online shops, and professional services. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Pondok Ranji Subdistrict, East Ciputat, South Tangerang. Built for cafes and restaurants, boarding houses, clinics, tutoring centers, online shops, and professional services. Solutions fit your business scale.',
     cekCepatId: {
       cocokKalau:
         'Usahamu di Kelurahan Pondok Ranji ingin punya halaman web yang cepat dibuka di HP, merapikan balasan chat pelanggan harian, atau menyatukan pencatatan jadwal dan tagihan.',
       mulaiDari:
         'Audit gratis 30 menit untuk memeriksa halaman web atau proses operasional yang berjalan saat ini sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai kebutuhan halaman, aturan AI agent, dan integrasi tool.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai kebutuhan halaman, aturan AI agent, dan integrasi tool.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -1402,7 +1458,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to inspect your current webpages or operational workflows before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on pages, AI agent rules, and tool integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on pages, AI agent rules, and tool integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Pondok Ranji butuh ini',
     whyNeedHeadingEn: 'Why businesses in Pondok Ranji need this',
@@ -1552,7 +1608,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website untuk usaha di Pondok Ranji?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Apakah kita harus bertemu langsung untuk memulai proyek?',
@@ -1569,7 +1625,7 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
       {
         question: 'How much does website development cost for a business in Pondok Ranji?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
       },
       {
         question: 'Do we have to meet in person to start a project?',

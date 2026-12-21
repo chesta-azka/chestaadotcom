@@ -611,7 +611,7 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
             type: 'text',
             paragraphs: [
               'Versi awal situs terlalu berat di animasi dan kurang jelas menjelaskan layanan baru kami di AI agent dan software custom. Terlalu banyak efek visual bergerak secara bersamaan di latar belakang, sehingga pada ponsel kelas menengah dengan jaringan seluler 4G, pembaca harus menunggu sebelum teks utama terasa nyaman digulir. Padahal mayoritas pemilik bisnis yang mengeklik tautan dari WhatsApp atau pencarian lokal membuka situs kami lewat HP di sela kesibukan mereka.',
-              'Selain beban visual, arsitektur informasi di versi lama mencampur semua layanan di satu halaman panjang tanpa pemisahan URL yang jelas. Calon klien yang hanya mencari landing page mulai Rp1.200.000 harus membaca istilah teknis yang sama dengan calon klien yang sedang mencari integrasi AI agent WhatsApp atau dashboard operasional custom. Demikian pula untuk pencari berbahasa Inggris, belum ada pemetaan rute 1:1 yang konsisten antara halaman bahasa Indonesia dan bahasa Inggris.',
+              'Selain beban visual, arsitektur informasi di versi lama mencampur semua layanan di satu halaman panjang tanpa pemisahan URL yang jelas. Calon klien yang hanya mencari landing page berkecepatan tinggi (<2 detik) harus membaca istilah teknis yang sama dengan calon klien yang sedang mencari integrasi AI agent WhatsApp atau dashboard operasional custom. Demikian pula untuk pencari berbahasa Inggris, belum ada pemetaan rute 1:1 yang konsisten antara halaman bahasa Indonesia dan bahasa Inggris.',
             ],
           },
           {

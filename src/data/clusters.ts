@@ -228,6 +228,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna': 'agentic-ai',
   'practical-ai-agents-for-local-businesses-what-actually-works': 'agentic-ai',
 
+  'internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis': 'agentic-ai',
+  'internal-ai-for-admin-invoice-and-sop-automation': 'agentic-ai',
+
   // ============================================================================
   // CLUSTER 2: website-dan-performa
   // ============================================================================
@@ -273,6 +276,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'link-in-bio-gratisan-vs-website-bisnis': 'website-dan-performa',
   'free-link-in-bio-vs-business-website': 'website-dan-performa',
 
+  'website-katalog-visual-cepat-sub-2-detik-bisnis-b2b': 'website-dan-performa',
+  'fast-sub-2-second-visual-catalog-websites-for-b2b': 'website-dan-performa',
+
   // ============================================================================
   // CLUSTER 3: seo-lokal-dan-geo
   // ============================================================================
@@ -301,6 +307,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
 
   'strategi-seo-geo-aeo-untuk-bisnis-lokal': 'seo-lokal-dan-geo',
   'seo-geo-aeo-strategy-for-local-businesses': 'seo-lokal-dan-geo',
+
+  'sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps': 'seo-lokal-dan-geo',
+  'automated-feedback-system-to-grow-google-maps-reviews': 'seo-lokal-dan-geo',
 
   // ============================================================================
   // CLUSTER 4: otomasi-dan-software
@@ -355,6 +364,15 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp': 'otomasi-dan-software',
   'automate-quotes-pdf-invoices-and-payment-tracking-whatsapp': 'otomasi-dan-software',
 
+  'cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan': 'otomasi-dan-software',
+  'manage-multiple-whatsapp-admins-without-losing-leads': 'otomasi-dan-software',
+
+  'sistem-repeat-order-dan-member-pelanggan-via-whatsapp': 'otomasi-dan-software',
+  'customer-repeat-order-and-loyalty-system-via-whatsapp': 'otomasi-dan-software',
+
+  'sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp': 'otomasi-dan-software',
+  'mobile-attendance-and-shift-reporting-for-field-teams': 'otomasi-dan-software',
+
   // ============================================================================
   // CLUSTER 5: biaya-dan-memilih-vendor
   // ============================================================================
@@ -386,6 +404,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
 
   'bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta': 'biaya-dan-memilih-vendor',
   'business-website-pricing-1-million-vs-10-million-rupiah': 'biaya-dan-memilih-vendor',
+
+  'panduan-jasa-website-ai-agent-otomasi-tangerang-selatan': 'biaya-dan-memilih-vendor',
+  'web-development-ai-agent-automation-south-tangerang': 'biaya-dan-memilih-vendor',
 };
 
 export function getTopicClusterById(clusterId: string): TopicCluster | undefined {

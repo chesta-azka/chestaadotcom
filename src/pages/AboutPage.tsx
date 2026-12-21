@@ -137,19 +137,20 @@ export default function AboutPage() {
       '@graph': [
         {
           '@type': 'AboutPage',
-          '@id': `https://chestaa.com${location.pathname}#webpage`,
-          url: `https://chestaa.com${location.pathname}`,
+          '@id': `https://www.chestaa.com${location.pathname}#webpage`,
+          url: `https://www.chestaa.com${location.pathname}`,
           name: pageTitle,
           description: pageDescription,
           inLanguage: isEn ? 'en' : 'id',
         },
         {
           '@type': 'ProfessionalService',
-          '@id': 'https://chestaa.com/#org',
+          '@id': 'https://www.chestaa.com/#org',
           name: 'CHESTAADOTCOM',
-          url: 'https://chestaa.com',
+          url: 'https://www.chestaa.com',
           telephone: '+62-821-2544-7232',
-          sameAs: ['https://instagram.com/softwaredev.aiagentic.agency'],
+          email: 'chestacode@gmail.com',
+          sameAs: ['https://instagram.com/chestaadotcom'],
           address: {
             '@type': 'PostalAddress',
             addressLocality: 'BSD, Tangerang Selatan',
@@ -159,20 +160,20 @@ export default function AboutPage() {
           founder: [
             {
               '@type': 'Person',
-              '@id': 'https://chestaa.com/#founder-chesta-azka',
+              '@id': 'https://www.chestaa.com/#founder-chesta-azka',
               name: 'Chesta Azka',
               jobTitle: 'Co-founder',
-              worksFor: { '@id': 'https://chestaa.com/#org' },
+              worksFor: { '@id': 'https://www.chestaa.com/#org' },
               description: isEn
                 ? 'Co-founder of CHESTAADOTCOM (architecture, product, technology). Writing code since 2021 with experience building real operational systems.'
                 : 'Co-founder CHESTAADOTCOM (arsitektur, produk, teknologi). Menulis kode sejak 2021 dan berpengalaman membangun sistem operasional nyata.',
             },
             {
               '@type': 'Person',
-              '@id': 'https://chestaa.com/#founder-zeeshan',
+              '@id': 'https://www.chestaa.com/#founder-zeeshan',
               name: 'Zeeshan',
               jobTitle: 'Co-founder',
-              worksFor: { '@id': 'https://chestaa.com/#org' },
+              worksFor: { '@id': 'https://www.chestaa.com/#org' },
               description: isEn
                 ? 'Co-founder of CHESTAADOTCOM (operations and client success). Leading communication, workflow planning, and client success.'
                 : 'Co-founder CHESTAADOTCOM (operasional dan client success). Memimpin komunikasi, alur kerja, dan kepuasan klien.',
@@ -181,19 +182,19 @@ export default function AboutPage() {
         },
         {
           '@type': 'BreadcrumbList',
-          '@id': `https://chestaa.com${location.pathname}#breadcrumb`,
+          '@id': `https://www.chestaa.com${location.pathname}#breadcrumb`,
           itemListElement: [
             {
               '@type': 'ListItem',
               position: 1,
               name: isEn ? 'Home' : 'Beranda',
-              item: `https://chestaa.com${homeHref}`,
+              item: `https://www.chestaa.com${homeHref}`,
             },
             {
               '@type': 'ListItem',
               position: 2,
               name: isEn ? 'About Us' : 'Tentang Kami',
-              item: `https://chestaa.com${location.pathname}`,
+              item: `https://www.chestaa.com${location.pathname}`,
             },
           ],
         },

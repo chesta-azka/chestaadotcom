@@ -95,8 +95,8 @@ export function buildSearchIndex(performanceMode?: boolean): SearchDocument[] {
       path: '/services',
       shortcut: 's',
       tags: ['Layanan', 'Services', 'Pricing', 'Paket Website', 'Web Development'],
-      audienceKeywords: 'Paket Pembuatan Website Harga Web UMKM Enterprise BSD Cisauk',
-      fullContent: 'Katalog layanan website mulai promo Rp540K hingga arsitektur custom B2B enterprise.'
+      audienceKeywords: 'Solusi Pembuatan Website B2B UMKM Menengah Enterprise BSD Cisauk',
+      fullContent: 'Katalog layanan infrastruktur website berkecepatan tinggi (<2 detik), Internal AI, dan arsitektur custom B2B sesuai skala bisnis.'
     },
     {
       id: 'page-portfolio',
@@ -183,20 +183,20 @@ export function buildSearchIndex(performanceMode?: boolean): SearchDocument[] {
     });
   });
 
-  // Highlighted Promo Deals
+  // Highlighted B2B Solution
   documents.push({
-    id: 'srv-promo-540k',
-    slug: 'promo-website-540k',
-    title: 'Promo Spesial Website UMKM Rp540K (Hemat 40%)',
-    subtitle: 'Paket komplit termasuk domain .com gratis, cloud hosting super cepat, dan desain responsif',
+    id: 'srv-b2b-fast-web',
+    slug: 'solusi-website-b2b',
+    title: 'Infrastruktur Website & Landing Page B2B Cepat (<2 Detik)',
+    subtitle: 'Solusi terukur sesuai skala bisnis dengan kepemilikan penuh domain, hosting, dan integrasi konversi WhatsApp',
     category: 'Layanan',
     categoryKey: 'services',
-    path: '/services#pricing',
-    badge: 'Best Deal',
-    tags: ['Promo', '540K', 'Murah', 'UMKM', 'Domain Gratis', 'Hosting Cepat', 'Cisauk', 'BSD'],
-    benefits: 'Gratis Domain .com • Cloud Serverless • Setup 3 Hari • WhatsApp Fast Connect',
-    audienceKeywords: 'Promo Jasa Website Cisauk BSD Tangerang Murah Berkualitas 540 Ribu',
-    fullContent: 'Paket website UMKM terlengkap hanya Rp540.000, sudah include domain .com, SSL aman, hosting CDN, dan integrasi tombol WhatsApp interaktif.'
+    path: '/harga',
+    badge: 'Solusi B2B',
+    tags: ['Website Cepat', 'B2B', 'UMKM Menengah', 'Domain Milik Sendiri', 'Hosting Cepat', 'Cisauk', 'BSD'],
+    benefits: 'Kepemilikan Domain 100% • Kecepatan <2 Detik • Audit Gratis 30 Menit • Alur Konversi WhatsApp',
+    audienceKeywords: 'Jasa Website B2B Cisauk BSD Tangerang Selatan Cepat Profesional',
+    fullContent: 'Infrastruktur website bisnis dan landing page berkecepatan tinggi (<2 detik) yang menjaga efisiensi biaya iklan dan meningkatkan kredibilitas perusahaan sebelum calon klien menghubungi tim Anda via WhatsApp.'
   });
 
   // 3. Projects & Portofolio (`PROJECTS`)

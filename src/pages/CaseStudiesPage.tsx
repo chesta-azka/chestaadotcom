@@ -253,8 +253,8 @@ export default function CaseStudiesPage() {
       '@graph': [
         {
           '@type': 'CollectionPage',
-          '@id': `https://chestaa.com${caseStudiesHref}#collection`,
-          url: `https://chestaa.com${caseStudiesHref}`,
+          '@id': `https://www.chestaa.com${caseStudiesHref}#collection`,
+          url: `https://www.chestaa.com${caseStudiesHref}`,
           name: pageTitle,
           description: pageDescription,
           inLanguage: isEn ? 'en' : 'id-ID',
@@ -263,7 +263,7 @@ export default function CaseStudiesPage() {
             itemListElement: allStudies.map((study, idx) => ({
               '@type': 'ListItem',
               position: idx + 1,
-              url: `https://chestaa.com${toLocalizedHref(`/studi-kasus/${study.slug}`, locale, prefixMode)}`,
+              url: `https://www.chestaa.com${toLocalizedHref(`/studi-kasus/${study.slug}`, locale, prefixMode)}`,
               name: study.title,
               description: `${study.summary.problem} ${study.summary.built}`,
             })),
@@ -271,19 +271,19 @@ export default function CaseStudiesPage() {
         },
         {
           '@type': 'BreadcrumbList',
-          '@id': `https://chestaa.com${caseStudiesHref}#breadcrumb`,
+          '@id': `https://www.chestaa.com${caseStudiesHref}#breadcrumb`,
           itemListElement: [
             {
               '@type': 'ListItem',
               position: 1,
               name: isEn ? 'Home' : 'Beranda',
-              item: `https://chestaa.com${toLocalizedHref('/', locale, prefixMode)}`,
+              item: `https://www.chestaa.com${toLocalizedHref('/', locale, prefixMode)}`,
             },
             {
               '@type': 'ListItem',
               position: 2,
               name: isEn ? 'Case Studies' : 'Studi Kasus',
-              item: `https://chestaa.com${caseStudiesHref}`,
+              item: `https://www.chestaa.com${caseStudiesHref}`,
             },
           ],
         },

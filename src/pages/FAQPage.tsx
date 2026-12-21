@@ -124,43 +124,43 @@ export default function FAQPage() {
     '@graph': [
       {
         '@type': 'WebPage',
-        '@id': `https://chestaa.com${location.pathname}#webpage`,
-        url: `https://chestaa.com${location.pathname}`,
+        '@id': `https://www.chestaa.com${location.pathname}#webpage`,
+        url: `https://www.chestaa.com${location.pathname}`,
         name: isEn
-          ? 'FAQ: Pricing, Process, and Business AI Agents | CHESTAADOTCOM'
-          : 'FAQ: Harga, Proses, dan AI Agent untuk Bisnis | CHESTAADOTCOM',
+          ? 'FAQ: Scope, Process, and Business AI Agents | CHESTAADOTCOM'
+          : 'FAQ: Ruang Lingkup, Proses, dan AI Agent Bisnis | CHESTAADOTCOM',
         description: isEn
-          ? 'Candid answers on pricing, deposit, delivery time, AI agents, data privacy, and working with CHESTAADOTCOM.'
-          : 'Jawaban jujur soal harga, DP, waktu pengerjaan, AI agent, data, dan kerja sama dengan CHESTAADOTCOM. Tanya langsung kalau belum ketemu.',
+          ? 'Candid answers on project scoping, deposit, delivery time, AI agents, data privacy, and working with CHESTAADOTCOM.'
+          : 'Jawaban jujur soal estimasi ruang lingkup, DP, waktu pengerjaan, AI agent, data, dan kerja sama dengan CHESTAADOTCOM. Tanya langsung kalau belum ketemu.',
         inLanguage: isEn ? 'en-US' : 'id-ID',
         isPartOf: {
           '@type': 'WebSite',
-          '@id': 'https://chestaa.com/#website',
+          '@id': 'https://www.chestaa.com/#website',
           name: 'CHESTAADOTCOM',
-          url: 'https://chestaa.com',
+          url: 'https://www.chestaa.com',
         },
       },
       {
         '@type': 'BreadcrumbList',
-        '@id': `https://chestaa.com${location.pathname}#breadcrumb`,
+        '@id': `https://www.chestaa.com${location.pathname}#breadcrumb`,
         itemListElement: [
           {
             '@type': 'ListItem',
             position: 1,
             name: isEn ? 'Home' : 'Beranda',
-            item: `https://chestaa.com/${locale}`,
+            item: `https://www.chestaa.com/${locale}`,
           },
           {
             '@type': 'ListItem',
             position: 2,
             name: 'FAQ',
-            item: `https://chestaa.com${location.pathname}`,
+            item: `https://www.chestaa.com${location.pathname}`,
           },
         ],
       },
       {
         '@type': 'FAQPage',
-        '@id': `https://chestaa.com${location.pathname}#faq`,
+        '@id': `https://www.chestaa.com${location.pathname}#faq`,
         mainEntity: FAQ_THREADS.map((thread) => ({
           '@type': 'Question',
           name: isEn ? thread.questionEn : thread.questionId,

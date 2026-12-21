@@ -44,7 +44,7 @@ export default function ProgrammaticServicePage() {
         serviceType="Enterprise Software & AI Architecture"
         city={pseo.city}
         industry={pseo.industry}
-        url={`https://chestaa.com/services/${industry}/${city}`}
+        url={`https://www.chestaa.com/services/${industry}/${city}`}
       />
 
       {/* SECTION 1: DYNAMIC PROGRAMMATIC HERO */}

@@ -29,6 +29,17 @@ export interface UnifiedAreaScenario {
   narrativeEn: string;
 }
 
+export interface LocalB2BContext {
+  corridorFocusId: string;
+  corridorFocusEn: string;
+  industryScenarioId: string;
+  industryScenarioEn: string;
+  rumahTropisReferenceId: string;
+  rumahTropisReferenceEn: string;
+  primaryCaseStudySlug: 'rumah-tropis';
+  recommendedServices: ServiceSlug[];
+}
+
 export interface UnifiedAreaSeed {
   slug: AreaSlug;
   nameId: string;
@@ -93,6 +104,7 @@ export interface UnifiedAreaSeed {
   ctaHeadingEn: string;
   ctaBodyId: string;
   ctaBodyEn: string;
+  localB2BContext?: LocalB2BContext;
 }
 
 export interface UnifiedAreaQualityGateResult {
@@ -150,5 +162,6 @@ export interface UnifiedAreaPageResolved {
   nearbySlugs: AreaSlug[];
   ctaHeading: string;
   ctaBody: string;
+  localB2BContext?: LocalB2BContext;
   qualityGate: UnifiedAreaQualityGateResult;
 }

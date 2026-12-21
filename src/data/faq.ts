@@ -1,6 +1,3 @@
-import { PRICING_PACKAGES } from './pricing';
-import { PROCESS_PHASES } from './process';
-
 export interface FAQThread {
   id: string; // Slug anchor id (e.g. 'boleh-nego-harga')
   category: 'pricing' | 'process' | 'website' | 'ai' | 'security' | 'partnership';
@@ -16,6 +13,59 @@ export interface FAQThread {
   }[];
 }
 
+export interface AuditFAQItem {
+  id: string;
+  questionId: string;
+  questionEn: string;
+  answerId: string;
+  answerEn: string;
+}
+
+/**
+ * 4 Bilingual Audit FAQ AEO Answer Capsules (strictly 40–60 words each, zero nominal Rupiah).
+ */
+export const AUDIT_FAQ_CAPSULES: AuditFAQItem[] = [
+  {
+    id: 'audit-gratis-30-menit-tanpa-ikatan',
+    questionId: 'Apakah sesi audit gratis 30 menit ini benar-benar tanpa ikatan kontrak?',
+    questionEn: 'Is this 30-minute audit session truly free with no contract obligation?',
+    answerId:
+      'Ya, sesi audit alur kerja berdurasi 30 menit di CHESTAADOTCOM sepenuhnya gratis tanpa kewajiban melanjutkan proyek. Dalam sesi ini, Anda bersama co-founder kami menelusuri hambatan operasional, mengevaluasi kelayakan arsitektur website atau otomasi AI, serta memperoleh peta prioritas solusi yang objektif sebelum mengambil keputusan bisnis.',
+    answerEn:
+      'Yes, our 30-minute business workflow audit at CHESTAADOTCOM is completely free with zero obligation to proceed. During this focused session, you and our co-founders map operational bottlenecks, evaluate website speed or operational AI feasibility, and receive an objective implementation roadmap tailored to your company before making any commitment.',
+  },
+  {
+    id: 'pembicara-langsung-saat-sesi-audit',
+    questionId: 'Siapa yang akan berdiskusi langsung bersama perusahaan Anda saat sesi audit?',
+    questionEn: 'Who will speak directly with our company during the audit session?',
+    answerId:
+      'Perusahaan Anda berdiskusi langsung dengan kedua co-founder CHESTAADOTCOM, yaitu Chesta Azka (Arsitektur, Produk, Teknologi; menulis kode sejak 2021) dan Zeeshan (Operasional dan Client Success). Pendekatan langsung tanpa perantara tenaga penjualan memastikan diagnosa teknis website cepat, guardrails AI, hingga estimasi ruang lingkup akurat sejak menit pertama.',
+    answerEn:
+      'Your company speaks directly with CHESTAADOTCOM co-founders Chesta Azka (Architecture, Product, Technology; coding since 2021) and Zeeshan (Operations and Client Success). Working directly without intermediary sales representatives guarantees accurate technical diagnostics across high-speed web architecture, deterministic AI guardrails, and realistic project scoping from the very first conversation.',
+  },
+  {
+    id: 'persiapan-dan-metode-pertemuan-audit',
+    questionId:
+      'Apa yang perlu disiapkan dan bisakah bertemu tatap muka di BSD atau Tangerang Selatan?',
+    questionEn:
+      'What should we prepare and can we meet in person in BSD or South Tangerang?',
+    answerId:
+      'Anda tidak perlu menyiapkan dokumen teknis maupun melakukan login apa pun. Cukup sampaikan alur operasional yang paling menyita waktu staf atau aplikasi berjalan saat ini. Pertemuan berlangsung fleksibel secara online via Google Meet, maupun tatap muka terjadwal di area BSD City, Alam Sutera, Bintaro, dan Tangerang Selatan.',
+    answerEn:
+      'You do not need technical specifications or account logins beforehand. Simply outline the daily operational bottlenecks draining staff time alongside the spreadsheets or applications currently in use. Sessions run flexibly via Google Meet or scheduled face-to-face meetings around BSD City, Alam Sutera, Bintaro, and South Tangerang.',
+  },
+  {
+    id: 'skema-biaya-termin-dan-kepemilikan-aset',
+    questionId:
+      'Bagaimana penentuan investasi proyek, termin pembayaran, dan kepemilikan aset sistem?',
+    questionEn: 'How are project investment, payment milestones, and asset ownership structured?',
+    answerId:
+      'CHESTAADOTCOM menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit, tanpa biaya langganan per pengguna. Pembayaran berjalan transparan melalui DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima, dengan kepemilikan penuh domain, hosting, kode sumber, serta data klien.',
+    answerEn:
+      'CHESTAADOTCOM applies a Tailored to Business Scale model scoped after a free 30-minute audit, free from recurring per-user seat fees. Payments follow transparent terms: 50% upfront deposit before development and 50% settlement prior to handover, while your company retains 100% ownership of domains, hosting, source code, and data.',
+  },
+];
+
 export const FAQ_CATEGORIES = [
   { id: 'pricing', nameId: 'Harga dan pembayaran', nameEn: 'Pricing and payment' },
   { id: 'process', nameId: 'Proses dan waktu', nameEn: 'Process and timeframe' },
@@ -30,17 +80,17 @@ export const FAQ_THREADS: FAQThread[] = [
   {
     id: 'harga-mulai-dari-berapa',
     category: 'pricing',
-    questionId: 'Kak, harga mulai dari berapa?',
-    questionEn: 'How much do services start at?',
+    questionId: 'Bagaimana skema estimasi biaya proyek di CHESTAADOTCOM?',
+    questionEn: 'How is project investment estimated at CHESTAADOTCOM?',
     author: 'zeeshan',
     answerId:
-      'Landing page mulai Rp1.200.000. Paket lain punya harga mulai dari masing-masing, semuanya ada di halaman Harga. Angka final kami tulis di proposal setelah audit gratis.',
+      'Setiap solusi dirancang dengan pendekatan Solusi Terukur Sesuai Skala Bisnis dan dihitung sesuai ruang lingkup setelah audit gratis 30 menit, bergantung pada struktur halaman serta kompleksitas integrasi sistem perusahaan Anda. Rincian ruang lingkup tersedia di halaman Harga dan dituliskan secara transparan dalam proposal resmi.',
     answerEn:
-      'Landing pages start from IDR 1,200,000. Other packages have their own starting rates, detailed on the Pricing page. Final figures are written in your proposal after a free audit.',
+      'Every solution follows our Tailored to Business Scale model and is scoped after a free 30-minute audit based on your page architecture and workflow integration complexity. Scope parameters are outlined on the Pricing page and written transparently inside your official proposal.',
     crossLinks: [
       {
-        labelId: 'Lihat rincian paket di halaman Harga',
-        labelEn: 'See full package breakdown on Pricing page',
+        labelId: 'Lihat rincian ruang lingkup di halaman Harga',
+        labelEn: 'See full scope breakdown on Pricing page',
         href: '/harga',
       },
     ],
@@ -48,13 +98,13 @@ export const FAQ_THREADS: FAQThread[] = [
   {
     id: 'bayarnya-gimana-ada-dp',
     category: 'pricing',
-    questionId: 'Bayarnya gimana, ada DP?',
-    questionEn: 'How does payment work, is there a deposit?',
+    questionId: 'Bagaimana skema termin pembayaran proyek di CHESTAADOTCOM?',
+    questionEn: 'How do payment terms and milestone deposits work?',
     author: 'zeeshan',
     answerId:
-      'Ada. DP 50% sebelum pengerjaan dimulai, dan pelunasan sebelum handover. Semua tertulis di proposal, jadi tidak ada biaya yang muncul belakangan.',
+      'Pembayaran dilaksanakan melalui skema DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover). Seluruh rincian ruang lingkup tertulis lengkap pada proposal resmi sejak awal sehingga perusahaan Anda terhindar dari biaya tambahan yang tidak disepakati.',
     answerEn:
-      'Yes. 50% deposit before construction begins, and final payment prior to handover. Everything is written in the proposal, so no surprise costs appear later.',
+      'Payments follow a clear two-stage schedule: a 50% upfront deposit before development begins and a 50% final settlement prior to system handover. All deliverables and scope items are documented in the official proposal upfront so no unexpected fees arise.',
     crossLinks: [
       {
         labelId: 'Lihat alur pembayaran di halaman Cara Kerja',
@@ -66,17 +116,17 @@ export const FAQ_THREADS: FAQThread[] = [
   {
     id: 'boleh-nego-harga',
     category: 'pricing',
-    questionId: 'Boleh nego harga?',
-    questionEn: 'Can we negotiate prices?',
+    questionId: 'Apakah anggaran proyek dapat disesuaikan dengan skala prioritas perusahaan?',
+    questionEn: 'Can project scope be adjusted to align with company budget priorities?',
     author: 'zeeshan',
     answerId:
-      'Kami tidak memberi diskon di depan. Kalau budgetmu lebih kecil, yang kami sesuaikan itu ruang lingkupnya, jadi kamu tetap mendapat pekerjaan yang dikerjakan dengan benar, hanya dengan fitur yang lebih sedikit dulu.',
+      'Kami tidak memberlakukan diskon di muka. Apabila anggaran perusahaan Anda lebih ringkas pada tahap awal, penyesuaian dilakukan melalui pengaturan ruang lingkup fitur prioritas sehingga setiap modul yang dibangun tetap memenuhi standar rekayasa dan keamanan yang optimal.',
     answerEn:
-      'We do not offer upfront discounts. If your budget is tighter, we adjust the project scope so you still get properly executed work, starting with fewer features first.',
+      'We do not offer upfront discounting. When your initial budget allocation is leaner, we adjust the priority feature scope for phase one so every delivered module preserves full engineering rigor, mobile speed, and security compliance.',
     crossLinks: [
       {
-        labelId: 'Lihat penjelasan prinsip harga kami',
-        labelEn: 'Read our pricing principles',
+        labelId: 'Lihat penjelasan prinsip penentuan ruang lingkup kami',
+        labelEn: 'Read our scope and pricing principles',
         href: '/harga#tanpa-diskon',
       },
     ],
@@ -84,17 +134,17 @@ export const FAQ_THREADS: FAQThread[] = [
   {
     id: 'ada-biaya-lain-di-luar-paket',
     category: 'pricing',
-    questionId: 'Ada biaya lain di luar paket?',
-    questionEn: 'Are there external costs outside the package?',
+    questionId: 'Apakah terdapat biaya pihak ketiga di luar ruang lingkup pengerjaan?',
+    questionEn: 'Are there third-party external costs outside the development scope?',
     author: 'zeeshan',
     answerId:
-      'Ada beberapa, dan kami sebut terbuka dari awal: domain dan hosting tahunan, revisi di atas batas paket, fitur tambahan, iklan berbayar yang kamu bayar langsung, dan biaya layanan pihak ketiga seperti WhatsApp Business Platform atau pemakaian model AI.',
+      'Terdapat beberapa komponen infrastruktur yang kami sampaikan terbuka sejak awal: perpanjangan domain dan hosting tahunan atas nama perusahaan Anda, permintaan fitur di luar ruang lingkup yang disepakati, anggaran iklan berbayar, serta kuota layanan resmi seperti WhatsApp Business Platform atau pemakaian API model AI.',
     answerEn:
-      'There are a few, disclosed openly upfront: annual domain and hosting, revisions beyond package limits, extra add-ons, ad spend paid directly by you, and third-party fees like WhatsApp Business Platform or AI model usage.',
+      'Several external infrastructure items are disclosed transparently upfront: annual domain and cloud hosting registered in your company name, out-of-scope feature additions, paid media ad spend, and official third-party usage such as WhatsApp Business Platform or AI model APIs.',
     crossLinks: [
       {
-        labelId: 'Daftar biaya di luar paket di halaman Harga',
-        labelEn: 'List of external costs on Pricing page',
+        labelId: 'Daftar komponen infrastruktur di halaman Harga',
+        labelEn: 'List of external infrastructure costs on Pricing page',
         href: '/harga#biaya-luar',
       },
     ],
@@ -102,37 +152,101 @@ export const FAQ_THREADS: FAQThread[] = [
   {
     id: 'kalau-cuma-butuh-sebagian-boleh',
     category: 'pricing',
-    questionId: 'Kalau aku cuma butuh sebagian, boleh?',
-    questionEn: 'Can I request just a partial build?',
+    questionId: 'Dapatkah perusahaan Anda memulai pengerjaan secara bertahap dari satu alur kerja?',
+    questionEn: 'Can our company start incrementally with a single priority workflow?',
     author: 'zeeshan',
     answerId:
-      'Boleh. Banyak yang mulai dari satu alur atau satu halaman, lalu menambah bertahap. Harga satuan tiap tambahan ada di halaman Harga.',
+      'Tentu dapat. Banyak klien B2B memulai dari satu arsitektur halaman akuisisi cepat atau satu alur otomasi prioritas terlebih dahulu, kemudian menambahkan modul tambahan secara bertahap sesuai pertumbuhan operasional dan hasil evaluasi di lapangan.',
     answerEn:
-      'Yes. Many clients start with a single workflow or landing page, then expand incrementally. Individual unit prices for add-ons are listed on the Pricing page.',
+      'Yes. Many B2B companies begin with a single high-speed acquisition page or one priority automation workflow, then expand additional modules incrementally as operational needs grow.',
     crossLinks: [
       {
-        labelId: 'Daftar harga satuan (add-on)',
-        labelEn: 'List of add-on unit rates',
+        labelId: 'Pelajari modul tambahan di halaman Harga',
+        labelEn: 'Explore modular add-ons on Pricing page',
         href: '/harga#harga-satuan',
       },
     ],
   },
 
-  // PROSES DAN WAKTU
+  // PROSES DAN WAKTU (TERMASUK 4 KAPSUL AEO AUDIT GRATIS 30 MENIT)
+  {
+    id: AUDIT_FAQ_CAPSULES[0].id,
+    category: 'process',
+    questionId: AUDIT_FAQ_CAPSULES[0].questionId,
+    questionEn: AUDIT_FAQ_CAPSULES[0].questionEn,
+    author: 'zeeshan',
+    answerId: AUDIT_FAQ_CAPSULES[0].answerId,
+    answerEn: AUDIT_FAQ_CAPSULES[0].answerEn,
+    crossLinks: [
+      {
+        labelId: 'Jadwalkan audit gratis 30 menit',
+        labelEn: 'Schedule a free 30-minute audit',
+        href: '/audit-gratis',
+      },
+    ],
+  },
+  {
+    id: AUDIT_FAQ_CAPSULES[1].id,
+    category: 'process',
+    questionId: AUDIT_FAQ_CAPSULES[1].questionId,
+    questionEn: AUDIT_FAQ_CAPSULES[1].questionEn,
+    author: 'chesta',
+    answerId: AUDIT_FAQ_CAPSULES[1].answerId,
+    answerEn: AUDIT_FAQ_CAPSULES[1].answerEn,
+    crossLinks: [
+      {
+        labelId: 'Lihat profil Co-Founder CHESTAADOTCOM',
+        labelEn: 'View CHESTAADOTCOM Co-Founder profiles',
+        href: '/about',
+      },
+    ],
+  },
+  {
+    id: AUDIT_FAQ_CAPSULES[2].id,
+    category: 'process',
+    questionId: AUDIT_FAQ_CAPSULES[2].questionId,
+    questionEn: AUDIT_FAQ_CAPSULES[2].questionEn,
+    author: 'zeeshan',
+    answerId: AUDIT_FAQ_CAPSULES[2].answerId,
+    answerEn: AUDIT_FAQ_CAPSULES[2].answerEn,
+    crossLinks: [
+      {
+        labelId: 'Susun jadwal audit di halaman Audit Gratis',
+        labelEn: 'Configure your session on the Free Audit page',
+        href: '/audit-gratis',
+      },
+    ],
+  },
+  {
+    id: AUDIT_FAQ_CAPSULES[3].id,
+    category: 'pricing',
+    questionId: AUDIT_FAQ_CAPSULES[3].questionId,
+    questionEn: AUDIT_FAQ_CAPSULES[3].questionEn,
+    author: 'zeeshan',
+    answerId: AUDIT_FAQ_CAPSULES[3].answerId,
+    answerEn: AUDIT_FAQ_CAPSULES[3].answerEn,
+    crossLinks: [
+      {
+        labelId: 'Buka kalkulator & ketentuan ruang lingkup',
+        labelEn: 'View scope terms on Pricing page',
+        href: '/harga',
+      },
+    ],
+  },
   {
     id: 'berapa-lama-pengerjaannya',
     category: 'process',
-    questionId: 'Berapa lama pengerjaannya?',
-    questionEn: 'How long does development take?',
+    questionId: 'Berapa lama estimasi waktu pengerjaan website, otomasi, atau software?',
+    questionEn: 'How long does development take for websites, automation, or custom software?',
     author: 'chesta',
     answerId:
-      'Tergantung layanannya. Landing page biasanya dalam hitungan hari, website dan otomasi beberapa hari sampai beberapa minggu, AI agent dan software custom hitungan minggu. Rentang tiap paket ada di halaman Harga, dan estimasi pastinya kami beri setelah audit.',
+      'Durasi pengerjaan menyesuaikan kompleksitas solusi. Landing page umumnya selesai dalam hitungan hari, website korporasi dan otomasi beberapa hari hingga beberapa minggu, sementara sistem AI agent maupun software operasional custom berlangsung dalam hitungan minggu setelah ruang lingkup dikunci pada sesi audit.',
     answerEn:
-      'It depends on the service. Landing pages take a few days, websites and automation take days to weeks, while AI agents and custom software take a few weeks. Specific ranges are on the Pricing page, and exact estimates are provided after audit.',
+      'Timelines depend on solution complexity. Landing pages typically finish within days, corporate websites and automations span days to weeks, while operational AI agents and custom software require a few weeks once scope is locked during the audit.',
     crossLinks: [
       {
-        labelId: 'Tabel estimasi waktu per paket',
-        labelEn: 'Timeline breakdown per package',
+        labelId: 'Tabel estimasi waktu per ruang lingkup',
+        labelEn: 'Timeline breakdown per scope',
         href: '/cara-kerja#tabel-waktu',
       },
     ],
@@ -140,24 +254,24 @@ export const FAQ_THREADS: FAQThread[] = [
   {
     id: 'aku-nggak-ngerti-teknis-nggak-apa-apa',
     category: 'process',
-    questionId: 'Aku nggak ngerti teknis, nggak apa-apa?',
-    questionEn: "I'm not technical—is that okay?",
+    questionId: 'Apakah tim perusahaan harus memahami istilah teknis sebelum berkonsultasi?',
+    questionEn: 'Does our team need technical expertise prior to the consultation?',
     author: 'chesta',
     answerId:
-      'Nggak apa-apa. Kami menjelaskan dengan bahasa bisnis, bukan istilah teknis. Yang kami butuhkan darimu: tujuan, contoh yang kamu suka, dan akses yang diperlukan.',
+      'Tidak perlu sama sekali. Seluruh diskusi berlangsung menggunakan bahasa operasional bisnis yang lugas tanpa jargon teknis yang membingungkan. Yang perusahaan Anda perlukan hanyalah gambaran target bisnis, alur kerja harian yang ingin diperbaiki, dan contoh referensi jika tersedia.',
     answerEn:
-      'Not a problem. We explain everything in plain business terms, not technical jargon. All we need from you: your goals, examples you like, and necessary access.',
+      'Not at all. Every consultation is conducted in straightforward business terms without confusing technical jargon. All your company needs is your business objective, a clear overview of the daily workflow bottleneck, and any visual references you prefer.',
   },
   {
     id: 'kalau-hasilnya-nggak-sesuai-ekspektasi',
     category: 'process',
-    questionId: 'Kalau hasilnya nggak sesuai ekspektasi?',
-    questionEn: 'What if the result does not match expectations?',
+    questionId: 'Bagaimana mekanisme verifikasi agar hasil pembangunan sesuai ekspektasi?',
+    questionEn: 'How do you ensure the delivered system aligns with company expectations?',
     author: 'chesta',
     answerId:
-      'Itu sebabnya ada prototipe sebelum dibangun penuh dan ruang lingkup yang tertulis. Kamu menyetujui bentuknya dulu, lalu revisi dalam batas paket kami kerjakan.',
+      'Sebelum fase pembangunan penuh dijalankan, perusahaan Anda meninjau dan menyetujui rancangan prototipe serta dokumen ruang lingkup tertulis terlebih dahulu. Revisi terstruktur diselesaikan sesuai batas paket yang disepakati sebelum sistem diuji dan diserahterimakan.',
     answerEn:
-      'That is why we build a prototype before full construction and write down the scope. You approve the structure first, and revision rounds within your package refine the details.',
+      'Before full engineering proceeds, your company reviews and approves both the interactive prototype and the written scope specification. Structured revision rounds within the agreed scope finalize details prior to user testing and handover.',
     crossLinks: [
       {
         labelId: 'Aturan revisi terstruktur',
@@ -169,13 +283,11 @@ export const FAQ_THREADS: FAQThread[] = [
   {
     id: 'apa-yang-harus-disiapkan-sebelum-audit',
     category: 'process',
-    questionId: 'Apa yang harus disiapkan sebelum audit?',
-    questionEn: 'What should I prepare before the audit?',
+    questionId: 'Apa yang harus disiapkan perusahaan Anda sebelum audit gratis 30 menit?',
+    questionEn: 'What should your company prepare before the free 30-minute audit?',
     author: 'zeeshan',
-    answerId:
-      'Cukup gambaran kerjaan yang paling menyita waktu, aplikasi atau spreadsheet yang sekarang kamu pakai, dan hasil yang kamu inginkan. Kalau ada contoh chat atau data, samarkan informasi sensitifnya.',
-    answerEn:
-      'Just an overview of the daily tasks consuming the most time, current apps or spreadsheets used, and desired outcomes. Mask any sensitive customer details in chat or data samples.',
+    answerId: AUDIT_FAQ_CAPSULES[2].answerId,
+    answerEn: AUDIT_FAQ_CAPSULES[2].answerEn,
     crossLinks: [
       {
         labelId: 'Jadwalkan audit gratis 30 menit',
@@ -187,16 +299,16 @@ export const FAQ_THREADS: FAQThread[] = [
   {
     id: 'setelah-rilis-masih-dibantu-nggak',
     category: 'process',
-    questionId: 'Setelah rilis masih dibantu nggak?',
-    questionEn: 'Is there support after release?',
+    questionId: 'Apakah perusahaan tetap mendapatkan pendampingan teknis setelah sistem rilis?',
+    questionEn: 'Is ongoing technical support provided after system launch?',
     author: 'zeeshan',
     answerId:
-      'Setiap paket punya masa dukungan perbaikan setelah rilis, lamanya ada di halaman Harga. Setelah itu kamu bisa memakai paket rawat bulanan atau memegang sendiri.',
+      'Ya, setiap proyek dilengkapi masa dukungan teknis pasca-rilis sesuai kesepakatan ruang lingkup. Setelah periode tersebut selesai, perusahaan Anda bebas memilih opsi paket pemeliharaan berkala atau mengelola operasional infrastruktur secara mandiri.',
     answerEn:
-      'Every package includes a post-release support window specified on the Pricing page. Afterward, you can choose an optional monthly care plan or manage it with your own team.',
+      'Yes, every engagement includes a post-launch support window aligned with the project scope. Once that window concludes, your company may select an optional care plan or manage infrastructure independently without vendor lock-in.',
     crossLinks: [
       {
-        labelId: 'Lihat paket rawat bulanan',
+        labelId: 'Lihat paket pemeliharaan berkala',
         labelEn: 'View monthly care packages',
         href: '/harga#paket-rawat',
       },
@@ -207,94 +319,94 @@ export const FAQ_THREADS: FAQThread[] = [
   {
     id: 'bedanya-landing-page-dan-company-profile-apa',
     category: 'website',
-    questionId: 'Bedanya landing page dan company profile apa?',
-    questionEn: 'What is the difference between a landing page and company profile?',
+    questionId: 'Apa perbedaan antara landing page fokus konversi dan website company profile?',
+    questionEn: 'What is the difference between a conversion landing page and a company profile website?',
     author: 'chesta',
     answerId:
-      'Landing page punya satu tujuan, misalnya booking atau pesan WhatsApp, biasanya satu halaman. Company profile menampilkan bisnismu lebih lengkap dalam beberapa halaman: profil, layanan, galeri, dan kontak.',
+      'Landing page dirancang dengan satu fokus konversi spesifik, seperti pemesanan jadwal atau konsultasi WhatsApp, dalam satu halaman ringkas. Company profile menampilkan profil korporasi, katalog layanan, studi kasus, dan struktur multi-halaman untuk kebutuhan kredibilitas B2B.',
     answerEn:
-      'A landing page focuses on a single CTA goal (e.g., booking or WhatsApp message), usually 1 page. A company profile showcases your business across multiple pages: profile, services, gallery, and contact.',
+      'A landing page focuses on a single conversion action—such as booking a consultation or opening WhatsApp—within one dedicated page. A company profile presents corporate credentials, service lines, portfolios, and contact paths across multiple structured pages.',
   },
   {
     id: 'website-bisa-muncul-di-google',
     category: 'website',
-    questionId: 'Website bisa muncul di Google?',
-    questionEn: 'Will my website appear on Google search?',
+    questionId: 'Apakah arsitektur website disiapkan untuk Google Search, AEO, dan GEO?',
+    questionEn: 'Is website architecture prepared for Google Search, AEO, and GEO visibility?',
     author: 'chesta',
     answerId:
-      'Kami menyiapkan dasar SEO: judul dan deskripsi tiap halaman, struktur heading, sitemap, dan data terstruktur. Peringkat bergantung pada persaingan dan waktu, jadi kami tidak menjanjikan posisi tertentu.',
+      'Ya. Kami membangun pondasi SEO dan AEO teknis meliputi kecepatan muat seluler di bawah dua detik, metadata unik, struktur heading semantik, sitemap XML, serta Schema.org JSON-LD. Posisi peringkat bergantung pada persaingan industri sehingga kami menjaga kualitas standar teknis tanpa menjanjikan peringkat instan.',
     answerEn:
-      'We set up technical SEO foundations: title/description tags, heading structures, sitemaps, and JSON-LD schema. Search rankings depend on competition and time, so we guarantee standards without promising specific positions.',
+      'Yes. We engineer technical SEO and AEO foundations covering sub-2-second mobile load speed, semantic headings, XML sitemaps, and Schema.org JSON-LD. Search rankings depend on market competition and authority, so we guarantee clean technical standards without promising guaranteed rankings.',
   },
   {
     id: 'domain-dan-hosting-atas-nama-siapa',
     category: 'website',
-    questionId: 'Domain dan hosting atas nama siapa?',
-    questionEn: 'Whose name will the domain and hosting be under?',
+    questionId: 'Atas nama siapa domain, hosting, dan aset digital didaftarkan?',
+    questionEn: 'Under whose name are domain, cloud hosting, and digital assets registered?',
     author: 'zeeshan',
     answerId:
-      'Atas namamu. Kamu pemilik domain dan hostingnya, jadi kamu tidak terkunci pada kami.',
+      'Seluruh domain dan akun cloud hosting didaftarkan langsung atas nama perusahaan Anda sebagai pemilik sah, sehingga perusahaan Anda memegang kendali penuh infrastruktur tanpa ketergantungan vendor.',
     answerEn:
-      'Registered directly in your name. You retain 100% ownership of your domain and cloud hosting accounts, eliminating vendor lock-in.',
+      'All domain names and cloud hosting accounts are registered directly under your company name, giving your organization complete infrastructure control with zero vendor lock-in.',
   },
 
   // AI AGENT DAN OTOMASI
   {
     id: 'ai-agent-itu-beda-dari-chatbot-biasa',
     category: 'ai',
-    questionId: 'AI agent itu beda dari chatbot biasa?',
-    questionEn: 'How is an AI agent different from a standard chatbot?',
+    questionId: 'Apa perbedaan Internal AI agent CHESTAADOTCOM dibandingkan chatbot standar?',
+    questionEn: 'How does an operational AI agent differ from a basic rule-based chatbot?',
     author: 'chesta',
     answerId:
-      'Chatbot menjawab dari daftar jawaban yang disiapkan. AI agent membaca maksud pesan, memakai tool seperti kalender atau database, lalu mengerjakan tugasnya sampai selesai, dan menyerahkan ke staf saat kasusnya di luar aturan.',
+      'Chatbot standar hanya membalas dari skrip statis. Internal AI agent kami memahami maksud pesan, membaca basis pengetahuan SOP perusahaan Anda secara terisolasi, memverifikasi data melalui aturan deterministik, serta meneruskan persetujuan sensitif kepada staf berwenang melalui alur human-in-the-loop.',
     answerEn:
-      'Traditional chatbots reply from fixed script rules. An AI agent understands intent, uses tools like calendars or databases, executes multi-step workflows to completion, and escalates to human staff when outside guidelines.',
+      'Standard chatbots reply from static scripts. Our operational AI agents parse user intent, retrieve strictly from your isolated company SOP knowledge base, validate numbers against deterministic rules, and route sensitive approvals to authorized staff via human-in-the-loop review.',
   },
   {
     id: 'kalau-ai-nya-salah-jawab-gimana',
     category: 'ai',
-    questionId: 'Kalau AI-nya salah jawab gimana?',
-    questionEn: 'What happens if the AI agent makes a mistake?',
+    questionId: 'Bagaimana pengendalian risiko apabila sistem AI menemukan data meragukan?',
+    questionEn: 'How are risks controlled if the AI encounters ambiguous inputs or discrepancies?',
     author: 'chesta',
     answerId:
-      'Agent punya batas tindakan dan aturan serah ke manusia. Kasus sensitif diteruskan ke stafmu dengan ringkasan, dan semua percakapan tercatat supaya bisa diperiksa dan diperbaiki.',
+      'Setiap agent dilengkapi guardrails deterministik serta mekanisme human-in-the-loop (HITL). Apabila terdapat selisih nominal faktur atau pertanyaan di luar cakupan SOP resmi, sistem menghentikan eksekusi otomatis dan meneruskan ringkasan verifikasi kepada staf manusia.',
     answerEn:
-      'The agent operates under strict action boundaries and escalation rules. Sensitive inquiries are handed off to human staff with a concise summary, and all chat logs are recorded for audit and tuning.',
+      'Every agent operates with deterministic guardrails and human-in-the-loop (HITL) escalation. When invoice variances or out-of-scope questions arise, automated execution pauses and routes a structured verification summary to your staff for approval.',
   },
   {
     id: 'bisnis-kecil-kayak-aku-cocok-pakai-ai-agent',
     category: 'ai',
-    questionId: 'Bisnis kecil kayak aku cocok pakai AI agent?',
-    questionEn: 'Is an AI agent suitable for a small business like mine?',
+    questionId: 'Kapan perusahaan atau UMKM menengah layak mengadopsi AI agent operasional?',
+    questionEn: 'When should a mid-sized SME or corporate team adopt an operational AI agent?',
     author: 'chesta',
     answerId:
-      'Belum tentu, dan kami akan bilang terus terang. Kalau pesan yang masuk hanya beberapa per hari dan semuanya butuh sentuhan pribadi, agent belum perlu. Kalau pertanyaan yang sama berulang dan jadwal dicek manual, biasanya mulai masuk akal.',
+      'Kami memberikan rekomendasi secara objektif saat sesi audit 30 menit. Jika volume pertanyaan berulang atau rekap dokumen harian masih rendah dan efektif ditangani manual, kami menyarankan penyederhanaan proses terlebih dahulu sebelum membangun otomasi AI.',
     answerEn:
-      'Not necessarily, and we speak candidly. If you receive only a few messages daily requiring personal touches, an agent is unnecessary. If repetitive inquiries drain staff hours and schedules are checked manually, it becomes very practical.',
+      'We assess suitability candidly during the 30-minute audit. If daily inquiry volume or repetitive document entry remains low enough for manual handling, we recommend simpler process improvements before investing in custom AI automation.',
   },
   {
     id: 'aku-masih-pakai-whatsapp-biasa-bisa',
     category: 'ai',
-    questionId: 'Aku masih pakai WhatsApp biasa, bisa?',
-    questionEn: 'Can I use an AI agent with standard WhatsApp?',
+    questionId: 'Bagaimana integrasi AI agent apabila operasional masih menggunakan WhatsApp reguler?',
+    questionEn: 'How does AI agent onboarding work if our team currently uses standard WhatsApp?',
     author: 'chesta',
     answerId:
-      'Agent berjalan lewat WhatsApp Business Platform resmi dari Meta, yang punya ketentuan akun dan nomor sendiri. Kami jelaskan opsinya dan membantu pendaftaran saat audit.',
+      'Automasi WhatsApp resmi berjalan melalui WhatsApp Business Platform dari Meta yang memiliki aturan verifikasi akun dan nomor tersendiri. Tim kami memandu pemilihan opsi registrasi serta konfigurasi alur yang sesuai pada saat audit berlangsung.',
     answerEn:
-      'AI agents run via Meta’s official WhatsApp Business Platform, which has specific account and number rules. We explain options and assist with onboarding during your audit.',
+      'Official WhatsApp automation operates over Meta’s WhatsApp Business Platform, which follows specific number and account verification policies. We explain compliant onboarding paths and guide setup during your audit.',
   },
 
   // DATA DAN KEAMANAN
   {
     id: 'data-pelanggan-aku-aman',
     category: 'security',
-    questionId: 'Data pelanggan aku aman?',
-    questionEn: 'Is my customer data safe?',
+    questionId: 'Bagaimana jaminan pelindungan data pelanggan dan dokumen operasional perusahaan Anda?',
+    questionEn: 'How are customer data and internal corporate documents protected?',
     author: 'chesta',
     answerId:
-      'Data tetap milikmu. Kami hanya mengakses yang diperlukan untuk membangun dan merawat sistem, dan aksesnya dicabut saat proyek atau kontrak rawat berakhir. Kebijakan lengkapnya ada di halaman kebijakan data klien.',
+      'Seluruh data operasional tetap menjadi hak milik penuh perusahaan Anda. Tim kami hanya menggunakan akses minimal yang diperlukan selama masa pembangunan dan pemeliharaan, serta mencabut hak akses sesuai kebijakan privasi pelindungan data klien setelah serah terima.',
     answerEn:
-      'Your data remains 100% yours. We access only what is required to build and maintain systems, and access credentials are revoked upon project/contract completion. Complete terms are in our data privacy policy.',
+      'All operational data remains 100% owned by your company. Our engineers request only least-privilege access during active development or care plans, and revoke credentials upon project completion under our client data privacy policy.',
     crossLinks: [
       {
         labelId: 'Kebijakan privasi data klien',
@@ -306,26 +418,26 @@ export const FAQ_THREADS: FAQThread[] = [
   {
     id: 'siapa-pemilik-kode-dan-sistemnya',
     category: 'security',
-    questionId: 'Siapa pemilik kode dan sistemnya?',
-    questionEn: 'Who owns the codebase and system?',
+    questionId: 'Siapa pemilik sah atas kode sumber dan infrastruktur sistem yang dibangun?',
+    questionEn: 'Who holds legal ownership of the custom source code and infrastructure?',
     author: 'chesta',
     answerId:
-      'Untuk software custom, kepemilikan kode kita sepakati tertulis di awal proyek. Untuk website, domain dan hostingnya atas namamu.',
+      'Kepemilikan penuh atas kode sumber software custom, domain, hosting, dan database tercatat atas nama perusahaan Anda sesuai perjanjian tertulis sejak awal proyek tanpa biaya sewa lisensi per pengguna.',
     answerEn:
-      'For custom software, IP and code ownership terms are agreed upon in writing at project start. For websites, domain and hosting are registered directly in your name.',
+      'Full ownership of custom source code, domains, cloud hosting, and databases belongs to your company under written contract terms from day one, free of per-seat SaaS licensing fees.',
   },
 
   // KERJA SAMA
   {
     id: 'kalian-sudah-pernah-ngerjain-proyek-apa',
     category: 'partnership',
-    questionId: 'Kalian sudah pernah ngerjain proyek apa?',
-    questionEn: 'What past projects have you built?',
+    questionId: 'Apa saja rekam jejak proyek dan studi kasus yang pernah dibangun CHESTAADOTCOM?',
+    questionEn: 'What real systems and flagship case studies has CHESTAADOTCOM delivered?',
     author: 'chesta',
     answerId:
-      'Chesta menulis kode sejak 2021 dan sudah mengerjakan proyek nyata untuk sebuah brand minuman (pencatatan suhu, pembukuan barang, dan pelacakan barang gagal; nilai proyek di atas Rp100 juta), sistem operasional sebuah pondok pesantren, dan sistem operasional sebuah gudang logistik. Nama klien tidak kami tampilkan tanpa izin tertulis, dan studi kasus bernama kami tambahkan setelah klien mengizinkan. Kamu juga bisa melihat contoh proyek kami yang dirancang untuk memperlihatkan alur kerja kami.',
+      'Chesta Azka menulis kode sejak 2021 dengan rekam jejak mencakup studi kasus arsitektur web sub-2 detik Rumah Tropis (/id/portfolio/rumah-tropis) serta tiga implementasi nyata berlabel Proyek nyata · klien dirahasiakan: sistem pencatatan suhu, inventaris, dan pelacakan cacat produksi brand minuman berskala korporasi, sistem operasional pondok pesantren, serta sistem operasional gudang logistik.',
     answerEn:
-      'Chesta has written code since 2021 and built real projects for a beverage brand (temperature recording, inventory bookkeeping, and defective item tracking; project value above IDR 100 million), an operational system for an Islamic boarding school, and an operational system for a logistics warehouse. Client names are kept confidential without written permission, and named case studies are added once permitted. You can also view our sample projects designed to show our workflow.',
+      'Chesta Azka has coded since 2021 with experience spanning the flagship sub-2-second web architecture case study Rumah Tropis (/en/portfolio/rumah-tropis) and three confidential systems labeled Real project · client kept confidential: enterprise beverage temperature/inventory/defect tracking, Islamic boarding school administration, and logistics warehouse operations.',
     crossLinks: [
       {
         labelId: 'Profil tim di halaman Tentang',
@@ -333,9 +445,9 @@ export const FAQ_THREADS: FAQThread[] = [
         href: '/about',
       },
       {
-        labelId: 'Portofolio sistem & proyek',
-        labelEn: 'Portfolio of systems & projects',
-        href: '/portfolio',
+        labelId: 'Studi kasus Rumah Tropis & portofolio',
+        labelEn: 'Rumah Tropis case study & portfolio',
+        href: '/portfolio/rumah-tropis',
       },
       {
         labelId: 'Studi kasus pengerjaan',
@@ -347,13 +459,13 @@ export const FAQ_THREADS: FAQThread[] = [
   {
     id: 'kalian-di-mana-bisa-ketemu-langsung',
     category: 'partnership',
-    questionId: 'Kalian di mana, bisa ketemu langsung?',
-    questionEn: 'Where are you located, can we meet in person?',
+    questionId: 'Di mana basis studio CHESTAADOTCOM dan wilayah mana saja yang dilayani?',
+    questionEn: 'Where is CHESTAADOTCOM based and which business areas do you serve?',
     author: 'zeeshan',
     answerId:
-      'Kami di BSD, Tangerang Selatan, dan melayani Tangerang Selatan serta Jabodetabek. Kami bekerja online lewat WhatsApp dan video call, dan tatap muka di area Tangerang Selatan dimungkinkan sesuai kesepakatan.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan, dan melayani perusahaan di BSD City, Alam Sutera, Bintaro, Serpong, Pamulang, Jurang Mangu, Lebak Bulus, Jakarta Selatan, dan Jabodetabek. Diskusi harian dilakukan via WhatsApp atau Google Meet, dengan opsi pertemuan tatap muka terjadwal di Tangerang Selatan.',
     answerEn:
-      'We are based in BSD, South Tangerang, serving South Tangerang and Greater Jakarta. We work online via WhatsApp and video calls, and in-person meetings in South Tangerang are possible by agreement.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang, serving organizations across BSD City, Alam Sutera, Bintaro, Serpong, Pamulang, Jurang Mangu, Lebak Bulus, South Jakarta, and Greater Jakarta. Daily collaboration runs online via WhatsApp and video call, alongside scheduled in-person meetings in South Tangerang.',
     crossLinks: [
       {
         labelId: 'Lokasi & area layanan BSD Tangerang Selatan',

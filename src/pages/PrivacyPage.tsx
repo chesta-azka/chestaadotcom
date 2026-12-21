@@ -30,8 +30,8 @@ export default function PrivacyPage() {
     {
       type: 'default',
       pageUrl: isEn
-        ? 'https://chestaa.com/en/privacy'
-        : 'https://chestaa.com/id/privasi',
+        ? 'https://www.chestaa.com/en/privacy'
+        : 'https://www.chestaa.com/id/privasi',
     },
     locale
   );

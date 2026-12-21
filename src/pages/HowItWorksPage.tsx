@@ -349,8 +349,8 @@ export default function HowItWorksPage() {
     '@graph': [
       {
         '@type': 'WebPage',
-        '@id': `https://chestaa.com${location.pathname}#webpage`,
-        url: `https://chestaa.com${location.pathname}`,
+        '@id': `https://www.chestaa.com${location.pathname}#webpage`,
+        url: `https://www.chestaa.com${location.pathname}`,
         name: isEn
           ? 'How We Work: Free Audit to Handover | CHESTAADOTCOM'
           : 'Cara Kerja: Audit Gratis sampai Handover | CHESTAADOTCOM',
@@ -360,32 +360,32 @@ export default function HowItWorksPage() {
         inLanguage: isEn ? 'en-US' : 'id-ID',
         isPartOf: {
           '@type': 'WebSite',
-          '@id': 'https://chestaa.com/#website',
+          '@id': 'https://www.chestaa.com/#website',
           name: 'CHESTAADOTCOM',
-          url: 'https://chestaa.com',
+          url: 'https://www.chestaa.com',
         },
       },
       {
         '@type': 'BreadcrumbList',
-        '@id': `https://chestaa.com${location.pathname}#breadcrumb`,
+        '@id': `https://www.chestaa.com${location.pathname}#breadcrumb`,
         itemListElement: [
           {
             '@type': 'ListItem',
             position: 1,
             name: isEn ? 'Home' : 'Beranda',
-            item: `https://chestaa.com/${locale}`,
+            item: `https://www.chestaa.com/${locale}`,
           },
           {
             '@type': 'ListItem',
             position: 2,
             name: isEn ? 'How We Work' : 'Cara Kerja',
-            item: `https://chestaa.com${location.pathname}`,
+            item: `https://www.chestaa.com${location.pathname}`,
           },
         ],
       },
       {
         '@type': 'ItemList',
-        '@id': `https://chestaa.com${location.pathname}#process-list`,
+        '@id': `https://www.chestaa.com${location.pathname}#process-list`,
         name: isEn ? 'CHESTAADOTCOM 6-Phase Engineering Process' : 'Alur Pengerjaan 6 Tahap CHESTAADOTCOM',
         itemListElement: PROCESS_PHASES.map((phase, idx) => ({
           '@type': 'ListItem',

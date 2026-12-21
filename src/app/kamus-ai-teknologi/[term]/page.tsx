@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: PageProps) {
     openGraph: {
       title,
       description,
-      url: `https://chestaa.com/kamus-ai-teknologi/${params.term}`,
+      url: `https://www.chestaa.com/kamus-ai-teknologi/${params.term}`,
       type: 'article'
     }
   };

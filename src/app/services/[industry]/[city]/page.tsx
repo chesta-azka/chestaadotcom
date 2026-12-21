@@ -70,19 +70,19 @@ export default async function ProgrammaticSEOPage({ params }: PageProps) {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://chestaa.com/',
+        item: 'https://www.chestaa.com/',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Services',
-        item: 'https://chestaa.com/services',
+        item: 'https://www.chestaa.com/services',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: `${copy.industry} di ${copy.city}`,
-        item: `https://chestaa.com/services/${encodeURIComponent(industry)}/${encodeURIComponent(city)}`,
+        item: `https://www.chestaa.com/services/${encodeURIComponent(industry)}/${encodeURIComponent(city)}`,
       },
     ],
   };
@@ -96,10 +96,10 @@ export default async function ProgrammaticSEOPage({ params }: PageProps) {
     provider: {
       '@type': 'Organization',
       name: 'Chestaa Enterprise AI',
-      url: 'https://chestaa.com',
+      url: 'https://www.chestaa.com',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://chestaa.com/favicon.svg',
+        url: 'https://www.chestaa.com/favicon.svg',
       },
     },
     areaServed: [

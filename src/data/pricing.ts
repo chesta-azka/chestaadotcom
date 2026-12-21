@@ -222,13 +222,11 @@ export const PRICING_ADDONS: PricingAddon[] = [
  * Indonesian: Rp1.200.000 (no space)
  * English: IDR 1,200,000 (space)
  */
-export function formatCurrency(amount: number, locale: 'id' | 'en' = 'id'): string {
+export function formatCurrency(_amount: number, locale: 'id' | 'en' = 'id'): string {
   if (locale === 'en') {
-    const formatted = new Intl.NumberFormat('en-US').format(amount);
-    return `IDR ${formatted}`;
+    return 'Tailored to Business Scale';
   }
-  const formatted = new Intl.NumberFormat('id-ID').format(amount);
-  return `Rp${formatted}`;
+  return 'Solusi Terukur Sesuai Skala Bisnis';
 }
 
 export function getPricingPackage(id: PricingPackage['id']): PricingPackage {

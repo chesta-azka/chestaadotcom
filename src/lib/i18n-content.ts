@@ -26,7 +26,7 @@ export const ENGLISH_ROUTES_SEO: Record<string, { title: string; description: st
   '/': {
     title: 'Websites, AI Agents & Software in Tangsel | CHESTAADOTCOM',
     description:
-      'Custom software development, WhatsApp AI agents, workflow automation, and websites in BSD, South Tangerang, and Greater Jakarta. Starting IDR 1,200,000.',
+      'High-speed web infrastructure (<2s), WhatsApp AI agents, internal workflow automation, and custom software for businesses in BSD, Tangsel & Greater Jakarta.',
   },
   '/portfolio': {
     title: 'Real & Sample Projects — Software & AI | CHESTAADOTCOM',
@@ -49,14 +49,14 @@ export const ENGLISH_ROUTES_SEO: Record<string, { title: string; description: st
       'Meet Chesta Azka and Zeeshan, co-founders of CHESTAADOTCOM: a custom software engineering, WhatsApp AI agent, and web studio based in BSD, South Tangerang.',
   },
   '/audit-gratis': {
-    title: 'Free 30-Minute Business Workflow & AI Audit | CHESTAADOTCOM',
+    title: 'Free 30-Minute B2B Workflow & AI Audit | CHESTAADOTCOM',
     description:
-      'Tell us the repetitive work tiring your team. Get a clear workflow map, honest technical recommendation, and transparent cost estimate in a free 30m audit.',
+      'Book a free 30-minute B2B workflow audit with CHESTAADOTCOM co-founders for sub-2s web architecture, HITL Internal AI, and workflow automation in BSD.',
   },
   '/harga': {
-    title: 'Transparent Pricing for Websites & AI Agents | CHESTAADOTCOM',
+    title: 'Solution Scope for Websites & AI Agents | CHESTAADOTCOM',
     description:
-      'Transparent pricing for websites starting from IDR 1,200,000 and custom scope estimates for WhatsApp AI agents, custom software, and workflow automation.',
+      'Tailored solution scopes and project estimation for high-speed websites (<2s), WhatsApp AI agents, custom software, and internal workflow automation in BSD.',
   },
   '/cara-kerja': {
     title: 'How We Work — Our 4-Step Delivery Process | CHESTAADOTCOM',
@@ -89,7 +89,7 @@ export const INDONESIAN_ROUTES_SEO: Record<string, { title: string; description:
   '/': {
     title: 'Jasa Website, AI Agent & Software di Tangsel | CHESTAADOTCOM',
     description:
-      'Pengembangan software custom, AI agent WhatsApp, otomasi workflow, dan pembuatan website di BSD, Tangerang Selatan dan Jabodetabek. Mulai Rp1.200.000.',
+      'Infrastruktur website cepat (<2 detik), AI agent WhatsApp, otomasi workflow internal, dan software custom untuk efisiensi bisnis di BSD, Tangsel & Jabodetabek.',
   },
   '/portfolio': {
     title: 'Proyek Nyata & Contoh Proyek Sistem | CHESTAADOTCOM',
@@ -112,14 +112,14 @@ export const INDONESIAN_ROUTES_SEO: Record<string, { title: string; description:
       'Kenali Chesta Azka (Arsitektur, Produk, Teknologi) dan Zeeshan (Operasional, Client Success), co-founder studio rekayasa CHESTAADOTCOM di BSD, Tangsel.',
   },
   '/audit-gratis': {
-    title: 'Audit Gratis 30 Menit Alur Kerja & Otomasi | CHESTAADOTCOM',
+    title: 'Audit Gratis 30 Menit Alur Kerja & Otomasi B2B | CHESTAADOTCOM',
     description:
-      'Ceritakan kerjaan berulang yang paling bikin capek di bisnismu. Dapatkan peta alur kerja, rekomendasi jujur, dan perkiraan biaya gratis dalam sesi 30 menit.',
+      'Jadwalkan audit gratis 30 menit bersama Co-Founder CHESTAADOTCOM untuk arsitektur web <2 detik, Internal AI HITL, dan otomasi workflow B2B di Tangsel.',
   },
   '/harga': {
-    title: 'Harga Pembuatan Website, AI Agent & Software | CHESTAADOTCOM',
+    title: 'Estimasi Solusi Website, AI Agent & Software | CHESTAADOTCOM',
     description:
-      'Rincian biaya pembuatan website dan landing page mulai Rp1.200.000 serta estimasi cakupan AI agent WhatsApp, software custom, dan otomasi setelah audit.',
+      'Panduan ruang lingkup solusi pembuatan website cepat (<2 detik), AI agent WhatsApp, otomasi workflow internal, dan software custom sesuai skala bisnis Anda.',
   },
   '/cara-kerja': {
     title: 'Cara Kerja & Proses Pengerjaan 4 Langkah | CHESTAADOTCOM',
@@ -155,9 +155,9 @@ export const ENGLISH_HOME_FAQS = [
       'A standard chatbot only replies with pre-written FAQ text. An AI agent understands free-form conversation, uses real tools like your calendar, spreadsheets, and database, completes tasks from start to finish (such as booking a slot or logging a lead), and reports back to your team.',
   },
   {
-    question: 'How much does it cost to build an AI agent?',
+    question: 'How is the investment for website and AI agent development structured?',
     answer:
-      'AI agent pricing depends on the number of connected tools and the complexity of your business rules, so we calculate the exact figure after a free 30-minute audit. For landing pages and business websites, pricing starts from IDR 1,200,000.',
+      'Every project is scoped based on your technical architecture, system integrations, and targeted operational ROI. We start with a free 30-minute audit on WhatsApp directly with our co-founders to map the most cost-effective solution for your business scale.',
   },
   {
     question: 'What happens if a customer asks something outside our SOP?',

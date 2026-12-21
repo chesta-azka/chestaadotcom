@@ -15,13 +15,13 @@ export const SITE_METADATA = {
   brandName: 'CHESTAADOTCOM',
   defaultTitle: 'Jasa Website, AI Agent & Software di Tangsel | CHESTAADOTCOM',
   defaultDescription:
-    'Pengembangan software custom, AI agent WhatsApp, otomasi workflow, dan pembuatan website di BSD, Tangerang Selatan dan Jabodetabek. Mulai Rp1.200.000.',
-  siteUrl: 'https://chestaa.com',
-  instagramUrl: 'https://instagram.com/softwaredev.aiagentic.agency',
+    'Infrastruktur website cepat (<2 detik), AI agent WhatsApp, otomasi workflow internal, dan software custom untuk efisiensi bisnis di BSD, Tangsel & Jabodetabek.',
+  siteUrl: 'https://www.chestaa.com',
+  instagramUrl: 'https://instagram.com/chestaadotcom',
   whatsappNumber: '6282125447232',
   whatsappDisplay: '+62 821-2544-7232',
   whatsappUrl:
-    'https://wa.me/6282125447232?text=Halo%20Chesta%20%26%20Zeeshan,%20saya%20ingin%20mulai%20dari%20audit%20gratis%2030%20menit%20untuk%20bisnis%20saya.',
+    'https://wa.me/6282125447232?text=Halo%20tim%20chestaadotcom,%20saya%20tertarik%20berdiskusi%20mengenai%20pembuatan%20website%20%2F%20sistem%20otomasi%20bisnis%20untuk%20perusahaan%20kami.',
   founders: [
     {
       name: 'Chesta Azka',
@@ -49,9 +49,9 @@ export const HOME_FAQS = [
       'Chatbot biasa hanya menjawab pertanyaan dari daftar teks FAQ yang sudah disiapkan. AI agent bisa memahami konteks percakapan bebas, memakai tool seperti kalender, spreadsheet, dan database, lalu mengerjakan tugasnya sampai tuntas (misalnya langsung membuat jadwal atau mencatat transaksi) dan melapor ke tim kamu.',
   },
   {
-    question: 'Berapa biaya bikin AI agent?',
+    question: 'Bagaimana model investasi pembuatan website dan AI agent di chestaadotcom?',
     answer:
-      'Biaya pembuatan AI agent bergantung pada berapa banyak tool yang disambungkan dan seberapa kompleks aturan bisnis yang terlibat. Oleh karena itu, biayanya dihitung setelah audit gratis 30 menit. Sementara untuk pembuatan landing page dan website, harga mulai dari Rp1.200.000.',
+      'Setiap proyek dihitung secara terukur berdasarkan ruang lingkup teknis, kompleksitas integrasi sistem, dan dampak efisiensi operasional yang ditargetkan perusahaan Anda. Kami mengawalinya dengan sesi audit gratis 30 menit via WhatsApp bersama co-founder untuk memetakan solusi yang paling efisien bagi skala bisnis Anda.',
   },
   {
     question: 'Kalau agent salah jawab bagaimana?',
@@ -159,11 +159,11 @@ export const ROUTES_SEO_MAP: Record<string, RouteSEO> = {
   '/': {
     title: 'Jasa Website, AI Agent & Software di Tangsel | CHESTAADOTCOM',
     description:
-      'Pengembangan software custom, AI agent WhatsApp, otomasi workflow, dan pembuatan website di BSD, Tangerang Selatan dan Jabodetabek. Mulai Rp1.200.000.',
+      'Infrastruktur website cepat (<2 detik), AI agent WhatsApp, otomasi workflow internal, dan software custom untuk efisiensi bisnis di BSD, Tangsel & Jabodetabek.',
     keywords: [
       'software house BSD',
       'AI agent WhatsApp Tangsel',
-      'jasa landing page Tangerang Selatan',
+      'jasa pembuatan website Tangerang Selatan',
       'otomasi workflow BSD City',
       'CHESTAADOTCOM',
     ],
@@ -222,16 +222,16 @@ export const ROUTES_SEO_MAP: Record<string, RouteSEO> = {
     keywords: ['Chesta Azka', 'Zeeshan', 'tentang CHESTAADOTCOM', 'partner teknologi BSD'],
   },
   '/audit-gratis': {
-    title: 'Audit Gratis 30 Menit Alur Kerja & Otomasi | CHESTAADOTCOM',
+    title: 'Audit Gratis 30 Menit Alur Kerja & Otomasi B2B | CHESTAADOTCOM',
     description:
-      'Ceritakan kerjaan berulang yang paling bikin capek di bisnismu. Dapatkan peta alur kerja, rekomendasi jujur, dan perkiraan biaya gratis dalam sesi 30 menit.',
+      'Jadwalkan audit gratis 30 menit bersama Co-Founder CHESTAADOTCOM untuk arsitektur web <2 detik, Internal AI HITL, dan otomasi workflow B2B di Tangsel.',
     keywords: ['audit gratis alur kerja', 'konsultasi AI agent BSD', 'audit otomasi bisnis Tangsel'],
   },
   '/harga': {
-    title: 'Harga Pembuatan Website, AI Agent & Software | CHESTAADOTCOM',
+    title: 'Estimasi Solusi Website, AI Agent & Software | CHESTAADOTCOM',
     description:
-      'Rincian biaya pembuatan website dan landing page mulai Rp1.200.000 serta estimasi cakupan AI agent WhatsApp, software custom, dan otomasi setelah audit.',
-    keywords: ['harga pembuatan website BSD', 'biaya AI agent WhatsApp', 'harga software custom'],
+      'Panduan ruang lingkup solusi pembuatan website cepat (<2 detik), AI agent WhatsApp, otomasi workflow internal, dan software custom sesuai skala bisnis Anda.',
+    keywords: ['solusi pembuatan website BSD', 'estimasi AI agent WhatsApp', 'software custom B2B'],
   },
   '/cara-kerja': {
     title: 'Cara Kerja & Proses Pengerjaan 4 Langkah | CHESTAADOTCOM',

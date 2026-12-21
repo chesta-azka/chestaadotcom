@@ -387,7 +387,7 @@ export default function AcademyMasterclassPage() {
         description={courseData?.desc || "Ikuti masterclass intensif di BSD City & Cisauk untuk menguasai pengembangan aplikasi web modern dengan Agentic AI dan Next.js."}
         path={`/academy/${slug || courseData.slug}`}
         breadcrumbs={[{ name: 'Home', item: '/' }, { name: 'Academy', item: '/academy' }, { name: courseTitle, item: `/academy/${slug || courseData.slug}` }]}
-        schemaString={JSON.stringify(generateCourseSchema(courseTitle, courseData?.desc || 'Kelas intensif AI dan Web Dev', `https://chestaa.com/academy/${slug || courseData.slug}`))}
+        schemaString={JSON.stringify(generateCourseSchema(courseTitle, courseData?.desc || 'Kelas intensif AI dan Web Dev', `https://www.chestaa.com/academy/${slug || courseData.slug}`))}
       />
   
           {/* Breadcrumb Navigation */}

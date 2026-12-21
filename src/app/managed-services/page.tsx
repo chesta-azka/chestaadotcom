@@ -13,34 +13,34 @@ export default function ManagedServicesPage() {
   const pricingTiers = [
     {
       name: 'Core Infrastructure',
-      price: 'Rp 15 Juta',
-      period: '/ bulan',
+      price: 'Solusi Terukur',
+      period: 'Sesuai Skala Bisnis',
       tagline: 'Stabilitas Absolut & Keamanan Server 24/7',
-      description: 'Ideal untuk perusahaan yang membutuhkan keandalan sistem tanpa kerumitan merekrut dan mengelola staf IT internal penuh waktu.',
+      description: 'Dihitung sesuai ruang lingkup setelah audit gratis 30 menit. Ideal untuk perusahaan yang membutuhkan keandalan sistem tanpa kerumitan merekrut staf IT internal penuh waktu.',
       features: [
         'Pemeliharaan Server & Cloud Monitoring 24/7',
         'Backup Database Harian Otomatis Terenkripsi',
         'Security Patching & Cloudflare WAF Hardening',
-        'Garansi SLA Uptime 99.9%',
+        'Dukungan Stabilitas & Pemantauan Sistem Berkelanjutan',
         'Dukungan Teknis Prioritas via WhatsApp'
       ],
-      ctaText: 'Pilih Core Infrastructure',
+      ctaText: 'Jadwalkan Audit Gratis 30 Menit',
       popular: false
     },
     {
       name: 'AI Growth Partner',
-      price: 'Rp 35 Juta',
-      period: '/ bulan',
-      tagline: 'Transformasi AI Otonom & Fractional CTO',
-      description: 'Solusi komprehensif level direksi: pengadaan infrastruktur, pengembangan fitur berkelanjutan, dan integrasi Karyawan AI canggih.',
+      price: 'Solusi Terukur',
+      period: 'Sesuai Skala Bisnis',
+      tagline: 'Transformasi AI Otonom & Pendampingan Arsitektur',
+      description: 'Dihitung sesuai ruang lingkup setelah audit gratis 30 menit. Solusi komprehensif untuk pengadaan infrastruktur, pengembangan fitur berkelanjutan, dan integrasi AI agent bisnis.',
       features: [
         'Semua fasilitas dalam Core Infrastructure',
-        'Pelatihan Ulang Model AI & Fine-Tuning Berkala',
-        'Integrasi API & Automasi Workflow Baru Tanpa Batas',
-        'Dedicated Fractional CTO & Arsitek Strategis',
+        'Evaluasi & Pembaruan Alur AI Secara Berkala',
+        'Integrasi API & Automasi Workflow Baru Sesuai Prioritas',
+        'Pendampingan Arsitektur Langsung bersama Co-Founder',
         'Audit Kinerja Keamanan & Roadmap Teknologi Kuartalan'
       ],
-      ctaText: 'Amankan AI Growth Partner',
+      ctaText: 'Jadwalkan Audit Gratis 30 Menit',
       popular: true
     }
   ];
@@ -48,20 +48,21 @@ export default function ManagedServicesPage() {
   const managedServiceSchema = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
-    'name': 'chestaadotcom Managed Services IT',
-    'image': 'https://chestaa.com/favicon.svg',
-    'url': 'https://chestaa.com/managed-services',
-    'telephone': '+6282125447232',
-    'priceRange': '$$$',
+    '@id': 'https://www.chestaa.com/#organization',
+    'name': 'CHESTAADOTCOM Managed Services IT',
+    'image': 'https://www.chestaa.com/favicon.svg',
+    'url': 'https://www.chestaa.com/managed-services',
+    'telephone': '+62-821-2544-7232',
+    'email': 'chestacode@gmail.com',
+    'sameAs': ['https://instagram.com/chestaadotcom'],
     'address': {
       '@type': 'PostalAddress',
-      'streetAddress': 'The Breeze, BSD City',
-      'addressLocality': 'Tangerang Selatan',
+      'addressLocality': 'BSD, Tangerang Selatan',
       'addressRegion': 'Banten',
       'postalCode': '15345',
       'addressCountry': 'ID'
     },
-    'description': 'Layanan Managed Services IT, pemeliharaan server, dan Fractional CTO untuk B2B Enterprise.'
+    'description': 'Layanan Managed Services IT dan pemeliharaan infrastruktur digital B2B oleh CHESTAADOTCOM di Tangerang Selatan dan Jabodetabek.'
   };
 
   return (

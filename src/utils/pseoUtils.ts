@@ -17,9 +17,9 @@ export function generateDynamicCopy(industryParam: string, cityParam: string): P
     industry,
     city,
     title: `Jasa Web & AI ${industry} di ${city} | Chestaa B2B`,
-    description: `Tinggalkan cara manual. Chestaa ngebangun arsitektur digital otonom khusus buat perusahaan ${industry} di ${city} biar ROAS meroket dan operasional autopilot.`,
-    hook: `Jujurly, bisnis ${industry} di ${city} lagi red ocean banget. Kalau infrastruktur digital lo masih pakai template jadul, prospek lo bakal langsung lari ke kompetitor.`,
-    body: `Kami menghadirkan solusi teknologi tingkat lanjut yang dirancang khusus untuk mengeliminasi inefisiensi operasional ${industry}. Dari integrasi sistem pembayaran otonom hingga pelacakan prospek berbasis AI di ${city}, Chestaa memastikan bisnis Anda memimpin pasar.`,
+    description: `Tinggalkan proses manual yang lambat. Chestaa merancang infrastruktur web berkecepatan tinggi (<2 detik) dan otomasi alur kerja untuk perusahaan ${industry} di ${city}.`,
+    hook: `Persaingan bisnis ${industry} di ${city} semakin ketat. Jika website bisnis Anda masih lambat di perangkat mobile, calon klien akan beralih ke kompetitor sebelum menghubungi tim Anda.`,
+    body: `Kami menghadirkan solusi teknologi terukur yang dirancang khusus untuk meningkatkan efisiensi operasional ${industry}. Dari infrastruktur website cepat hingga integrasi AI internal dan pelacakan prospek otomatis di ${city}, Chestaa membantu bisnis Anda tumbuh secara terstruktur.`,
     metric: "Hingga 4.5x",
     metricLabel: `Lonjakan konversi digital untuk ${industry} di ${city}`
   };

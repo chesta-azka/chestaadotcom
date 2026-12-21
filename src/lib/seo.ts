@@ -27,23 +27,22 @@ export const generateLocalBusinessSchema = () => {
   return {
     "@context": "https://schema.org",
     "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
-    "@id": "https://chestaa.com/#localbusiness",
+    "@id": "https://www.chestaa.com/#localbusiness",
     "name": "CHESTAADOTCOM",
     "legalName": "CHESTAADOTCOM (Chesta Azka Sofyan)",
     "alternateName": ["CHESTAADOTCOM"],
-    "image": "https://chestaa.com/favicon.svg",
-    "logo": "https://chestaa.com/favicon.svg",
+    "image": "https://www.chestaa.com/favicon.svg",
+    "logo": "https://www.chestaa.com/favicon.svg",
     "description": "Elite B2B Software House dan Studio Arsitektur Web Next.js 15, Karyawan AI 24/7, dan Sistem Otonom di BSD City, Cisauk, Tangerang, dan Jakarta.",
-    "url": "https://chestaa.com",
-    "telephone": "+6282125447232",
-    "priceRange": "$$$",
+    "url": "https://www.chestaa.com",
+    "telephone": "+62-821-2544-7232",
+    "email": "chestacode@gmail.com",
     "currenciesAccepted": "IDR",
-    "paymentAccepted": "Cash, Credit Card, Bank Transfer, QRIS",
+    "paymentAccepted": "Bank Transfer",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "BSD Green Office Park, Level 3",
-      "addressLocality": "Cisauk",
-      "addressRegion": "Tangerang",
+      "addressLocality": "BSD, Tangerang Selatan",
+      "addressRegion": "Banten",
       "postalCode": "15345",
       "addressCountry": "ID"
     },
@@ -71,11 +70,7 @@ export const generateLocalBusinessSchema = () => {
       { "@type": "City", "name": "Jakarta Pusat" }
     ],
     "sameAs": [
-      "https://github.com/chestacode",
-      "https://id.linkedin.com/in/chesta-azka",
-      "https://twitter.com/chestacode",
-      "https://instagram.com/softwaredev.aiagentic.agency",
-      "https://tiktok.com/@chesta_azka"
+      "https://instagram.com/chestaadotcom"
     ],
     "knowsAbout": [
       "Next.js Web Development",
@@ -106,10 +101,13 @@ export const generateCityGeoSchema = (cityName: string) => {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": `Jasa Pembuatan Website ${cityName} & Otomasi AI | CHESTAADOTCOM`,
-    "image": "https://chestaa.com/favicon.svg",
+    "image": "https://www.chestaa.com/favicon.svg",
     "description": `Mitra transformasi digital, jasa pembuatan website berkecepatan tinggi, dan automasi AI bisnis terbaik di wilayah ${cityName} (${geo.region}). Siap meeting tatap muka langsung.`,
-    "telephone": "+6282125447232",
-    "priceRange": "$$",
+    "telephone": "+62-821-2544-7232",
+    "email": "chestacode@gmail.com",
+    "sameAs": [
+      "https://instagram.com/chestaadotcom"
+    ],
     "areaServed": [
       {
         "@type": "City",
@@ -135,9 +133,9 @@ export const generateCityGeoSchema = (cityName: string) => {
     "provider": {
       "@type": "ProfessionalService",
       "name": "CHESTAADOTCOM",
-      "url": "https://chestaa.com"
+      "url": "https://www.chestaa.com"
     },
-    "url": `https://chestaa.com/area/${cityName.toLowerCase()}`,
+    "url": `https://www.chestaa.com/area/${cityName.toLowerCase()}`,
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
       "name": `Katalog Layanan Digital Chestaa - ${cityName}`,
@@ -176,10 +174,10 @@ export const generateWebSiteSchema = () => {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "url": "https://chestaa.com",
+    "url": "https://www.chestaa.com",
     "potentialAction": {
       "@type": "SearchAction",
-      "target": "https://chestaa.com/search?q={search_term_string}",
+      "target": "https://www.chestaa.com/search?q={search_term_string}",
       "query-input": "required name=search_term_string"
     }
   };
@@ -190,15 +188,19 @@ export const generateOrganizationSchema = () => {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://www.chestaa.com/#organization",
     "name": "CHESTAADOTCOM",
-    "url": "https://chestaa.com",
-    "logo": "https://chestaa.com/favicon.svg",
+    "url": "https://www.chestaa.com",
+    "logo": "https://www.chestaa.com/favicon.svg",
+    "email": "chestacode@gmail.com",
+    "telephone": "+62-821-2544-7232",
     "sameAs": [
-      "https://github.com/chestacode"
+      "https://instagram.com/chestaadotcom"
     ],
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "+6282125447232",
+      "telephone": "+62-821-2544-7232",
+      "email": "chestacode@gmail.com",
       "contactType": "Customer Service",
       "areaServed": "ID",
       "availableLanguage": ["Indonesian", "English"]
@@ -210,7 +212,7 @@ export const generateSpeakableSchema = (cssSelectors) => {
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "url": "https://chestaa.com",
+    "url": "https://www.chestaa.com",
     "speakable": {
       "@type": "SpeakableSpecification",
       "cssSelector": cssSelectors
@@ -226,10 +228,10 @@ export const generateSiteNavigationElement = () => {
     "about": {
       "@type": "ItemList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Layanan Website", "item": "https://chestaa.com/services" },
-        { "@type": "ListItem", "position": 2, "name": "Portfolio Proyek", "item": "https://chestaa.com/projects" },
-        { "@type": "ListItem", "position": 3, "name": "Blog & SEO", "item": "https://chestaa.com/blog" },
-        { "@type": "ListItem", "position": 4, "name": "Kontak Kami", "item": "https://chestaa.com/contact" }
+        { "@type": "ListItem", "position": 1, "name": "Layanan Website", "item": "https://www.chestaa.com/services" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio Proyek", "item": "https://www.chestaa.com/projects" },
+        { "@type": "ListItem", "position": 3, "name": "Blog & SEO", "item": "https://www.chestaa.com/blog" },
+        { "@type": "ListItem", "position": 4, "name": "Kontak Kami", "item": "https://www.chestaa.com/contact" }
       ]
     }
   };
@@ -242,7 +244,7 @@ export const generateBreadcrumbs = (breadcrumbs: BreadcrumbItemSchema[]) => {
     "itemListElement": breadcrumbs.map((bc, index) => {
       const fullUrl = bc.item.startsWith('http')
         ? bc.item
-        : `https://chestaa.com${bc.item.startsWith('/') ? bc.item : '/' + bc.item}`;
+        : `https://www.chestaa.com${bc.item.startsWith('/') ? bc.item : '/' + bc.item}`;
       return {
         "@type": "ListItem",
         "position": index + 1,
@@ -255,7 +257,7 @@ export const generateBreadcrumbs = (breadcrumbs: BreadcrumbItemSchema[]) => {
 
 export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): BreadcrumbItemSchema[] => {
   const cleanPath = pathname.replace(/\/+$/, '') || '/';
-  const homeItem: BreadcrumbItemSchema = { name: 'Beranda', item: 'https://chestaa.com/' };
+  const homeItem: BreadcrumbItemSchema = { name: 'Beranda', item: 'https://www.chestaa.com/' };
 
   if (cleanPath === '/') {
     return [homeItem];
@@ -268,8 +270,8 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
     const title = customTitle || service?.title || (slug ? slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ') : 'Detail Layanan');
     return [
       homeItem,
-      { name: 'Layanan', item: 'https://chestaa.com/#services' },
-      { name: title, item: `https://chestaa.com/layanan/${slug}` }
+      { name: 'Layanan', item: 'https://www.chestaa.com/#services' },
+      { name: title, item: `https://www.chestaa.com/layanan/${slug}` }
     ];
   }
 
@@ -277,7 +279,7 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
   if (cleanPath === '/case-studies') {
     return [
       homeItem,
-      { name: 'Studi Kasus & Rekayasa Sistem', item: 'https://chestaa.com/case-studies' }
+      { name: 'Studi Kasus & Rekayasa Sistem', item: 'https://www.chestaa.com/case-studies' }
     ];
   }
 
@@ -288,8 +290,8 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
     const title = customTitle || (study ? `${study.client} - ${study.title}` : slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '));
     return [
       homeItem,
-      { name: 'Studi Kasus', item: 'https://chestaa.com/case-studies' },
-      { name: title, item: `https://chestaa.com/case-studies/${slug}` }
+      { name: 'Studi Kasus', item: 'https://www.chestaa.com/case-studies' },
+      { name: title, item: `https://www.chestaa.com/case-studies/${slug}` }
     ];
   }
 
@@ -297,7 +299,7 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
   if (cleanPath === '/portfolio') {
     return [
       homeItem,
-      { name: 'Portfolio Proyek', item: 'https://chestaa.com/portfolio' }
+      { name: 'Portfolio Proyek', item: 'https://www.chestaa.com/portfolio' }
     ];
   }
 
@@ -308,8 +310,8 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
     const title = customTitle || (project ? project.title : id.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '));
     return [
       homeItem,
-      { name: 'Portfolio', item: 'https://chestaa.com/portfolio' },
-      { name: title, item: `https://chestaa.com/portfolio/${id}` }
+      { name: 'Portfolio', item: 'https://www.chestaa.com/portfolio' },
+      { name: title, item: `https://www.chestaa.com/portfolio/${id}` }
     ];
   }
 
@@ -317,7 +319,7 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
   if (cleanPath === '/blog') {
     return [
       homeItem,
-      { name: 'Jurnal Teknologi & AI', item: 'https://chestaa.com/blog' }
+      { name: 'Jurnal Teknologi & AI', item: 'https://www.chestaa.com/blog' }
     ];
   }
 
@@ -328,8 +330,8 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
     const title = customTitle || (article ? article.title : slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '));
     return [
       homeItem,
-      { name: 'Blog', item: 'https://chestaa.com/blog' },
-      { name: title, item: `https://chestaa.com/blog/${slug}` }
+      { name: 'Blog', item: 'https://www.chestaa.com/blog' },
+      { name: title, item: `https://www.chestaa.com/blog/${slug}` }
     ];
   }
 
@@ -337,7 +339,7 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
   if (cleanPath === '/about') {
     return [
       homeItem,
-      { name: 'Tentang Founder & Visi', item: 'https://chestaa.com/about' }
+      { name: 'Tentang Founder & Visi', item: 'https://www.chestaa.com/about' }
     ];
   }
 
@@ -345,7 +347,7 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
   if (cleanPath === '/workflow') {
     return [
       homeItem,
-      { name: 'Alur Kerja & Metodologi', item: 'https://chestaa.com/workflow' }
+      { name: 'Alur Kerja & Metodologi', item: 'https://www.chestaa.com/workflow' }
     ];
   }
 
@@ -357,8 +359,8 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
     const title = customTitle || `Jasa Web & AI ${formattedCity}`;
     return [
       homeItem,
-      { name: 'Cakupan Layanan', item: 'https://chestaa.com/#areas' },
-      { name: title, item: `https://chestaa.com/area/${rawCity}` }
+      { name: 'Cakupan Layanan', item: 'https://www.chestaa.com/#areas' },
+      { name: title, item: `https://www.chestaa.com/area/${rawCity}` }
     ];
   }
 
@@ -366,7 +368,7 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
   if (cleanPath === '/academy') {
     return [
       homeItem,
-      { name: 'Academy & Dokumentasi', item: 'https://chestaa.com/academy' }
+      { name: 'Academy & Dokumentasi', item: 'https://www.chestaa.com/academy' }
     ];
   }
 
@@ -374,8 +376,8 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
   if (cleanPath === '/academy/resources') {
     return [
       homeItem,
-      { name: 'Academy', item: 'https://chestaa.com/academy' },
-      { name: 'Resource Hub & Checklist', item: 'https://chestaa.com/academy/resources' }
+      { name: 'Academy', item: 'https://www.chestaa.com/academy' },
+      { name: 'Resource Hub & Checklist', item: 'https://www.chestaa.com/academy/resources' }
     ];
   }
 
@@ -384,8 +386,8 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
     const slug = cleanPath.replace('/academy/', '').split('/')[0];
     return [
       homeItem,
-      { name: 'Academy', item: 'https://chestaa.com/academy' },
-      { name: customTitle || slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '), item: `https://chestaa.com/academy/${slug}` }
+      { name: 'Academy', item: 'https://www.chestaa.com/academy' },
+      { name: customTitle || slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '), item: `https://www.chestaa.com/academy/${slug}` }
     ];
   }
 
@@ -393,7 +395,7 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
   if (cleanPath === '/quiz') {
     return [
       homeItem,
-      { name: 'Quiz Evaluasi Teknis', item: 'https://chestaa.com/quiz' }
+      { name: 'Quiz Evaluasi Teknis', item: 'https://www.chestaa.com/quiz' }
     ];
   }
 
@@ -402,8 +404,8 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
     const modId = cleanPath.replace('/quiz/', '').split('/')[0];
     return [
       homeItem,
-      { name: 'Quiz Evaluasi', item: 'https://chestaa.com/quiz' },
-      { name: customTitle || `Modul ${modId}`, item: `https://chestaa.com/quiz/${modId}` }
+      { name: 'Quiz Evaluasi', item: 'https://www.chestaa.com/quiz' },
+      { name: customTitle || `Modul ${modId}`, item: `https://www.chestaa.com/quiz/${modId}` }
     ];
   }
 
@@ -411,7 +413,7 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
   if (cleanPath.startsWith('/portal') || cleanPath.startsWith('/workspace') || cleanPath.startsWith('/client')) {
     return [
       homeItem,
-      { name: 'Client Portal', item: 'https://chestaa.com/portal' }
+      { name: 'Client Portal', item: 'https://www.chestaa.com/portal' }
     ];
   }
 
@@ -426,7 +428,7 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
       : seg.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
     trail.push({
       name,
-      item: `https://chestaa.com${accumulated}`
+      item: `https://www.chestaa.com${accumulated}`
     });
   });
 
@@ -453,7 +455,7 @@ export const generateArticleSchema = (title: string, description: string, url: s
       "name": "CHESTAADOTCOM",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://chestaa.com/favicon.svg"
+        "url": "https://www.chestaa.com/favicon.svg"
       }
     },
     "datePublished": datePublished
@@ -471,14 +473,14 @@ export const generateBlogSchema = (articles: any[]) => {
       "name": "CHESTAADOTCOM",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://chestaa.com/favicon.svg"
+        "url": "https://www.chestaa.com/favicon.svg"
       }
     },
     "blogPost": articles.map(art => ({
       "@type": "BlogPosting",
       "headline": art.title,
       "description": art.desc,
-      "url": `https://chestaa.com/blog/${art.slug}`,
+      "url": `https://www.chestaa.com/blog/${art.slug}`,
       "datePublished": art.date,
       "author": {
         "@type": "Person",
@@ -497,7 +499,7 @@ export const generateCourseSchema = (courseName: string, description: string, ur
     "provider": {
       "@type": ["Organization", "LocalBusiness", "EducationalOrganization"],
       "name": "CHESTAADOTCOM Academy",
-      "sameAs": "https://chestaa.com/academy",
+      "sameAs": "https://www.chestaa.com/academy",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "BSD Green Office Park",
@@ -539,7 +541,7 @@ export const generateQuizSchema = (quizName: string, description: string, url: s
     "provider": {
       "@type": ["Organization", "LocalBusiness", "EducationalOrganization"],
       "name": "CHESTAADOTCOM Academy",
-      "sameAs": "https://chestaa.com/academy",
+      "sameAs": "https://www.chestaa.com/academy",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "BSD Green Office Park",
@@ -607,7 +609,7 @@ export const generateHowToSchema = (name, description, steps) => {
       "position": index + 1,
       "name": step.title,
       "text": step.desc,
-      "url": `https://chestaa.com/workflow#step-${index + 1}`
+      "url": `https://www.chestaa.com/workflow#step-${index + 1}`
     }))
   };
 };
@@ -621,10 +623,10 @@ export const generateInsightArticleSchema = (article: {
   category: string;
   coverImage?: string;
 }) => {
-  const url = `https://chestaa.com/insights/${article.slug}`;
+  const url = `https://www.chestaa.com/insights/${article.slug}`;
   const image = article.coverImage && article.coverImage.startsWith('http')
     ? article.coverImage
-    : `https://chestaa.com${article.coverImage || '/favicon.svg'}`;
+    : `https://www.chestaa.com${article.coverImage || '/favicon.svg'}`;
 
   return {
     "@context": "https://schema.org",
@@ -645,15 +647,15 @@ export const generateInsightArticleSchema = (article: {
       "@type": "Person",
       "name": article.author || "Chesta Azka",
       "jobTitle": "Principal Systems Architect",
-      "url": "https://chestaa.com/about"
+      "url": "https://www.chestaa.com/about"
     },
     "publisher": {
       "@type": "Organization",
       "name": "CHESTAA",
-      "url": "https://chestaa.com",
+      "url": "https://www.chestaa.com",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://chestaa.com/favicon.svg"
+        "url": "https://www.chestaa.com/favicon.svg"
       }
     }
   };
@@ -665,7 +667,7 @@ export const generateGlossarySchema = (term: {
   definition: string;
   category: string;
 }) => {
-  const url = `https://chestaa.com/kamus-ai-teknologi/${term.slug}`;
+  const url = `https://www.chestaa.com/kamus-ai-teknologi/${term.slug}`;
   return {
     "@context": "https://schema.org",
     "@type": "DefinedTerm",
@@ -675,7 +677,7 @@ export const generateGlossarySchema = (term: {
     "inDefinedTermSet": {
       "@type": "DefinedTermSet",
       "name": "Kamus AI & Arsitektur Teknologi Chestaa",
-      "url": "https://chestaa.com/services"
+      "url": "https://www.chestaa.com/services"
     },
     "url": url
   };

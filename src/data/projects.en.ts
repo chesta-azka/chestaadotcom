@@ -486,7 +486,7 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
         highlightType: 'security',
       },
     ],
-    liveUrl: 'https://chestaa.com/id',
+    liveUrl: 'https://www.chestaa.com/id',
     liveStatusLabel: 'Sample project (Live on chestaa.com)',
     relatedCaseSlug: 'chestaa-v2',
     caseStudySlug: 'chestaa-v2',

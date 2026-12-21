@@ -7,10 +7,10 @@ import '../index.css';
 
 export const metadata: Metadata = {
   title: 'Jasa Website, AI Agent & Software di Tangsel | CHESTAADOTCOM',
-  description: 'Pengembangan software custom, AI agent WhatsApp, otomasi workflow, dan pembuatan website di BSD, Tangerang Selatan dan Jabodetabek. Mulai Rp1.200.000.',
+  description: 'Pengembangan software custom, AI agent WhatsApp, otomasi workflow, dan pembuatan website cepat (<2 detik) di BSD, Tangerang Selatan dan Jabodetabek. Audit gratis 30 menit.',
   openGraph: {
     title: 'Jasa Website, AI Agent & Software di Tangsel | CHESTAADOTCOM',
-    description: 'Pengembangan software custom, AI agent WhatsApp, otomasi workflow, dan pembuatan website di BSD, Tangerang Selatan dan Jabodetabek. Mulai Rp1.200.000.',
+    description: 'Pengembangan software custom, AI agent WhatsApp, otomasi workflow, dan pembuatan website cepat (<2 detik) di BSD, Tangerang Selatan dan Jabodetabek. Audit gratis 30 menit.',
     type: 'website',
     locale: 'id_ID',
     siteName: 'CHESTAADOTCOM',
@@ -24,16 +24,16 @@ export default function RootLayout({
 }) {
   const localBusinessJsonLd = {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    "@type": ["Organization", "ProfessionalService"],
+    "@id": "https://www.chestaa.com/#organization",
     "name": "CHESTAADOTCOM - Jasa Website, AI Agent, dan Software Custom",
-    "image": "https://chestaa.com/images/og/id/index.png",
-    "url": "https://chestaa.com",
-    "telephone": "+6282125447232",
-    "priceRange": "$$$",
+    "image": "https://www.chestaa.com/images/og/id/index.png",
+    "url": "https://www.chestaa.com",
+    "telephone": "+62-821-2544-7232",
+    "email": "chestacode@gmail.com",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "The Breeze, BSD City",
-      "addressLocality": "Tangerang Selatan",
+      "addressLocality": "BSD, Tangerang Selatan",
       "addressRegion": "Banten",
       "postalCode": "15345",
       "addressCountry": "ID"
@@ -53,19 +53,17 @@ export default function RootLayout({
       "Indonesia"
     ],
     "sameAs": [
-      "https://instagram.com/softwaredev.aiagentic.agency",
-      "https://linkedin.com/company/chestaa",
-      "https://github.com/chestacode"
+      "https://instagram.com/chestaadotcom"
     ]
   };
 
   const websiteSearchJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "url": "https://chestaa.com",
+    "url": "https://www.chestaa.com",
     "potentialAction": {
       "@type": "SearchAction",
-      "target": "https://chestaa.com/id/blog?q={search_term_string}",
+      "target": "https://www.chestaa.com/id/blog?q={search_term_string}",
       "query-input": "required name=search_term_string"
     }
   };
@@ -78,17 +76,17 @@ export default function RootLayout({
       {
         "@type": "WebPage",
         "name": "Layanan AI & Website",
-        "url": "https://chestaa.com/id#layanan"
+        "url": "https://www.chestaa.com/id#layanan"
       },
       {
         "@type": "WebPage",
         "name": "Area Jangkauan Regional",
-        "url": "https://chestaa.com/id/area"
+        "url": "https://www.chestaa.com/id/area"
       },
       {
         "@type": "WebPage",
         "name": "Jurnal Strategis Blog",
-        "url": "https://chestaa.com/id/blog"
+        "url": "https://www.chestaa.com/id/blog"
       }
     ]
   };

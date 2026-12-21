@@ -252,8 +252,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
-  const ogImageUrl = `https://chestaa.com/api/og?title=${encodeURIComponent(post.title)}&category=Blog`;
-  const canonicalUrl = `https://chestaa.com/blog/${slug}`;
+  const ogImageUrl = `https://www.chestaa.com/api/og?title=${encodeURIComponent(post.title)}&category=Blog`;
+  const canonicalUrl = `https://www.chestaa.com/blog/${slug}`;
 
   return {
     title: `${post.title} | Chestaa Strategic Journal`,
@@ -294,8 +294,8 @@ export default async function BlogPostPage({ params }: Props) {
     notFound();
   }
 
-  const ogImageUrl = `https://chestaa.com/api/og?title=${encodeURIComponent(post.title)}&category=Blog`;
-  const articleUrl = `https://chestaa.com/blog/${slug}`;
+  const ogImageUrl = `https://www.chestaa.com/api/og?title=${encodeURIComponent(post.title)}&category=Blog`;
+  const articleUrl = `https://www.chestaa.com/blog/${slug}`;
 
   // TASK 1: Strict BlogPosting schema rooted in Organization entity
   const nestedArticleSchema = {
@@ -304,17 +304,17 @@ export default async function BlogPostPage({ params }: Props) {
     '@id': `${articleUrl}#article`,
     'isPartOf': {
       '@type': 'Blog',
-      '@id': 'https://chestaa.com/blog#blog',
+      '@id': 'https://www.chestaa.com/blog#blog',
       'name': 'Chestaa Strategic Engineering Journal',
       'publisher': {
         '@type': 'Organization',
-        '@id': 'https://chestaa.com/#organization',
+        '@id': 'https://www.chestaa.com/#organization',
         'name': 'Chestaa Enterprise AI',
-        'url': 'https://chestaa.com',
+        'url': 'https://www.chestaa.com',
         'logo': {
           '@type': 'ImageObject',
-          '@id': 'https://chestaa.com/#logo',
-          'url': 'https://chestaa.com/favicon.svg',
+          '@id': 'https://www.chestaa.com/#logo',
+          'url': 'https://www.chestaa.com/favicon.svg',
           'caption': 'Chestaa Enterprise AI'
         }
       }
@@ -332,17 +332,17 @@ export default async function BlogPostPage({ params }: Props) {
       '@type': 'Person',
       'name': 'Chesta',
       'jobTitle': 'Principal Architect',
-      'url': 'https://chestaa.com/about'
+      'url': 'https://www.chestaa.com/about'
     },
     'publisher': {
       '@type': 'Organization',
-      '@id': 'https://chestaa.com/#organization',
+      '@id': 'https://www.chestaa.com/#organization',
       'name': 'Chestaa Enterprise AI',
-      'url': 'https://chestaa.com',
+      'url': 'https://www.chestaa.com',
       'logo': {
         '@type': 'ImageObject',
-        '@id': 'https://chestaa.com/#logo',
-        'url': 'https://chestaa.com/favicon.svg',
+        '@id': 'https://www.chestaa.com/#logo',
+        'url': 'https://www.chestaa.com/favicon.svg',
         'caption': 'Chestaa Enterprise AI'
       }
     }
@@ -375,13 +375,13 @@ export default async function BlogPostPage({ params }: Props) {
         '@type': 'ListItem',
         'position': 1,
         'name': 'Beranda',
-        'item': 'https://chestaa.com/'
+        'item': 'https://www.chestaa.com/'
       },
       {
         '@type': 'ListItem',
         'position': 2,
         'name': 'Blog',
-        'item': 'https://chestaa.com/blog'
+        'item': 'https://www.chestaa.com/blog'
       },
       {
         '@type': 'ListItem',

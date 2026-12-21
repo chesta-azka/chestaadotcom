@@ -16,6 +16,10 @@ import {
   CheckCircle2,
   ShieldCheck,
   Info,
+  MessageCircle,
+  MapPin,
+  Cpu,
+  Layers,
 } from 'lucide-react';
 import SEOMetadata from '../components/atoms/SEOMetadata';
 import {
@@ -42,10 +46,17 @@ import {
   Reveal,
   CTABlock,
   Breadcrumb,
+  FAQAccordion,
   ImageWithFallback,
 } from '../components/ui/DesignSystem';
 import { parseLocalizedPath, toLocalizedHref, PrefixMode } from '../lib/i18n';
 import { getServicePath } from '../data/services';
+import { getUnifiedAreaPath } from '../data/area-slugs';
+import { trackWaClick } from '../lib/analytics';
+import {
+  DesktopWhatsAppBridge,
+  isDesktopViewport,
+} from '../components/molecules/DesktopWhatsAppBridge';
 import FlowIllustration from '../components/atoms/FlowIllustration';
 
 export default function ProjectDetailPage() {
@@ -143,7 +154,7 @@ export default function ProjectDetailPage() {
     locale,
     prefixMode
   );
-  const canonicalUrl = `https://chestaa.com${projectPath}`;
+  const canonicalUrl = `https://www.chestaa.com${projectPath}`;
   const isSoftwareApp =
     project.category === 'software' || project.category === 'ai-agent';
 
@@ -157,7 +168,7 @@ export default function ProjectDetailPage() {
         headline: project.title,
         description: project.oneLiner,
         url: canonicalUrl,
-        image: `https://chestaa.com${coverAsset.src}`,
+        image: `https://www.chestaa.com${coverAsset.src}`,
         dateCreated: project.year,
         dateModified: project.updatedAt,
         inLanguage: isEn ? 'en' : 'id-ID',
@@ -165,9 +176,9 @@ export default function ProjectDetailPage() {
         keywords: [...project.stack, project.industry, project.categoryLabel].join(', '),
         creator: {
           '@type': 'Organization',
-          '@id': 'https://chestaa.com/#organization',
+          '@id': 'https://www.chestaa.com/#organization',
           name: 'CHESTAADOTCOM',
-          url: 'https://chestaa.com',
+          url: 'https://www.chestaa.com',
         },
         ...(isSoftwareApp
           ? {
@@ -184,13 +195,13 @@ export default function ProjectDetailPage() {
             '@type': 'ListItem',
             position: 1,
             name: isEn ? 'Home' : 'Beranda',
-            item: `https://chestaa.com${toLocalizedHref('/', locale, prefixMode)}`,
+            item: `https://www.chestaa.com${toLocalizedHref('/', locale, prefixMode)}`,
           },
           {
             '@type': 'ListItem',
             position: 2,
             name: isEn ? 'Portfolio' : 'Portofolio',
-            item: `https://chestaa.com${portfolioHref}`,
+            item: `https://www.chestaa.com${portfolioHref}`,
           },
           {
             '@type': 'ListItem',
@@ -676,7 +687,7 @@ export default function ProjectDetailPage() {
 }
 
 /* ============================================================================
- * REAL PROJECT DETAIL VIEW (Strictly limited to facts in data/experience)
+ * REAL PROJECT DETAIL VIEW (NDA-Safe B2B Architecture, AEO Capsule, FAQs & @graph)
  * ========================================================================== */
 function RealProjectDetailView({
   realProject,
@@ -690,79 +701,205 @@ function RealProjectDetailView({
   portfolioHref: string;
 }) {
   const isEn = locale === 'en';
+  const [waBridgeOpen, setWaBridgeOpen] = useState(false);
+
   const title = isEn ? realProject.titleEn : realProject.titleId;
   const description = isEn ? realProject.descriptionEn : realProject.descriptionId;
+  const seoTitle = isEn ? realProject.seoTitleEn : realProject.seoTitleId;
+  const seoDescription = isEn ? realProject.seoDescriptionEn : realProject.seoDescriptionId;
   const badge = isEn ? realProject.tagEn : realProject.tagId;
+  const industryLabel = isEn ? realProject.industryLabelEn : realProject.industryLabelId;
   const workItems = isEn ? realProject.workItemsEn : realProject.workItemsId;
   const confidentialLabel = isEn
     ? realProject.confidentialLabelEn
     : realProject.confidentialLabelId;
   const ctaPrompt = isEn ? realProject.ctaPromptEn : realProject.ctaPromptId;
   const valueNote = isEn ? realProject.valueNoteEn : realProject.valueNoteId;
+  const ndaNotice = isEn ? realProject.ndaNoticeEn : realProject.ndaNoticeId;
+  const answerCapsule = isEn ? realProject.answerCapsuleEn : realProject.answerCapsuleId;
+  const challenge = isEn ? realProject.challengeEn : realProject.challengeId;
+  const solvedProblems = realProject.solvedProblems || [];
+  const operationalImpact = isEn
+    ? realProject.operationalImpactEn || []
+    : realProject.operationalImpactId || [];
+  const techStack = realProject.techStack || [];
+  const architectureSvgPath = realProject.architectureSvgPath;
+  const architectureSvgAlt = isEn
+    ? realProject.architectureSvgAltEn || title
+    : realProject.architectureSvgAltId || title;
+
   const projectHref = getRealProjectHref(realProject, locale);
-  const canonicalUrl = `https://chestaa.com${projectHref}`;
+  const canonicalUrl = `https://www.chestaa.com${projectHref}`;
+
+  const customWaMessage = isEn
+    ? realProject.waMessageEn ||
+      `Hello chestaadotcom team, I reviewed "${title}" on chestaa.com and would like to schedule a free 30-minute audit for a similar operational need.`
+    : realProject.waMessageId ||
+      `Halo tim chestaadotcom, saya melihat rincian "${title}" di chestaa.com dan ingin menjadwalkan audit gratis 30 menit untuk kebutuhan operasional serupa.`;
+  const waHref = `https://wa.me/6282125447232?text=${encodeURIComponent(customWaMessage)}`;
+
+  const faqItems = (realProject.faqs || []).map((item) => ({
+    question: isEn ? item.questionEn : item.questionId,
+    answer: isEn ? item.answerEn : item.answerId,
+  }));
 
   const otherRealProjects = REAL_PROJECTS_EXPERIENCE.filter(
     (item) => item.id !== realProject.id
   );
 
+  const areaLinks = (realProject.relatedAreaSlugs || ['serpong', 'bsd-city', 'alam-sutera']).map(
+    (areaSlug) => {
+      const labels: Record<string, { id: string; en: string }> = {
+        serpong: { id: 'Area Layanan Serpong', en: 'Serpong Service Area' },
+        'bsd-city': { id: 'Area Layanan BSD City', en: 'BSD City Service Area' },
+        'alam-sutera': { id: 'Area Layanan Alam Sutera', en: 'Alam Sutera Service Area' },
+      };
+      return {
+        slug: areaSlug,
+        href: getUnifiedAreaPath(areaSlug, locale),
+        label: labels[areaSlug]
+          ? isEn
+            ? labels[areaSlug].en
+            : labels[areaSlug].id
+          : areaSlug,
+      };
+    }
+  );
+
+  const handleOpenWhatsApp = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    trackWaClick('real_project_nda', 'real_project_cta', locale);
+    if (isDesktopViewport()) {
+      e.preventDefault();
+      setWaBridgeOpen(true);
+    }
+  };
+
+  const graphNodes: Record<string, unknown>[] = [
+    {
+      '@type': 'WebPage',
+      '@id': `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: seoTitle,
+      description: seoDescription,
+      inLanguage: isEn ? 'en' : 'id-ID',
+      isPartOf: {
+        '@id': 'https://www.chestaa.com/#website',
+      },
+      about: {
+        '@id': `${canonicalUrl}#work`,
+      },
+      ...(realProject.updatedAt ? { dateModified: realProject.updatedAt } : {}),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonicalUrl}#breadcrumb`,
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: isEn ? 'Home' : 'Beranda',
+          item: `https://www.chestaa.com${toLocalizedHref('/', locale, prefixMode)}`,
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: isEn ? 'Projects' : 'Proyek',
+          item: `https://www.chestaa.com${portfolioHref}`,
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: title,
+          item: canonicalUrl,
+        },
+      ],
+    },
+    {
+      '@type': ['SoftwareApplication', 'CreativeWork'],
+      '@id': `${canonicalUrl}#work`,
+      name: title,
+      headline: title,
+      description: answerCapsule || description,
+      url: canonicalUrl,
+      inLanguage: isEn ? 'en' : 'id-ID',
+      applicationCategory: 'BusinessApplication',
+      operatingSystem: 'Web, Mobile Web',
+      ...(architectureSvgPath
+        ? { image: `https://www.chestaa.com${architectureSvgPath}` }
+        : {}),
+      ...(techStack.length > 0 ? { keywords: techStack.join(', ') } : {}),
+      creator: {
+        '@type': 'Organization',
+        '@id': 'https://www.chestaa.com/#organization',
+        name: 'CHESTAADOTCOM',
+        url: 'https://www.chestaa.com',
+        email: 'chestacode@gmail.com',
+        telephone: '+62-821-2544-7232',
+        sameAs: ['https://instagram.com/chestaadotcom'],
+      },
+    },
+    {
+      '@type': 'Service',
+      '@id': `${canonicalUrl}#service`,
+      name: isEn
+        ? 'Custom Operational Software Development (NDA)'
+        : 'Pengembangan Software Operasional Custom (NDA)',
+      serviceType: 'Custom Software Development',
+      description: seoDescription,
+      url: `https://www.chestaa.com${getServicePath('software-custom', locale)}`,
+      provider: {
+        '@type': 'ProfessionalService',
+        '@id': 'https://www.chestaa.com/#organization',
+        name: 'CHESTAADOTCOM',
+        url: 'https://www.chestaa.com',
+        email: 'chestacode@gmail.com',
+        telephone: '+62-821-2544-7232',
+        sameAs: ['https://instagram.com/chestaadotcom'],
+      },
+      areaServed: [
+        'BSD City',
+        'Serpong',
+        'Alam Sutera',
+        'Bintaro',
+        'Tangerang Selatan',
+        'Jakarta Selatan',
+        'Jabodetabek',
+      ],
+    },
+  ];
+
+  if (faqItems.length > 0) {
+    graphNodes.push({
+      '@type': 'FAQPage',
+      '@id': `${canonicalUrl}#faq`,
+      mainEntity: faqItems.map((item) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.answer,
+        },
+      })),
+    });
+  }
+
   const jsonLdGraph = {
     '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'CreativeWork',
-        '@id': `${canonicalUrl}#work`,
-        name: title,
-        headline: title,
-        description,
-        url: canonicalUrl,
-        inLanguage: isEn ? 'en' : 'id-ID',
-        creator: {
-          '@type': 'Organization',
-          '@id': 'https://chestaa.com/#organization',
-          name: 'CHESTAADOTCOM',
-          url: 'https://chestaa.com',
-        },
-      },
-      {
-        '@type': 'BreadcrumbList',
-        '@id': `${canonicalUrl}#breadcrumb`,
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: isEn ? 'Home' : 'Beranda',
-            item: `https://chestaa.com${toLocalizedHref('/', locale, prefixMode)}`,
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: isEn ? 'Projects' : 'Proyek',
-            item: `https://chestaa.com${portfolioHref}`,
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: title,
-            item: canonicalUrl,
-          },
-        ],
-      },
-    ],
+    '@graph': graphNodes,
   };
 
   return (
     <div className="bg-[#FFFFFF] text-[#17122B] min-h-screen">
       <SEOMetadata
-        title={`${title} — ${badge} | CHESTAADOTCOM`}
-        description={description}
+        title={seoTitle}
+        description={seoDescription}
         path={projectHref}
         jsonLd={jsonLdGraph}
       />
 
-      {/* 1. Header: Breadcrumb, Badge, Title, Description, Value Note */}
+      {/* 1. Header: Breadcrumb, Badge, H1, Standalone AEO Answer Capsule, NDA Notice & Architecture Visual */}
       <section className="pt-28 pb-12 md:pt-36 md:pb-16 bg-gradient-to-b from-[#FFFFFF] via-[#F8F6FE] to-[#FFFFFF] border-b border-[rgba(91,60,196,0.14)]">
-        <Container className="max-w-[920px] space-y-6">
+        <Container className="max-w-[960px] space-y-6">
           <Breadcrumb
             items={[
               { label: isEn ? 'Projects' : 'Proyek', to: portfolioHref },
@@ -777,147 +914,553 @@ function RealProjectDetailView({
                 <span>{badge}</span>
               </Badge>
               <Badge variant="outline">{confidentialLabel}</Badge>
+              {industryLabel && <Badge variant="tint">{industryLabel}</Badge>}
               {valueNote && <Badge variant="tint">{valueNote}</Badge>}
             </div>
 
             <WordRevealHeading as="h1" priority text={title} />
 
-            <p className="text-[16px] md:text-[18px] text-[#5B5675] leading-[1.65]">
-              {description}
-            </p>
+            {/* Standalone AEO Answer Capsule (40–60 words directly under H1) */}
+            {answerCapsule ? (
+              <div
+                data-aeo="answer-capsule"
+                className="p-5 md:p-6 rounded-[20px] bg-[#FFFFFF] border border-[rgba(91,60,196,0.18)] shadow-[0_6px_20px_-8px_rgba(106,63,208,0.08)]"
+              >
+                <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold mb-2">
+                  {isEn ? 'EXECUTIVE SUMMARY' : 'RINGKASAN EKSEKUTIF'}
+                </p>
+                <p className="text-[15.5px] md:text-[17px] text-[#17122B] leading-[1.7] font-medium">
+                  {answerCapsule}
+                </p>
+              </div>
+            ) : (
+              <p className="text-[16px] md:text-[18px] text-[#5B5675] leading-[1.65]">
+                {description}
+              </p>
+            )}
+
+            {/* Mandatory NDA Disclosure Box */}
+            {ndaNotice && (
+              <div
+                role="note"
+                aria-label={isEn ? 'Client Confidentiality Notice (NDA)' : 'Catatan Kerahasiaan Klien (NDA)'}
+                className="flex items-start gap-3.5 p-4 md:p-5 rounded-[18px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.22)] text-[14px] md:text-[14.5px] text-[#17122B] leading-[1.65]"
+              >
+                <div className="w-9 h-9 rounded-[12px] bg-[#EFEAFB] border border-[rgba(91,60,196,0.18)] flex items-center justify-center shrink-0 mt-0.5 text-[#6A3FD0]">
+                  <Lock size={16} />
+                </div>
+                <p className="text-[#5B5675]">
+                  <strong className="text-[#17122B]">
+                    {isEn ? 'Client Confidentiality Notice (NDA): ' : 'Catatan Kerahasiaan Klien (NDA): '}
+                  </strong>
+                  {ndaNotice
+                    .replace(/^Catatan Kerahasiaan Klien \(NDA\):\s*/i, '')
+                    .replace(/^Client Confidentiality Notice \(NDA\):\s*/i, '')}
+                </p>
+              </div>
+            )}
           </div>
 
-          {/* Abstract Illustration labeled "Ilustrasi" / "Illustration" */}
-          <figure className="rounded-[24px] bg-gradient-to-br from-[#EFEAFB] via-[#F8F6FE] to-[#FFFFFF] border border-[rgba(91,60,196,0.16)] p-6 md:p-10 shadow-[0_10px_28px_-10px_rgba(106,63,208,0.08)]">
-            <div className="flex items-center justify-between gap-2 mb-6">
+          {/* NDA-Safe System Architecture Diagram or Schematic Illustration */}
+          <figure className="rounded-[24px] bg-gradient-to-br from-[#EFEAFB] via-[#F8F6FE] to-[#FFFFFF] border border-[rgba(91,60,196,0.16)] p-5 md:p-8 shadow-[0_10px_28px_-10px_rgba(106,63,208,0.08)]">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
               <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
                 {badge}
               </span>
               <span className="px-3 py-1 rounded-full bg-[#FFFFFF] border border-[rgba(91,60,196,0.18)] font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
-                {isEn ? 'Illustration' : 'Ilustrasi'}
+                {architectureSvgPath
+                  ? isEn
+                    ? 'Architecture Illustration · NDA-Safe'
+                    : 'Ilustrasi Arsitektur · Aman NDA'
+                  : isEn
+                    ? 'Illustration'
+                    : 'Ilustrasi'}
               </span>
             </div>
 
-            <div className="py-4 flex items-center justify-center">
-              <FlowIllustration
-                id="software-flow"
-                locale={locale}
-                className="w-full max-w-3xl"
-              />
-            </div>
+            {architectureSvgPath ? (
+              <div className="rounded-[18px] overflow-hidden border border-[rgba(91,60,196,0.14)] bg-[#FFFFFF]">
+                <img
+                  src={architectureSvgPath}
+                  alt={architectureSvgAlt}
+                  width={1200}
+                  height={675}
+                  loading="eager"
+                  className="w-full h-auto block"
+                />
+              </div>
+            ) : (
+              <div className="py-4 flex items-center justify-center">
+                <FlowIllustration
+                  id="software-flow"
+                  locale={locale}
+                  className="w-full max-w-3xl"
+                />
+              </div>
+            )}
+
+            {architectureSvgPath && (
+              <figcaption className="mt-4 text-[13px] text-[#5B5675] leading-[1.6]">
+                {architectureSvgAlt}
+              </figcaption>
+            )}
           </figure>
         </Container>
       </section>
 
-      {/* 2. "Yang kami kerjakan" & "Klien dirahasiakan" */}
-      <section className="py-16 md:py-20 bg-[#FFFFFF] border-b border-[rgba(91,60,196,0.14)]">
-        <Container className="max-w-[920px] space-y-10">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
-            <div className="md:col-span-5 space-y-3">
-              <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
-                {badge}
-              </span>
-              <h2 className="text-[22px] md:text-[26px] font-semibold text-[#17122B]">
-                {isEn ? 'What we worked on' : 'Yang kami kerjakan'}
-              </h2>
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F8F6FE] border border-[rgba(91,60,196,0.16)] font-mono text-[12px] text-[#17122B] font-semibold">
-                <Lock size={13} className="text-[#6A3FD0]" />
-                <span>{confidentialLabel}</span>
-              </div>
-              {valueNote && (
-                <div className="pt-1">
-                  <span className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#EFEAFB] border border-[rgba(91,60,196,0.18)] font-mono text-[12px] font-semibold text-[#6A3FD0]">
-                    {valueNote}
+      {/* 2. Enriched 3-Part B2B Narrative + 4 Solved Problems (for enriched NDA projects) */}
+      {challenge && solvedProblems.length > 0 ? (
+        <>
+          {/* 2A. Tantangan Bisnis Awal */}
+          <section className="py-14 md:py-18 bg-[#FFFFFF] border-b border-[rgba(91,60,196,0.14)]">
+            <Container className="max-w-[960px] space-y-6">
+              <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+                <div className="md:col-span-4 space-y-2.5">
+                  <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
+                    {isEn ? '01 · INITIAL BOTTLENECK' : '01 · TANTANGAN BISNIS AWAL'}
                   </span>
+                  <h2 className="text-[22px] md:text-[26px] font-semibold text-[#17122B] leading-snug">
+                    {isEn
+                      ? 'Why paper clipboards & WhatsApp chats broke down'
+                      : 'Mengapa catatan kertas & grup WhatsApp tidak lagi memadai'}
+                  </h2>
                 </div>
-              )}
-            </div>
 
-            <div className="md:col-span-7">
-              <Card variant="soft" padding="lg" className="space-y-4">
-                <ul className="space-y-3">
-                  {workItems.map((workItem) => (
-                    <li
-                      key={workItem}
-                      className="flex items-start gap-3 p-4 rounded-[16px] bg-[#FFFFFF] border border-[rgba(91,60,196,0.14)] text-[15px] md:text-[16px] text-[#17122B] font-medium"
-                    >
-                      <CheckCircle2
-                        size={18}
-                        className="text-[#6A3FD0] shrink-0 mt-0.5"
-                      />
-                      <span>{workItem}</span>
-                    </li>
-                  ))}
-                </ul>
-              </Card>
+                <div className="md:col-span-8">
+                  <Card variant="soft" padding="lg">
+                    <p className="text-[15px] md:text-[16px] text-[#17122B] leading-[1.75]">
+                      {challenge}
+                    </p>
+                  </Card>
+                </div>
+              </div>
+            </Container>
+          </section>
+
+          {/* 2B. 4 Specific "What Was Solved" Cards */}
+          <section className="py-16 md:py-20 bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)]">
+            <Container className="max-w-[960px] space-y-10">
+              <div className="max-w-2xl space-y-2">
+                <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
+                  {isEn ? '02 · WHAT WAS SOLVED' : '02 · ARSITEKTUR & MASALAH YANG DISELESAIKAN'}
+                </span>
+                <h2 className="text-[24px] md:text-[30px] font-semibold text-[#17122B] tracking-[-0.02em]">
+                  {isEn
+                    ? 'Four operational bottlenecks solved by the system'
+                    : 'Empat masalah operasional spesifik yang diselesaikan sistem'}
+                </h2>
+                <p className="text-[15px] text-[#5B5675] leading-[1.65]">
+                  {isEn
+                    ? 'Every module was designed around real warehouse and cold-storage floor habits so field compliance stays high without adding administrative friction.'
+                    : 'Setiap modul dirancang mengikuti ritme kerja aktual di area penyimpanan dingin dan gudang agar kepatuhan input lapangan tetap tinggi tanpa menambah beban admin.'}
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+                {solvedProblems.map((prob) => (
+                  <Card
+                    key={prob.number}
+                    variant="white"
+                    padding="lg"
+                    className="h-full flex flex-col justify-between space-y-5"
+                  >
+                    <div className="space-y-3">
+                      <div className="flex items-center justify-between gap-3">
+                        <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#EFEAFB] border border-[rgba(91,60,196,0.18)] font-mono text-[12px] font-bold text-[#6A3FD0]">
+                          {prob.number}
+                        </span>
+                        <span className="font-mono text-[10.5px] uppercase tracking-[0.08em] text-[#5B5675]">
+                          {isEn ? 'SOLVED MODULE' : 'MODUL SOLUSI'}
+                        </span>
+                      </div>
+
+                      <h3 className="text-[18px] md:text-[19px] font-semibold text-[#17122B] leading-snug">
+                        {isEn ? prob.titleEn : prob.titleId}
+                      </h3>
+
+                      <p className="text-[14.5px] text-[#5B5675] leading-[1.7]">
+                        {isEn ? prob.summaryEn : prob.summaryId}
+                      </p>
+                    </div>
+
+                    <div className="pt-4 border-t border-[rgba(91,60,196,0.12)]">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F8F6FE] border border-[rgba(91,60,196,0.16)] font-mono text-[11px] font-semibold text-[#6A3FD0]">
+                        <CheckCircle2 size={13} />
+                        <span>{isEn ? prob.keyControlEn : prob.keyControlId}</span>
+                      </span>
+                    </div>
+                  </Card>
+                ))}
+              </div>
+            </Container>
+          </section>
+
+          {/* 2C. Operational Impact, Deliverables & Tech Stack */}
+          <section className="py-16 md:py-20 bg-[#FFFFFF] border-b border-[rgba(91,60,196,0.14)]">
+            <Container className="max-w-[960px] space-y-12">
+              <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+                <div className="md:col-span-5 space-y-4">
+                  <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
+                    {isEn ? '03 · OPERATIONAL OUTCOMES' : '03 · MANFAAT & DAMPAK OPERASIONAL'}
+                  </span>
+                  <h2 className="text-[22px] md:text-[26px] font-semibold text-[#17122B] leading-snug">
+                    {isEn
+                      ? 'Transparent daily visibility with full client ownership'
+                      : 'Visibilitas operasional real-time dengan kepemilikan penuh'}
+                  </h2>
+                  <div className="flex flex-wrap gap-2 pt-1">
+                    <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F8F6FE] border border-[rgba(91,60,196,0.16)] font-mono text-[11.5px] text-[#17122B] font-semibold">
+                      <Lock size={13} className="text-[#6A3FD0]" />
+                      <span>{confidentialLabel}</span>
+                    </span>
+                    {valueNote && (
+                      <span className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#EFEAFB] border border-[rgba(91,60,196,0.18)] font-mono text-[11.5px] font-semibold text-[#6A3FD0]">
+                        {valueNote}
+                      </span>
+                    )}
+                  </div>
+                  <p className="text-[13.5px] text-[#5B5675] leading-[1.65]">
+                    {isEn
+                      ? 'Investment is calculated based on scope after a free 30-minute audit (50% upfront DP, 50% prior to handover — zero per-user SaaS fees).'
+                      : 'Investasi dihitung sesuai ruang lingkup setelah audit gratis 30 menit (DP 50% sebelum pengerjaan, pelunasan 50% sebelum serah terima — tanpa biaya langganan per pengguna).'}
+                  </p>
+                </div>
+
+                <div className="md:col-span-7 space-y-6">
+                  <Card variant="soft" padding="lg" className="space-y-3">
+                    <ul className="space-y-3">
+                      {operationalImpact.map((impact) => (
+                        <li
+                          key={impact}
+                          className="flex items-start gap-3 p-4 rounded-[16px] bg-[#FFFFFF] border border-[rgba(91,60,196,0.14)] text-[14.5px] md:text-[15px] text-[#17122B] leading-[1.65]"
+                        >
+                          <CheckCircle2
+                            size={18}
+                            className="text-[#6A3FD0] shrink-0 mt-0.5"
+                          />
+                          <span>{impact}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </Card>
+
+                  {techStack.length > 0 && (
+                    <div className="p-5 rounded-[20px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)] space-y-3">
+                      <div className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
+                        <Cpu size={14} />
+                        <span>{isEn ? 'ARCHITECTURE & TECH STACK' : 'STACK TEKNOLOGI'}</span>
+                      </div>
+                      <div className="flex flex-wrap gap-2">
+                        {techStack.map((tech) => (
+                          <span
+                            key={tech}
+                            className="px-3 py-1.5 rounded-full bg-[#FFFFFF] border border-[rgba(91,60,196,0.16)] font-mono text-[12px] font-medium text-[#17122B]"
+                          >
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </div>
+            </Container>
+          </section>
+        </>
+      ) : (
+        /* Standard layout for concise real projects (pesantren, gudang) */
+        <section className="py-16 md:py-20 bg-[#FFFFFF] border-b border-[rgba(91,60,196,0.14)]">
+          <Container className="max-w-[920px] space-y-10">
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+              <div className="md:col-span-5 space-y-3">
+                <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
+                  {badge}
+                </span>
+                <h2 className="text-[22px] md:text-[26px] font-semibold text-[#17122B]">
+                  {isEn ? 'What we worked on' : 'Yang kami kerjakan'}
+                </h2>
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F8F6FE] border border-[rgba(91,60,196,0.16)] font-mono text-[12px] text-[#17122B] font-semibold">
+                  <Lock size={13} className="text-[#6A3FD0]" />
+                  <span>{confidentialLabel}</span>
+                </div>
+                {valueNote && (
+                  <div className="pt-1">
+                    <span className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#EFEAFB] border border-[rgba(91,60,196,0.18)] font-mono text-[12px] font-semibold text-[#6A3FD0]">
+                      {valueNote}
+                    </span>
+                  </div>
+                )}
+              </div>
+
+              <div className="md:col-span-7">
+                <Card variant="soft" padding="lg" className="space-y-4">
+                  <ul className="space-y-3">
+                    {workItems.map((workItem) => (
+                      <li
+                        key={workItem}
+                        className="flex items-start gap-3 p-4 rounded-[16px] bg-[#FFFFFF] border border-[rgba(91,60,196,0.14)] text-[15px] md:text-[16px] text-[#17122B] font-medium"
+                      >
+                        <CheckCircle2
+                          size={18}
+                          className="text-[#6A3FD0] shrink-0 mt-0.5"
+                        />
+                        <span>{workItem}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </Card>
+              </div>
             </div>
+          </Container>
+        </section>
+      )}
+
+      {/* 3. Hub-and-Spoke Internal Link Mesh (Related Services, Areas, Flagship Case Study & Audit) */}
+      <section className="py-14 md:py-18 bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)]">
+        <Container className="max-w-[960px] space-y-8">
+          <div className="space-y-2 max-w-2xl">
+            <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
+              {isEn ? 'RELATED SERVICES & COVERAGE' : 'LAYANAN, AREA & STUDI KASUS TERKAIT'}
+            </span>
+            <h2 className="text-[22px] md:text-[26px] font-semibold text-[#17122B]">
+              {isEn
+                ? 'Explore matching engineering services & South Tangerang hubs'
+                : 'Telusuri layanan terkait, area operasional, dan studi kasus unggulan'}
+            </h2>
           </div>
 
-          {/* Other Real Projects */}
-          <div className="pt-8 border-t border-[rgba(91,60,196,0.14)] space-y-4">
-            <div className="flex items-center justify-between">
-              <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#5B5675] font-semibold">
-                {isEn ? 'OTHER REAL PROJECTS' : 'PROYEK NYATA LAINNYA'}
-              </span>
-              <Link
-                to={portfolioHref}
-                className="text-[14px] font-semibold text-[#6A3FD0] hover:underline"
-              >
-                {isEn ? 'All Projects' : 'Semua Proyek'}
-              </Link>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {otherRealProjects.map((other) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {/* Related Core Services */}
+            <Card variant="white" padding="default" className="space-y-4">
+              <div className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
+                <Layers size={14} />
+                <span>{isEn ? 'CORE SERVICES' : 'LAYANAN TERKAIT'}</span>
+              </div>
+              <div className="space-y-2.5">
                 <Link
-                  key={other.id}
-                  to={getRealProjectHref(other, locale)}
-                  className="group p-5 rounded-[20px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)] hover:border-[#6A3FD0] hover:bg-[#FFFFFF] transition-all space-y-2"
+                  to={getServicePath('software-custom', locale)}
+                  className="group flex items-center justify-between gap-3 p-3.5 rounded-[14px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)] hover:border-[#6A3FD0] transition-colors"
                 >
-                  <span className="inline-block font-mono text-[11px] uppercase tracking-[0.06em] text-[#6A3FD0] font-semibold">
-                    {isEn ? other.tagEn : other.tagId}
-                  </span>
-                  <h3 className="text-[17px] font-semibold text-[#17122B] group-hover:text-[#6A3FD0] transition-colors">
-                    {isEn ? other.titleEn : other.titleId}
-                  </h3>
-                  <p className="text-[14px] text-[#5B5675] leading-[1.6]">
-                    {isEn ? other.oneLinerEn : other.oneLinerId}
-                  </p>
+                  <div>
+                    <p className="text-[14.5px] font-semibold text-[#17122B] group-hover:text-[#6A3FD0]">
+                      {isEn ? 'Custom Software Development' : 'Jasa Software Custom B2B'}
+                    </p>
+                    <p className="text-[12.5px] text-[#5B5675]">
+                      {isEn
+                        ? 'Internal web apps, inventory ledgers, RBAC & zero per-seat fees'
+                        : 'Aplikasi internal, pencatatan stok, RBAC & 100% kepemilikan'}
+                    </p>
+                  </div>
+                  <ArrowUpRight size={16} className="text-[#6A3FD0] shrink-0" />
                 </Link>
-              ))}
-            </div>
+
+                <Link
+                  to={getServicePath('otomasi-workflow', locale)}
+                  className="group flex items-center justify-between gap-3 p-3.5 rounded-[14px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)] hover:border-[#6A3FD0] transition-colors"
+                >
+                  <div>
+                    <p className="text-[14.5px] font-semibold text-[#17122B] group-hover:text-[#6A3FD0]">
+                      {isEn ? 'Workflow Automation' : 'Jasa Otomasi Workflow'}
+                    </p>
+                    <p className="text-[12.5px] text-[#5B5675]">
+                      {isEn
+                        ? 'Automated threshold alerts, daily digests & reporting pipelines'
+                        : 'Notifikasi anomali otomatis, rekap harian & integrasi laporan'}
+                    </p>
+                  </div>
+                  <ArrowUpRight size={16} className="text-[#6A3FD0] shrink-0" />
+                </Link>
+              </div>
+            </Card>
+
+            {/* Related Areas + Flagship Rumah Tropis + Free Audit */}
+            <Card variant="white" padding="default" className="space-y-4">
+              <div className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
+                <MapPin size={14} />
+                <span>{isEn ? 'AREAS, CASE STUDY & AUDIT' : 'AREA LAYANAN, STUDI KASUS & AUDIT'}</span>
+              </div>
+
+              <div className="flex flex-wrap gap-2">
+                {areaLinks.map((area) => (
+                  <Link
+                    key={area.slug}
+                    to={area.href}
+                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#F8F6FE] border border-[rgba(91,60,196,0.16)] hover:border-[#6A3FD0] text-[13px] font-medium text-[#17122B] hover:text-[#6A3FD0] transition-colors"
+                  >
+                    <span>{area.label}</span>
+                    <ArrowUpRight size={13} className="text-[#6A3FD0]" />
+                  </Link>
+                ))}
+              </div>
+
+              <div className="pt-2 space-y-2.5 border-t border-[rgba(91,60,196,0.12)]">
+                <Link
+                  to={toLocalizedHref('/portfolio/rumah-tropis', locale, prefixMode)}
+                  className="group flex items-center justify-between gap-3 p-3 rounded-[14px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)] hover:border-[#6A3FD0] transition-colors"
+                >
+                  <span className="text-[14px] font-semibold text-[#17122B] group-hover:text-[#6A3FD0]">
+                    {isEn
+                      ? 'Flagship Case Study: Rumah Tropis (PropTech Web)'
+                      : 'Studi Kasus Unggulan: Rumah Tropis (PropTech Web)'}
+                  </span>
+                  <ArrowUpRight size={15} className="text-[#6A3FD0] shrink-0" />
+                </Link>
+
+                <Link
+                  to={toLocalizedHref('/audit-gratis', locale, prefixMode)}
+                  className="group flex items-center justify-between gap-3 p-3 rounded-[14px] bg-[#EFEAFB]/70 border border-[rgba(91,60,196,0.18)] hover:border-[#6A3FD0] transition-colors"
+                >
+                  <span className="text-[14px] font-semibold text-[#6A3FD0]">
+                    {isEn
+                      ? 'Schedule a Free 30-Minute Operational Audit'
+                      : 'Jadwalkan Audit Gratis 30 Menit untuk Sistem Anda'}
+                  </span>
+                  <ArrowRight size={15} className="text-[#6A3FD0] shrink-0" />
+                </Link>
+              </div>
+            </Card>
           </div>
         </Container>
       </section>
 
-      {/* 3. Mandatory CTA: "Punya kebutuhan serupa? Ceritakan ke kami." */}
+      {/* 4. NDA & Custom Operational Software FAQs (100% synced with FAQPage JSON-LD) */}
+      {faqItems.length > 0 && (
+        <section className="py-16 md:py-20 bg-[#FFFFFF] border-b border-[rgba(91,60,196,0.14)]">
+          <Container className="max-w-[960px] space-y-8">
+            <div className="max-w-2xl space-y-2">
+              <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
+                {isEn ? 'FREQUENTLY ASKED QUESTIONS · NDA & SCOPE' : 'PERTANYAAN UMUM · NDA & RUANG LINGKUP'}
+              </span>
+              <h2 className="text-[24px] md:text-[30px] font-semibold text-[#17122B] tracking-[-0.02em]">
+                {isEn
+                  ? 'Questions about NDA protection & custom operational software'
+                  : 'Pertanyaan seputar kerahasiaan NDA & software operasional custom'}
+              </h2>
+            </div>
+
+            <FAQAccordion items={faqItems} defaultOpenIndex={0} />
+          </Container>
+        </section>
+      )}
+
+      {/* 5. Other Real Projects */}
+      <section className="py-14 md:py-16 bg-[#FFFFFF] border-b border-[rgba(91,60,196,0.14)]">
+        <Container className="max-w-[960px] space-y-5">
+          <div className="flex items-center justify-between">
+            <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#5B5675] font-semibold">
+              {isEn ? 'OTHER REAL PROJECTS' : 'PROYEK NYATA LAINNYA'}
+            </span>
+            <Link
+              to={portfolioHref}
+              className="text-[14px] font-semibold text-[#6A3FD0] hover:underline"
+            >
+              {isEn ? 'All Projects' : 'Semua Proyek'}
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {otherRealProjects.map((other) => (
+              <Link
+                key={other.id}
+                to={getRealProjectHref(other, locale)}
+                className="group p-5 rounded-[20px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)] hover:border-[#6A3FD0] hover:bg-[#FFFFFF] transition-all space-y-2"
+              >
+                <span className="inline-block font-mono text-[11px] uppercase tracking-[0.06em] text-[#6A3FD0] font-semibold">
+                  {isEn ? other.tagEn : other.tagId}
+                </span>
+                <h3 className="text-[17px] font-semibold text-[#17122B] group-hover:text-[#6A3FD0] transition-colors">
+                  {isEn ? other.titleEn : other.titleId}
+                </h3>
+                <p className="text-[14px] text-[#5B5675] leading-[1.6]">
+                  {isEn ? other.oneLinerEn : other.oneLinerId}
+                </p>
+              </Link>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* 6. Contextual WhatsApp CTA (Mobile direct wa.me / Desktop QR Bridge, Zero Prices) */}
       <section className="py-16 md:py-24 bg-gradient-to-b from-[#FFFFFF] to-[#EFEAFB]">
         <Container className="max-w-[860px]">
-          <CTABlock
-            title={ctaPrompt}
-            description={
-              isEn
-                ? 'Tell Chesta & Zeeshan about the operational workflow you want to build in a free 30-minute audit session via WhatsApp.'
-                : 'Ceritakan alur operasional yang ingin kamu bangun ke Chesta & Zeeshan dalam sesi audit gratis 30 menit via WhatsApp.'
-            }
-            buttonLabel={
-              isEn
-                ? 'Free consultation via WhatsApp'
-                : 'Konsultasi gratis via WhatsApp'
-            }
-            whatsappMessage={
-              isEn
-                ? `Hi Chesta & Zeeshan, I just viewed "${title}" on chestaa.com and have a similar need for my business.`
-                : `Halo Chesta & Zeeshan, saya baru melihat "${title}" di chestaa.com dan punya kebutuhan serupa untuk bisnis saya.`
-            }
-            secondaryAction={
-              <Button to={portfolioHref} variant="secondary">
-                <span>{isEn ? 'Back to Projects' : 'Kembali ke Proyek'}</span>
-              </Button>
-            }
-          />
+          <Reveal>
+            <Card
+              variant="glass"
+              padding="lg"
+              className="text-center border border-[rgba(91,60,196,0.14)] relative overflow-hidden"
+            >
+              <div
+                aria-hidden="true"
+                className="cta-glow-breathe pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[480px] h-[240px] rounded-full"
+                style={{
+                  background:
+                    'radial-gradient(circle, rgba(124, 84, 224, 0.24) 0%, rgba(185, 162, 242, 0.08) 55%, transparent 75%)',
+                }}
+              />
+              <div className="relative z-10 space-y-4">
+                <Badge variant="tint">
+                  {isEn
+                    ? 'FREE 30-MIN OPERATIONAL AUDIT · NDA READY'
+                    : 'AUDIT GRATIS 30 MENIT · SIAP NDA'}
+                </Badge>
+
+                <WordRevealHeading
+                  as="h2"
+                  text={ctaPrompt}
+                  className="max-w-xl mx-auto text-[#17122B]"
+                />
+
+                <p className="text-[15px] md:text-[16px] text-[#5B5675] max-w-xl mx-auto leading-[1.65]">
+                  {isEn
+                    ? 'Tell Chesta Azka & Zeeshan about the operational workflow your company wants to digitize. Scoped under Tailored to Business Scale after a free 30-minute audit.'
+                    : 'Diskusikan alur operasional yang ingin perusahaan Anda digitalisasi bersama Chesta Azka & Zeeshan. Dihitung sesuai ruang lingkup setelah audit gratis 30 menit (Solusi Terukur Sesuai Skala Bisnis).'}
+                </p>
+
+                <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
+                  <a
+                    href={waHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={handleOpenWhatsApp}
+                    className="inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded-full bg-[#6A3FD0] hover:bg-[#5B32B8] text-[#FFFFFF] text-[14px] md:text-[15px] font-semibold shadow-[0_10px_24px_-8px_rgba(106,63,208,0.45)] transition-all cursor-pointer"
+                  >
+                    <MessageCircle size={17} />
+                    <span>
+                      {isEn
+                        ? 'Schedule Free 30-Min Audit via WhatsApp'
+                        : 'Jadwalkan Audit Gratis 30 Menit via WhatsApp'}
+                    </span>
+                    <ArrowUpRight size={15} />
+                  </a>
+
+                  <Button to={portfolioHref} variant="secondary">
+                    <span>{isEn ? 'Back to Projects' : 'Kembali ke Proyek'}</span>
+                  </Button>
+                </div>
+
+                <p className="pt-2 font-mono text-[11px] uppercase tracking-[0.08em] text-[#5B5675]">
+                  {isEn
+                    ? 'WHATSAPP +62 821-2544-7232 · BSD, SOUTH TANGERANG · 100% CLIENT OWNERSHIP'
+                    : 'WHATSAPP +62 821-2544-7232 · BSD, TANGERANG SELATAN · 100% KEPEMILIKAN KLIEN'}
+                </p>
+              </div>
+            </Card>
+          </Reveal>
         </Container>
       </section>
+
+      <DesktopWhatsAppBridge
+        isOpen={waBridgeOpen}
+        onClose={() => setWaBridgeOpen(false)}
+        waUrl={waHref}
+        summaryText={customWaMessage}
+        locale={locale}
+        heading={
+          isEn
+            ? 'Continue confidential project inquiry on WhatsApp'
+            : 'Lanjutkan konsultasi proyek NDA di WhatsApp'
+        }
+      />
     </div>
   );
 }

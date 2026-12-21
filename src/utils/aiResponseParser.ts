@@ -93,9 +93,9 @@ export function parseAiResponse(rawText: string): ParsedAiResponse {
   // Fallback default smart options if no explicit tags found in expert greeting
   if (options.length === 0 && (cleanText.toLowerCase().includes('halo') || cleanText.toLowerCase().includes('chestadotcom'))) {
     options.push(
-      { label: '🔥 Amankan Paket Promo 540K (Sisa 3 Slot)', action: 'Amankan Paket Promo 540K', nextStep: 'whatsapp', isUrgent: true },
-      { label: '📅 Jadwal Discovery Call', action: 'Jadwal Discovery Call', nextStep: 'schedule', isUrgent: false },
-      { label: '💬 Tanya Detail via WhatsApp', action: 'WhatsApp', nextStep: 'whatsapp', isUrgent: false }
+      { label: '💬 Konsultasi Kebutuhan via WhatsApp', action: 'Konsultasi Kebutuhan via WhatsApp', nextStep: 'whatsapp', isUrgent: true },
+      { label: '📅 Jadwalkan Audit Web Gratis (WA)', action: 'Jadwalkan Audit Web Gratis (WA)', nextStep: 'schedule', isUrgent: false },
+      { label: '📊 Diskusikan Proyek di WhatsApp', action: 'WhatsApp', nextStep: 'whatsapp', isUrgent: false }
     );
   }
 

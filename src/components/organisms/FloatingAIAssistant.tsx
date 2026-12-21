@@ -54,8 +54,8 @@ const QUICK_AI_SUGGESTIONS = [
     prompt: 'Saya ingin menjadwalkan Discovery Call atau konsultasi.',
   },
   {
-    label: '💰 Promo Web Rp540K',
-    prompt: 'Berapa biaya paket promo website dan apa saja fasilitas yang didapat?',
+    label: '💼 Estimasi Solusi Web',
+    prompt: 'Bagaimana model estimasi solusi pembuatan website dan apa saja fasilitas yang didapat?',
   },
   {
     label: '⏱️ Waktu Pengerjaan',
@@ -85,37 +85,37 @@ function getStructuredAIResponse(userInput: string): { content: string; actions:
   // Biaya / Harga / Paket / Promo
   if (/(harga|biaya|price|pricing|paket|promo|diskon|tarif|cost|budget|murah|bayar|nominal)/.test(q)) {
     return {
-      content: `### Paket Pembuatan Website
+      content: `### Solusi Terukur Sesuai Skala Bisnis
 
-Kami menyediakan solusi website siap pakai dengan harga transparan tanpa biaya tersembunyi:
+Kami menyediakan infrastruktur website berkecepatan tinggi (<2 detik) dan sistem otomasi bisnis dengan ruang lingkup transparan:
 
-• **Paket Promo UMKM**: **Rp540.000** *(Harga normal Rp650.000)*
-  - Termasuk domain resmi **.com** selama 1 tahun.
-  - Server cloud cepat & sertifikat SSL HTTPS (aman).
-  - Desain modern, responsif untuk smartphone & laptop.
-  - Tombol WhatsApp terhubung langsung ke nomor Anda.
-  - Pengerjaan kilat dalam **1–3 hari kerja**.
+• **Infrastruktur Website & Landing Page**: **Solusi Terukur Sesuai Skala Bisnis**
+  - Termasuk setup domain resmi **.com** dan cloud server berkecepatan tinggi atas nama Anda.
+  - Sertifikat SSL HTTPS dan optimasi kecepatan mobile-first (<2 detik).
+  - Desain modern, responsif untuk smartphone & laptop, siap meningkatkan efisiensi iklan.
+  - Alur konversi WhatsApp terhubung langsung ke tim Anda.
+  - Pengerjaan terstruktur dalam **3–7 hari kerja**.
 
-• **Paket Custom / Bisnis**: Untuk kebutuhan fitur khusus seperti katalog produk, integrasi database, form pemesanan, atau portal artikel.
+• **Internal AI & Workflow Automation**: Untuk kebutuhan otomatisasi rekap prospek ke spreadsheet/database, ekstraksi dokumen/invoice otomatis, serta asisten pencarian SOP internal perusahaan.
 
-Seluruh paket berstatus **100% hak milik penuh** tanpa sistem sewa terkunci.`,
+Seluruh sistem berstatus **100% hak milik penuh** tanpa sistem sewa terkunci.`,
       actions: [
         {
-          label: '💬 Klaim Promo Rp540K via WhatsApp',
+          label: '💬 Konsultasi & Estimasi via WhatsApp',
           actionType: 'whatsapp',
-          value: 'Halo Mas Chesta, saya tertarik klaim Paket Promo Website Rp540K (.com + hosting + pengerjaan 1-3 hari).',
+          value: 'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan website / sistem otomasi bisnis untuk perusahaan kami.',
           variant: 'whatsapp',
         },
         {
           label: '⏱️ Berapa hari pengerjaan?',
           actionType: 'prompt',
-          value: 'Berapa lama waktu pengerjaan paket promo ini?',
+          value: 'Berapa lama waktu pengerjaan solusi ini?',
           variant: 'secondary',
         },
         {
           label: '📋 Bagaimana cara pesannya?',
           actionType: 'prompt',
-          value: 'Bagaimana langkah mudah memesan website di CHESTADOTCOM?',
+          value: 'Bagaimana langkah mudah memulai proyek di CHESTAADOTCOM?',
           variant: 'secondary',
         },
       ],
@@ -178,9 +178,9 @@ Pengerjaan langsung dimulai setelah materi dasar (nama bisnis, deskripsi, & kont
           variant: 'whatsapp',
         },
         {
-          label: '💰 Rincian Paket Promo Rp540K',
+          label: '💼 Rincian Ruang Lingkup Solusi',
           actionType: 'prompt',
-          value: 'Berapa biaya paket promo website dan apa saja fasilitas yang didapat?',
+          value: 'Bagaimana model estimasi solusi pembuatan website dan apa saja fasilitas yang didapat?',
           variant: 'secondary',
         },
         {
@@ -345,20 +345,20 @@ Anda dapat berdiskusi atau mengirim referensi langsung melalui:
 
 • **WhatsApp**: **0821-2544-7232** *(Respon Cepat)*
 • **Email**: chestacode@gmail.com
-• **Instagram**: @softwaredev.aiagentic.agency
+• **Instagram**: @chestaadotcom
 
 Silakan klik tombol di bawah untuk langsung terhubung ke WhatsApp.`,
       actions: [
         {
           label: '💬 Buka WhatsApp Sekarang (0821-2544-7232)',
           actionType: 'whatsapp',
-          value: 'Halo Mas Chesta! Saya ingin konsultasi seputar pembuatan website di CHESTADOTCOM.',
+          value: 'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan website / sistem otomasi bisnis untuk perusahaan kami.',
           variant: 'whatsapp',
         },
         {
-          label: '💰 Lihat Paket Promo Rp540K',
+          label: '💼 Lihat Ruang Lingkup Solusi',
           actionType: 'prompt',
-          value: 'Berapa biaya paket promo website dan apa saja fasilitas yang didapat?',
+          value: 'Bagaimana model estimasi solusi pembuatan website dan apa saja fasilitas yang didapat?',
           variant: 'secondary',
         },
       ],
@@ -436,22 +436,22 @@ Jadwalkan sesi konsultasi teknis pertama (gratis) untuk mendiskusikan bottleneck
 
 Terima kasih atas pertanyaan Anda. CHESTADOTCOM menyediakan layanan pembuatan website modern dengan arsitektur **berperforma tinggi** dan kecepatan ekstrem.
 
-• **Paket Promo UMKM**: Rp540.000 all-in (Domain .com + Cloud Server + Desain Responsif).
-• **Pengerjaan Cepat**: 1–3 hari kerja dengan 100% kepemilikan penuh.
-• **Garansi Teknis**: Website bebas error dan didukung tim berpengalaman.
+• **Solusi Terukur Sesuai Skala Bisnis**: Infrastruktur domain .com + Cloud Server + Desain Responsif atas nama perusahaan Anda.
+• **Pengerjaan Terstruktur**: 3–7 hari kerja dengan 100% kepemilikan penuh.
+• **Garansi Teknis**: Sistem bebas error dan didampingi langsung oleh co-founder.
 
 Silakan pilih opsi tombol di bawah agar tidak perlu repot mengetik:`,
     actions: [
       {
-        label: '💬 Konsultasi Lanjutan via WhatsApp',
+        label: '💬 Konsultasi Kebutuhan via WhatsApp',
         actionType: 'whatsapp',
-        value: `Halo Mas Chesta! Saya ingin konsultasi seputar: "${userInput}"`,
+        value: `Halo tim chestaadotcom, saya tertarik berdiskusi seputar: "${userInput}"`,
         variant: 'whatsapp',
       },
       {
-        label: '💰 Paket Promo Rp540K',
+        label: '💼 Ruang Lingkup Solusi Web',
         actionType: 'prompt',
-        value: 'Berapa biaya paket promo website dan apa saja fasilitas yang didapat?',
+        value: 'Bagaimana model estimasi solusi pembuatan website dan apa saja fasilitas yang didapat?',
         variant: 'secondary',
       },
       {
@@ -614,15 +614,15 @@ export default function FloatingAIAssistant({ isLoaded = true }: { isLoaded?: bo
       timestamp: new Date().toISOString(),
       actions: [
         {
-          label: '💬 Chat Mas Chesta via WhatsApp',
+          label: '💬 Konsultasi Kebutuhan via WhatsApp',
           actionType: 'whatsapp',
-          value: 'Halo Mas Chesta! Saya ingin konsultasi seputar pembuatan website di CHESTADOTCOM.',
+          value: 'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan website / sistem otomasi bisnis untuk perusahaan kami.',
           variant: 'whatsapp',
         },
         {
-          label: '💰 Biaya Promo Rp540K (.com + Hosting)',
+          label: '💼 Estimasi Ruang Lingkup Solusi (.com + Cloud)',
           actionType: 'prompt',
-          value: 'Berapa biaya paket promo website dan apa saja fasilitas yang didapat?',
+          value: 'Bagaimana model estimasi solusi pembuatan website dan apa saja fasilitas yang didapat?',
           variant: 'secondary',
         },
         {

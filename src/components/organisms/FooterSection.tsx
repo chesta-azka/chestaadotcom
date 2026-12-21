@@ -121,12 +121,12 @@ export default function FooterSection() {
                 <span>{whatsappCtaLabel}</span>
               </Button>
               <Button
-                href="https://instagram.com/softwaredev.aiagentic.agency"
+                href="https://instagram.com/chestaadotcom"
                 variant="secondary"
                 className="min-h-[40px] px-4 py-2"
               >
                 <Camera size={15} className="text-[#6A3FD0]" />
-                <span>@softwaredev.aiagentic.agency</span>
+                <span>@chestaadotcom</span>
               </Button>
             </div>
           </div>

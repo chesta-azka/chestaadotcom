@@ -2,410 +2,830 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Catatan &amp; Studi Kasus Contoh — CHESTAADOTCOM</title>
-    <link>https://chestaa.com/id/blog</link>
-    <atom:link href="https://chestaa.com/rss.xml" rel="self" type="application/rss+xml" />
+    <link>https://www.chestaa.com/id/blog</link>
+    <atom:link href="https://www.chestaa.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Catatan praktis dan studi kasus contoh seputar software custom, AI agent WhatsApp, otomasi alur kerja, dan web untuk bisnis di BSD, Tangerang Selatan &amp; Jabodetabek.</description>
     <language>id</language>
     <lastBuildDate>Thu, 29 Oct 2026 02:00:00 GMT</lastBuildDate>
     <item>
       <title>WA Concierge: merancang agen booking untuk klinik (Studi kasus contoh)</title>
-      <link>https://chestaa.com/id/studi-kasus/wa-concierge-klinik</link>
-      <guid isPermaLink="true">https://chestaa.com/id/studi-kasus/wa-concierge-klinik</guid>
+      <link>https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik</guid>
       <pubDate>Fri, 20 Mar 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Studi kasus contoh · Klinik</category>
       <description>Studi kasus contoh WA Concierge: merancang agen booking WhatsApp untuk klinik dengan cek kalender terapis, pengingat H-1, dan serah ke staf. Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.</description>
-      <enclosure url="https://chestaa.com/images/og/id/studi-kasus/wa-concierge-klinik.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/studi-kasus/wa-concierge-klinik.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Membangun ulang chestaa.com sebagai situs statis dua bahasa (Studi kasus contoh)</title>
-      <link>https://chestaa.com/id/studi-kasus/chestaa-v2</link>
-      <guid isPermaLink="true">https://chestaa.com/id/studi-kasus/chestaa-v2</guid>
+      <link>https://www.chestaa.com/id/studi-kasus/chestaa-v2</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/studi-kasus/chestaa-v2</guid>
       <pubDate>Fri, 20 Mar 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Studi kasus contoh · Agensi (situs sendiri)</category>
       <description>Studi kasus contoh membangun ulang chestaa.com sebagai situs statis dua bahasa (/id dan /en) dengan target LCP &lt; 1,8 detik serta CLS &lt; 0,02. Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.</description>
-      <enclosure url="https://chestaa.com/images/og/id/studi-kasus/chestaa-v2.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/studi-kasus/chestaa-v2.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Alur lead properti: dari formulir iklan ke follow-up agen (Studi kasus contoh)</title>
-      <link>https://chestaa.com/id/studi-kasus/lead-properti</link>
-      <guid isPermaLink="true">https://chestaa.com/id/studi-kasus/lead-properti</guid>
+      <link>https://www.chestaa.com/id/studi-kasus/lead-properti</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/studi-kasus/lead-properti</guid>
       <pubDate>Fri, 20 Mar 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Studi kasus contoh · Properti</category>
       <description>Studi kasus contoh alur lead properti: otomasi dari formulir iklan ke CRM, pembagian ke agen &lt; 1 menit, dan pengingat follow-up H+1 serta H+3. Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.</description>
-      <enclosure url="https://chestaa.com/images/og/id/studi-kasus/lead-properti.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/studi-kasus/lead-properti.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Dashboard operasional kafe: dari spreadsheet harian ke satu tampilan (Studi kasus contoh)</title>
-      <link>https://chestaa.com/id/studi-kasus/dashboard-kafe</link>
-      <guid isPermaLink="true">https://chestaa.com/id/studi-kasus/dashboard-kafe</guid>
+      <link>https://www.chestaa.com/id/studi-kasus/dashboard-kafe</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/studi-kasus/dashboard-kafe</guid>
       <pubDate>Tue, 24 Mar 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Studi kasus contoh · F&amp;B</category>
       <description>Studi kasus contoh Dashboard Operasional Kafe: menyatukan penjualan harian, stok bahan baku, dan laporan antar cabang kafe tanpa ganti kasir. Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.</description>
-      <enclosure url="https://chestaa.com/images/og/id/studi-kasus/dashboard-kafe.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/studi-kasus/dashboard-kafe.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Pemroses Dokumen AI: ekstraksi data dengan tinjauan manusia (Studi kasus contoh)</title>
-      <link>https://chestaa.com/id/studi-kasus/pemroses-dokumen</link>
-      <guid isPermaLink="true">https://chestaa.com/id/studi-kasus/pemroses-dokumen</guid>
+      <link>https://www.chestaa.com/id/studi-kasus/pemroses-dokumen</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/studi-kasus/pemroses-dokumen</guid>
       <pubDate>Tue, 24 Mar 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Studi kasus contoh · Jasa profesional</category>
       <description>Studi kasus contoh Pemroses Dokumen AI: ekstraksi data dokumen ke tabel web dengan peninjauan manusia, layar terbagi, dan catatan log audit. Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.</description>
-      <enclosure url="https://chestaa.com/images/og/id/studi-kasus/pemroses-dokumen.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/studi-kasus/pemroses-dokumen.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Website Company Profile B2B vs PDF: Mana Dipercaya Klien?</title>
+      <link>https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>Website &amp; Performa</category>
+      <description>Kenapa kirim PDF company profile saja sering gagal meyakinkan klien korporasi di Tangerang Selatan, dan cara bangun website B2B yang mudah ditemukan AI.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Otomasi Quotation, Invoice, dan Rekap Tagihan via WhatsApp</title>
+      <link>https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Cara memangkas waktu buat penawaran harga, invoice PDF, dan rekap piutang otomatis via WhatsApp untuk bisnis jasa di Tangerang Selatan dan Jabodetabek.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Sistem Booking Jadwal Online via Web &amp; WA Tanpa Aplikasi</title>
+      <link>https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Cara membuat alur booking jadwal online lewat website dan WhatsApp untuk klinik, bengkel, dan jasa di Tangerang Selatan agar jadwal tidak lagi bentrok.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Cara Pantau Operasional dan Laporan Bisnis Harian dari HP</title>
+      <link>https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Cara pemilik bisnis di Tangerang Selatan memantau laporan harian, stok, dan operasional cabang dari HP lewat software custom tanpa menunggu rekap Excel.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/dashboard-pantau-operasional-bisnis-dari-hp.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Iklan Meta &amp; Google Ads Boncos? Cek Alur Web &amp; WA Kamu</title>
+      <link>https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Website &amp; Performa</category>
+      <description>Cara mengecek penyebab biaya iklan Meta dan Google Ads membengkak akibat halaman web lambat serta alur chat WhatsApp yang belum rapi di Tangerang Selatan.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/penyebab-iklan-meta-dan-google-ads-boncos.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Google Maps Ramai tapi Sepi Chat? Hubungkan ke Website</title>
+      <link>https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>SEO Lokal &amp; GEO</category>
+      <description>Cara menghubungkan Google Business Profile dengan website resmi agar bisnis lokal di Tangerang Selatan mudah ditemukan di Google dan menghasilkan chat WA.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/menghubungkan-google-maps-dengan-website-bisnis.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Cara Bikin Form Estimasi Harga di Web agar Chat WA Serius</title>
+      <link>https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Website &amp; Performa</category>
+      <description>Cara menyusun kalkulator estimasi harga di website bisnis di Tangerang Selatan agar calon pelanggan paham kisaran biaya sebelum chat ke WhatsApp admin.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/form-estimasi-harga-di-website-bisnis.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Sistem Tagihan dan Pengingat Sewa Kos Otomatis via WA</title>
+      <link>https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Cara mengatur pencatatan pembayaran dan pengingat jatuh tempo sewa kos-kosan otomatis untuk pemilik properti di Tangerang Selatan agar tidak telat bayar.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Agentic Commerce: Menyiapkan Website Bisnis Agar Bisa Dibaca, Dipilih, dan Ditransaksikan oleh AI Agent</title>
+      <link>https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Agentic AI &amp; WhatsApp</category>
+      <description>Panduan teknis menyiapkan website bisnis di Tangerang Selatan agar mudah dibaca, dipilih, dan ditransaksikan oleh AI agent secara akurat tanpa halusinasi.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>MCP dan AI Agent WhatsApp: Cara Menghubungkan Agent ke Database dan CRM Bisnis Tanpa Halusinasi</title>
+      <link>https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Agentic AI &amp; WhatsApp</category>
+      <description>Panduan teknis menghubungkan AI agent WhatsApp ke database dan CRM bisnis lewat Model Context Protocol (MCP) agar bebas halusinasi di Tangerang Selatan.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Cara Balas Chat WhatsApp Pelanggan Otomatis di Malam Hari Tanpa Terasa Seperti Bot Kaku</title>
+      <link>https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Agentic AI &amp; WhatsApp</category>
+      <description>Panduan cara balas chat WhatsApp pelanggan otomatis untuk bisnis di BSD dan Tangerang Selatan, membandingkan bot menu angka dengan AI agent berbasis SOP.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Cara Agar Bisnis Kamu Muncul Saat Pelanggan Bertanya ke ChatGPT dan Google</title>
+      <link>https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>SEO Lokal &amp; GEO</category>
+      <description>Panduan praktis bagi pemilik usaha di Tangerang Selatan dan Jabodetabek agar bisnisnya mudah ditemukan pelanggan lewat pencarian Google maupun asisten AI.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>SEO Lokal untuk Bisnis di Tangerang Selatan: Panduan Praktis di Google dan AI</title>
+      <link>https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>SEO Lokal &amp; GEO</category>
+      <description>Panduan praktis SEO lokal untuk bisnis di Tangerang Selatan, Bintaro, dan BSD agar mudah ditemukan di pencarian Google dan asisten AI lewat teks HTML jelas.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Panduan Lengkap: Cara Kerja Agentic AI untuk Pemula</title>
-      <link>https://chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula</guid>
+      <link>https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Pelajari cara kerja agentic AI untuk pemula di Tangerang Selatan: 4 pilar anatomi, siklus observe-act, batas token, dan contoh skenario klinik BSD.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Tool Use dan Function Calling: Cara AI Agent Mengakses Sistem Nyata</title>
-      <link>https://chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis</guid>
+      <link>https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Panduan teknis tool use dan function calling AI agent bisnis di Tangerang Selatan: skema JSON, akses database aman, dan skenario kafe di Pamulang.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/tool-use-function-calling-ai-agent-bisnis.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/tool-use-function-calling-ai-agent-bisnis.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Memori AI Agent: Perbedaan Memori Sesi, Memori Jangka Panjang, dan Privasi Data Bisnis</title>
-      <link>https://chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi</guid>
+      <link>https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Pelajari arsitektur memori AI agent bisnis di Tangerang Selatan: context window, vector search, retensi data, dan skenario bimbel. Konsultasi gratis.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Multi-Agent vs Single-Agent: Kapan Bisnis Butuh Banyak AI yang Saling Bicara?</title>
-      <link>https://chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis</guid>
+      <link>https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Bandingkan arsitektur multi-agent vs single-agent untuk bisnis di BSD &amp; Tangsel: pembagian peran, biaya komputasi, dan skenario kontraktor. Cek sekarang.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Biaya Operasional Bulanan AI Agent: Dari Token API Sampai Server WhatsApp</title>
-      <link>https://chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis</guid>
+      <link>https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Biaya &amp; Memilih Vendor</category>
       <description>Rincian biaya bulanan AI agent bisnis di Tangerang Selatan: hitungan token API, tarif sesi WhatsApp Cloud API, dan server cloud. Konsultasi gratis.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/biaya-operasional-bulanan-ai-agent-bisnis.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/biaya-operasional-bulanan-ai-agent-bisnis.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Landing Page untuk Iklan Meta dan Google: Struktur yang Mengubah Klik Jadi Chat</title>
-      <link>https://chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi</guid>
+      <link>https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Website &amp; Performa</category>
       <description>Cara menyusun landing page iklan Meta &amp; Google Ads di BSD &amp; Tangerang Selatan agar klik berubah jadi chat WhatsApp tanpa pemborosan. Konsultasi gratis.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/landing-page-iklan-meta-google-konversi-tinggi.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/landing-page-iklan-meta-google-konversi-tinggi.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Core Web Vitals untuk Pemilik Bisnis: Arti LCP, INP, dan CLS dalam Bahasa Manusia</title>
-      <link>https://chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls</guid>
+      <link>https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Website &amp; Performa</category>
       <description>Pahami arti LCP, INP, dan CLS pada Core Web Vitals dalam bahasa manusia untuk bisnis di Tangerang Selatan: dampak konversi dan cara perbaikannya. Cek di sini.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Webhook dan API: Cara Menghubungkan Aplikasi Bisnis Tanpa Salin Data Manual</title>
-      <link>https://chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis</guid>
+      <link>https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Otomasi &amp; Software</category>
       <description>Pelajari cara kerja webhook dan API untuk menghubungkan aplikasi bisnis di Tangerang Selatan tanpa salin data manual. Lihat contoh skenario &amp; konsultasi.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Keamanan Website Bisnis Lokal: 12 Langkah Wajib agar Tidak Mudah Diretas</title>
-      <link>https://chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah</guid>
+      <link>https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Website &amp; Performa</category>
       <description>Lindungi website bisnis lokal di Pamulang &amp; Tangerang Selatan dengan 12 langkah wajib mencegah peretasan, sisipan judi online, dan bocor data. Cek panduannya.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/keamanan-website-bisnis-lokal-12-langkah.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/keamanan-website-bisnis-lokal-12-langkah.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Next.js vs WordPress untuk Bisnis Lokal: Cara Memilih Tanpa Terjebak Tren</title>
-      <link>https://chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih</guid>
+      <link>https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Website &amp; Performa</category>
       <description>Bingung memilih Next.js atau WordPress untuk website bisnis lokal? Pelajari perbandingan cara kerja, perawatan keamanan, SEO, dan tabel keputusannya di sini.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih.png" length="48000" type="image/png" />
     </item>
     <item>
-      <title>Dashboard untuk Pemilik Kafe: Metrik yang Layak Dipantau dan yang Cuma Bikin Pusing</title>
-      <link>https://chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional</guid>
+      <title>Sistem Pencatatan Suhu, Stok &amp; Barang Gagal Bisnis F&amp;B</title>
+      <link>https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Cara bisnis F&amp;B, brand minuman, dan gudang di Tangerang Selatan mencegah selisih stok serta kerusakan produk lewat sistem web mobile tanpa biaya per-user.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Arsitektur Website B2B &lt;2 Detik vs Template Berat: Bedah Teknis</title>
+      <link>https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Website &amp; Performa</category>
+      <description>Perbandingan teknis arsitektur website B2B sub-2 detik melawan website template berat untuk perusahaan di Tangerang Selatan agar mudah dikutip AI dan Google.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Internal AI untuk Otomasi Administrasi, Invoice &amp; SOP B2B</title>
+      <link>https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Agentic AI &amp; WhatsApp</category>
+      <description>Cara perusahaan UMKM menengah dan B2B di Tangerang Selatan memakai Internal AI dengan guardrails dan human-in-the-loop untuk memangkas kerja admin repetitif.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Website Katalog Visual Cepat &lt;2 Detik untuk Bisnis B2B</title>
+      <link>https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Website &amp; Performa</category>
+      <description>Cara perusahaan properti, kontraktor, dan bisnis B2B di Tangerang Selatan menjaga kecepatan web di bawah 2 detik tanpa mengorbankan kualitas foto proyek.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Jasa Website, AI Agent &amp; Otomasi Bisnis Tangerang Selatan</title>
+      <link>https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Biaya &amp; Memilih Vendor</category>
+      <description>Panduan memilih jasa pembuatan website mulai Rp1,2 juta, AI agent WhatsApp, dan otomasi workflow untuk bisnis lokal di BSD, Bintaro, Alam Sutera, Pamulang.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Sistem Absensi dan Laporan Shift Staf Lapangan via HP</title>
+      <link>https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Cara bangun sistem absensi, laporan shift, dan rekap lembur staf lapangan via HP untuk bisnis lokal di Tangerang Selatan tanpa biaya sewa per karyawan.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Sistem Feedback Otomatis untuk Naikkan Ulasan Google Maps</title>
+      <link>https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>SEO Lokal &amp; GEO</category>
+      <description>Cara pakai halaman feedback web dan WhatsApp untuk menangkap komplain secara privat serta menaikkan ulasan Google Maps bisnis lokal di Tangerang Selatan.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Cara Bikin Sistem Repeat Order &amp; Member Pelanggan via WA</title>
+      <link>https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Cara bangun sistem repeat order, poin member, dan pengingat pelanggan lewat website serta WhatsApp untuk bisnis di Tangerang Selatan tanpa bikin aplikasi.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Kelola Banyak Admin WhatsApp Bisnis agar Tidak Berantakan</title>
+      <link>https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Otomasi &amp; Software</category>
-      <description>Jangan terjebak grafik rumit yang tidak menghasilkan tindakan. Pelajari metrik dashboard kafe yang wajib dipantau pemilik: jam sibuk, selisih stok, dan margin.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional.png" length="48000" type="image/png" />
+      <description>Cara mengatur banyak admin WhatsApp bisnis di Tangerang Selatan agar tidak saling lempar chat, jawaban seragam, dan data pelanggan aman saat staf resign.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Link-in-Bio Gratisan vs Website Bisnis: Mana Lebih Menjual?</title>
+      <link>https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Website &amp; Performa</category>
+      <description>Perbandingan jujur link-in-bio gratisan dan website domain sendiri untuk bisnis lokal di Tangerang Selatan agar tidak kehilangan pembeli dari IG dan AI.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/link-in-bio-gratisan-vs-website-bisnis.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>AI Agent untuk Bisnis Lokal: Mana yang Benar-Benar Berguna?</title>
+      <link>https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Agentic AI &amp; WhatsApp</category>
+      <description>Bedah jujur penerapan AI agent untuk bisnis di Tangerang Selatan dan Jabodetabek: mana yang benar-benar membantu tim dan mana yang cuma buang anggaran.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Website Bisnis Rp1 Jutaan vs Belasan Juta: Apa Bedanya?</title>
+      <link>https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>Biaya &amp; Memilih Vendor</category>
+      <description>Perbandingan jujur website bisnis mulai Rp1,2 juta hingga belasan juta di Tangerang Selatan agar kamu tidak salah pilih vendor atau membayar fitur sia-sia.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Strategi SEO, GEO, dan AEO agar Bisnis Tidak Bergantung Iklan</title>
+      <link>https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>SEO Lokal &amp; GEO</category>
+      <description>Panduan praktis menggabungkan SEO, GEO, dan AEO di website bisnis Tangerang Selatan agar mudah dikutip AI, menurunkan biaya iklan, dan menarik chat WA.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Cara Merapikan Follow-Up Chat WA Tanpa Aplikasi CRM Mahal</title>
+      <link>https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Panduan menyusun alur rekap dan follow-up chat WhatsApp otomatis untuk bisnis di Tangerang Selatan agar calon pelanggan tidak terlewat dihubungi lagi.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Cara Memilih Vendor Website dan Software Tanpa Tersandera: Panduan Mengamankan Domain, Server, dan Ruang Lingkup</title>
+      <link>https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>Biaya &amp; Memilih Vendor</category>
+      <description>Panduan memilih partner pembuatan website dan software custom di Tangerang Selatan agar akses domain, server, serta data bisnis tetap milik kamu sendiri.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/cara-memilih-vendor-pembuatan-website-dan-software.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Sistem Internal dan Website untuk Pesantren dan Sekolah: Cara Merapikan Pendaftaran dan Administrasi Harian</title>
+      <link>https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Cara merapikan halaman informasi pendaftaran dan pencatatan administrasi internal untuk pondok pesantren serta lembaga pendidikan di Tangerang Selatan.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/sistem-internal-dan-website-pesantren-sekolah.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Website Katalog dan Pre-Order F&amp;B agar Bebas Potongan: Cara Merapikan Pesanan Langsung ke WhatsApp</title>
+      <link>https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Panduan membuat halaman katalog menu dan sistem rekap pesanan WhatsApp untuk usaha kuliner serta katering di Tangerang Selatan agar margin tetap utuh.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/website-katalog-dan-pesanan-usaha-kuliner.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Kenapa Landing Page Iklan Lambat di Browser Instagram dan Cara Merancang Halaman yang Ringan di HP</title>
+      <link>https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Website &amp; Performa</category>
+      <description>Penyebab halaman tujuan iklan media sosial gagal terbuka cepat di layar HP calon pelanggan serta cara merancang landing page ringan di Tangerang Selatan.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/kenapa-landing-page-iklan-lambat-di-hp.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Sistem Pencatatan Stok, Suhu, dan Barang Gagal via HP: Cara Menutup Kebocoran Dapur Produksi dan Gudang</title>
+      <link>https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Cara merapikan pencatatan stok harian, suhu penyimpanan, dan barang gagal dari layar HP untuk bisnis F&amp;B serta gudang di Tangerang Selatan dan Jabodetabek.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/sistem-pencatatan-stok-dan-barang-rusak.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Kenapa Website Bisnis yang Sudah Dibuat Mahal Tetap Sepi Pembeli dan Cara Mengaudit Alurnya</title>
+      <link>https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>Biaya &amp; Memilih Vendor</category>
+      <description>Bedah penyebab halaman website bisnis di Tangerang Selatan dan Jabodetabek gagal menghasilkan chat WhatsApp beserta langkah praktis memperbaiki alurnya.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/kenapa-website-bisnis-sepi-pembeli.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Cara Menyusun Website Portofolio untuk Kontraktor, Arsitek, dan Desain Interior agar Menyaring Klien Serius Sebelum Survei Lokasi</title>
+      <link>https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>SEO Lokal &amp; GEO</category>
+      <description>Cara menyusun halaman website portofolio untuk studio interior dan kontraktor di Tangerang Selatan agar menyaring klien yang serius sebelum survei lokasi.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Mengapa Iklan Klinik Sering Habis di Klik dan Cara Menyusun Website serta Alur Booking WhatsApp yang Rapi</title>
+      <link>https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>Website &amp; Performa</category>
+      <description>Panduan menyusun halaman website dan jadwal konsultasi untuk klinik di Tangerang Selatan dan Jabodetabek agar calon pasien langsung memesan via WhatsApp.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/website-dan-alur-booking-untuk-klinik.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Sistem AI Internal untuk Operasional Bisnis: Cara Membangun Asisten Pencari SOP, Harga Paket, dan Rekap Harian</title>
+      <link>https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Agentic AI &amp; WhatsApp</category>
+      <description>Panduan sistem AI internal untuk operasional bisnis di BSD dan Tangerang Selatan agar staf cepat mencari aturan SOP, harga paket, serta merangkum laporan.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/sistem-ai-internal-untuk-operasional-bisnis.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Cara Menghentikan Kebocoran Penjualan Akibat Admin Lupa Follow-Up dan Kelelahan Copy-Paste Chat</title>
+      <link>https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Panduan otomasi workflow untuk admin bisnis di Lebak Bulus dan Tangerang Selatan agar bebas dari kerja salin-tempel chat WhatsApp serta lupa follow-up.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/otomasi-workflow-untuk-admin-bisnis.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Mengapa Bisnis yang Hanya Mengandalkan Media Sosial &amp; Marketplace Rentan Kehilangan Pelanggan?</title>
+      <link>https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>Website &amp; Performa</category>
+      <description>Panduan manfaat punya website sendiri untuk bisnis di Bintaro, Jurang Mangu, dan Tangerang Selatan agar bebas dari perang harga serta potongan marketplace.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/manfaat-punya-website-sendiri-untuk-bisnis.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Kapan Bisnis Perlu Beralih dari Grup WhatsApp dan Spreadsheet ke Software Custom Operasional?</title>
+      <link>https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Panduan beralih dari grup WhatsApp dan spreadsheet ke software custom untuk operasional bisnis di Pamulang dan Tangerang Selatan mulai dari satu modul inti.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/software-custom-untuk-operasional-bisnis.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>AI Agent untuk WhatsApp Bisnis: Cara Kerja dan Batas Tugas</title>
+      <link>https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Agentic AI &amp; WhatsApp</category>
+      <description>Panduan menerapkan AI agent untuk WhatsApp bisnis di Tangerang Selatan, perbedaan dengan bot kaku, kesiapan dokumen SOP, serta aturan operan ke admin manusia.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Biaya Pembuatan Website Bisnis dan Cara Mengatur Anggaran</title>
+      <link>https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Zeeshan</dc:creator>
+      <category>Biaya &amp; Memilih Vendor</category>
+      <description>Panduan menghitung biaya pembuatan website bisnis di BSD dan Tangerang Selatan, rincian komponen harga, kepemilikan domain, serta cara mengatur ruang lingkup.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Mengapa Iklan yang Ramai Klik Sering Sepi Pembeli di WhatsApp: Peran Landing Page Penyaring Prospek</title>
+      <link>https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Website &amp; Performa</category>
+      <description>Panduan menyusun landing page untuk iklan bisnis di Tangerang Selatan agar admin tidak kelelahan membalas chat mentah dan fokus melayani calon pembeli siap.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/landing-page-untuk-iklan-bisnis.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Evaluasi AI Agent: Cara Mengukur Apakah Agent Bisnismu Benar-Benar Bekerja</title>
-      <link>https://chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis</guid>
+      <link>https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis</guid>
       <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Panduan praktis evaluasi AI agent bisnis: cara menyusun set uji percakapan nyata, mengukur penyelesaian tugas, ketepatan handoff, dan laporan bulanan.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Biaya Rawat Website dan Sistem Setelah Rilis: Apa yang Sebenarnya Kamu Bayar</title>
-      <link>https://chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis</guid>
+      <link>https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Biaya &amp; Memilih Vendor</category>
       <description>Pahami komponen biaya perawatan website dan sistem setelah rilis: perpanjangan domain, hosting, cadangan data, pembaruan keamanan, dan cara menghitung.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Schema Markup untuk Bisnis Lokal: Panduan Praktis untuk Pemilik Website</title>
-      <link>https://chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis</guid>
+      <link>https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>SEO Lokal &amp; GEO</category>
       <description>Pelajari cara kerja schema markup JSON-LD untuk website bisnis lokal: jenis schema yang relevan, contoh kode valid, cara uji di Rich Results Test.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>AI untuk Kos-kosan dan Properti Sewa: Dari Pertanyaan Kamar Kosong sampai Pengingat Bayar</title>
-      <link>https://chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa</guid>
+      <link>https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa</guid>
       <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Kelola rumah kos dan properti sewa lebih rapi dengan AI agent WhatsApp: tabel ketersediaan kamar tunggal, jadwal survei lokasi, pengingat bayar sopan.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/ai-untuk-kos-kosan-dan-properti-sewa.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/ai-untuk-kos-kosan-dan-properti-sewa.png" length="48000" type="image/png" />
+    </item>
+    <item>
+      <title>Saat Grup Chat dan Spreadsheet Mulai Merugikan: Cara Beralih ke Software Custom untuk Operasional Bisnis Secara Bertahap</title>
+      <link>https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
+      <category>Otomasi &amp; Software</category>
+      <description>Kenali tanda pencatatan spreadsheet dan grup chat mulai merugikan bisnis, serta langkah beralih ke software custom untuk operasional bisnis secara bertahap.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Merancang Alur Percakapan WhatsApp AI Agent: Dari Sapaan Awal Hingga Serah Terima Staf</title>
-      <link>https://chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent</guid>
+      <link>https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Panduan merancang alur chat WhatsApp AI agent di Lebak Bulus &amp; Tangsel: formula sapaan awal, teks ringkas di HP, dan serah terima staf. Cek panduannya.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/merancang-alur-percakapan-whatsapp-ai-agent.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/merancang-alur-percakapan-whatsapp-ai-agent.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>RAG untuk Pemilik Bisnis: Cara AI Menjawab dari Dokumenmu Tanpa Mengarang</title>
-      <link>https://chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen</guid>
+      <link>https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen</guid>
       <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Pelajari cara kerja RAG (Retrieval-Augmented Generation) untuk bisnis: alur pencarian dokumen, syarat kualitas data, keamanan hak akses, dan kapan RAG belum.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Otomasi Invoice dan Penagihan untuk Jasa Profesional: Alur yang Bisa Dibangun Kecil-kecilan</title>
-      <link>https://chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional</guid>
+      <link>https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional</guid>
       <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Otomasi &amp; Software</category>
       <description>Atasi tagihan telat di bisnis jasa profesional dengan otomasi invoice 4 tahap: dari standarisasi data klien, pengiriman otomatis, pengingat sopan, hingga.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Cara Memilih Jasa Pembuatan Website di Tangerang Selatan: 12 Pertanyaan yang Perlu Kamu Ajukan</title>
-      <link>https://chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan</guid>
+      <link>https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan</guid>
       <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Biaya &amp; Memilih Vendor</category>
       <description>Ajukan 12 pertanyaan ini sebelum memilih jasa pembuatan website di Tangerang Selatan, BSD, atau Pamulang agar domain tetap milikmu dan halaman cepat dimuat.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Human Handoff untuk AI Agent: Kapan Agent Harus Berhenti dan Menyerahkan ke Manusia</title>
-      <link>https://chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia</guid>
+      <link>https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia</guid>
       <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Pelajari cara merancang human handoff untuk AI agent WhatsApp dan web: pemicu topik sensitif, ringkasan konteks untuk staf, serta metrik evaluasi kualitas.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Chatbot AI di Website Bisnis yang Gagal: 7 Penyebab dan Cara Memperbaikinya</title>
-      <link>https://chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi</guid>
+      <link>https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi</guid>
       <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Pelajari 7 penyebab fatal chatbot AI website bisnis gagal dan ditinggalkan pengunjung. Temukan solusi tata letak mobile, integrasi CRM, dan serah terima.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>orkestrasi workflow, Make, Zapier, atau Kode Custom: Cara Memilih Alat Otomasi</title>
-      <link>https://chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi</guid>
+      <link>https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi</guid>
       <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Otomasi &amp; Software</category>
       <description>Bingung memilih antara orkestrasi workflow, Make, Zapier, atau kode custom runtime backend modern? Pelajari perbandingan biaya eksekusi, kontrol data.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Otomasi Workflow Bisnis (orkestrasi workflow, Make, Zapier): 5 Pekerjaan Repetitif yang Bisa Jalan Sendiri</title>
-      <link>https://chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif</guid>
+      <link>https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Otomasi &amp; Software</category>
       <description>5 pekerjaan repetitif di bisnis yang bisa diotomasi menggunakan Make, Zapier, atau webhook API, lengkap dengan tabel perbandingan biaya dan cara memilih tool.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>UU PDP untuk Bisnis yang Pakai WhatsApp dan AI: Yang Perlu Kamu Perhatikan</title>
-      <link>https://chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis</guid>
+      <link>https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis</guid>
       <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Pahami kewajiban bisnis berdasarkan UU PDP No. 27/2022 saat memproses data pelanggan via WhatsApp dan AI. Pelajari persetujuan sah, retensi data, dan hak.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>GEO dan AEO: Cara Bisnis Lokal Muncul di Jawaban ChatGPT, Gemini, dan Perplexity</title>
-      <link>https://chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai</guid>
+      <link>https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>SEO Lokal &amp; GEO</category>
       <description>Panduan praktis GEO (Generative Engine Optimization) dan AEO (Answer Engine Optimization) agar bisnis lokal di BSD, Tangsel, dan Jakarta dirujuk oleh ChatGPT.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Keamanan AI Agent: Prompt Injection, Izin Akses, dan Data Pelanggan</title>
-      <link>https://chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan</guid>
+      <link>https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan</guid>
       <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Pelajari cara mengamankan AI agent bisnismu dari serangan prompt injection, kebocoran data pelanggan, dan eksekusi tool berbahaya berdasarkan panduan keamanan.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Vibe Coding untuk Bisnis: Kapan Kode Buatan AI Cukup dan Kapan Berbahaya</title>
-      <link>https://chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya</guid>
+      <link>https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Biaya &amp; Memilih Vendor</category>
       <description>Panduan jujur vibe coding untuk pemilik bisnis: kapan kode buatan AI sudah cukup untuk prototipe, kapan berbahaya untuk pembayaran &amp; data pelanggan.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>WhatsApp Business App vs WhatsApp Business API: Mana yang Cocok untuk Bisnismu</title>
-      <link>https://chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis</guid>
+      <link>https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis</guid>
       <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Pahami perbedaan WhatsApp Business App biasa vs WhatsApp Business API resmi Meta. Pelajari batas perangkat, biaya percakapan, integrasi sistem, dan momen.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/whatsapp-business-app-vs-api-untuk-bisnis.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/whatsapp-business-app-vs-api-untuk-bisnis.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>MCP (Model Context Protocol) untuk Pemilik Bisnis: Cara AI Agent Terhubung ke Tool Kamu</title>
-      <link>https://chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis</guid>
+      <link>https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Penjelasan praktis Model Context Protocol (MCP) untuk pemilik bisnis: cara kerja arsitektur Host-Client-Server, contoh koneksi kalender &amp; spreadsheet.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>AI Agent vs Chatbot: Apa Bedanya dan Mana yang Dibutuhkan Bisnismu</title>
-      <link>https://chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis</guid>
+      <link>https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Agentic AI &amp; WhatsApp</category>
       <description>Pahami perbedaan teknis dan operasional antara AI agent vs chatbot biasa untuk WhatsApp bisnis, lengkap dengan tabel perbandingan, guardrail keamanan.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>SEO Lokal untuk Bisnis di BSD &amp; Tangerang Selatan: Cara Muncul di Google Maps dan Pencarian</title>
-      <link>https://chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps</guid>
+      <link>https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps</guid>
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>SEO Lokal &amp; GEO</category>
       <description>Panduan praktis SEO lokal untuk bisnis di BSD City, Alam Sutera, Bintaro &amp; Tangerang Selatan: optimasi Google Business Profile, schema JSON-LD, dan ulasan.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Checklist Landing Page Konversi Tinggi untuk Bisnis Jasa</title>
-      <link>https://chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa</guid>
+      <link>https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa</guid>
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Website &amp; Performa</category>
       <description>Checklist praktis merancang landing page konversi tinggi untuk bisnis jasa di BSD &amp; Jabodetabek: struktur layar pertama, transparansi harga, bukti kerja.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa.png" length="48000" type="image/png" />
     </item>
     <item>
-      <title>Otomasi WhatsApp &amp; AI untuk Klinik dan F&amp;B: Contoh Alur Kerja Nyata</title>
-      <link>https://chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <dc:creator>Zeeshan</dc:creator>
+      <title>Kapan Bisnis Kamu Cukup Pakai WhatsApp Business Biasa, dan Kapan Butuh AI Agent yang Membantu Admin?</title>
+      <link>https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Chesta Azka</dc:creator>
       <category>Otomasi &amp; Software</category>
-      <description>Contoh nyata alur kerja otomasi WhatsApp &amp; AI agent untuk klinik kecantikan, gigi, dan bisnis F&amp;B: balasan instan, cek jadwal dokter, reminder H-1, dan rekap.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja.png" length="48000" type="image/png" />
+      <description>Pelajari kapan bisnis lokal cukup pakai WhatsApp Business biasa, kapan butuh AI agent berbasis dokumen SOP, serta batas tugas yang wajib dipegang admin.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja.png" length="48000" type="image/png" />
     </item>
     <item>
-      <title>Berapa Biaya Bikin Website untuk Bisnis? Panduan Harga Jujur</title>
-      <link>https://chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <title>Cara Menghitung Biaya Pembuatan Website Bisnis Secara Masuk Akal Tanpa Terjebak Vendor</title>
+      <link>https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Zeeshan</dc:creator>
       <category>Biaya &amp; Memilih Vendor</category>
-      <description>Panduan jujur rincian biaya bikin website bisnis di Indonesia: beda spesifikasi landing page mulai Rp1.200.000, company profile, hingga aplikasi web custom.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga.png" length="48000" type="image/png" />
+      <description>Pelajari cara menghitung biaya pembuatan website bisnis mulai Rp1.200.000, komponen penentu harga, risiko domain ditahan vendor, dan cara pangkas fitur.</description>
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga.png" length="48000" type="image/png" />
     </item>
     <item>
       <title>Kenapa Landing Page Lambat Bisa Bikin Iklan Boncos (dan Cara Memperbaikinya)</title>
-      <link>https://chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos</link>
-      <guid isPermaLink="true">https://chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos</guid>
+      <link>https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos</link>
+      <guid isPermaLink="true">https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos</guid>
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
       <dc:creator>Chesta Azka</dc:creator>
       <category>Website &amp; Performa</category>
       <description>Pelajari mengapa landing page lambat memangkas rasio klik ke tayangan halaman di Meta &amp; Google Ads, cara membaca Core Web Vitals, dan langkah perbaikannya.</description>
-      <enclosure url="https://chestaa.com/images/og/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos.png" length="48000" type="image/png" />
+      <enclosure url="https://www.chestaa.com/images/og/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos.png" length="48000" type="image/png" />
     </item>
   </channel>
 </rss>

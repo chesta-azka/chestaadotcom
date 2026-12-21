@@ -71,7 +71,15 @@ export const BLOG_SLUGS_ID: readonly string[] = [
   "sistem-booking-jadwal-online-tanpa-aplikasi-ribet",
   "otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp",
   "website-company-profile-b2b-vs-pdf-untuk-klien-korporasi",
-  "link-in-bio-gratisan-vs-website-bisnis"
+  "link-in-bio-gratisan-vs-website-bisnis",
+  "cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan",
+  "sistem-repeat-order-dan-member-pelanggan-via-whatsapp",
+  "sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps",
+  "sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp",
+  "panduan-jasa-website-ai-agent-otomasi-tangerang-selatan",
+  "website-katalog-visual-cepat-sub-2-detik-bisnis-b2b",
+  "internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis",
+  "arsitektur-website-b2b-cepat-sub-2-detik-vs-template"
 ] as const;
 
 export const BLOG_SLUGS_EN: readonly string[] = [
@@ -142,7 +150,15 @@ export const BLOG_SLUGS_EN: readonly string[] = [
   "online-booking-system-via-web-and-whatsapp-without-apps",
   "automate-quotes-pdf-invoices-and-payment-tracking-whatsapp",
   "b2b-company-profile-website-vs-pdf-for-corporate-clients",
-  "free-link-in-bio-vs-business-website"
+  "free-link-in-bio-vs-business-website",
+  "manage-multiple-whatsapp-admins-without-losing-leads",
+  "customer-repeat-order-and-loyalty-system-via-whatsapp",
+  "automated-feedback-system-to-grow-google-maps-reviews",
+  "mobile-attendance-and-shift-reporting-for-field-teams",
+  "web-development-ai-agent-automation-south-tangerang",
+  "fast-sub-2-second-visual-catalog-websites-for-b2b",
+  "internal-ai-for-admin-invoice-and-sop-automation",
+  "fast-sub-2-second-b2b-web-architecture-vs-heavy-templates"
 ] as const;
 
 export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
@@ -215,7 +231,15 @@ export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
   "sistem-booking-jadwal-online-tanpa-aplikasi-ribet": "online-booking-system-via-web-and-whatsapp-without-apps",
   "otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp": "automate-quotes-pdf-invoices-and-payment-tracking-whatsapp",
   "website-company-profile-b2b-vs-pdf-untuk-klien-korporasi": "b2b-company-profile-website-vs-pdf-for-corporate-clients",
-  "link-in-bio-gratisan-vs-website-bisnis": "free-link-in-bio-vs-business-website"
+  "link-in-bio-gratisan-vs-website-bisnis": "free-link-in-bio-vs-business-website",
+  "cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan": "manage-multiple-whatsapp-admins-without-losing-leads",
+  "sistem-repeat-order-dan-member-pelanggan-via-whatsapp": "customer-repeat-order-and-loyalty-system-via-whatsapp",
+  "sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps": "automated-feedback-system-to-grow-google-maps-reviews",
+  "sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp": "mobile-attendance-and-shift-reporting-for-field-teams",
+  "panduan-jasa-website-ai-agent-otomasi-tangerang-selatan": "web-development-ai-agent-automation-south-tangerang",
+  "website-katalog-visual-cepat-sub-2-detik-bisnis-b2b": "fast-sub-2-second-visual-catalog-websites-for-b2b",
+  "internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis": "internal-ai-for-admin-invoice-and-sop-automation",
+  "arsitektur-website-b2b-cepat-sub-2-detik-vs-template": "fast-sub-2-second-b2b-web-architecture-vs-heavy-templates"
 };
 
 export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
@@ -288,7 +312,15 @@ export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
   "online-booking-system-via-web-and-whatsapp-without-apps": "sistem-booking-jadwal-online-tanpa-aplikasi-ribet",
   "automate-quotes-pdf-invoices-and-payment-tracking-whatsapp": "otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp",
   "b2b-company-profile-website-vs-pdf-for-corporate-clients": "website-company-profile-b2b-vs-pdf-untuk-klien-korporasi",
-  "free-link-in-bio-vs-business-website": "link-in-bio-gratisan-vs-website-bisnis"
+  "free-link-in-bio-vs-business-website": "link-in-bio-gratisan-vs-website-bisnis",
+  "manage-multiple-whatsapp-admins-without-losing-leads": "cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan",
+  "customer-repeat-order-and-loyalty-system-via-whatsapp": "sistem-repeat-order-dan-member-pelanggan-via-whatsapp",
+  "automated-feedback-system-to-grow-google-maps-reviews": "sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps",
+  "mobile-attendance-and-shift-reporting-for-field-teams": "sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp",
+  "web-development-ai-agent-automation-south-tangerang": "panduan-jasa-website-ai-agent-otomasi-tangerang-selatan",
+  "fast-sub-2-second-visual-catalog-websites-for-b2b": "website-katalog-visual-cepat-sub-2-detik-bisnis-b2b",
+  "internal-ai-for-admin-invoice-and-sop-automation": "internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis",
+  "fast-sub-2-second-b2b-web-architecture-vs-heavy-templates": "arsitektur-website-b2b-cepat-sub-2-detik-vs-template"
 };
 
 export function isValidBlogSlug(slug: string): boolean {

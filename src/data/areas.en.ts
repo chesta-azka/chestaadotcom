@@ -22,17 +22,17 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     eyebrow: 'Website development · South Tangerang',
     metaTitle: 'Website Development in South Tangerang | CHESTAADOTCOM',
     metaDescription:
-      'Website and landing page development for clinics, cafes, tutoring centers, and businesses in South Tangerang. Fast on mobile, from IDR 1,200,000.',
+      'Website and landing page development for clinics, cafes, tutoring centers, and businesses in South Tangerang. Fast on mobile, for your business.',
     h1: 'Website development for businesses in South Tangerang',
     quickSummary:
-      'Website development in South Tangerang from CHESTAADOTCOM helps medical practices, beauty clinics, cafes, tutoring centers, property agents, professional services, and SME online stores build pages that open fast on mobile phones and state clearly what you offer. Pricing starts from IDR 1,200,000 depending on complexity, with online or in-person collaboration by agreement.',
+      'Website development in South Tangerang from CHESTAADOTCOM helps medical practices, beauty clinics, cafes, tutoring centers, property agents, professional services, and SME online stores build pages that open fast on mobile phones and state clearly what you offer. Pricing starts for your business depending on complexity, with online or in-person collaboration by agreement.',
     cekCepat: {
       cocokKalau:
         'You run a business in South Tangerang and want prospective customers to reach out directly via WhatsApp or make a booking without struggling to find information.',
       mulaiDari:
         'A free 30-minute audit to review your existing pages, your business goals, and competitors around you before you pay anything.',
       harga:
-        'Landing pages start from IDR 1,200,000 depending on complexity; company profiles and custom websites are calculated after the free audit.',
+        'Landing pages start for your business depending on complexity; company profiles and custom websites are calculated after the free audit.',
     },
     localContextHeading: 'Why businesses in South Tangerang need a clear, fast website',
     localContextParagraphs: [
@@ -104,9 +104,9 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     priceHeading: 'Pricing and scope for website development in South Tangerang',
     priceCopy:
-      'Starting from IDR 1,200,000 for a landing page, depending on complexity. The cost increases if the number of pages, features (such as booking or payments), or integrations grows. We share the exact figure after the free 30-minute audit, before you pay anything. Simple landing pages usually take days, while websites with multiple pages or custom features take weeks. Domain and hosting are registered under your own name.',
+      'Scoped to your business ROI for a landing page, depending on complexity. The cost increases if the number of pages, features (such as booking or payments), or integrations grows. We share the exact figure after the free 30-minute audit, before you pay anything. Simple landing pages usually take days, while websites with multiple pages or custom features take weeks. Domain and hosting are registered under your own name.',
     priceNote: {
-      startingPrice: 'Starting from IDR 1,200,000',
+      startingPrice: 'Scoped to your business ROI',
       timeline: 'Days for a simple landing page; exact estimate after the audit',
       note: 'Domain and hosting are registered under your own name.',
     },
@@ -116,7 +116,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
       {
         question: 'Is the pricing different for businesses in South Tangerang?',
         answer:
-          'No, it is not different. Website and landing page development starts from IDR 1,200,000, depending on page complexity and the features you need. We share the exact cost breakdown openly after the free 30-minute audit, before you pay anything.',
+          'No, it is not different. Website and landing page development starts for your business, depending on page complexity and the features you need. We share the exact cost breakdown openly after the free 30-minute audit, before you pay anything.',
       },
       {
         question: 'Do we have to meet in person?',
@@ -263,17 +263,17 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     eyebrow: 'Website development · BSD City',
     metaTitle: 'Business Website Development in BSD City | CHESTAADOTCOM',
     metaDescription:
-      'Website and landing page development for aesthetic clinics, restaurants, property agents, and offices in BSD City, Serpong. From IDR 1,200,000.',
+      'Website and landing page development for aesthetic clinics, restaurants, property agents, and offices in BSD City, Serpong. From your scope.',
     h1: 'Website development for businesses in BSD City',
     quickSummary:
-      'Website development in BSD City from CHESTAADOTCOM is built for aesthetic clinics, restaurants, offices, startups, property agents, and architecture studios in Serpong, South Tangerang. Every page opens quickly on mobile phones, presents your offer clearly, and guides visitors toward a booking or WhatsApp chat. Pricing starts from IDR 1,200,000 depending on complexity.',
+      'Website development in BSD City from CHESTAADOTCOM is built for aesthetic clinics, restaurants, offices, startups, property agents, and architecture studios in Serpong, South Tangerang. Every page opens quickly on mobile phones, presents your offer clearly, and guides visitors toward a booking or WhatsApp chat. Pricing starts for your business depending on complexity.',
     cekCepat: {
       cocokKalau:
         'Your business in BSD City is running ads or getting searched on Google, but visitors leave because there is no page that directly answers their questions.',
       mulaiDari:
         'A free 30-minute audit to inspect your existing pages, core offer, and competitors around BSD City.',
       harga:
-        'Landing pages start from IDR 1,200,000 depending on complexity; company profiles and custom websites are calculated after the free audit.',
+        'Landing pages start for your business depending on complexity; company profiles and custom websites are calculated after the free audit.',
     },
     localContextHeading: 'Why businesses in BSD City need a fast page that gets straight to the point',
     localContextParagraphs: [
@@ -344,9 +344,9 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     priceHeading: 'Pricing and scope for website development in BSD City',
     priceCopy:
-      'Starting from IDR 1,200,000 for a landing page, depending on complexity. The cost increases if the number of pages, features (such as booking or payments), or integrations grows. We share the exact figure after the free 30-minute audit, before you pay anything. Simple landing pages usually take days, while multi-page websites or custom features take weeks.',
+      'Scoped to your business ROI for a landing page, depending on complexity. The cost increases if the number of pages, features (such as booking or payments), or integrations grows. We share the exact figure after the free 30-minute audit, before you pay anything. Simple landing pages usually take days, while multi-page websites or custom features take weeks.',
     priceNote: {
-      startingPrice: 'Starting from IDR 1,200,000',
+      startingPrice: 'Scoped to your business ROI',
       timeline: 'Days for a simple landing page; exact estimate after the audit',
       note: 'Domain and hosting are registered under your own name.',
     },
@@ -503,17 +503,17 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     eyebrow: 'Website development · Pamulang',
     metaTitle: 'Business Website Development in Pamulang | CHESTAADOTCOM',
     metaDescription:
-      'Website and landing page development for boarding houses, courses, eateries, and SMEs in Pamulang, South Tangerang. Fast on mobile, from IDR 1,200,000.',
+      'Website and landing page development for boarding houses, courses, eateries, and SMEs in Pamulang, South Tangerang. Fast on mobile, for your business.',
     h1: 'Website development for businesses in Pamulang',
     quickSummary:
-      'Website development in Pamulang from CHESTAADOTCOM helps boarding house (kos-kosan) owners, eateries, tutoring and course centers, online shops, workshops, and laundries in Pamulang District, South Tangerang build web pages that open fast on mobile phones and guide visitors straight to WhatsApp. Pricing starts from IDR 1,200,000 depending on complexity.',
+      'Website development in Pamulang from CHESTAADOTCOM helps boarding house (kos-kosan) owners, eateries, tutoring and course centers, online shops, workshops, and laundries in Pamulang District, South Tangerang build web pages that open fast on mobile phones and guide visitors straight to WhatsApp. Pricing starts for your business depending on complexity.',
     cekCepat: {
       cocokKalau:
         'Your business in Pamulang is frequently searched by students, local residents, or customers on their phones, but lacks a clean page summarizing prices, facilities, map location, and a WhatsApp button.',
       mulaiDari:
         'A free 30-minute audit to review your page needs and decide the clearest information structure.',
       harga:
-        'Landing pages start from IDR 1,200,000 depending on complexity; domain and hosting are registered in your own name.',
+        'Landing pages start for your business depending on complexity; domain and hosting are registered in your own name.',
     },
     localContextHeading: 'Why businesses in Pamulang benefit from a lightweight mobile website',
     localContextParagraphs: [
@@ -584,9 +584,9 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     priceHeading: 'Pricing and scope for website development in Pamulang',
     priceCopy:
-      'Starting from IDR 1,200,000 for a landing page, depending on complexity. The cost increases if the number of pages, custom features, or integrations grows. We share the exact figure after the free 30-minute audit, before you pay anything. Simple landing pages usually take days.',
+      'Scoped to your business ROI for a landing page, depending on complexity. The cost increases if the number of pages, custom features, or integrations grows. We share the exact figure after the free 30-minute audit, before you pay anything. Simple landing pages usually take days.',
     priceNote: {
-      startingPrice: 'Starting from IDR 1,200,000',
+      startingPrice: 'Scoped to your business ROI',
       timeline: 'Days for a simple landing page; exact estimate after the audit',
       note: 'Domain and hosting are registered directly under your name.',
     },
@@ -596,7 +596,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
       {
         question: 'Is this suitable for a boarding house or a small course center in Pamulang?',
         answer:
-          'Yes, it fits very well whenever the page has a clear goal, such as helping prospective tenants view room details and schedule a visit, or helping students register for a course. For a single landing page, pricing starts from IDR 1,200,000 depending on complexity.',
+          'Yes, it fits very well whenever the page has a clear goal, such as helping prospective tenants view room details and schedule a visit, or helping students register for a course. For a single landing page, pricing starts for your business depending on complexity.',
       },
       {
         question: 'Can I use my own domain, and who handles the hosting?',
@@ -743,17 +743,17 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     eyebrow: 'Website development · Jurang Mangu',
     metaTitle: 'Website Development in Jurang Mangu | CHESTAADOTCOM',
     metaDescription:
-      'Website and landing page development for renovation services, medical practices, food businesses, and courses in Jurang Mangu. From IDR 1,200,000.',
+      'Website and landing page development for renovation services, medical practices, food businesses, and courses in Jurang Mangu. From your scope.',
     h1: 'Website development for businesses in Jurang Mangu',
     quickSummary:
-      'Website development in Jurang Mangu from CHESTAADOTCOM helps renovation services, medical practices, home-based food businesses or cafes, and course providers in Jurang Mangu Subdistrict, Pondok Aren, South Tangerang build pages that open fast on mobile phones and guide visitors straight to WhatsApp. Pricing starts from IDR 1,200,000 depending on complexity.',
+      'Website development in Jurang Mangu from CHESTAADOTCOM helps renovation services, medical practices, home-based food businesses or cafes, and course providers in Jurang Mangu Subdistrict, Pondok Aren, South Tangerang build pages that open fast on mobile phones and guide visitors straight to WhatsApp. Pricing starts for your business depending on complexity.',
     cekCepat: {
       cocokKalau:
         'Your business in Jurang Mangu and around Pondok Aren needs a clean page to show renovation portfolios, practice hours, or pre-order menus without complicated steps.',
       mulaiDari:
         'A free 30-minute audit to review the materials you already have and plan a clear page structure.',
       harga:
-        'Landing pages start from IDR 1,200,000 depending on complexity; exact figure shared after the free audit.',
+        'Landing pages start for your business depending on complexity; exact figure shared after the free audit.',
     },
     localContextHeading: 'Why businesses in Jurang Mangu need a website that answers residents’ questions directly',
     localContextParagraphs: [
@@ -824,9 +824,9 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     priceHeading: 'Pricing and scope for website development in Jurang Mangu',
     priceCopy:
-      'Starting from IDR 1,200,000 for a landing page, depending on complexity. The cost increases if the number of pages, features (such as booking or payments), or integrations grows. We share the exact figure after the free 30-minute audit, before you pay anything. Simple landing pages usually take days.',
+      'Scoped to your business ROI for a landing page, depending on complexity. The cost increases if the number of pages, features (such as booking or payments), or integrations grows. We share the exact figure after the free 30-minute audit, before you pay anything. Simple landing pages usually take days.',
     priceNote: {
-      startingPrice: 'Starting from IDR 1,200,000',
+      startingPrice: 'Scoped to your business ROI',
       timeline: 'Days for a simple landing page; exact estimate after the audit',
       note: 'Domain and hosting are registered under your own name.',
     },
@@ -983,17 +983,17 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     eyebrow: 'Website development · Lebak Bulus',
     metaTitle: 'Website Development in Lebak Bulus | CHESTAADOTCOM',
     metaDescription:
-      'Website and landing page development for cafes, catering, and professional services in Lebak Bulus, South Jakarta. Fast on mobile, from IDR 1,200,000.',
+      'Website and landing page development for cafes, catering, and professional services in Lebak Bulus, South Jakarta. Fast on mobile, for your business.',
     h1: 'Website development for businesses in Lebak Bulus',
     quickSummary:
-      'Website development in Lebak Bulus from CHESTAADOTCOM helps cafes, catering businesses, consultants, professional services, and online businesses in Lebak Bulus Subdistrict, Cilandak, South Jakarta build pages that open fast on mobile phones and guide visitors straight to WhatsApp. Pricing starts from IDR 1,200,000 depending on complexity.',
+      'Website development in Lebak Bulus from CHESTAADOTCOM helps cafes, catering businesses, consultants, professional services, and online businesses in Lebak Bulus Subdistrict, Cilandak, South Jakarta build pages that open fast on mobile phones and guide visitors straight to WhatsApp. Pricing starts for your business depending on complexity.',
     cekCepat: {
       cocokKalau:
         'Your business around Lebak Bulus wants commuters and clients to view pre-order menus, opening hours, or service workflows and contact you on WhatsApp right away.',
       mulaiDari:
         'A free 30-minute online audit to review your current pages and define the main goal.',
       harga:
-        'Landing pages start from IDR 1,200,000 depending on complexity; company profiles and custom websites are calculated after the free audit.',
+        'Landing pages start for your business depending on complexity; company profiles and custom websites are calculated after the free audit.',
     },
     localContextHeading: 'Why businesses in Lebak Bulus need a concise, fast mobile website',
     localContextParagraphs: [
@@ -1064,9 +1064,9 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     priceHeading: 'Pricing and scope for website development in Lebak Bulus',
     priceCopy:
-      'Starting from IDR 1,200,000 for a landing page, depending on complexity. The cost increases if the number of pages, features (such as booking or payments), or integrations grows. We share the exact figure after the free 30-minute audit, before you pay anything. Simple landing pages usually take days.',
+      'Scoped to your business ROI for a landing page, depending on complexity. The cost increases if the number of pages, features (such as booking or payments), or integrations grows. We share the exact figure after the free 30-minute audit, before you pay anything. Simple landing pages usually take days.',
     priceNote: {
-      startingPrice: 'Starting from IDR 1,200,000',
+      startingPrice: 'Scoped to your business ROI',
       timeline: 'Days for a simple landing page; exact estimate after the audit',
       note: 'Domain and hosting are registered under your own name.',
     },
@@ -1086,7 +1086,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
       {
         question: 'What is the starting price to build a landing page for a business in Lebak Bulus?',
         answer:
-          'A landing page starts from IDR 1,200,000, depending on page complexity. For multi-page company profiles or websites with custom features, we calculate the exact figure after the free audit before you pay anything.',
+          'A landing page starts for your business, depending on page complexity. For multi-page company profiles or websites with custom features, we calculate the exact figure after the free audit before you pay anything.',
       },
     ],
     updatedAt: '2026-03-20',
@@ -1238,20 +1238,20 @@ export const PREPARED_NON_INDEXABLE_PAGES_EN: ServiceAreaPageData[] =
           ? `Website Development in ${area.nameEn} | CHESTAADOTCOM`
           : `AI Agent Services for Business in ${area.nameEn} | CHESTAADOTCOM`,
         metaDescription: isWeb
-          ? `Website and landing page development for businesses in ${area.nameEn} and South Tangerang. Fast on mobile, starting from IDR 1,200,000.`
+          ? `Website and landing page development for businesses in ${area.nameEn} and South Tangerang. Fast on mobile, scoped to your business ROI.`
           : `AI agents for businesses in ${area.nameEn} and South Tangerang: automated WhatsApp replies, booking, and follow-ups. Free audit.`,
         h1: isWeb
           ? `Website development for businesses in ${area.nameEn}`
           : `AI agent services for businesses in ${area.nameEn}`,
         quickSummary: isWeb
-          ? `Website and landing page development from CHESTAADOTCOM for businesses in ${area.nameEn} and South Tangerang. Fast on mobile phones with one clear goal. Pricing starts from IDR 1,200,000, depending on complexity.`
+          ? `Website and landing page development from CHESTAADOTCOM for businesses in ${area.nameEn} and South Tangerang. Fast on mobile phones with one clear goal. Pricing starts for your business, depending on complexity.`
           : `AI agents from CHESTAADOTCOM for businesses in ${area.nameEn} and South Tangerang: understanding customer messages, using calendars or databases, and handing special cases over to humans. Priced after a free audit.`,
         cekCepat: {
           cocokKalau: isWeb
             ? `Your business in ${area.nameEn} needs a fast page for ads or local search.`
             : `Your team in ${area.nameEn} answers the same WhatsApp questions every day.`,
           mulaiDari: 'A free 30-minute audit before you pay anything.',
-          harga: isWeb ? 'Starting from IDR 1,200,000 depending on complexity.' : 'Calculated after a free audit.',
+          harga: isWeb ? 'Scoped to your business ROI depending on complexity.' : 'Calculated after a free audit.',
         },
         localContextHeading: `Services for businesses in ${area.nameEn}`,
         localContextParagraphs: [area.factsSummaryEn],
@@ -1306,10 +1306,10 @@ export const PREPARED_NON_INDEXABLE_PAGES_EN: ServiceAreaPageData[] =
         ],
         priceHeading: 'Pricing and scope',
         priceCopy: isWeb
-          ? 'Starting from IDR 1,200,000 for a landing page, depending on complexity. Exact figure shared after the free audit.'
+          ? 'Scoped to your business ROI for a landing page, depending on complexity. Exact figure shared after the free audit.'
           : 'Calculated after the free 30-minute audit, before you pay anything.',
         priceNote: {
-          startingPrice: isWeb ? 'Starting from IDR 1,200,000' : 'Calculated after free audit',
+          startingPrice: isWeb ? 'Scoped to your business ROI' : 'Calculated after free audit',
           timeline: isWeb ? 'Days' : 'Weeks',
           note: 'Exact estimate after the free audit.',
         },
@@ -1327,7 +1327,7 @@ export const PREPARED_NON_INDEXABLE_PAGES_EN: ServiceAreaPageData[] =
           {
             question: 'How much does it cost?',
             answer: isWeb
-              ? 'Landing pages start from IDR 1,200,000 depending on complexity.'
+              ? 'Landing pages start for your business depending on complexity.'
               : 'Calculated after the free audit based on tools and rules.',
           },
           {

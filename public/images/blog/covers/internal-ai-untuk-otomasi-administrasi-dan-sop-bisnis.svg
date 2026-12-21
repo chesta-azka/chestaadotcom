@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none" role="img" aria-label="Diagram arsitektur Internal AI B2B dengan guardrails RBAC, ekstraksi invoice, asisten SOP, dan tinjauan human-in-the-loop">
+  <defs>
+    <pattern id="grid64" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#17122B" stroke-width="1" stroke-opacity="0.04" />
+    </pattern>
+    <radialGradient id="purpleGlow" cx="360" cy="670" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B9A2F2" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#EFEAFB" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F8F6FE" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#F8F6FE" />
+  <rect width="1600" height="900" fill="url(#purpleGlow)" />
+  <rect width="1600" height="900" fill="url(#grid64)" />
+  <g key="anchor-0">
+        <rect x="144" y="144" width="220" height="130" rx="14" fill="#17122B" stroke="#DED8F2" stroke-width="1" />
+        <rect x="162" y="164" width="160" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="162" y="184" width="120" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<g key="anchor-1">
+        <rect x="1270" y="640" width="230" height="140" rx="14" fill="#EFEAFB" stroke="#DED8F2" stroke-width="1" />
+        <rect x="1288" y="660" width="170" height="10" rx="5" fill="#5230B0" />
+             <rect x="1288" y="680" width="130" height="8" rx="4" fill="#17122B" fill-opacity="0.25" />
+      </g>
+<g key="anchor-2">
+        <rect x="1388" y="417" width="140" height="210" rx="14" fill="#17122B" stroke="#DED8F2" stroke-width="1" />
+        <rect x="1406" y="437" width="80" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="1406" y="457" width="40" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<line x1="1415" y1="638" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="303" y1="134" x2="1040" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<line x1="1267" y1="167" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="280" y1="759" x2="1040" y2="570" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<line x1="1288" y1="742" x2="560" y2="570" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="164" y1="258" x2="1040" y2="570" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<g>
+        <circle cx="1415" cy="638" r="20" fill="#6A3FD0" stroke="#17122B" stroke-width="1" />
+        <circle cx="1415" cy="638" r="4" fill="#FFFFFF" />
+      </g>
+<g>
+        <circle cx="303" cy="134" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="303" cy="134" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="1267" cy="167" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1267" cy="167" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="280" cy="759" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="280" cy="759" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="1288" cy="742" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1288" cy="742" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="164" cy="258" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="164" cy="258" r="4" fill="#6A3FD0" />
+      </g>
+  <g transform="translate(1600, 0) scale(-1, 1) rotate(-3 800 450)">
+    <g>
+        <rect x="280" y="175" width="1040" height="550" rx="24" fill="#17122B" />
+        <!-- Root @graph Node -->
+        <rect x="630" y="220" width="340" height="110" rx="18" fill="#FFFFFF" />
+        <rect x="675" y="255" width="250" height="40" rx="8" fill="#5230B0" />
+        <!-- Branch Lines -->
+        <line x1="800" y1="330" x2="450" y2="480" stroke="#B9A2F2" stroke-width="4" />
+        <line x1="800" y1="330" x2="800" y2="480" stroke="#B9A2F2" stroke-width="4" />
+        <line x1="800" y1="330" x2="1150" y2="480" stroke="#B9A2F2" stroke-width="4" />
+        <!-- Child Schema Nodes -->
+        <rect x="330" y="480" width="260" height="190" rx="18" fill="#6A3FD0" />
+        <rect x="365" y="520" width="190" height="45" rx="8" fill="#FFFFFF" />
+        <rect x="365" y="585" width="150" height="45" rx="8" fill="#17122B" />
+
+        <rect x="670" y="480" width="260" height="190" rx="18" fill="#B9A2F2" />
+        <rect x="705" y="520" width="190" height="45" rx="8" fill="#17122B" />
+        <rect x="705" y="585" width="150" height="45" rx="8" fill="#FFFFFF" />
+
+        <rect x="1010" y="480" width="260" height="190" rx="18" fill="#FFFFFF" />
+        <rect x="1045" y="520" width="190" height="45" rx="8" fill="#17122B" />
+        <rect x="1045" y="585" width="150" height="45" rx="8" fill="#6A3FD0" />
+      </g>
+  </g>
+  <g transform="translate(410, 112)">
+    <rect width="114" height="26" rx="6" fill="#2B1763" stroke="#6A3FD0" stroke-width="1" />
+    <text x="57" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#FFFFFF">INTERNAL AI</text>
+  </g>
+<g transform="translate(747, 802)">
+    <rect width="106" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="53" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">GUARDRAILS</text>
+  </g>
+<g transform="translate(1076, 112)">
+    <rect width="114" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="57" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">HITL REVIEW</text>
+  </g>
+</svg>

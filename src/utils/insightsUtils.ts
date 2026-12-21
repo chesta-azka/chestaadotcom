@@ -33,9 +33,9 @@ export const insightsDatabase: Record<string, InsightArticle> = {
       avatar: 'CA'
     },
     content: [
-      'Jujurly, kebanyakan perusahaan enterprise masih membakar puluhan juta rupiah setiap bulan untuk menggaji tenaga administratif yang mengerjakan tugas repetitif. Di era AI otonom, hal ini adalah bentuk pemborosan finansial yang fatal.',
-      'Melalui penerapan Machine Learning dan workflow automation yang tepat, tugas seperti validasi dokumen, entri data, hingga customer support level-1 dapat diselesaikan dalam hitungan milidetik tanpa human error.',
-      'Arsitektur yang kami bangun di Chestaa memastikan bahwa sistem AI terintegrasi langsung dengan database perusahaan menggunakan standar enkripsi tingkat militer dan latensi sub-detik.'
+      'Banyak perusahaan menengah dan korporasi masih mengalokasikan biaya besar setiap bulan untuk pekerjaan administratif yang sifatnya berulang. Di era otomasi workflow dan Internal AI, proses manual tersebut dapat dipangkas secara signifikan.',
+      'Melalui penerapan ekstraksi dokumen otomatis dan workflow automation yang terukur, tugas seperti validasi invoice, entri data prospek ke spreadsheet/database, hingga asisten pencarian SOP internal dapat diselesaikan dengan cepat dan meminimalkan human error.',
+      'Arsitektur yang kami bangun di Chestaa memastikan bahwa sistem otomasi terintegrasi langsung dengan basis data perusahaan Anda secara aman dengan batas tindakan (guardrails) yang jelas.'
     ],
     mentions: [
       { term: 'Machine Learning', slug: 'machine-learning', serviceLink: '/services/karyawan-digital-ai', serviceName: 'Karyawan Digital & AI Automation' },
@@ -44,8 +44,8 @@ export const insightsDatabase: Record<string, InsightArticle> = {
   },
   'mengapa-website-lambat-bakar-duit-iklan': {
     slug: 'mengapa-website-lambat-bakar-duit-iklan',
-    title: 'Mengapa Website Lambat Literal Membakar Duit Iklan Meta & Google Anda',
-    subtitle: 'Analisis teknis dampak kecepatan muat halaman terhadap tingkat konversi B2B dan pembakaran anggaran CPC.',
+    title: 'Mengapa Website Lambat Menurunkan Efisiensi Anggaran Iklan Meta & Google Anda',
+    subtitle: 'Analisis teknis dampak kecepatan muat halaman terhadap tingkat konversi B2B dan efisiensi anggaran CPC.',
     category: 'Performance Marketing & Web Architecture',
     readTime: '5 menit baca',
     publishedDate: '2026-09-27',
@@ -55,9 +55,9 @@ export const insightsDatabase: Record<string, InsightArticle> = {
       avatar: 'CA'
     },
     content: [
-      'Setiap detik keterlambatan muat halaman website Anda berakibat pada hilangnya 20 persen calon pembeli potensial. Ketika Anda menjalankan kampanye iklan berbayar dengan CPC tinggi, keterlambatan ini berarti menyumbangkan uang ke platform iklan tanpa hasil.',
-      'Dengan beralih ke arsitektur Next.js 15 dan optimasi Core Web Vitals, kami mencatatkan peningkatan ROAS yang signifikan karena pengguna langsung merasakan pengalaman berbelanja yang instan.',
-      'Optimasi Search Engine Optimization (SEO) dan Answer Engine Optimization (AEO) juga sangat bergantung pada seberapa cepat server Anda merespons permintaan bot crawler.'
+      'Setiap detik keterlambatan muat halaman website Anda berakibat pada hilangnya calon klien potensial. Ketika Anda menjalankan kampanye iklan berbayar dengan CPC tinggi, halaman yang lambat membuat anggaran iklan tidak menghasilkan konversi optimal.',
+      'Dengan beralih ke arsitektur web berkecepatan tinggi (<2 detik) dan optimasi Core Web Vitals, perusahaan mendapatkan efisiensi biaya iklan yang jauh lebih baik karena halaman langsung terbuka di perangkat mobile.',
+      'Optimasi Search Engine Optimization (SEO), Generative Engine Optimization (GEO), dan Answer Engine Optimization (AEO) juga sangat bergantung pada seberapa cepat dan terstruktur halaman Anda merespons peramban maupun mesin pencari.'
     ],
     mentions: [
       { term: 'Next.js 15', slug: 'nextjs-15', serviceLink: '/services/website-mesin-konversi', serviceName: 'Website Mesin Konversi' },
@@ -77,7 +77,7 @@ export function getInsightArticle(slug: string): InsightArticle {
   return {
     slug,
     title: `${formattedTitle} | Executive Insights Chestaa`,
-    subtitle: 'Analisis strategis arsitektur digital dan transformasi otonom untuk korporasi enterprise.',
+    subtitle: 'Analisis strategis arsitektur digital dan transformasi operasional untuk bisnis menengah & B2B.',
     category: 'Executive Insights',
     readTime: '5 menit baca',
     publishedDate: '2026-09-28',
@@ -87,9 +87,9 @@ export function getInsightArticle(slug: string): InsightArticle {
       avatar: 'CA'
     },
     content: [
-      `Jujurly, tantangan teknologi untuk topik ${formattedTitle} menuntut pendekatan arsitektur yang tidak setengah-setengah. Pendekatan konvensional sudah tidak lagi memadai di era kompetisi digital yang sangat agresif.`,
-      'Tim eksekutif Chestaa merancang solusi end-to-end yang mengintegrasikan performa server tinggi, keamanan data mutlak, dan otomasi berbasis kecerdasan buatan.',
-      'Hubungi tim arsitek kami untuk mendapatkan audit menyeluruh terhadap infrastruktur digital perusahaan Anda.'
+      `Kebutuhan teknologi untuk topik ${formattedTitle} menuntut pendekatan arsitektur yang terukur dan sesuai dengan alur kerja nyata di lapangan. Pendekatan template lambat sudah tidak lagi memadai di tengah kompetisi bisnis saat ini.`,
+      'Tim Chestaa merancang solusi terukur yang mengintegrasikan infrastruktur website cepat (<2 detik), kepemilikan penuh atas data dan domain, serta otomasi berbasis AI internal.',
+      'Hubungi tim kami via WhatsApp untuk menjadwalkan sesi audit gratis 30 menit terhadap infrastruktur digital perusahaan Anda.'
     ],
     mentions: [
       { term: 'Automation', slug: 'automation', serviceLink: '/services/karyawan-digital-ai', serviceName: 'Karyawan Digital & AI Automation' },

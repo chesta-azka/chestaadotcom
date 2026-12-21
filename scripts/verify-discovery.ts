@@ -10,7 +10,7 @@ import https from 'https';
  */
 
 const BASE_URL = (process.env.CHECK_BASE_URL || 'http://localhost:3000').replace(/\/+$/, '');
-const CANONICAL_HOST = 'https://chestaa.com';
+const CANONICAL_HOST = 'https://www.chestaa.com';
 
 function requestWithHost(urlStr: string, hostHeader: string): Promise<{ status: number; location: string }> {
   return new Promise((resolve, reject) => {
@@ -118,7 +118,7 @@ async function checkDiscovery() {
     const childRes = await fetch(`${BASE_URL}${childPath}`, { redirect: 'manual' });
     const childType = childRes.headers.get('content-type') || '';
     const childXml = await childRes.text();
-    const locMatches = [...childXml.matchAll(/<loc>https:\/\/chestaa\.com([^<]+)<\/loc>/g)].map(
+    const locMatches = [...childXml.matchAll(/<loc>https:\/\/www\.chestaa\.com([^<]+)<\/loc>/g)].map(
       (m) => m[1]
     );
     console.log(
@@ -154,20 +154,20 @@ async function checkDiscovery() {
     }
   }
 
-  // 5. Verify www.chestaa.com -> https://chestaa.com 1-hop redirect on server
+  // 5. Verify chestaa.com -> https://www.chestaa.com 1-hop redirect on server
   for (const testPath of ['/', '/id', '/robots.txt', '/sitemap.xml']) {
-    const wwwRes = await requestWithHost(`${BASE_URL}${testPath}`, 'www.chestaa.com');
+    const nonWwwRes = await requestWithHost(`${BASE_URL}${testPath}`, 'chestaa.com');
     console.log(
-      `Host: www.chestaa.com GET ${testPath} -> status=${wwwRes.status}, location=${wwwRes.location}`
+      `Host: chestaa.com GET ${testPath} -> status=${nonWwwRes.status}, location=${nonWwwRes.location}`
     );
-    if (wwwRes.status !== 301 && wwwRes.status !== 308) {
-      failures.push(`www.chestaa.com ${testPath} did not return 301/308 redirect (got ${wwwRes.status})`);
+    if (nonWwwRes.status !== 301 && nonWwwRes.status !== 308) {
+      failures.push(`chestaa.com ${testPath} did not return 301/308 redirect (got ${nonWwwRes.status})`);
     }
     const expectedTarget =
-      testPath === '/' ? 'https://chestaa.com/id' : `https://chestaa.com${testPath}`;
-    if (wwwRes.location !== expectedTarget) {
+      testPath === '/' ? 'https://www.chestaa.com/id' : `https://www.chestaa.com${testPath}`;
+    if (nonWwwRes.location !== expectedTarget) {
       failures.push(
-        `www.chestaa.com ${testPath} redirected to "${wwwRes.location}" instead of 1-hop "${expectedTarget}"`
+        `chestaa.com ${testPath} redirected to "${nonWwwRes.location}" instead of 1-hop "${expectedTarget}"`
       );
     }
   }

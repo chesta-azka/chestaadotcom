@@ -180,7 +180,7 @@ export default function AcademyQuizPage() {
         description="Evaluasi pemahaman tech stack Next.js dan AI Anda dengan tes interaktif dari software house elit di BSD City & Cisauk."
         path="/academyquiz"
         breadcrumbs={[{ name: 'Home', item: '/' }, { name: 'Academy', item: '/academy' }, { name: 'Quiz', item: '/academy/quiz' }]}
-        schemaString={JSON.stringify(generateQuizSchema('Advanced Coding Quiz', 'Interactive Web Dev Assessment', 'https://chestaa.com/academy/quiz/active'))}
+        schemaString={JSON.stringify(generateQuizSchema('Advanced Coding Quiz', 'Interactive Web Dev Assessment', 'https://www.chestaa.com/academy/quiz/active'))}
       />
     
         <div className="animate-spin w-8 h-8 border-4 border-purple-500 border-t-transparent rounded-full" />

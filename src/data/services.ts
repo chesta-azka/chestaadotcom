@@ -223,7 +223,7 @@ export const PROBLEM_SELECTOR_OPTIONS: ProblemSelectorOption[] = [
       'Belum punya website, atau websitemu lambat dan susah dibuka di HP saat calon pelanggan mencari jasamu.',
     recommendedSlug: 'pembuatan-website',
     recommendationNote:
-      'Website yang cepat dibuka, jelas menawarkan apa, dan siap dipasangi iklan mulai Rp1.200.000.',
+      'Infrastruktur website berkecepatan tinggi (<2 detik), jelas menawarkan nilai bisnis Anda, dan siap dipasangi iklan sesuai skala bisnis.',
   },
   {
     id: 'salin-data',
@@ -258,7 +258,7 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     h1: 'Jasa pembuatan website dan landing page untuk bisnis di Tangerang Selatan',
     sub: 'Website yang cepat dibuka, jelas menawarkan apa, dan siap dipasangi iklan. Dibuat supaya pengunjung benar-benar menghubungi kamu, bukan sekadar melihat.',
     ringkasanSingkat:
-      'Pembuatan website di CHESTAADOTCOM mencakup landing page, company profile, dan web custom untuk bisnis di Tangerang Selatan dan Jabodetabek. Setiap halaman dibuat cepat, nyaman dibaca di HP, dan punya satu tujuan jelas, misalnya booking atau pesan WhatsApp. Harga mulai Rp1.200.000, tergantung kompleksitas.',
+      'Pembuatan website di CHESTAADOTCOM mencakup landing page, company profile, dan web custom untuk bisnis di Tangerang Selatan dan Jabodetabek. Setiap halaman dibuat berkecepatan tinggi (<2 detik), nyaman dibaca di HP, dan punya satu tujuan konversi jelas, misalnya booking atau konsultasi WhatsApp. Solusi terukur sesuai skala bisnis dan ruang lingkup setelah audit gratis.',
     cocokKalau: [
       'Sudah memasang iklan tapi pengunjung langsung pergi.',
       'Belum punya website, atau websitemu lambat dan susah dibuka di HP.',
@@ -395,17 +395,17 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
           webCustom: 'Fitur khusus dan integrasi',
         },
         {
-          feature: 'Harga',
-          landingPage: 'Mulai Rp1.200.000',
+          feature: 'Estimasi & Ruang Lingkup',
+          landingPage: 'Solusi Terukur Sesuai Skala Bisnis',
           companyProfile: 'Dihitung sesuai jumlah halaman',
           webCustom: 'Dihitung setelah audit gratis',
         },
       ],
     },
     prinsipTeknis:
-      'Halaman dibuat statis supaya cepat. Gambar dikompres dan diberi ukuran yang tepat. Skrip pihak ketiga dipasang hanya kalau memang perlu. Hasilnya diuji di HP, bukan hanya di laptop.',
+      'Halaman dibuat statis supaya cepat (<2 detik). Gambar dikompres dan diberi ukuran yang tepat. Skrip pihak ketiga dipasang hanya kalau memang perlu. Hasilnya diuji di HP, bukan hanya di laptop.',
     hargaDanScope:
-      'Mulai Rp1.200.000 untuk landing page. Biaya naik kalau jumlah halaman, fitur (misalnya booking atau pembayaran), atau integrasi bertambah. Angka pastinya kami sampaikan setelah audit gratis, sebelum kamu membayar apa pun.',
+      'Setiap solusi dihitung secara terukur sesuai skala bisnis, jumlah halaman, fitur (misalnya booking atau integrasi sistem), dan kebutuhan alur konversi. Angka pastinya kami sampaikan secara tertulis setelah audit gratis 30 menit, sebelum kamu membayar apa pun.',
     siapkanSebelumAudit: [
       'Tautan media sosial atau website lama',
       'Contoh website pesaing yang kamu suka',
@@ -414,9 +414,9 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     ],
     faq: [
       {
-        question: 'Berapa harga pembuatan website?',
+        question: 'Bagaimana skema estimasi biaya pembuatan website?',
         answer:
-          'Landing page mulai Rp1.200.000. Company profile dan website dengan fitur khusus dihitung sesuai jumlah halaman dan fiturnya, setelah audit gratis.',
+          'Setiap proyek dihitung secara terukur sesuai skala bisnis, baik untuk landing page fokus konversi, company profile korporat, maupun website dengan fitur khusus. Estimasi final disampaikan secara transparan setelah audit gratis 30 menit.',
       },
       {
         question: 'Berapa lama pengerjaannya?',
@@ -445,9 +445,9 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     shortTitle: 'Pembuatan Website',
     tagline: 'Pembuatan website dan landing page',
     shortPromise:
-      'Website yang cepat dibuka, jelas menawarkan apa, dan siap dipasangi iklan. Mulai Rp1.200.000.',
+      'Infrastruktur website berkecepatan tinggi (<2 detik) yang menjaga efisiensi iklan dan meningkatkan kepercayaan calon klien B2B.',
     summary:
-      'Pembuatan website di CHESTAADOTCOM mencakup landing page, company profile, dan web custom untuk bisnis di Tangerang Selatan dan Jabodetabek. Setiap halaman dibuat cepat, nyaman dibaca di HP, dan punya satu tujuan jelas, misalnya booking atau pesan WhatsApp. Harga mulai Rp1.200.000, tergantung kompleksitas.',
+      'Pembuatan website di CHESTAADOTCOM mencakup landing page, company profile, dan web custom untuk bisnis di Tangerang Selatan dan Jabodetabek. Setiap halaman dibuat berkecepatan tinggi (<2 detik), nyaman dibaca di HP, dan punya satu tujuan konversi jelas, misalnya booking atau konsultasi WhatsApp. Solusi terukur sesuai skala bisnis.',
     bentoSpan: 'large',
     timeline: 'Hitungan hari (landing page sederhana)',
     bestForSummary: 'Landing page iklan, company profile, dan web custom bisnis',
@@ -512,10 +512,9 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     useCases: [],
     stackChips: ['Halaman Statis', 'Optimasi Gambar', 'Data Terstruktur', 'PageSpeed Insights'],
     pricingNote: {
-      label: 'Mulai Rp1.200.000',
-      startingPriceNumeric: 1200000,
+      label: 'Solusi Terukur Sesuai Skala Bisnis',
       reason:
-        'Mulai Rp1.200.000 untuk landing page. Biaya naik kalau jumlah halaman, fitur (misalnya booking atau pembayaran), atau integrasi bertambah.',
+        'Dihitung secara terukur sesuai skala bisnis, jumlah halaman, fitur khusus, dan integrasi alur konversi WhatsApp.',
       scopeNote:
         'Angka pastinya kami sampaikan setelah audit gratis, sebelum kamu membayar apa pun.',
     },
@@ -526,9 +525,9 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
       'checklist-landing-page-konversi-tinggi-umkm-b2b',
     ],
     seo: {
-      title: 'Jasa Pembuatan Website Bisnis di Tangsel | CHESTAADOTCOM',
+      title: 'Jasa Pembuatan Website Bisnis & B2B di Tangsel | CHESTAADOTCOM',
       description:
-        'Pembuatan website dan landing page untuk bisnis di BSD, Pamulang, dan Tangerang Selatan. Cepat dibuka, rapi di HP, siap iklan. Mulai Rp1.200.000.',
+        'Infrastruktur website dan landing page berkecepatan tinggi (<2 detik) untuk bisnis di BSD, Pamulang, dan Tangerang Selatan. Solusi terukur sesuai skala bisnis.',
     },
     imageKey: 'serviceWebLandingPage',
   },
@@ -1351,7 +1350,7 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     h1: 'Website and landing page development for businesses in South Tangerang',
     sub: 'Websites that open quickly, state clearly what you offer, and are ready for ads. Built so visitors actually contact you, not just browse.',
     ringkasanSingkat:
-      'Website development at CHESTAADOTCOM covers landing pages, company profiles, and custom websites for businesses in South Tangerang and Greater Jakarta. Every page is built to load fast, read comfortably on mobile phones, and focus on one clear goal, such as a booking or a WhatsApp message. Pricing starts from IDR 1,200,000, depending on complexity.',
+      'Website development at CHESTAADOTCOM covers landing pages, company profiles, and custom websites for businesses in South Tangerang and Greater Jakarta. Every page is engineered to load fast (<2 seconds), read comfortably on mobile phones, and focus on one clear conversion goal, such as a booking or a WhatsApp consultation. Tailored to your business scale after a free 30-minute audit.',
     cocokKalau: [
       'You are already running ads, but visitors leave right away.',
       'You do not have a website yet, or your current site is slow and hard to open on mobile phones.',
@@ -1488,17 +1487,17 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
           webCustom: 'Custom features and integrations',
         },
         {
-          feature: 'Price',
-          landingPage: 'Starting from IDR 1,200,000',
+          feature: 'Scope & Estimate',
+          landingPage: 'Tailored to Business Scale',
           companyProfile: 'Calculated by number of pages',
           webCustom: 'Calculated after free audit',
         },
       ],
     },
     prinsipTeknis:
-      'Pages are built statically so they stay fast. Images are compressed and sized properly. Third-party scripts are added only when truly needed. Results are tested on mobile phones, not just on laptops.',
+      'Pages are built statically so they stay fast (<2 seconds). Images are compressed and sized properly. Third-party scripts are added only when truly needed. Results are tested on mobile phones, not just on laptops.',
     hargaDanScope:
-      'Starting from IDR 1,200,000 for a landing page. The cost increases as the number of pages, features (such as booking or payments), or integrations grows. We share the exact figure after the free audit, before you pay anything.',
+      'Tailored to your business scale based on page architecture, features (such as booking or system integrations), and conversion workflows. We share the exact written proposal after the free 30-minute audit, before you pay anything.',
     siapkanSebelumAudit: [
       'Links to your social media or old website',
       'Examples of competitor websites you like',
@@ -1507,9 +1506,9 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     ],
     faq: [
       {
-        question: 'How much does website development cost?',
+        question: 'How is website development investment calculated?',
         answer:
-          'A landing page starts from IDR 1,200,000. Company profiles and websites with custom features are calculated based on the number of pages and features after the free audit.',
+          'Every project is scoped to your business scale, whether for a conversion-focused landing page, corporate profile, or website with custom features. The exact figure is provided after the free 30-minute audit.',
       },
       {
         question: 'How long does it take to build?',
@@ -1538,9 +1537,9 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     shortTitle: 'Website Development',
     tagline: 'Website and landing page development',
     shortPromise:
-      'Websites that open quickly, state clearly what you offer, and are ready for ads. Starting from IDR 1,200,000.',
+      'High-speed web infrastructure (<2 seconds) that keeps ad spend efficient and builds B2B client trust.',
     summary:
-      'Website development at CHESTAADOTCOM covers landing pages, company profiles, and custom websites for businesses in South Tangerang and Greater Jakarta. Every page is built to load fast, read comfortably on mobile phones, and focus on one clear goal, such as a booking or a WhatsApp message. Pricing starts from IDR 1,200,000, depending on complexity.',
+      'Website development at CHESTAADOTCOM covers landing pages, company profiles, and custom websites for businesses in South Tangerang and Greater Jakarta. Every page is engineered to load fast (<2 seconds), read comfortably on mobile phones, and focus on one clear conversion goal, such as a booking or a WhatsApp consultation. Tailored to your business scale.',
     bentoSpan: 'large',
     timeline: 'Days (simple landing page)',
     bestForSummary: 'Ad landing pages, company profiles, and custom business websites',
@@ -1605,10 +1604,9 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     useCases: [],
     stackChips: ['Static Pages', 'Image Compression', 'Structured Data', 'PageSpeed Insights'],
     pricingNote: {
-      label: 'Starting from IDR 1,200,000',
-      startingPriceNumeric: 1200000,
+      label: 'Tailored to Business Scale',
       reason:
-        'Starting from IDR 1,200,000 for a landing page. The cost increases as the number of pages, features (such as booking or payments), or integrations grows.',
+        'Scoped according to your business scale, page architecture, custom features, and WhatsApp conversion integrations.',
       scopeNote:
         'We share the exact figure after the free audit, before you pay anything.',
     },
@@ -1619,9 +1617,9 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
       'checklist-landing-page-konversi-tinggi-umkm-b2b',
     ],
     seo: {
-      title: 'Business Website Development in Tangsel | CHESTAADOTCOM',
+      title: 'B2B & Business Website Development in Tangsel | CHESTAADOTCOM',
       description:
-        'Website and landing page development for businesses in BSD, Pamulang, and South Tangerang. Fast on mobile and ad-ready. Starting from IDR 1,200,000.',
+        'High-speed website and landing page infrastructure (<2 seconds) for businesses in BSD, Pamulang, and South Tangerang. Tailored to your business scale.',
     },
     imageKey: 'serviceWebLandingPage',
   },

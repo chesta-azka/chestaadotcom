@@ -72,7 +72,7 @@ export default function AcademyPage() {
       <SEOMetadata 
         title="CHESTAADOTCOM Academy | Belajar Web Dev & AI"
         description="Tingkatkan skill coding Anda dengan materi eksklusif React, Next.js, dan AI. Tech academy & resource hub terkemuka di BSD City & Cisauk, Tangerang."
-        schema={generateCourseSchema('Full-Stack Web Development & AI', 'Belajar programming modern dan AI integration', 'https://chestaa.com/academy')}
+        schema={generateCourseSchema('Full-Stack Web Development & AI', 'Belajar programming modern dan AI integration', 'https://www.chestaa.com/academy')}
       />
       
       <main className="max-w-7xl mx-auto px-6 relative z-10">

@@ -99,8 +99,8 @@ export default function PortfolioPage() {
       '@graph': [
         {
           '@type': 'CollectionPage',
-          '@id': `https://chestaa.com${portfolioHref}#collection`,
-          url: `https://chestaa.com${portfolioHref}`,
+          '@id': `https://www.chestaa.com${portfolioHref}#collection`,
+          url: `https://www.chestaa.com${portfolioHref}`,
           name: isEn
             ? 'Real & Sample Projects — Software & AI | CHESTAADOTCOM'
             : 'Proyek Nyata & Contoh Proyek Sistem | CHESTAADOTCOM',
@@ -114,14 +114,14 @@ export default function PortfolioPage() {
               ...REAL_PROJECTS_EXPERIENCE.map((realItem, idx) => ({
                 '@type': 'ListItem',
                 position: idx + 1,
-                url: `https://chestaa.com${getRealProjectHref(realItem, locale)}`,
+                url: `https://www.chestaa.com${getRealProjectHref(realItem, locale)}`,
                 name: isEn ? realItem.titleEn : realItem.titleId,
                 description: isEn ? realItem.oneLinerEn : realItem.oneLinerId,
               })),
               ...allProjects.map((project, idx) => ({
                 '@type': 'ListItem',
                 position: REAL_PROJECTS_EXPERIENCE.length + idx + 1,
-                url: `https://chestaa.com${toLocalizedHref(`/portfolio/${project.slug}`, locale, prefixMode)}`,
+                url: `https://www.chestaa.com${toLocalizedHref(`/portfolio/${project.slug}`, locale, prefixMode)}`,
                 name: project.title,
                 description: project.oneLiner,
               })),
@@ -130,19 +130,19 @@ export default function PortfolioPage() {
         },
         {
           '@type': 'BreadcrumbList',
-          '@id': `https://chestaa.com${portfolioHref}#breadcrumb`,
+          '@id': `https://www.chestaa.com${portfolioHref}#breadcrumb`,
           itemListElement: [
             {
               '@type': 'ListItem',
               position: 1,
               name: isEn ? 'Home' : 'Beranda',
-              item: `https://chestaa.com${toLocalizedHref('/', locale, prefixMode)}`,
+              item: `https://www.chestaa.com${toLocalizedHref('/', locale, prefixMode)}`,
             },
             {
               '@type': 'ListItem',
               position: 2,
               name: isEn ? 'Projects' : 'Proyek',
-              item: `https://chestaa.com${portfolioHref}`,
+              item: `https://www.chestaa.com${portfolioHref}`,
             },
           ],
         },
@@ -431,23 +431,23 @@ export default function PortfolioPage() {
           <CTABlock
             title={
               isEn
-                ? 'Have a workflow or system idea you want to build?'
-                : 'Punya alur kerja atau ide sistem yang ingin kamu bangun?'
+                ? 'Have an operational workflow or system your company needs to build?'
+                : 'Memiliki alur operasional atau sistem khusus yang perlu dibangun?'
             }
             description={
               isEn
-                ? 'Tell Chesta & Zeeshan what your business needs. We will break it down together in a free 30-minute audit session via WhatsApp.'
-                : 'Ceritakan kebutuhan bisnismu ke Chesta & Zeeshan. Kita bedah bersama dalam sesi audit gratis 30 menit via WhatsApp.'
+                ? 'Share your operational requirements with Chesta Azka & Zeeshan. We will scope the architecture together in a free 30-minute audit via WhatsApp.'
+                : 'Diskusikan kebutuhan sistem perusahaan Anda bersama Chesta Azka & Zeeshan dalam sesi audit gratis 30 menit via WhatsApp.'
             }
             buttonLabel={
               isEn
                 ? 'Free consultation via WhatsApp'
-                : 'Konsultasi gratis via WhatsApp'
+                : 'Jadwalkan audit gratis via WhatsApp'
             }
             whatsappMessage={
               isEn
-                ? 'Hi Chesta & Zeeshan, I just viewed the Projects page on chestaa.com and would like to consult on building a system for my business.'
-                : 'Halo Chesta & Zeeshan, saya baru melihat halaman Proyek di chestaa.com dan ingin berkonsultasi mengenai pembuatan sistem untuk bisnis saya.'
+                ? 'Hello chestaadotcom team, I reviewed the Projects page on chestaa.com and would like to schedule a free 30-minute audit for our company.'
+                : 'Halo tim chestaadotcom, saya melihat halaman Proyek di chestaa.com dan ingin menjadwalkan audit gratis 30 menit untuk kebutuhan sistem perusahaan kami.'
             }
             secondaryAction={
               <Button

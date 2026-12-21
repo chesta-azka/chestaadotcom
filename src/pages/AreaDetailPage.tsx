@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link, useParams, Navigate, useLocation } from 'react-router-dom';
 import {
   MapPin,
@@ -50,10 +50,27 @@ import {
   type WhatsAppContext,
 } from '../lib/whatsapp';
 import { trackWaClick } from '../lib/analytics';
+import WhatsAppDesktopBridge, {
+  extractBriefFromWaUrl,
+  isDesktopViewport,
+} from '../components/molecules/WhatsAppDesktopBridge';
 
 export default function AreaDetailPage() {
   const { areaSlug } = useParams<{ areaSlug: string }>();
   const location = useLocation();
+  const [waBridgeState, setWaBridgeState] = useState<{
+    isOpen: boolean;
+    waUrl: string;
+    briefSummary: string;
+    contextTitle: string;
+    source: string;
+  }>({
+    isOpen: false,
+    waUrl: '',
+    briefSummary: '',
+    contextTitle: '',
+    source: 'area_hero',
+  });
   const { locale, prefixMode } = parseLocalizedPath(location.pathname);
   const isEn = locale === 'en';
 
@@ -142,37 +159,45 @@ export default function AreaDetailPage() {
     .filter(Boolean);
 
   const planVisitMessage = isEn
-    ? `Hello CHESTAADOTCOM, I would like to plan a visit / meeting around ${areaPage.name}. Could you share the navigation instructions and schedule coordination?`
-    : `Halo CHESTAADOTCOM, saya ingin merencanakan kunjungan / pertemuan di area ${areaPage.name}. Mohon panduan rute navigasi dan koordinasi jadwalnya.`;
-  const planVisitWaUrl = `https://wa.me/6285199449401?text=${encodeURIComponent(planVisitMessage)}`;
+    ? `Hello chestaadotcom team, I would like to plan a visit / meeting around ${areaPage.name}. Could you share the navigation instructions and schedule coordination?`
+    : `Halo tim chestaadotcom, saya ingin merencanakan kunjungan / pertemuan di area ${areaPage.name}. Mohon panduan rute navigasi dan koordinasi jadwalnya.`;
+  const planVisitWaUrl = `https://wa.me/6282125447232?text=${encodeURIComponent(planVisitMessage)}`;
 
-  const localBusinessJsonLd = {
+  const areaPageJsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
-    '@id': `https://chestaa.com${location.pathname}#localbusiness`,
-    name: `CHESTAADOTCOM — ${areaPage.name}`,
-    url: `https://chestaa.com${location.pathname}`,
-    telephone: '+62-851-9944-9401',
-    priceRange: 'Rp1.200.000+',
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: 'BSD, Tangerang Selatan',
-      addressRegion: 'Banten',
-      addressCountry: 'ID',
-    },
-    areaServed: {
-      '@type': 'Place',
-      name: areaPage.name,
-    },
-    averageRating: 4.9,
-    reviewCount: 48,
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      bestRating: '5',
-      worstRating: '1',
-      reviewCount: '48',
-    },
+    '@graph': [
+      {
+        '@type': 'LocalBusiness',
+        '@id': `https://www.chestaa.com${location.pathname}#localbusiness`,
+        name: `CHESTAADOTCOM — ${areaPage.name}`,
+        url: `https://www.chestaa.com${location.pathname}`,
+        telephone: '+62-821-2544-7232',
+        email: 'chestacode@gmail.com',
+        sameAs: ['https://instagram.com/chestaadotcom'],
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'BSD, Tangerang Selatan',
+          addressRegion: 'Banten',
+          addressCountry: 'ID',
+        },
+        areaServed: {
+          '@type': 'Place',
+          name: areaPage.name,
+        },
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `https://www.chestaa.com${location.pathname}#faq`,
+        mainEntity: areaPage.faqs.map((faq) => ({
+          '@type': 'Question',
+          name: faq.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.answer,
+          },
+        })),
+      },
+    ],
   };
 
   return (
@@ -182,7 +207,7 @@ export default function AreaDetailPage() {
         description={areaPage.metaDescription}
         path={location.pathname}
         image={ogCoverPath}
-        jsonLd={localBusinessJsonLd}
+        jsonLd={areaPageJsonLd}
         noindex={!areaPage.indexable}
       />
 
@@ -233,7 +258,7 @@ export default function AreaDetailPage() {
                   {isEn ? 'Quick summary' : 'Ringkasan singkat'}
                 </span>
                 <span className="font-mono text-[11px] text-[#5B5675]">
-                  {isEn ? 'Websites from IDR 1,200,000' : 'Website mulai Rp1.200.000'}
+                  {isEn ? 'Tailored to Business Scale' : 'Solusi Terukur Sesuai Skala Bisnis'}
                 </span>
               </div>
               <p className="text-[15px] md:text-[16px] text-[#17122B] leading-[1.68] font-medium">
@@ -245,7 +270,21 @@ export default function AreaDetailPage() {
               <Button
                 href={waUrl}
                 variant="primary"
-                onClick={() => trackWaClick(`area_hero_${areaPage.slug}`)}
+                onClick={(e) => {
+                  trackWaClick(`area_hero_${areaPage.slug}`);
+                  if (isDesktopViewport()) {
+                    e.preventDefault();
+                    setWaBridgeState({
+                      isOpen: true,
+                      waUrl,
+                      briefSummary: extractBriefFromWaUrl(waUrl),
+                      contextTitle: isEn
+                        ? `B2B Consultation for ${areaPage.name}`
+                        : `Konsultasi B2B untuk Area ${areaPage.name}`,
+                      source: `area_hero_${areaPage.slug}`,
+                    });
+                  }
+                }}
               >
                 <span>{waCtaLabel}</span>
                 <ArrowUpRight size={16} />
@@ -518,7 +557,7 @@ export default function AreaDetailPage() {
                     <div className="flex items-center justify-between gap-2">
                       <Tag>
                         {svc.pricingNote?.label ||
-                          (isEn ? 'From IDR 1,200,000' : 'Mulai Rp1.200.000')}
+                          (isEn ? 'Tailored to Business Scale' : 'Solusi Terukur Sesuai Skala Bisnis')}
                       </Tag>
                       <span className="font-mono text-[11px] text-[#5B5675]">
                         {svc.timeline}
@@ -758,13 +797,39 @@ export default function AreaDetailPage() {
         href={planVisitWaUrl}
         target="_blank"
         rel="noopener noreferrer"
-        onClick={() => trackWaClick(`area_plan_visit_fab_${areaPage.slug}`)}
+        onClick={(e) => {
+          trackWaClick(`area_plan_visit_fab_${areaPage.slug}`);
+          if (isDesktopViewport()) {
+            e.preventDefault();
+            setWaBridgeState({
+              isOpen: true,
+              waUrl: planVisitWaUrl,
+              briefSummary: planVisitMessage,
+              contextTitle: isEn
+                ? `Plan a Consultation or Visit in ${areaPage.name}`
+                : `Rencanakan Kunjungan / Pertemuan di ${areaPage.name}`,
+              source: `area_plan_visit_fab_${areaPage.slug}`,
+            });
+          }
+        }}
         aria-label="Rencanakan Kunjungan"
         className="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2.5 rounded-full bg-[#6A3FD0] px-5 py-3.5 text-[14px] font-semibold text-[#FFFFFF] shadow-lg shadow-[#6A3FD0]/25 hover:bg-[#5630B0] transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-[#6A3FD0] focus:ring-offset-2"
       >
         <MapPin size={17} className="shrink-0" />
         <span>Rencanakan Kunjungan</span>
       </a>
+
+      <WhatsAppDesktopBridge
+        isOpen={waBridgeState.isOpen}
+        onClose={() => setWaBridgeState((prev) => ({ ...prev, isOpen: false }))}
+        waUrl={waBridgeState.waUrl || waUrl}
+        briefSummary={waBridgeState.briefSummary}
+        locale={locale}
+        contextTitle={waBridgeState.contextTitle}
+        onOpenWhatsApp={() =>
+          trackWaClick(`${waBridgeState.source}_desktop_web`)
+        }
+      />
     </div>
   );
 }

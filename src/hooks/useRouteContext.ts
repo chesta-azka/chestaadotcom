@@ -32,7 +32,7 @@ export function useRouteContext(): RouteContextInfo {
     else if (path.includes('quiz')) category = 'Interactive Assessment';
 
     let serviceName = 'Layanan Digital & Web Development Profesional';
-    let pricingTier = 'Paket Promo UMKM Rp540K';
+    let pricingTier = 'Solusi Terukur Sesuai Skala Bisnis';
     if (path.includes('service') || path.includes('layanan')) {
       serviceName = 'High-Performance Web Systems & Cloud Architecture';
     } else if (path.includes('pricing') || path.includes('quotation')) {

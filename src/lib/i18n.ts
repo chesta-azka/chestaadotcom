@@ -34,7 +34,7 @@ export interface ParsedLocalizedUrl {
   cleanPath: string;
 }
 
-export const SITE_BASE_URL = 'https://chestaa.com';
+export const SITE_BASE_URL = 'https://www.chestaa.com';
 export const SITE_URL = SITE_BASE_URL;
 
 /**
@@ -450,9 +450,9 @@ export const KEYED_TRANSLATIONS: Record<LocaleCode, Record<string, string>> = {
     'nav.pricing': 'Harga',
     'nav.faq': 'FAQ',
     'service.web.title': 'Pembuatan Website dan Landing Page',
-    'service.web.desc': 'Statis, ringan, cepat di HP, mulai Rp1.200.000.',
+    'service.web.desc': 'Infrastruktur web cepat (<2 detik), ramah SEO, dan fokus konversi B2B.',
     'service.ai.title': 'AI Agent untuk Bisnis',
-    'service.ai.desc': 'Jawab chat WhatsApp, cek jadwal, dan catat ke sistem 24/7.',
+    'service.ai.desc': 'Otomatisasi respons WhatsApp, kualifikasi prospek, dan asisten SOP internal 24/7.',
     'service.software.title': 'Pengembangan Software Custom',
     'service.software.desc': 'Aplikasi web operasional, portal klien, dan dashboard sesuai SOP.',
     'service.workflow.title': 'Otomasi Workflow Bisnis',
@@ -471,9 +471,9 @@ export const KEYED_TRANSLATIONS: Record<LocaleCode, Record<string, string>> = {
     'footer.emailAndIndex': 'Email & Indeks',
     'footer.aboutUs': 'Tentang Kami',
     'cta.defaultEyebrow': 'AUDIT GRATIS 30 MENIT',
-    'cta.defaultButton': 'Chat via WhatsApp',
+    'cta.defaultButton': 'Konsultasi Kebutuhan via WhatsApp',
     'cta.defaultWaMessage':
-      'Halo Chesta & Zeeshan, saya ingin mulai dari audit gratis 30 menit untuk bisnis saya.',
+      'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan website / sistem otomasi bisnis untuk perusahaan kami.',
     'cta.footerSubline':
       'Berbasis di BSD, Tangerang Selatan · Melayani Tangerang Selatan dan Jabodetabek',
     'breadcrumb.home': 'Beranda',
@@ -550,9 +550,9 @@ export const KEYED_TRANSLATIONS: Record<LocaleCode, Record<string, string>> = {
     'nav.pricing': 'Pricing',
     'nav.faq': 'FAQ',
     'service.web.title': 'Website and Landing Page Development',
-    'service.web.desc': 'Static, lightweight, fast on mobile, starting from IDR 1,200,000.',
+    'service.web.desc': 'High-speed web infrastructure (<2s load), SEO-ready, built for B2B conversion.',
     'service.ai.title': 'AI Agents for Business',
-    'service.ai.desc': 'Reply to WhatsApp chats, check schedules, and update systems 24/7.',
+    'service.ai.desc': 'Automate WhatsApp inquiries, lead qualification, and internal SOP search 24/7.',
     'service.software.title': 'Custom Software Development',
     'service.software.desc': 'Operational web apps, client portals, and dashboards built for your SOP.',
     'service.workflow.title': 'Business Workflow Automation',
@@ -571,9 +571,9 @@ export const KEYED_TRANSLATIONS: Record<LocaleCode, Record<string, string>> = {
     'footer.emailAndIndex': 'Email & Sitemaps',
     'footer.aboutUs': 'About Us',
     'cta.defaultEyebrow': 'FREE 30-MINUTE AUDIT',
-    'cta.defaultButton': 'Chat via WhatsApp',
+    'cta.defaultButton': 'Consult Your Needs on WhatsApp',
     'cta.defaultWaMessage':
-      'Hi Chesta & Zeeshan, I would like to start with a free 30-minute audit for my business.',
+      'Hello chestaadotcom team, I would like to discuss website development / business automation systems for our company.',
     'cta.footerSubline':
       'Based in BSD, South Tangerang · Serving South Tangerang and Greater Jakarta',
     'breadcrumb.home': 'Home',

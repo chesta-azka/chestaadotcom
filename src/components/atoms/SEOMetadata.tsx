@@ -28,8 +28,8 @@ interface SEOMetadataProps {
 }
 
 function stripUrlQueryAndHash(rawUrl: string): string {
-  if (!rawUrl) return 'https://chestaa.com/id';
-  return rawUrl.split('?')[0].split('#')[0].replace(/\/+$/, '') || 'https://chestaa.com/id';
+  if (!rawUrl) return 'https://www.chestaa.com/id';
+  return rawUrl.split('?')[0].split('#')[0].replace(/\/+$/, '') || 'https://www.chestaa.com/id';
 }
 
 function getRouteOgPngPathInline(rawPathname: string): string {
@@ -159,8 +159,8 @@ export default function SEOMetadata({
     : 'Jasa Website, AI Agent & Software di Tangsel | CHESTAADOTCOM';
 
   const defaultDescription = isEn
-    ? 'Custom software development, WhatsApp AI agents, workflow automation, and websites in BSD, South Tangerang, and Greater Jakarta. Starting IDR 1,200,000.'
-    : 'Pengembangan software custom, AI agent WhatsApp, otomasi workflow, dan pembuatan website di BSD, Tangerang Selatan dan Jabodetabek. Mulai Rp1.200.000.';
+    ? 'Custom software development, WhatsApp AI agents, workflow automation, and high-speed websites in BSD, South Tangerang, and Greater Jakarta.'
+    : 'Pengembangan software custom, AI agent WhatsApp, otomasi workflow, dan pembuatan website cepat di BSD, Tangerang Selatan dan Jabodetabek.';
 
   const calibrated = calibrateClientMetaLengths(
     title || defaultTitle,
@@ -205,8 +205,8 @@ export default function SEOMetadata({
   const articlePublished = publishedTime;
   const articleModified = modifiedTime || articlePublished;
   const articleAuthorUrl = isEn
-    ? 'https://chestaa.com/en/about#team'
-    : 'https://chestaa.com/id/tentang#tim';
+    ? 'https://www.chestaa.com/en/about#team'
+    : 'https://www.chestaa.com/id/tentang#tim';
   const resolvedSection = articleSection;
   const resolvedTags = articleTags || [];
 
@@ -303,7 +303,7 @@ export default function SEOMetadata({
     upsertMeta('name', 'twitter:description', seoDescription);
     upsertMeta('name', 'twitter:image', seoImage);
     upsertMeta('name', 'twitter:image:alt', seoImageAlt);
-    upsertMeta('name', 'twitter:domain', 'chestaa.com');
+    upsertMeta('name', 'twitter:domain', 'www.chestaa.com');
 
     if (jsonLdText) {
       let scriptEl = document.head.querySelector(

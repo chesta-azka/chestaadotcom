@@ -14,19 +14,22 @@ import SolutionsDirectory from '../components/organisms/SolutionsDirectory';
 export default function Page() {
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
-    name: 'CHESTAA',
-    image: 'https://chestaa.com/favicon.svg',
-    description: 'Solusi Digital Enterprise, AI, dan ERP terpercaya di Indonesia. Membantu korporasi di BSD, SCBD, dan seluruh Indonesia mengembangkan bisnis digital.',
+    '@type': ['Organization', 'ProfessionalService'],
+    '@id': 'https://www.chestaa.com/#organization',
+    name: 'CHESTAADOTCOM',
+    image: 'https://www.chestaa.com/favicon.svg',
+    description: 'Jasa website cepat (<2 detik), AI agent WhatsApp, otomasi workflow, dan software custom B2B di BSD, Tangerang Selatan, dan Jabodetabek.',
+    telephone: '+62-821-2544-7232',
+    email: 'chestacode@gmail.com',
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'BSD City',
+      addressLocality: 'BSD, Tangerang Selatan',
       addressRegion: 'Banten',
       addressCountry: 'ID'
     },
-    areaServed: ['BSD City', 'SCBD', 'Jakarta', 'Indonesia'],
-    url: 'https://chestaa.com',
-    priceRange: '$$'
+    areaServed: ['BSD City', 'Tangerang Selatan', 'Jakarta Selatan', 'Jabodetabek', 'Indonesia'],
+    url: 'https://www.chestaa.com',
+    sameAs: ['https://instagram.com/chestaadotcom']
   };
 
   return (

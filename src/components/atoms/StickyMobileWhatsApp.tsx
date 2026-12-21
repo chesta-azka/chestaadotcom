@@ -58,7 +58,7 @@ export default function StickyMobileWhatsApp() {
           </div>
           <div className="min-w-0 text-left">
             <p className="font-mono text-[10px] uppercase tracking-[0.06em] text-[#6A3FD0] font-semibold truncate leading-tight">
-              {isEn ? 'Web IDR 1.2M · Free AI Audit' : 'Web Rp1,2jt · Audit AI Gratis'}
+              {isEn ? 'Fast Web (<2s) · Free 30-Min Audit' : 'Web Cepat (<2 dtk) · Audit Gratis'}
             </p>
             <p className="text-[12.5px] sm:text-[13px] font-semibold text-[#17122B] truncate leading-tight">
               {ctaLabel}

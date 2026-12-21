@@ -62,8 +62,8 @@ export interface WhatsAppContext {
  */
 export function getWhatsAppCtaLabel(locale: SupportedLocale = 'id'): string {
   return locale === 'en'
-    ? 'Free consultation on WhatsApp'
-    : 'Konsultasi gratis via WhatsApp';
+    ? 'Consult Your Needs on WhatsApp'
+    : 'Konsultasi Kebutuhan via WhatsApp';
 }
 
 /**
@@ -119,14 +119,14 @@ export function buildWhatsAppMessage(
 
     if (locale === 'en') {
       const lines: string[] = [
-        'Hello CHESTAADOTCOM, I completed the estimation form on your website and would like to book a free 30-minute audit.',
+        'Hello chestaadotcom team, I completed the scope estimation form on your website and would like to schedule a free 30-minute audit.',
       ];
       if (packageName) {
         lines.push(
-          `Recommended Package: ${packageName}${estimatedPrice ? ` (Starting from ${estimatedPrice})` : ''}`,
+          `Recommended Solution: ${packageName}${estimatedPrice ? ` (${estimatedPrice})` : ''}`,
         );
       } else if (estimatedPrice) {
-        lines.push(`Estimated Range: ${estimatedPrice}`);
+        lines.push(`Scope Model: ${estimatedPrice}`);
       }
       if (primaryNeed) lines.push(`Primary Need: ${primaryNeed}`);
       if (subFocus) lines.push(`Workflow / Focus: ${subFocus}`);
@@ -137,14 +137,14 @@ export function buildWhatsAppMessage(
     }
 
     const lines: string[] = [
-      'Halo CHESTAADOTCOM, saya sudah mengisi form estimasi di website dan ingin jadwal audit gratis 30 menit.',
+      'Halo tim chestaadotcom, saya sudah mengisi form estimasi ruang lingkup di website dan ingin menjadwalkan audit gratis 30 menit.',
     ];
     if (packageName) {
       lines.push(
-        `Paket Rekomendasi: ${packageName}${estimatedPrice ? ` (Mulai ${estimatedPrice})` : ''}`,
+        `Solusi Rekomendasi: ${packageName}${estimatedPrice ? ` (${estimatedPrice})` : ''}`,
       );
     } else if (estimatedPrice) {
-      lines.push(`Kisaran Estimasi: ${estimatedPrice}`);
+      lines.push(`Model Ruang Lingkup: ${estimatedPrice}`);
     }
     if (primaryNeed) lines.push(`Kebutuhan Utama: ${primaryNeed}`);
     if (subFocus) lines.push(`Fokus Alur Kerja: ${subFocus}`);
@@ -162,8 +162,8 @@ export function buildWhatsAppMessage(
 
     if (!name && !business && !need && !story) {
       return locale === 'en'
-        ? 'Hello CHESTAADOTCOM, I would like a free consultation.'
-        : 'Halo CHESTAADOTCOM, saya ingin konsultasi gratis.';
+        ? 'Hello chestaadotcom team, I would like to discuss website development / business automation systems for our company.'
+        : 'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan website / sistem otomasi bisnis untuk perusahaan kami.';
     }
 
     if (locale === 'en') {
@@ -231,8 +231,8 @@ export function buildWhatsAppMessage(
   }
 
   return locale === 'en'
-    ? 'Hello CHESTAADOTCOM, I would like a free consultation.'
-    : 'Halo CHESTAADOTCOM, saya ingin konsultasi gratis.';
+    ? 'Hello chestaadotcom team, I would like to discuss website development / business automation systems for our company.'
+    : 'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan website / sistem otomasi bisnis untuk perusahaan kami.';
 }
 
 /**

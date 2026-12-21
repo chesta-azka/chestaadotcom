@@ -15,8 +15,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   
   const coreService = SERVICES_DATA[slug];
   if (coreService) {
-    const canonicalUrl = `https://chestaa.com/services/${slug}`;
-    const ogImageUrl = `https://chestaa.com/api/og?title=${encodeURIComponent(coreService.title)}&category=Services`;
+    const canonicalUrl = `https://www.chestaa.com/services/${slug}`;
+    const ogImageUrl = `https://www.chestaa.com/api/og?title=${encodeURIComponent(coreService.title)}&category=Services`;
     return {
       title: `${coreService.title} | CHESTAADOTCOM`,
       description: coreService.heroDescription,

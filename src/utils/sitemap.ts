@@ -21,7 +21,7 @@ import { getMetaTagsForUrl, injectSocialMeta } from '../lib/social-meta';
 const routes = getAllSitemapRoutes();
 
 // 1. Strict build-time verification of titles (50-62 chars), descriptions (150-160 chars),
-//    OG PNG images (never SVG), and canonical host (https://chestaa.com) across every indexable page.
+//    OG PNG images (never SVG), and canonical host (https://www.chestaa.com) across every indexable page.
 const seoErrors: string[] = [];
 for (const route of routes) {
   const meta = getMetaTagsForUrl(route.path);
@@ -41,7 +41,7 @@ for (const route of routes) {
   if (!meta.image.endsWith('.png') || meta.image.endsWith('.svg')) {
     seoErrors.push(`[OG IMAGE] ${route.path}: must be PNG, got "${meta.image}"`);
   }
-  if (!meta.url.startsWith('https://chestaa.com/')) {
+  if (!meta.url.startsWith('https://www.chestaa.com/')) {
     seoErrors.push(`[CANONICAL HOST] ${route.path}: invalid canonical "${meta.url}"`);
   }
 }

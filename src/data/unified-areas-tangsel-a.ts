@@ -19,20 +19,20 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'A city in Banten Province spanning seven districts with residential neighborhoods, campus areas, and commercial corridors.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di Tangerang Selatan. Mulai Rp1.200.000, audit gratis.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di Tangerang Selatan. Solusi B2B & UMKM, audit gratis.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and workflow automation for businesses in South Tangerang. From IDR 1.2M, free 30m audit.',
+      'Website development, WhatsApp AI agents, custom software, and workflow automation for South Tangerang B2B firms. Tailored scope, free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk pelaku usaha di ketujuh kecamatan Kota Tangerang Selatan. Halaman web dimulai dari Rp1.200.000 tergantung kompleksitas, sedangkan layanan sistem dan otomasi dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk pelaku usaha di ketujuh kecamatan Kota Tangerang Selatan. Halaman web dihitung sesuai skala bisnis tergantung kompleksitas, sedangkan layanan sistem dan otomasi dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners across all seven districts of South Tangerang City. Websites start at IDR 1,200,000 depending on complexity, while software and automation are quoted after a free 30-minute audit.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners across all seven districts of South Tangerang City. Solutions fit your business scale depending on complexity, while software and automation are quoted after a free 30-minute audit.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di Tangerang Selatan ingin punya halaman web yang jelas dan cepat dibuka di HP, merapikan balasan chat pelanggan, atau menyatukan pencatatan operasional harian.',
       mulaiDari:
         'Audit gratis 30 menit untuk membedah alur kerjamu saat ini, halaman yang sudah ada, serta kebutuhan yang paling mendesak sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai jumlah halaman, fitur, tool yang dihubungkan, dan kompleksitas aturan.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai jumlah halaman, fitur, tool yang dihubungkan, dan kompleksitas aturan.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -40,7 +40,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to review your current workflow, existing pages, and highest-priority operational bottleneck before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on pages, features, connected tools, and business rules.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on pages, features, connected tools, and business rules.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Tangerang Selatan butuh ini',
     whyNeedHeadingEn: 'Why businesses in South Tangerang need this',
@@ -195,7 +195,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       {
         question: 'Berapa kisaran biaya pembuatan website dan sistem untuk usaha di Tangerang Selatan?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman serta fitur. Untuk AI agent, software custom, dan otomasi workflow, rincian biayanya kami hitung setelah audit gratis 30 menit sebelum kamu membayar apa pun.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman serta fitur. Untuk AI agent, software custom, dan otomasi workflow, rincian biayanya kami hitung setelah audit gratis 30 menit sebelum kamu membayar apa pun.',
       },
       {
         question: 'Siapa yang memegang kepemilikan domain, kode, dan data pelanggan?',
@@ -212,7 +212,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       {
         question: 'How much do websites and custom systems cost for businesses in South Tangerang?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, exact pricing is calculated after the free 30-minute audit before you pay anything.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, exact pricing is calculated after the free 30-minute audit before you pay anything.',
       },
       {
         question: 'Who owns the domain, source code, and customer data?',
@@ -242,145 +242,145 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     hasServiceAreaPages: true,
     nearbySlugs: ['serpong', 'tangerang-selatan', 'gading-serpong', 'alam-sutera', 'pamulang'],
     factsSummaryId:
-      'Kawasan di Serpong, Tangerang Selatan dengan AEON Mall BSD City, The Breeze, dan ICE BSD serta koridor komersial dan kawasan perkantoran.',
+      'Hub perkantoran B2B, pengembangan properti, dan basis operasional CHESTAADOTCOM di BSD, Tangerang Selatan dengan titik aktivitas AEON Mall BSD City, The Breeze, dan ICE BSD.',
     factsSummaryEn:
-      'An area in Serpong, South Tangerang featuring AEON Mall BSD City, The Breeze, and ICE BSD alongside commercial corridors and office districts.',
+      'A B2B office hub, property corridor, and CHESTAADOTCOM operational base in BSD, South Tangerang anchored by AEON Mall BSD City, The Breeze, and ICE BSD.',
     metaDescriptionId:
-      'Jasa website, AI agent WhatsApp, software custom, dan otomasi bisnis di BSD City, Serpong. Cepat di HP, mulai Rp1.200.000 dengan audit gratis 30 menit.',
+      'Jasa website <2 detik, AI agent WhatsApp, software custom, dan Internal AI di BSD City, Tangerang Selatan. Solusi terukur sesuai skala bisnis, audit gratis.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and automation in BSD City, Serpong. Fast mobile pages from IDR 1.2M with a free 30m audit.',
+      'Sub-2s B2B websites, WhatsApp AI agents, custom software, and Internal AI in BSD City, South Tangerang. Tailored to business scale with a free 30m audit.',
     quickSummaryId:
-      'Berbasis langsung di BSD, Tangerang Selatan, CHESTAADOTCOM membangun website cepat, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di BSD City. Cocok bagi klinik, kafe dan restoran, jasa profesional, properti, maupun kontraktor. Website mulai Rp1.200.000, sementara sistem dan otomasi dihitung setelah audit gratis 30 menit.',
+      'Berbasis operasional langsung di BSD, Tangerang Selatan, CHESTAADOTCOM membangun arsitektur web berkecepatan di bawah 2 detik, AI agent WhatsApp, software custom, dan Internal AI untuk korporasi B2B serta pengembang properti di BSD City. Seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'Based directly in BSD, South Tangerang, CHESTAADOTCOM builds fast websites, WhatsApp AI agents, custom software, and workflow automation for businesses in BSD City. Ideal for clinics, cafes and restaurants, professional services, property, and contractors. Websites start at IDR 1,200,000, while systems are quoted after a free 30-minute audit.',
+      'Operating directly from BSD, South Tangerang, CHESTAADOTCOM engineers sub-2-second B2B websites, WhatsApp AI agents, custom software, and Internal AI for corporate offices and property developers in BSD City. Every engagement is Tailored to Business Scale with clear deliverables scoped after a free 30-minute audit.',
     cekCepatId: {
       cocokKalau:
-        'Bisnismu di koridor komersial atau kawasan perkantoran BSD City membutuhkan halaman web yang langsung menjawab calon pelanggan, atau ingin mengotomasi jadwal reservasi dan pencatatan tim.',
+        'Perusahaan B2B, pengembang properti, atau kantor korporat Anda di BSD City memerlukan katalog digital sub-2 detik yang siap menerima trafik iklan serta asisten Internal AI untuk mempercepat administrasi operasional.',
       mulaiDari:
-        'Audit gratis 30 menit untuk meninjau halaman yang ada, alur chat pelanggan, dan titik kerja manual yang paling menyita waktu.',
+        'Sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan untuk memeriksa kecepatan halaman, alur prospek WhatsApp, dan hambatan SOP harian tim Anda.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis berdasarkan cakupan fitur dan integrasi tool yang dibutuhkan.',
+        'Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit berdasarkan kompleksitas arsitektur, integrasi sistem, dan batas aturan AI.',
     },
     cekCepatEn: {
       cocokKalau:
-        'Your business in BSD City’s commercial corridors or office districts needs a clear website that converts visitors, or wants to automate reservations and team records.',
+        'Your B2B office, property developer team, or corporate unit in BSD City needs a sub-2-second digital catalog built for paid traffic plus an Internal AI workflow to eliminate repetitive admin work.',
       mulaiDari:
-        'A free 30-minute audit to inspect your current pages, customer chat flow, and the manual tasks taking up the most time.',
+        'A free 30-minute audit with Chesta Azka and Zeeshan to inspect page speed, WhatsApp lead routing, and daily SOP bottlenecks across your team.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on feature scope and required tool integrations.',
+        'Tailored to Business Scale, with scope and milestones scoped after a free 30-minute audit based on architecture complexity, integrations, and AI guardrails.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di BSD City butuh ini',
     whyNeedHeadingEn: 'Why businesses in BSD City need this',
     whyNeedParagraphsId: [
-      'BSD City di Serpong, Tangerang Selatan dikenal dengan titik aktivitas seperti AEON Mall BSD City, The Breeze, dan pusat pameran ICE BSD, serta perpaduan kawasan perkantoran, koridor komersial, dan kawasan permukiman. Di lingkungan ini, umumnya beroperasi berbagai klinik, kafe dan restoran, jasa profesional, agen properti, hingga kontraktor yang melayani warga lokal maupun pengunjung dari luar kawasan.',
-      'Karena banyaknya pilihan usaha di koridor komersial yang berdekatan, calon pelanggan biasanya membandingkan beberapa penyedia jasa sekaligus lewat layar HP sebelum memutuskan berkunjung atau mengirim pesan. Halaman web yang lambat dibuka atau tidak memuat informasi harga mulai dari dan jadwal layanan umumnya membuat pengunjung berpindah dalam hitungan detik.',
-      'Selain itu, lonjakan pesan WhatsApp pada jam makan siang, akhir pekan, atau saat berlangsung acara di sekitar ICE BSD biasanya membuat admin kewalahan menjawab pertanyaan berulang sambil mencatat jadwal secara manual. Menyiapkan AI agent, software operasional, atau otomasi workflow membantu timmu menjaga kecepatan respons dan kerapian data tanpa harus lembur menyalin chat.',
+      'BSD City berfungsi sebagai hub perkantoran B2B, pusat pengembangan properti terpadu, sekaligus basis operasional CHESTAADOTCOM di Tangerang Selatan. Di sekitar kawasan perkantoran, The Breeze, dan pusat pameran ICE BSD, perusahaan pengembang hunian, firma konsultan korporat, serta penyedia solusi B2B bersaing ketat memperebutkan perhatian pengambil keputusan.',
+      'Ketika calon pembeli properti atau direktur pengadaan membuka halaman katalog dari iklan pencarian melalui jaringan seluler, waktu muat di atas 3 detik umumnya langsung menghentikan proses evaluasi. Melalui arsitektur web di bawah 2 detik sebagaimana kami buktikan pada studi kasus Rumah Tropis, foto proyek beresolusi tinggi tetap tajam tanpa memperlambat akses menuju konsultasi WhatsApp resmi.',
+      'Di sisi operasional kantor, tingginya volume prospek pameran ICE BSD, permintaan proposal, hingga pencatatan dokumen berulang sering membebani tim administrasi. Penerapan Internal AI berpagar aturan (guardrails) dengan tinjauan manusia (human-in-the-loop) membantu tim Anda di BSD City merapikan SOP harian dan rekap data lintas divisi secara presisi.',
     ],
     whyNeedParagraphsEn: [
-      'BSD City in Serpong, South Tangerang features landmarks such as AEON Mall BSD City, The Breeze, and the ICE BSD exhibition center, alongside a mix of office districts, commercial corridors, and residential neighborhoods. Across this environment, businesses commonly include clinics, cafes and restaurants, professional services, property agencies, and contractors serving both residents and visitors.',
-      'Because many competing options operate along nearby commercial corridors, prospective customers typically compare several providers on their phones before deciding to visit or message. A webpage that loads slowly or omits starting prices and service schedules usually causes visitors to bounce within seconds.',
-      'Furthermore, spikes in WhatsApp inquiries during lunch hours, weekends, or major events around ICE BSD often overwhelm staff who must answer repetitive questions while logging bookings by hand. Deploying an AI agent, custom operational software, or workflow automation keeps response times fast and records accurate without manual copy-pasting.',
+      'BSD City serves as a premier B2B corporate hub, integrated property development district, and CHESTAADOTCOM’s operational base in South Tangerang. Across office towers, The Breeze, and the ICE BSD exhibition corridor, property developers, corporate consultancies, and B2B providers compete closely for decision-makers’ attention.',
+      'When property buyers or procurement directors tap an ad link on cellular networks, load times exceeding 3 seconds routinely cut evaluation short. With sub-2-second web architecture demonstrated in our Rumah Tropis case study, high-resolution architectural visuals remain crisp while guiding qualified leads straight to official WhatsApp consultations.',
+      'Inside the office, post-exhibition inquiry spikes around ICE BSD, repetitive proposal drafts, and recurring document checks frequently overload administrative staff. Deploying guardrailed Internal AI with human-in-the-loop verification enables your BSD City team to streamline daily SOPs and cross-department reporting accurately.',
     ],
     typicalBusinessMixId: [
-      'Klinik perawatan dan kesehatan di koridor komersial BSD City',
-      'Kafe dan restoran di sekitar pusat aktivitas seperti AEON Mall BSD City dan The Breeze',
-      'Jasa profesional, konsultan, dan kantor di kawasan perkantoran BSD',
-      'Agen properti dan kontraktor yang melayani kawasan permukiman sekitar',
+      'Pengembang properti, agen pemasaran klaster, dan perusahaan manajemen aset di BSD City',
+      'Kantor pusat B2B, firma konsultan korporat, dan perusahaan teknologi di kawasan perkantoran BSD',
+      'Kontraktor komersial, studio arsitektur, dan penyedia fit-out ruang kantor sekitar The Breeze',
+      'Klinik spesialis dan penyelenggara pameran bisnis di koridor ICE BSD',
     ],
     typicalBusinessMixEn: [
-      'Healthcare and aesthetic clinics along BSD City commercial corridors',
-      'Cafes and restaurants around activity centers such as AEON Mall BSD City and The Breeze',
-      'Professional services, consultants, and offices in BSD office districts',
-      'Property agencies and contractors serving surrounding residential neighborhoods',
+      'Property developers, cluster marketing agencies, and asset management firms in BSD City',
+      'B2B headquarters, corporate consultancies, and technology firms in BSD office districts',
+      'Commercial contractors, architecture studios, and office fit-out specialists near The Breeze',
+      'Specialist clinics and corporate exhibition businesses along the ICE BSD corridor',
     ],
     scenarios: [
       {
         serviceSlug: 'pembuatan-website',
         serviceLabelId: 'Pembuatan Website',
         serviceLabelEn: 'Website Development',
-        titleId: 'Landing page per tindakan untuk klinik di koridor komersial BSD',
-        titleEn: 'Dedicated treatment landing pages for a clinic in BSD',
-        businessTypeId: 'Klinik di BSD City',
-        businessTypeEn: 'Clinic in BSD City',
+        titleId: 'Arsitektur web katalog properti sub-2 detik bergaya Rumah Tropis untuk developer BSD',
+        titleEn: 'Sub-2-second property catalog architecture modeled on Rumah Tropis for BSD developers',
+        businessTypeId: 'Pengembang properti di BSD City',
+        businessTypeEn: 'Property developer in BSD City',
         narrativeId:
-          'Pengunjung dari iklan pencarian biasanya ingin tahu tahapan perawatan, kisaran harga awal, dan ketersediaan jam dokter sebelum menghubungi admin. Kami membangun halaman terpisah per layanan yang cepat dibuka di jaringan seluler dan langsung mengarahkan calon pasien ke WhatsApp dengan format booking yang rapi.',
+          'Calon pembeli hunian dan investor komersial membutuhkan akses instan terhadap denah unit, spesifikasi material, serta galeri resolusi tinggi di ponsel. Kami membangun arsitektur web di bawah 2 detik yang mengoptimalkan gambar secara dinamis dan menghubungkan setiap tipe unit ke pesan WhatsApp resmi yang terstruktur.',
         narrativeEn:
-          'Visitors clicking search ads usually want to know treatment steps, starting prices, and doctor availability before messaging the front desk. We build fast mobile landing pages per treatment that guide prospective patients straight to WhatsApp with a structured booking message.',
+          'Residential buyers and commercial investors expect instant mobile access to unit floorplans, material specs, and high-resolution galleries. We engineer sub-2-second web architecture with dynamic image optimization that routes every unit inquiry into a pre-structured official WhatsApp consultation.',
       },
       {
         serviceSlug: 'ai-agent',
         serviceLabelId: 'AI Agent',
         serviceLabelEn: 'AI Agent',
-        titleId: 'Pencatatan reservasi meja restoran dan penyaringan jadwal survei properti',
-        titleEn: 'Restaurant table booking and property viewing qualification',
-        businessTypeId: 'Restoran dan properti di BSD City',
-        businessTypeEn: 'Restaurant and property agency in BSD City',
+        titleId: 'Asisten Internal AI dan kualifikasi prospek korporat pasca-pameran ICE BSD',
+        titleEn: 'Internal AI assistant and corporate lead qualification for ICE BSD exhibitors',
+        businessTypeId: 'Perusahaan B2B di kawasan perkantoran BSD City',
+        businessTypeEn: 'B2B firm in BSD City office districts',
         narrativeId:
-          'Pada akhir pekan atau saat ada pameran di sekitar ICE BSD, pesan reservasi meja maupun permintaan jadwal lihat unit properti sering menumpuk. AI agent menjawab pertanyaan ketersediaan, memeriksa slot di kalender, mencatat reservasi secara otomatis, dan meneruskan permintaan khusus ke staf.',
+          'Lonjakan ratusan kontak baru selama pameran atau kampanye B2B sering membuat tim sales terlambat menyaring kebutuhan klien. Kami menerapkan AI agent WhatsApp sekaligus asisten SOP internal yang menjawab spesifikasi produk dari dokumen resmi, menjadwalkan presentasi, dan mengekskalasi negosiasi strategis ke manajer akun Anda.',
         narrativeEn:
-          'On weekends or during exhibitions near ICE BSD, table reservation messages and property viewing requests often pile up. An AI agent answers availability questions, checks calendar slots, logs bookings automatically, and forwards special requests to human staff.',
+          'Post-exhibition inquiry surges often delay sales teams from qualifying high-value corporate accounts. We deploy WhatsApp AI agents paired with an in-house SOP assistant that answers product specs strictly from verified documents, schedules demos, and escalates commercial negotiations to your account managers.',
       },
       {
         serviceSlug: 'software-custom',
         serviceLabelId: 'Software Custom',
         serviceLabelEn: 'Custom Software',
-        titleId: 'Portal persetujuan RAB dan dokumentasi lapangan untuk studio kontraktor',
-        titleEn: 'Budget approval and site documentation portal for a contractor studio',
-        businessTypeId: 'Kontraktor dan studio desain di BSD City',
-        businessTypeEn: 'Contractor and design studio in BSD City',
+        titleId: 'Portal persetujuan RAB, progres proyek, dan dokumen serah terima properti B2B',
+        titleEn: 'Centralized budget approval, project progress, and B2B handover portal',
+        businessTypeId: 'Kontraktor komersial & manajemen properti di BSD City',
+        businessTypeEn: 'Commercial contractor & property management in BSD City',
         narrativeId:
-          'Revisi gambar dan persetujuan biaya tambahan sering tercecer apabila hanya dikirim lewat chat. Kami merancang aplikasi web tempat tim proyek mengunggah laporan mingguan, melacak status persetujuan tiap tahapan, dan menyimpan riwayat perubahan anggaran secara terpusat.',
+          'Revisi gambar kerja, persetujuan addendum biaya, dan berita acara lapangan sering tercecer apabila dikirim lewat grup pesan. Kami merancang aplikasi web operasional tempat direksi dan manajer proyek memantau status persetujuan tahapan serta riwayat perubahan anggaran secara terpusat dan teraudit.',
         narrativeEn:
-          'Drawing revisions and cost-change approvals easily get lost when sent only through chat. We build a web application where project teams upload weekly reports, track stage approvals, and store budget change histories in one central place.',
+          'Technical drawing revisions, cost addenda, and handover certificates easily get misplaced across chat threads. We build an operational web portal where directors and project managers track milestone approvals and audited budget change histories in one centralized workspace.',
       },
       {
         serviceSlug: 'otomasi-workflow',
         serviceLabelId: 'Otomasi Workflow',
         serviceLabelEn: 'Workflow Automation',
-        titleId: 'Otomasi rekap prospek pameran dan pengingat tindak lanjut konsultan',
-        titleEn: 'Automated exhibition lead capture and consultant follow-up reminders',
-        businessTypeId: 'Jasa profesional di kawasan perkantoran BSD City',
-        businessTypeEn: 'Professional service firm in a BSD City office district',
+        titleId: 'Otomasi ekstraksi dokumen penawaran dan distribusi prospek korporat B2B',
+        titleEn: 'Automated quotation document extraction and B2B lead routing workflow',
+        businessTypeId: 'Firma konsultan & korporasi B2B di BSD City',
+        businessTypeEn: 'Consulting firm & B2B corporation in BSD City',
         narrativeId:
-          'Setelah mengikuti pameran atau menjalankan kampanye iklan, data prospek biasanya tertumpuk di formulir tanpa tindak lanjut cepat. Otomasi workflow mengirim pesan sambutan instan via WhatsApp, membagi tugas ke konsultan yang bertugas, dan mengingatkan tim bila prospek belum dihubungi.',
+          'Setelah prospek mengisi formulir permintaan proposal, staf administrasi sering kehilangan waktu menyalin data ke CRM, membuat folder proyek, dan mengingatkan konsultan. Otomasi workflow memproses input secara instan, mengirim konfirmasi WhatsApp resmi, dan menyiapkan draf ringkasan tinjauan bagi tim Anda.',
         narrativeEn:
-          'After exhibitions or ad campaigns, incoming leads often sit in forms without prompt follow-up. Workflow automation sends an instant WhatsApp greeting, assigns the lead to the right consultant, and reminds the team if a prospect has not been contacted.',
+          'Once a corporate prospect requests a proposal, administrative teams often spend hours copying details into spreadsheets, creating folders, and chasing consultants. Workflow automation processes submissions instantly, sends official WhatsApp acknowledgments, and prepares review-ready summaries for your team.',
       },
     ],
     howWeWorkHeadingId: 'Cara kami bekerja dengan klien di BSD City',
     howWeWorkHeadingEn: 'How we work with clients in BSD City',
     howWeWorkParagraphsId: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan. Diskusi alur kerja, pengiriman materi, dan peninjauan prototipe sehari-hari dilakukan secara online melalui WhatsApp dan video call supaya efisien.',
-      'Karena kami berada di area yang sama, pertemuan tatap muka di BSD City dan wilayah Tangerang Selatan dapat dijadwalkan sesuai kesepakatan bersama. Pengerjaan dilakukan langsung bersama Chesta Azka dan Zeeshan melalui empat langkah berikut.',
+      'CHESTAADOTCOM beroperasi langsung dari BSD, Tangerang Selatan. Koordinasi harian, pengiriman materi teknis, dan peninjauan prototipe bersama perusahaan B2B Anda dijalankan secara ringkas via WhatsApp dan video call.',
+      'Karena basis operasional kami berada di kawasan yang sama, pertemuan tatap muka di BSD City dan Tangerang Selatan dapat dijadwalkan sesuai kesepakatan bersama. Seluruh implementasi ditangani langsung oleh Chesta Azka dan Zeeshan melalui empat tahap terukur.',
     ],
     howWeWorkParagraphsEn: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang. Daily workflow discussions, material handoffs, and prototype reviews take place online via WhatsApp and video call for efficiency.',
-      'Because we are based in the same area, in-person meetings in BSD City and across South Tangerang can be scheduled by agreement. All work is carried out directly with Chesta Azka and Zeeshan across four clear steps.',
+      'CHESTAADOTCOM operates directly from BSD, South Tangerang. Day-to-day coordination, technical handoffs, and prototype reviews with your B2B team run efficiently via WhatsApp and video call.',
+      'Because our operational base is right in the district, in-person scoping meetings in BSD City and South Tangerang can be scheduled by mutual agreement. Every build is led directly by Chesta Azka and Zeeshan across four structured stages.',
     ],
     processStepsId: [
       {
         stepNumber: '1',
         title: 'Audit gratis (30 menit)',
         sentence:
-          'Kami memeriksa halaman, alur chat, atau proses kerja bisnismu di BSD City sebelum kamu membayar apa pun.',
+          'Kami memeriksa kecepatan website, alur prospek WhatsApp, atau hambatan SOP perusahaan Anda di BSD City sebelum ada komitmen biaya.',
       },
       {
         stepNumber: '2',
         title: 'Rancang dan prototipe',
         sentence:
-          'Kamu meninjau rancangan struktur halaman, aturan tindakan agent, atau alur layar sistem sebelum dibangun penuh.',
+          'Tim Anda meninjau arsitektur halaman, batas aturan Internal AI, serta alur layar aplikasi sebelum pembangunan penuh dimulai.',
       },
       {
         stepNumber: '3',
         title: 'Bangun dan uji',
         sentence:
-          'Kami membangun sistem dan mengujinya pada perangkat seluler serta skenario pemakaian nyata bersama timmu.',
+          'Sistem dibangun secara bertahap dan diuji pada jaringan seluler serta skenario operasional nyata bersama tim Anda.',
       },
       {
         stepNumber: '4',
-        title: 'Rilis dan rawat',
+        title: 'Rilis dan serah terima',
         sentence:
-          'Sistem dirilis di atas akun dan domain milikmu sendiri, disertai opsi perawatan dan pemantauan berkala.',
+          'Sistem tayang di atas domain dan infrastruktur milik perusahaan Anda sendiri lengkap dengan dokumentasi serta opsi perawatan berkala.',
       },
     ],
     processStepsEn: [
@@ -388,71 +388,99 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
         stepNumber: '1',
         title: 'Free audit (30 minutes)',
         sentence:
-          'We inspect your current pages, chat flows, or operational processes in BSD City before you pay anything.',
+          'We inspect your website speed, WhatsApp lead flow, or SOP bottlenecks in BSD City before any budget commitment.',
       },
       {
         stepNumber: '2',
         title: 'Design and prototype',
         sentence:
-          'You review the page layout, agent action rules, or system screen flows before full development begins.',
+          'Your team reviews the page architecture, Internal AI guardrails, and application screens before full development begins.',
       },
       {
         stepNumber: '3',
         title: 'Build and test',
         sentence:
-          'We build the system and test it on mobile devices and against practical daily scenarios with your team.',
+          'We engineer the system iteratively and validate it across mobile networks and real operational scenarios with your staff.',
       },
       {
         stepNumber: '4',
-        title: 'Launch and maintain',
+        title: 'Launch and handover',
         sentence:
-          'The system launches on your own domain and accounts, with optional ongoing maintenance and monitoring.',
+          'The platform deploys on your company’s own domain and accounts complete with documentation and optional ongoing maintenance.',
       },
     ],
     servicesIntroId:
-      'Pilih layanan sesuai kebutuhan bisnismu di BSD City, termasuk halaman khusus pembuatan website dan AI agent untuk area BSD City:',
+      'Pilih solusi digital yang paling mendesak bagi perusahaan Anda di BSD City, lengkap dengan halaman khusus pembuatan website dan AI agent di BSD City:',
     servicesIntroEn:
-      'Choose the service that fits your business in BSD City, including dedicated BSD City pages for website development and AI agents:',
+      'Select the digital architecture your company in BSD City needs most right now, including dedicated BSD City pages for website development and AI agents:',
     faqsId: [
       {
-        question: 'Apakah kita bisa berdiskusi tatap muka langsung di area BSD City?',
+        question: 'Bagaimana arsitektur web CHESTAADOTCOM menjaga katalog properti B2B di BSD City tetap muat di bawah 2 detik?',
         answer:
-          'Ya, CHESTAADOTCOM berbasis di BSD, Tangerang Selatan. Selain komunikasi harian via WhatsApp dan video call, kita bisa menjadwalkan pertemuan tatap muka di BSD City sesuai kesepakatan.',
+          'Sebagai tim yang berbasis langsung di BSD City, kami memisahkan struktur HTML ringan dari aset visual beresolusi tinggi melalui kompresi adaptif dan lazy-loading terkendali. Standar arsitektur ini terbukti pada studi kasus Rumah Tropis dan panduan website katalog visual cepat kami, sehingga calon klien seluler langsung melihat portofolio tajam lalu menghubungi WhatsApp resmi Anda.',
+        linkLabel: 'Lihat studi kasus Rumah Tropis',
+        linkHref: '/id/portfolio/rumah-tropis',
       },
       {
-        question: 'Berapa lama waktu pengerjaan landing page dibanding sistem custom?',
+        question: 'Apakah perusahaan perkantoran B2B di BSD City dapat menerapkan Internal AI dengan pengawasan tim manusia?',
         answer:
-          'Landing page sederhana umumnya selesai dalam hitungan hari kerja setelah materi disepakati. Sedangkan pembuatan AI agent, software custom, atau otomasi workflow membutuhkan hitungan minggu dengan estimasi waktu pasti yang kami sampaikan seusai audit gratis 30 menit.',
+          'Ya. Implementasi Internal AI kami selalu menerapkan pagar aturan ketat, izin akses berbasis peran, serta mekanisme tinjauan manusia sebelum dokumen atau data keluar. Pendekatan ini dirinci dalam panduan Internal AI otomasi administrasi dan SOP kami, sehingga kantor B2B di BSD City dapat memangkas kerja manual berulang tanpa risiko kesalahan data ke klien.',
+        linkLabel: 'Baca panduan Internal AI & otomasi SOP',
+        linkHref: '/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis',
       },
       {
-        question: 'Apakah website saya akan mengunci akses domain di pihak vendor?',
+        question: 'Bagaimana skema estimasi biaya dan kolaborasi tatap muka di basis operasional BSD City?',
         answer:
-          'Tidak. Domain dan hosting didaftarkan langsung atas namamu sendiri sehingga kamu memegang kendali penuh kapan saja tanpa biaya tebusan.',
+          'Seluruh layanan kami dirancang sebagai Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan. Karena kami berbasis di BSD, Tangerang Selatan, koordinasi rutin berjalan cepat lewat WhatsApp dan video call, sementara diskusi arsitektur tatap muka di BSD City dapat dijadwalkan sesuai kesepakatan.',
+        linkLabel: 'Pelajari arsitektur web katalog visual <2 detik',
+        linkHref: '/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b',
       },
     ],
     faqsEn: [
       {
-        question: 'Can we meet in person in the BSD City area?',
+        question: 'How does CHESTAADOTCOM keep high-resolution B2B property catalogs in BSD City loading under 2 seconds?',
         answer:
-          'Yes, CHESTAADOTCOM is based in BSD, South Tangerang. In addition to daily communication via WhatsApp and video call, we can schedule in-person meetings in BSD City by agreement.',
+          'Operating directly from BSD City, we pair lightweight HTML delivery with adaptive image compression and strict mobile asset budgeting. Proven in our Rumah Tropis case study and sub-2-second visual catalog guide, this architecture preserves architectural photo sharpness on cellular networks so high-value prospects move straight to your official WhatsApp consultation without dropping off.',
+        linkLabel: 'Explore the Rumah Tropis case study',
+        linkHref: '/en/portfolio/rumah-tropis',
       },
       {
-        question: 'How long does a landing page take compared to a custom system?',
+        question: 'Can B2B corporate offices in BSD City deploy Internal AI with strict human-in-the-loop oversight?',
         answer:
-          'A simple landing page is typically completed within a few days once materials are confirmed. Building an AI agent, custom software, or workflow automation takes a matter of weeks, with a firm timeline provided after the free 30-minute audit.',
+          'Yes. Every Internal AI workflow we engineer enforces strict data boundaries, role-based access control, and human-in-the-loop verification before external outputs or ledger updates occur. Detailed in our Internal AI admin and SOP automation guide, this setup helps BSD City office teams cut repetitive manual administration while protecting operational accuracy and confidential company records.',
+        linkLabel: 'Read our Internal AI & SOP automation guide',
+        linkHref: '/en/blog/internal-ai-for-admin-invoice-and-sop-automation',
       },
       {
-        question: 'Will my website lock domain ownership under the vendor?',
+        question: 'How are scope estimation and in-person scoping meetings handled from your BSD City base?',
         answer:
-          'No. Your domain and hosting are registered directly under your own name so you retain full ownership and control at all times.',
+          'All engagements are Tailored to Business Scale, with exact deliverables and milestones scoped after a free 30-minute audit directly with co-founders Chesta Azka and Zeeshan. Because our operational base is located in BSD, South Tangerang, daily sprints run smoothly over WhatsApp and video calls, while in-person scoping meetings in BSD City are available by agreement.',
+        linkLabel: 'Read our sub-2-second visual catalog guide',
+        linkHref: '/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b',
       },
     ],
-    ctaHeadingId: 'Jadwalkan audit gratis 30 menit untuk bisnismu di BSD City',
-    ctaHeadingEn: 'Schedule a free 30-minute audit for your business in BSD City',
+    ctaHeadingId: 'Jadwalkan audit gratis 30 menit untuk perusahaan Anda di BSD City',
+    ctaHeadingEn: 'Schedule a free 30-minute audit for your company in BSD City',
     ctaBodyId:
-      'Hubungi kami lewat WhatsApp untuk mendiskusikan kebutuhan website, AI agent, atau sistem operasional bisnismu di BSD City.',
+      'Hubungi kami lewat WhatsApp untuk memetakan arsitektur web sub-2 detik, AI agent, atau sistem Internal AI yang paling tepat bagi operasional perusahaan Anda di BSD City.',
     ctaBodyEn:
-      'Reach out via WhatsApp to discuss your website, AI agent, or operational software needs in BSD City.',
+      'Contact us via WhatsApp to map out sub-2-second web architecture, AI agents, or Internal AI systems tailored to your business operations in BSD City.',
+    localB2BContext: {
+      corridorFocusId:
+        'Hub perkantoran B2B, pengembang properti, koridor pameran ICE BSD, The Breeze, dan basis operasional langsung CHESTAADOTCOM di BSD City',
+      corridorFocusEn:
+        'B2B corporate office hub, property developers, ICE BSD exhibition corridor, The Breeze, and CHESTAADOTCOM’s operational base in BSD City',
+      industryScenarioId:
+        'Perusahaan properti, kantor pusat B2B, dan firma konsultan di BSD City memerlukan arsitektur website di bawah 2 detik untuk menjaga konversi iklan seluler sekaligus implementasi Internal AI guna merapikan administrasi SOP dan prospek pasca-pameran.',
+      industryScenarioEn:
+        'Property developers, B2B headquarters, and corporate consultancies in BSD City require sub-2-second web architecture to protect mobile ad conversion alongside guardrailed Internal AI to streamline SOP administration and post-exhibition lead handling.',
+      rumahTropisReferenceId:
+        'Studi kasus Rumah Tropis (/id/portfolio/rumah-tropis) di koridor Bintaro–BSD City membuktikan bagaimana arsitektur web modern menjaga kecepatan muat katalog arsitektur di bawah 2 detik pada jaringan seluler menuju konsultasi WhatsApp resmi.',
+      rumahTropisReferenceEn:
+        'The Rumah Tropis case study (/en/portfolio/rumah-tropis) serving the Bintaro–BSD City corridor proves how modern web architecture keeps high-resolution architectural catalogs loading under 2 seconds on cellular networks into official WhatsApp consultations.',
+      primaryCaseStudySlug: 'rumah-tropis',
+      recommendedServices: ['pembuatan-website', 'ai-agent', 'otomasi-workflow'],
+    },
   },
 
   // 3. PAMULANG (Kecamatan di Tangsel, Baseline Live)
@@ -469,145 +497,145 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     hasServiceAreaPages: true,
     nearbySlugs: ['ciputat', 'tangerang-selatan', 'bsd-city', 'serpong', 'lebak-bulus'],
     factsSummaryId:
-      'Kecamatan di Kota Tangerang Selatan tempat Universitas Pamulang berada, dengan kawasan permukiman, kawasan kampus, dan koridor komersial.',
+      'Kecamatan padat di Tangerang Selatan sekitar koridor Universitas Pamulang yang menjadi pusat bisnis jasa lapangan, F&B multi-gerai, serta pengelola hunian sewa dan kos-kosan.',
     factsSummaryEn:
-      'A district in South Tangerang City where Universitas Pamulang is located, featuring residential neighborhoods, campus areas, and commercial corridors.',
+      'A high-density district in South Tangerang anchored by the Universitas Pamulang corridor, active with field service firms, multi-outlet F&B brands, and rental property operators.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent, software custom, dan otomasi bisnis di Pamulang, Tangerang Selatan. Mulai Rp1.200.000 dengan sesi audit gratis.',
+      'Jasa website cepat, AI agent WhatsApp, modul laporan mobile, dan otomasi kerja di Pamulang, Tangerang Selatan. Solusi terukur sesuai skala bisnis Anda.',
     metaDescriptionEn:
-      'Website development, AI agents, custom software, and business automation in Pamulang, South Tangerang. Starting at IDR 1.2M with a free 30m audit.',
+      'Fast business websites, WhatsApp AI agents, mobile ops reporting, and workflow automation in Pamulang, South Tangerang. Tailored scope, free 30m audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk usaha di Kecamatan Pamulang, Tangerang Selatan. Cocok bagi kos-kosan, bimbel, kafe dan restoran, toko online, maupun klinik di sekitar kawasan kampus dan permukiman. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis.',
+      'CHESTAADOTCOM membantu bisnis jasa lapangan, F&B multi-gerai, dan pengelola hunian sewa di Kecamatan Pamulang, Tangerang Selatan membangun website cepat, modul laporan operasional mobile, AI agent WhatsApp, dan otomasi pengingat tagihan. Seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Pamulang District, South Tangerang. Built for boarding houses, tutoring centers, cafes and restaurants, online shops, and clinics around campus and residential areas. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM equips field service operators, multi-outlet F&B brands, and rental property managers in Pamulang District, South Tangerang with fast websites, mobile operational reporting modules, WhatsApp AI agents, and automated reminders. Every solution is Tailored to Business Scale and scoped after a free 30-minute audit.',
     cekCepatId: {
       cocokKalau:
-        'Usahamu di Pamulang sering menerima pertanyaan ketersediaan kamar, jadwal kursus, atau stok barang yang berulang di WhatsApp dan butuh halaman web maupun pencatatan yang rapi.',
+        'Bisnis jasa lapangan, F&B multi-gerai, atau pengelolaan hunian sewa Anda di Pamulang membutuhkan laporan operasional langsung dari ponsel serta pengingat jadwal dan tagihan WhatsApp yang berjalan otomatis.',
       mulaiDari:
-        'Audit gratis 30 menit untuk memetakan pertanyaan pelanggan harian dan alur pencatatan yang saat ini masih dikerjakan manual.',
+        'Audit gratis 30 menit untuk memetakan laporan cabang, jadwal kunjungan teknisi, dan alur penagihan yang masih menyita waktu admin.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai jumlah halaman, aturan percakapan, atau fitur aplikasi.',
+        'Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit sesuai jumlah gerai, unit sewa, dan aturan otomasi.',
     },
     cekCepatEn: {
       cocokKalau:
-        'Your business in Pamulang frequently receives repetitive WhatsApp questions about room availability, course schedules, or product stock and needs a clear website or structured records.',
+        'Your field service team, multi-outlet F&B operation, or rental housing portfolio in Pamulang needs mobile daily reporting plus automated WhatsApp schedule and billing reminders.',
       mulaiDari:
-        'A free 30-minute audit to map out daily customer questions and the manual record-keeping steps slowing your team down.',
+        'A free 30-minute audit to map out branch reports, technician dispatch schedules, and billing reminders currently handled by hand.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on pages, conversation rules, or application features.',
+        'Tailored to Business Scale, scoped after a free 30-minute audit based on outlet count, rental units, and required automation workflows.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Pamulang butuh ini',
     whyNeedHeadingEn: 'Why businesses in Pamulang need this',
     whyNeedParagraphsId: [
-      'Pamulang adalah kecamatan di Kota Tangerang Selatan tempat Universitas Pamulang berada, sehingga memadukan kawasan kampus, kawasan permukiman keluarga, dan koridor komersial harian. Di wilayah ini, umumnya berjalan usaha seperti kos-kosan, bimbel dan tempat kursus, kafe dan restoran, toko online, klinik, hingga kontraktor.',
-      'Mahasiswa, orang tua, dan warga sekitar biasanya mencari informasi harga sewa kamar kos, jadwal kelas bimbel, atau daftar menu langsung lewat layar HP. Tanpa halaman web yang ringan dan memuat rincian fasilitas serta biaya secara terbuka, pemilik usaha biasanya harus mengirim foto dan penjelasan yang sama puluhan kali sehari di WhatsApp.',
-      'Ketika jumlah penghuni kos, siswa kursus, atau pesanan toko online bertambah, pencatatan di buku tulis dan chat pribadi umumnya mulai menimbulkan selisih tagihan atau jadwal yang terlewat. Menerapkan AI agent WhatsApp, aplikasi pencatatan custom, atau otomasi pengingat tagihan membantu usaha di Pamulang tetap tertib meski dikelola oleh tim yang ramping.',
+      'Kecamatan Pamulang di Tangerang Selatan menggabungkan kepadatan koridor kampus Universitas Pamulang dengan kawasan hunian besar dan koridor perdagangan harian. Ekosistem ini mendorong pertumbuhan pesat bisnis jasa lapangan (perawatan AC, renovasi, teknisi panggilan), jaringan F&B multi-gerai, serta pengelola hunian sewa dan kos-kosan multi-pintu.',
+      'Tantangan utama pemilik usaha di Pamulang bukan sekadar mendatangkan pesanan, melainkan menjaga visibilitas operasional saat tim bekerja tersebar di lapangan atau di beberapa gerai sekaligus. Ketika laporan setoran harian, status perbaikan unit, dan ketersediaan kamar masih dikirim secara acak di grup percakapan, pemilik usaha baru menyadari kebocoran biaya atau jadwal terlewat pada akhir bulan.',
+      'Dengan menggabungkan modul laporan operasional mobile yang ringan dibuka di ponsel staf, website layanan yang cepat, serta otomasi pengingat WhatsApp untuk perpanjangan sewa maupun kontrol servis berkala, perusahaan Anda di Pamulang dapat bertumbuh rapi tanpa menambah beban administrasi manual.',
     ],
     whyNeedParagraphsEn: [
-      'Pamulang is a district in South Tangerang City home to Universitas Pamulang, blending a busy campus area with family residential neighborhoods and daily commercial corridors. Businesses here commonly include boarding houses (kos-kosan), tutoring centers, cafes and restaurants, online shops, clinics, and contractors.',
-      'Students, parents, and local residents usually look up room rental rates, tutoring schedules, or food menus directly on their phones. Without a fast website displaying clear facilities and pricing, business owners typically end up sending the same photos and explanations dozens of times a day on WhatsApp.',
-      'As boarding house tenants, course students, or online shop orders grow, tracking everything in notebooks and personal chats usually leads to missed bills or overlapping schedules. Adding a WhatsApp AI agent, custom tracking software, or automated billing reminders helps Pamulang businesses stay organized even with a lean team.',
+      'Pamulang District in South Tangerang combines the high activity of the Universitas Pamulang campus corridor with expansive residential estates and daily commercial avenues. This environment fuels rapid growth among field service businesses (HVAC maintenance, renovation, on-call technicians), multi-outlet F&B operators, and multi-unit rental property managers.',
+      'The core bottleneck for Pamulang business owners is rarely demand alone—it is maintaining operational visibility while technicians work on-site or staff run multiple outlets simultaneously. When daily cash recaps, repair proofs, and room vacancies sit scattered across chat groups, owners only discover revenue leaks or missed visits at month-end.',
+      'By combining lightweight mobile operational reporting modules for field and outlet staff, fast service websites, and automated WhatsApp reminders for lease renewals or recurring maintenance, your Pamulang business scales smoothly without expanding manual admin overhead.',
     ],
     typicalBusinessMixId: [
-      'Usaha kos-kosan dan hunian sewa di sekitar kawasan kampus Universitas Pamulang',
-      'Bimbel dan lembaga kursus keterampilan bagi pelajar serta mahasiswa',
-      'Kafe, restoran, dan toko online yang melayani warga di kawasan permukiman Pamulang',
-      'Klinik, jasa profesional, dan kontraktor renovasi rumah tinggal',
+      'Bisnis jasa lapangan seperti perawatan AC, kelistrikan, pembersihan, dan renovasi hunian di Pamulang',
+      'Jaringan kafe, gerai minuman, katering, dan F&B multi-gerai di koridor Pamulang',
+      'Pengelola kos-kosan, kontrakan, dan hunian sewa multi-pintu sekitar Universitas Pamulang',
+      'Klinik harian, lembaga kursus, dan distributor perdagangan menengah di Pamulang',
     ],
     typicalBusinessMixEn: [
-      'Boarding houses (kos-kosan) and rental properties around the Universitas Pamulang campus area',
-      'Tutoring centers (bimbel) and skill courses for school and university students',
-      'Cafes, restaurants, and online shops serving residents across Pamulang neighborhoods',
-      'Clinics, professional services, and home renovation contractors',
+      'Field service businesses including HVAC care, electrical, cleaning, and home renovation in Pamulang',
+      'Multi-outlet cafes, beverage chains, catering kitchens, and F&B brands along Pamulang corridors',
+      'Multi-unit boarding house (kos-kosan) and rental housing operators near Universitas Pamulang',
+      'Neighborhood clinics, training centers, and mid-scale trade distributors in Pamulang',
     ],
     scenarios: [
       {
         serviceSlug: 'pembuatan-website',
         serviceLabelId: 'Pembuatan Website',
         serviceLabelEn: 'Website Development',
-        titleId: 'Website informasi kamar dan fasilitas untuk usaha kos-kosan',
-        titleEn: 'Room availability and facility website for a boarding house',
-        businessTypeId: 'Kos-kosan di kawasan kampus Pamulang',
-        businessTypeEn: 'Boarding house near the Pamulang campus area',
+        titleId: 'Website katalog unit sewa dan jadwal layanan lapangan cepat di ponsel',
+        titleEn: 'Fast mobile rental unit catalog and field-service booking website',
+        businessTypeId: 'Pengelola hunian sewa & jasa lapangan di Pamulang',
+        businessTypeEn: 'Rental operator & field service firm in Pamulang',
         narrativeId:
-          'Calon penghuni kos umumnya ingin melihat foto kamar asli, rincian fasilitas, aturan kos, harga sewa bulanan, dan jarak ke kampus sebelum survei lokasi. Kami membuat halaman web yang ringan di HP dengan tombol WhatsApp untuk menjadwalkan kunjungan.',
+          'Calon penyewa hunian dan pemilik rumah di Pamulang membandingkan spesifikasi kamar atau cakupan servis langsung dari ponsel. Kami membangun website berkecepatan di bawah 2 detik yang menampilkan foto unit asli, ketentuan layanan transparan, serta tombol WhatsApp dengan format survei atau kunjungan teknisi yang rapi.',
         narrativeEn:
-          'Prospective tenants usually want to see real room photos, facility lists, house rules, monthly rent, and campus proximity before visiting. We build a fast mobile website with a direct WhatsApp button to schedule a room viewing.',
+          'Prospective tenants and homeowners in Pamulang compare room specs or service scopes directly on their phones. We build a sub-2-second website presenting verified unit photos, clear service terms, and structured WhatsApp booking buttons for viewings or technician dispatches.',
       },
       {
         serviceSlug: 'ai-agent',
         serviceLabelId: 'AI Agent',
         serviceLabelEn: 'AI Agent',
-        titleId: 'Penjawab otomatis katalog dan cek ongkir untuk toko online',
-        titleEn: 'Automated catalog responder and shipping check for an online shop',
-        businessTypeId: 'Toko online di Pamulang',
-        businessTypeEn: 'Online shop in Pamulang',
+        titleId: 'Kualifikasi pesanan servis lapangan dan cek ketersediaan unit 24/7 via WhatsApp',
+        titleEn: '24/7 WhatsApp field-service intake and unit availability qualification',
+        businessTypeId: 'Jasa teknisi & pengelola hunian di Pamulang',
+        businessTypeEn: 'Field technician & rental manager in Pamulang',
         narrativeId:
-          'Toko online dan reseller sering kewalahan membalas chat ketersediaan ukuran atau warna satu per satu di jam sibuk. AI agent memeriksa tabel stok terkini, menjawab pertanyaan produk di WhatsApp, mencatat pesanan ke spreadsheet, dan meneruskan bukti bayar ke admin.',
+          'Pertanyaan berulang mengenai tipe kamar kosong, jam kedatangan teknisi, atau cakupan area sering datang di malam hari. AI agent WhatsApp mengecek data ketersediaan terkini, mengumpulkan alamat dan foto keluhan awal, lalu meneruskan tiket yang sudah lengkap kepada admin operasional Anda.',
         narrativeEn:
-          'Online shops and resellers often struggle to reply to size and color availability chats one by one during peak hours. An AI agent checks the live stock sheet, answers product questions on WhatsApp, logs orders, and forwards payment proofs to the admin.',
+          'Recurring questions about room vacancies, technician time slots, or coverage zones routinely arrive after hours. A WhatsApp AI agent checks live availability, collects addresses and issue photos, and passes a complete dispatch summary to your operations admin.',
       },
       {
         serviceSlug: 'software-custom',
         serviceLabelId: 'Software Custom',
         serviceLabelEn: 'Custom Software',
-        titleId: 'Sistem pencatatan kamar kosong dan jatuh tempo sewa kos multi-pintu',
-        titleEn: 'Vacancy and rent due-date tracker for a multi-unit boarding house',
-        businessTypeId: 'Pengelola kos-kosan di Pamulang',
-        businessTypeEn: 'Boarding house operator in Pamulang',
+        titleId: 'Modul laporan operasional mobile untuk F&B multi-gerai dan teknisi lapangan',
+        titleEn: 'Mobile operational reporting module for multi-outlet F&B and field teams',
+        businessTypeId: 'F&B multi-gerai & jasa lapangan di Pamulang',
+        businessTypeEn: 'Multi-outlet F&B & field services in Pamulang',
         narrativeId:
-          'Saat mengelola puluhan kamar kos dengan tanggal masuk yang berbeda-beda, pemilik sering lupa siapa yang belum memperpanjang sewa. Kami membangun aplikasi web sederhana untuk memantau status tiap kamar, riwayat pembayaran penghuni, dan catatan perawatan fasilitas.',
+          'Pemilik usaha yang mengelola beberapa gerai F&B atau regu teknisi membutuhkan ringkasan omzet harian, bukti foto pengerjaan, pemakaian stok, dan status jatuh tempo kamar sewa dalam satu layar ponsel. Kami merancang aplikasi web mobile-first agar staf mengisi laporan dalam 2 menit dan direksi memantau kinerja real-time.',
         narrativeEn:
-          'When managing dozens of rooms with staggered move-in dates, owners easily lose track of upcoming renewals. We build a clean web app to monitor room occupancy, tenant payment history, and maintenance notes in one place.',
+          'Owners managing multiple F&B outlets or field crews need daily sales recaps, completion photo logs, stock usage, and rental due dates on one mobile dashboard. We build a mobile-first web app so staff submit shift logs in two minutes while management monitors live performance.',
       },
       {
         serviceSlug: 'otomasi-workflow',
         serviceLabelId: 'Otomasi Workflow',
         serviceLabelEn: 'Workflow Automation',
-        titleId: 'Pengingat jadwal les dan rekap absensi otomatis untuk bimbel',
-        titleEn: 'Automated lesson reminders and attendance logs for a tutoring center',
-        businessTypeId: 'Bimbel di kawasan permukiman Pamulang',
-        businessTypeEn: 'Tutoring center in a Pamulang residential area',
+        titleId: 'Otomasi pengingat tagihan sewa, jadwal servis berkala, dan rekap harian WhatsApp',
+        titleEn: 'Automated WhatsApp rent billing reminders, recurring service alerts, and daily recaps',
+        businessTypeId: 'Hunian sewa multi-pintu & F&B di Pamulang',
+        businessTypeEn: 'Multi-unit rentals & F&B operators in Pamulang',
         narrativeId:
-          'Admin bimbel biasanya menghabiskan waktu mengirim pengingat jadwal kelas dan tagihan bulanan ke orang tua siswa satu per satu. Otomasi workflow membaca jadwal dari Google Sheets lalu mengirimkan pengingat WhatsApp terjadwal serta merekap kehadiran pengajar secara otomatis.',
+          'Mengirim pengingat jatuh tempo sewa puluhan kamar atau pengingat servis berkala pelanggan secara manual kerap terlewat saat jam sibuk. Otomasi workflow membaca jadwal dari basis data Anda lalu mengirim pesan pengingat WhatsApp H-3 secara tertib beserta ringkasan status pembayaran untuk tim keuangan.',
         narrativeEn:
-          'Tutoring admins typically spend hours sending class reminders and monthly tuition notices to parents individually. Workflow automation reads the schedule from Google Sheets, sends scheduled WhatsApp reminders, and compiles tutor attendance automatically.',
+          'Sending rent due notices for dozens of units or recurring maintenance reminders manually frequently slips during peak hours. Workflow automation reads due dates from your ledger, dispatches timely WhatsApp reminders three days ahead, and compiles payment status summaries for finance staff.',
       },
     ],
     howWeWorkHeadingId: 'Cara kami bekerja dengan klien di Pamulang',
     howWeWorkHeadingEn: 'How we work with clients in Pamulang',
     howWeWorkParagraphsId: [
-      'Dari basis kami di BSD, Tangerang Selatan, kami melayani pelaku usaha di Kecamatan Pamulang secara online lewat WhatsApp dan video call untuk diskusi harian, pengiriman konten, serta demonstrasi sistem.',
-      'Karena Pamulang berada di dalam wilayah Kota Tangerang Selatan, pertemuan tatap muka juga dapat dijadwalkan sesuai kesepakatan apabila diperlukan. Seluruh tahap pengerjaan dijalankan melalui empat langkah terstruktur bersama Chesta Azka dan Zeeshan.',
+      'Dari basis operasional kami di BSD, Tangerang Selatan, kami mendampingi pemilik usaha di Kecamatan Pamulang secara online lewat WhatsApp dan video call untuk audit alur kerja, pratinjau modul mobile, hingga uji coba bersama tim lapangan.',
+      'Karena Pamulang berada dalam wilayah Kota Tangerang Selatan, pertemuan tatap muka dapat dijadwalkan sesuai kesepakatan apabila diperlukan. Seluruh proyek dikerjakan langsung bersama Chesta Azka dan Zeeshan dalam empat tahapan transparan.',
     ],
     howWeWorkParagraphsEn: [
-      'From our base in BSD, South Tangerang, we work with business owners in Pamulang District online via WhatsApp and video call for daily discussions, content delivery, and system demos.',
-      'Because Pamulang is within South Tangerang City, in-person meetings can also be scheduled by agreement when needed. Every engagement follows four structured steps directly with Chesta Azka and Zeeshan.',
+      'From our operational base in BSD, South Tangerang, we partner with Pamulang District businesses online via WhatsApp and video call for workflow audits, mobile module previews, and field-team testing.',
+      'Because Pamulang sits right inside South Tangerang City, in-person sessions can be scheduled by mutual agreement when helpful. Every engagement runs directly with Chesta Azka and Zeeshan across four transparent stages.',
     ],
     processStepsId: [
       {
         stepNumber: '1',
         title: 'Audit gratis (30 menit)',
         sentence:
-          'Kami mendengarkan kendala operasional atau kebutuhan halaman web usahamu di Pamulang sebelum kamu mengeluarkan biaya.',
+          'Kami memetakan kebocoran laporan cabang, antrean jadwal teknisi, atau kebutuhan website bisnis Anda di Pamulang tanpa biaya awal.',
       },
       {
         stepNumber: '2',
         title: 'Rancang dan prototipe',
         sentence:
-          'Kamu meninjau draf susunan halaman, alur percakapan AI, atau tampilan aplikasi sebelum kami mulai membangun.',
+          'Anda meninjau struktur halaman, format input laporan mobile staf, serta alur pengingat WhatsApp sebelum pembangunan teknis dimulai.',
       },
       {
         stepNumber: '3',
         title: 'Bangun dan uji',
         sentence:
-          'Kami membangun halaman atau sistem tersebut dan mengujinya langsung di layar HP agar siap dipakai timmu.',
+          'Sistem dibangun dan diuji langsung di ponsel staf lapangan atau kasir gerai agar ringan dipakai pada jaringan seluler harian.',
       },
       {
         stepNumber: '4',
-        title: 'Rilis dan rawat',
+        title: 'Rilis dan serah terima',
         sentence:
-          'Sistem diserahkan di atas akun milikmu sendiri, disertai dukungan pemantauan dan penyesuaian berkala.',
+          'Seluruh aset tayang di atas domain dan akun milik perusahaan Anda sendiri disertai panduan pemakaian ringkas bagi tim operasional.',
       },
     ],
     processStepsEn: [
@@ -615,71 +643,99 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
         stepNumber: '1',
         title: 'Free audit (30 minutes)',
         sentence:
-          'We listen to your operational bottlenecks or website needs in Pamulang before you spend anything.',
+          'We diagnose branch reporting gaps, dispatch backlogs, or website conversion bottlenecks in Pamulang at zero upfront cost.',
       },
       {
         stepNumber: '2',
         title: 'Design and prototype',
         sentence:
-          'You review the draft page structure, AI conversation flow, or app screens before we start building.',
+          'You review the page layout, mobile staff reporting forms, and WhatsApp reminder workflows before technical build starts.',
       },
       {
         stepNumber: '3',
         title: 'Build and test',
         sentence:
-          'We build the website or system and test it directly on mobile screens so it is ready for your team.',
+          'We build and test the platform directly on field staff and cashier smartphones to ensure speed over everyday mobile connections.',
       },
       {
         stepNumber: '4',
-        title: 'Launch and maintain',
+        title: 'Launch and handover',
         sentence:
-          'The system launches on your own accounts, backed by ongoing monitoring and periodic adjustments.',
+          'All systems go live on your company’s own domain and accounts accompanied by practical training guides for your operations team.',
       },
     ],
     servicesIntroId:
-      'Berikut empat layanan kami untuk usaha di Pamulang, beserta tautan ke halaman khusus pembuatan website dan AI agent di Pamulang:',
+      'Berikut empat layanan utama kami untuk mendukung operasional dan pertumbuhan bisnis Anda di Pamulang, beserta tautan ke halaman khusus pembuatan website dan AI agent di Pamulang:',
     servicesIntroEn:
-      'Here are our four services for businesses in Pamulang, along with links to our dedicated Pamulang website development and AI agent pages:',
+      'Explore our four core services supporting operational visibility and growth in Pamulang, alongside dedicated Pamulang website development and AI agent pages:',
     faqsId: [
       {
-        question: 'Apakah usaha kecil seperti kos-kosan atau toko online di Pamulang cocok mulai dari landing page?',
+        question: 'Bagaimana modul laporan operasional mobile membantu pemilik F&B multi-gerai dan jasa lapangan di Pamulang?',
         answer:
-          'Sangat cocok. Landing page mulai Rp1.200.000 sudah cukup untuk menampilkan foto kamar atau katalog produk, daftar harga, titik lokasi, dan tombol WhatsApp agar calon pelanggan tidak perlu bertanya dari nol.',
+          'Modul laporan operasional mobile memungkinkan kasir gerai atau teknisi lapangan di Pamulang menginput setoran, foto pekerjaan, dan pemakaian stok langsung dari ponsel setiap pergantian shift. Sesuai panduan dashboard pantau operasional dari HP kami, pemilik usaha langsung menerima rekap bersih tanpa menunggu tumpukan foto grup WhatsApp di akhir bulan.',
+        linkLabel: 'Baca panduan dashboard operasional dari HP',
+        linkHref: '/id/blog/dashboard-pantau-operasional-bisnis-dari-hp',
       },
       {
-        question: 'Apakah saya harus mengerti teknis pemrograman untuk memakai AI agent atau otomasi?',
+        question: 'Apakah pengelola hunian sewa dan jasa rutin di Pamulang dapat mengotomasi pengingat WhatsApp?',
         answer:
-          'Tidak perlu. Kami menyiapkan seluruh penghubung teknisnya sehingga kamu dan admin cukup melihat hasil pencatatan di Google Sheets, kalender, atau dashboard yang mudah dipahami.',
+          'Bisa. Kami menghubungkan daftar jatuh tempo kamar sewa atau jadwal perawatan berkala dengan otomasi pengingat WhatsApp serta AI agent penyaring chat. Pola implementasi ini diulas dalam panduan AI agent praktis untuk bisnis lokal kami, sehingga tim Anda terbebas dari tugas mengirim pesan penagihan dan konfirmasi satu per satu setiap hari.',
+        linkLabel: 'Pelajari panduan AI agent bisnis lokal',
+        linkHref: '/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna',
       },
       {
-        question: 'Apakah kita bisa bertemu langsung di sekitar Pamulang atau Tangerang Selatan?',
+        question: 'Bagaimana penentuan biaya dan standar kecepatan website untuk bisnis properti sewa maupun jasa di Pamulang?',
         answer:
-          'Bisa. Koordinasi sehari-hari berjalan online via WhatsApp dan video call agar hemat waktu, dan pertemuan tatap muka di area Tangerang Selatan dapat dijadwalkan sesuai kesepakatan.',
+          'Seluruh pengerjaan merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit bersama tim kami. Standar kecepatan muat di bawah 2 detik yang kami terapkan pada studi kasus Rumah Tropis juga dipakai agar katalog kamar sewa atau profil jasa Anda di Pamulang cepat terbuka di ponsel.',
+        linkLabel: 'Lihat studi kasus Rumah Tropis',
+        linkHref: '/id/portfolio/rumah-tropis',
       },
     ],
     faqsEn: [
       {
-        question: 'Is a landing page suitable for a small boarding house or online shop in Pamulang?',
+        question: 'How does a mobile operational reporting module help multi-outlet F&B and field teams in Pamulang?',
         answer:
-          'Yes. A landing page starting at IDR 1,200,000 is ideal for showcasing room photos or product catalogs, pricing, location details, and a WhatsApp button so customers do not have to ask basic questions from scratch.',
+          'A mobile operational reporting module lets outlet cashiers and field technicians in Pamulang log daily sales, job completion photos, and stock usage straight from smartphones at shift handover. As detailed in our mobile operations dashboard guide, business owners view clean consolidated reports immediately instead of chasing scattered WhatsApp group chats at month-end.',
+        linkLabel: 'Read our mobile operations reporting guide',
+        linkHref: '/en/blog/track-daily-business-operations-and-reports-on-mobile',
       },
       {
-        question: 'Do I need technical programming knowledge to use an AI agent or workflow automation?',
+        question: 'Can rental property operators and recurring service firms in Pamulang automate WhatsApp reminders?',
         answer:
-          'Not at all. We set up all technical integrations so you and your admin simply view organized records in Google Sheets, calendars, or a straightforward dashboard.',
+          'Yes. We connect rental renewal schedules or recurring maintenance calendars directly to automated WhatsApp reminders and guardrailed inquiry assistants. Outlined in our practical AI agents guide for local businesses, this workflow removes manual follow-up repetition so lean Pamulang administrative teams keep payment collection and appointment confirmations consistently on schedule.',
+        linkLabel: 'Explore our practical AI agents guide',
+        linkHref: '/en/blog/practical-ai-agents-for-local-businesses-what-actually-works',
       },
       {
-        question: 'Can we meet in person around Pamulang or South Tangerang?',
+        question: 'How are scope estimation and mobile website speed handled for rental and service operators in Pamulang?',
         answer:
-          'Yes. Daily coordination runs online via WhatsApp and video call to save time, and in-person meetings in the South Tangerang area can be scheduled by agreement.',
+          'Every project is Tailored to Business Scale, with transparent deliverables and timelines scoped after a free 30-minute audit with our co-founders. We apply the same sub-2-second mobile web engineering demonstrated in our Rumah Tropis case study so your Pamulang rental listings or service catalogs load rapidly and convert visitors directly to WhatsApp.',
+        linkLabel: 'View the Rumah Tropis case study',
+        linkHref: '/en/portfolio/rumah-tropis',
       },
     ],
-    ctaHeadingId: 'Diskusikan kebutuhan usahamu di Pamulang lewat audit gratis 30 menit',
-    ctaHeadingEn: 'Discuss your business needs in Pamulang with a free 30-minute audit',
+    ctaHeadingId: 'Diskusikan kebutuhan operasional bisnis Anda di Pamulang lewat audit gratis 30 menit',
+    ctaHeadingEn: 'Discuss your Pamulang business operations in a free 30-minute audit',
     ctaBodyId:
-      'Kirim pesan WhatsApp untuk menceritakan alur kerja atau kebutuhan website usahamu di Pamulang. Kami bantu petakan solusinya secara jujur.',
+      'Hubungi kami lewat WhatsApp untuk memetakan modul laporan mobile, otomasi pengingat WhatsApp, atau website cepat bagi usaha Anda di Pamulang.',
     ctaBodyEn:
-      'Send a WhatsApp message to share your workflow or website needs in Pamulang. We will help map out a practical solution honestly.',
+      'Message us on WhatsApp to scope mobile reporting modules, automated WhatsApp reminders, or a fast website for your business in Pamulang.',
+    localB2BContext: {
+      corridorFocusId:
+        'Koridor padat Kecamatan Pamulang sekitar Universitas Pamulang yang dipenuhi bisnis jasa lapangan, jaringan F&B multi-gerai, dan pengelola hunian sewa multi-unit',
+      corridorFocusEn:
+        'High-density Pamulang District corridors around Universitas Pamulang active with field service companies, multi-outlet F&B brands, and multi-unit rental operators',
+      industryScenarioId:
+        'Pemilik bisnis jasa lapangan, F&B multi-gerai, dan pengelola hunian sewa di Pamulang memerlukan modul laporan operasional mobile untuk memantau setoran, bukti kerja, dan keterisian unit dari ponsel sekaligus otomasi pengingat WhatsApp.',
+      industryScenarioEn:
+        'Field service operators, multi-outlet F&B owners, and rental housing managers in Pamulang need mobile operational reporting modules to monitor shift recaps, job proofs, and occupancy alongside automated WhatsApp reminders.',
+      rumahTropisReferenceId:
+        'Standar performa sub-2 detik dari studi kasus Rumah Tropis (/id/portfolio/rumah-tropis) kami terapkan pada halaman katalog hunian sewa dan profil jasa lapangan di Pamulang agar calon pelanggan seluler langsung terkonversi ke WhatsApp.',
+      rumahTropisReferenceEn:
+        'The sub-2-second mobile engineering standard from our Rumah Tropis case study (/en/portfolio/rumah-tropis) powers rental catalog and field-service websites in Pamulang so mobile visitors convert straight into WhatsApp inquiries.',
+      primaryCaseStudySlug: 'rumah-tropis',
+      recommendedServices: ['software-custom', 'otomasi-workflow', 'pembuatan-website'],
+    },
   },
 
   // 4. JURANG MANGU (Kelurahan di Pondok Aren, Baseline Live)
@@ -696,145 +752,145 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     hasServiceAreaPages: true,
     nearbySlugs: ['pondok-aren', 'bintaro', 'ciputat', 'tangerang-selatan', 'pamulang'],
     factsSummaryId:
-      'Kelurahan di Kecamatan Pondok Aren, Kota Tangerang Selatan dengan kawasan permukiman dan usaha harian warga.',
+      'Kelurahan strategis di Kecamatan Pondok Aren, Tangerang Selatan yang berkembang dengan lembaga pendidikan, pesantren, dan UMKM jasa bertumbuh di perbatasan koridor Bintaro.',
     factsSummaryEn:
-      'A subdistrict in Pondok Aren District, South Tangerang City with residential neighborhoods and daily local businesses.',
+      'A strategic subdistrict in Pondok Aren, South Tangerang thriving with educational institutions, boarding schools (pesantren), and growing service SMEs bordering the Bintaro corridor.',
     metaDescriptionId:
-      'Jasa website, AI agent WhatsApp, software custom, dan otomasi kerja untuk usaha di Jurang Mangu, Pondok Aren. Mulai Rp1.200.000, audit gratis 30 menit.',
+      'Jasa website, sistem administrasi pesantren dan sekolah, AI agent WhatsApp, serta otomasi kerja di Jurang Mangu, Pondok Aren. Solusi terukur sesuai skala.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and automation for businesses in Jurang Mangu, Pondok Aren. From IDR 1.2M, free 30m audit.',
+      'Websites, boarding school administration systems, WhatsApp AI agents, and automation in Jurang Mangu, Pondok Aren. Tailored to scale with free 30m audit.',
     quickSummaryId:
-      'CHESTAADOTCOM membantu pelaku usaha di Kelurahan Jurang Mangu, Kecamatan Pondok Aren, Tangerang Selatan membangun website cepat, AI agent WhatsApp, software custom, dan otomasi workflow. Dirancang untuk klinik, kafe dan restoran, kontraktor, bimbel, maupun kos-kosan. Harga website mulai Rp1.200.000, sedangkan layanan lainnya dihitung setelah audit gratis.',
+      'CHESTAADOTCOM mendampingi lembaga pendidikan, pesantren, dan UMKM jasa bertumbuh di Kelurahan Jurang Mangu, Pondok Aren membangun sistem administrasi terpusat, website profil cepat, AI agent WhatsApp, serta otomasi dokumen. Didukung pengalaman nyata membangun sistem administrasi pesantren (Proyek nyata · klien dirahasiakan), seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis.',
     quickSummaryEn:
-      'CHESTAADOTCOM helps business owners in Jurang Mangu Subdistrict, Pondok Aren, South Tangerang build fast websites, WhatsApp AI agents, custom software, and workflow automation. Designed for clinics, cafes and restaurants, contractors, tutoring centers, and boarding houses. Websites start at IDR 1,200,000, with other services quoted after a free audit.',
+      'CHESTAADOTCOM supports educational institutions, boarding schools (pesantren), and growing service SMEs in Jurang Mangu, Pondok Aren with administration systems, fast institutional websites, WhatsApp AI agents, and document automation. Backed by real boarding school system experience (Real project · client kept confidential), every solution is Tailored to Business Scale.',
     cekCepatId: {
       cocokKalau:
-        'Usahamu di Jurang Mangu mengandalkan pelanggan dari kawasan permukiman sekitar dan butuh halaman web yang meyakinkan atau pencatatan jadwal yang tidak berantakan di chat.',
+        'Lembaga pendidikan, yayasan pesantren, atau UMKM jasa bertumbuh Anda di Jurang Mangu ingin merapikan administrasi siswa/santri, pendaftaran baru, dan arsip SPP tanpa bergantung pada rekap kertas.',
       mulaiDari:
-        'Audit gratis 30 menit via WhatsApp atau video call untuk mengecek kebutuhan halaman web maupun alur kerja timmu.',
+        'Audit gratis 30 menit untuk memetakan alur penerimaan siswa baru, tata usaha yayasan, atau pencatatan pesanan jasa tim Anda.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai fitur dan tool yang perlu dihubungkan.',
+        'Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit berdasarkan modul administrasi dan jumlah pengguna.',
     },
     cekCepatEn: {
       cocokKalau:
-        'Your business in Jurang Mangu serves nearby residential neighborhoods and needs a credible mobile website or structured scheduling that does not get lost in chat.',
+        'Your school, boarding school foundation, or growing service SME in Jurang Mangu wants structured student administration, online admissions, and tuition records without fragile paper logs.',
       mulaiDari:
-        'A free 30-minute audit via WhatsApp or video call to review your website needs and team workflow.',
+        'A free 30-minute audit to review admissions flows, foundation administration workflows, or daily service tracking across your staff.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on features and connected tools.',
+        'Tailored to Business Scale, scoped after a free 30-minute audit based on required administration modules and staff user roles.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Jurang Mangu butuh ini',
     whyNeedHeadingEn: 'Why businesses in Jurang Mangu need this',
     whyNeedParagraphsId: [
-      'Jurang Mangu merupakan kelurahan di Kecamatan Pondok Aren, Kota Tangerang Selatan yang didominasi kawasan permukiman serta aktivitas komersial warga. Di wilayah ini, umumnya beroperasi usaha seperti klinik dan praktik medis, kafe dan restoran, kontraktor renovasi, bimbel, kos-kosan, serta toko online.',
-      'Warga di kawasan permukiman Jurang Mangu biasanya mencari layanan terdekat—seperti jadwal dokter, jasa perbaikan rumah, atau tempat kursus anak—melalui pencarian Google dan rekomendasi WhatsApp. Ketika sebuah usaha punya halaman web yang ringan, mencantumkan alamat jelas, dan menyajikan kisaran harga secara transparan, calon pelanggan umumnya lebih cepat percaya untuk menghubungi.',
-      'Bagi usaha yang dikelola langsung oleh pemilik bersama satu atau dua staf, membalas chat pelanggan sambil mengatur jadwal kunjungan teknisi atau janji temu pasien biasanya menyita banyak perhatian. Penggunaan AI agent dan otomasi workflow membantu menangkap setiap pesan yang masuk dan mencatatnya ke kalender kerja secara tertib.',
+      'Kelurahan Jurang Mangu di Kecamatan Pondok Aren, Tangerang Selatan memiliki ekosistem khas yang memadukan lembaga pendidikan, pondok pesantren, yayasan sosial, serta UMKM jasa bertumbuh yang melayani koridor Pondok Aren hingga Bintaro. Ketika jumlah santri, murid, atau klien jasa terus meningkat setiap tahun ajaran, sistem pencatatan manual di buku besar dan spreadsheet terpisah cepat mencapai batasnya.',
+      'Berdasarkan pengalaman proyek nyata kami membangun sistem administrasi pesantren (Proyek nyata · klien dirahasiakan), hambatan paling kritis bagi pengurus yayasan adalah sinkronisasi data pendaftaran santri baru, kehadiran asrama atau kelas, status pembayaran SPP, serta pelaporan berkala kepada wali murid. Proses yang terpecah membuat staf tata usaha menghabiskan berjam-jam hanya untuk mencocokkan kuitansi dan menjawab pertanyaan wali lewat WhatsApp.',
+      'Melalui kombinasi website profil lembaga yang cepat dan kredibel, software administrasi kustom sesuai tata kelola yayasan, serta AI agent WhatsApp untuk informasi pendaftaran, lembaga pendidikan dan UMKM jasa di Jurang Mangu dapat melayani masyarakat lebih profesional dengan tim administrasi yang tetap efisien.',
     ],
     whyNeedParagraphsEn: [
-      'Jurang Mangu is a subdistrict in Pondok Aren, South Tangerang City characterized by residential neighborhoods and daily local commerce. Businesses operating here commonly include clinics and medical practices, cafes and restaurants, renovation contractors, tutoring centers, boarding houses, and online shops.',
-      'Residents in Jurang Mangu neighborhoods usually search for nearby services—such as doctor hours, home renovation contractors, or children’s tutoring—through Google search and WhatsApp recommendations. When a business has a lightweight website with a clear address and transparent starting prices, prospective customers typically reach out with much higher confidence.',
-      'For owner-operated businesses supported by one or two staff members, replying to customer chats while coordinating technician visits or patient appointments often splits focus. Using an AI agent and workflow automation captures every incoming inquiry and logs it cleanly onto the work calendar.',
+      'Jurang Mangu Subdistrict in Pondok Aren, South Tangerang features a distinct ecosystem uniting schools, Islamic boarding schools (pesantren), educational foundations, and growing service SMEs serving the Pondok Aren–Bintaro corridor. As student enrollment or service client volume grows each academic term, disconnected paper ledgers and spreadsheets quickly break down.',
+      'Drawing directly from our real project experience building a boarding school administration system (Real project · client kept confidential), the biggest operational hurdle for foundation administrators is synchronizing new student admissions, class and dormitory records, tuition statuses, and parent communications. Fragmented workflows force staff to spend hours reconciling receipts and answering repetitive parent chats.',
+      'By combining a fast institutional website, custom administration software tailored to foundation governance, and a WhatsApp AI agent for admissions inquiries, schools and growing service businesses in Jurang Mangu deliver more reliable service while keeping administrative workload under control.',
     ],
     typicalBusinessMixId: [
-      'Klinik dan praktik kesehatan keluarga di kawasan permukiman Jurang Mangu',
-      'Kontraktor renovasi rumah dan penyedia jasa panggilan lokal',
-      'Kafe, restoran, dan katering harian yang melayani pesanan warga sekitar',
-      'Bimbel, kursus privat, kos-kosan, dan toko online di Pondok Aren',
+      'Pondok pesantren, sekolah swasta, madrasah, dan yayasan pendidikan di Jurang Mangu dan Pondok Aren',
+      'Lembaga bimbingan belajar, kursus bahasa, dan pusat pelatihan vokasi lokal',
+      'UMKM jasa bertumbuh seperti kontraktor renovasi, katering institusi, dan klinik keluarga',
+      'Unit usaha yayasan, koperasi pendidikan, dan penyedia jasa komersial koridor Jurang Mangu–Bintaro',
     ],
     typicalBusinessMixEn: [
-      'Family health clinics and medical practices in Jurang Mangu residential areas',
-      'Home renovation contractors and local on-call service providers',
-      'Cafes, restaurants, and daily catering services serving nearby residents',
-      'Tutoring centers, private courses, boarding houses, and online shops in Pondok Aren',
+      'Boarding schools (pesantren), private schools, madrasahs, and educational foundations in Jurang Mangu',
+      'Tutoring centers, language institutes, and local vocational training providers',
+      'Growing service SMEs including renovation contractors, institutional catering, and family clinics',
+      'Foundation business units, educational cooperatives, and commercial service firms along Jurang Mangu–Bintaro',
     ],
     scenarios: [
+      {
+        serviceSlug: 'software-custom',
+        serviceLabelId: 'Software Custom',
+        serviceLabelEn: 'Custom Software',
+        titleId: 'Sistem administrasi pesantren, data santri, dan pencatatan SPP terpusat',
+        titleEn: 'Centralized boarding school administration, student data, and tuition tracking',
+        businessTypeId: 'Pesantren & lembaga pendidikan di Jurang Mangu',
+        businessTypeEn: 'Boarding school & educational institution in Jurang Mangu',
+        narrativeId:
+          'Berangkat dari pengalaman kami membangun sistem administrasi pesantren (Proyek nyata · klien dirahasiakan), kami merancang aplikasi web terpusat untuk mengelola data santri/murid, pembagian kelas atau kamar asrama, catatan izin, serta status pembayaran SPP dengan hak akses terpisah bagi pengurus dan bendahara.',
+        narrativeEn:
+          'Informed by our real boarding school administration system deployment (Real project · client kept confidential), we build centralized web platforms managing student profiles, class and dormitory assignments, leave logs, and tuition statuses with role-based permissions for administrators and treasurers.',
+      },
       {
         serviceSlug: 'pembuatan-website',
         serviceLabelId: 'Pembuatan Website',
         serviceLabelEn: 'Website Development',
-        titleId: 'Halaman portofolio dan rincian layanan untuk kontraktor renovasi',
-        titleEn: 'Portfolio and service scope page for a renovation contractor',
-        businessTypeId: 'Kontraktor di Jurang Mangu',
-        businessTypeEn: 'Contractor in Jurang Mangu',
+        titleId: 'Website profil lembaga pendidikan dan portal pendaftaran PPDB/PSB cepat di HP',
+        titleEn: 'Fast mobile institutional website and online admissions portal for schools',
+        businessTypeId: 'Sekolah, pesantren, & UMKM jasa di Jurang Mangu',
+        businessTypeEn: 'Schools, pesantren, & service SMEs in Jurang Mangu',
         narrativeId:
-          'Pemilik rumah di kawasan permukiman biasanya ingin melihat contoh hasil kerja, cakupan garansi, dan alur survei sebelum memanggil kontraktor. Kami membangun website cepat dengan galeri foto yang terkompresi rapi dan formulir pengajuan survei langsung ke WhatsApp.',
+          'Orang tua calon murid dan klien jasa umumnya mengecek kurikulum, foto fasilitas, legalitas yayasan, dan syarat pendaftaran langsung dari ponsel. Kami membangun website berkecepatan sub-2 detik dengan formulir pendaftaran terstruktur yang langsung terhubung ke panitia penerimaan melalui WhatsApp resmi.',
         narrativeEn:
-          'Homeowners in residential neighborhoods usually want to inspect work examples, warranty terms, and survey steps before calling a contractor. We build a fast website with optimized photo galleries and a direct WhatsApp survey request form.',
+          'Prospective parents and service buyers typically inspect curricula, facility galleries, accreditation details, and admission requirements on mobile. We build sub-2-second websites with structured admission forms routing directly to your admissions desk on official WhatsApp.',
       },
       {
         serviceSlug: 'ai-agent',
         serviceLabelId: 'AI Agent',
         serviceLabelEn: 'AI Agent',
-        titleId: 'Pendaftaran janji temu pasien untuk klinik dan praktik dokter',
-        titleEn: 'Patient appointment booking for a neighborhood clinic',
-        businessTypeId: 'Klinik di Jurang Mangu',
-        businessTypeEn: 'Clinic in Jurang Mangu',
+        titleId: 'Asisten WhatsApp informasi PPDB/PSB 24/7 dan penyaringan prospek UMKM jasa',
+        titleEn: '24/7 WhatsApp admissions information desk and service SME inquiry assistant',
+        businessTypeId: 'Yayasan pendidikan & klinik/jasa di Jurang Mangu',
+        businessTypeEn: 'Educational foundations & service SMEs in Jurang Mangu',
         narrativeId:
-          'Pasien sering menanyakan jam praktik dokter sore atau akhir pekan saat resepsionis sedang melayani pasien di tempat. AI agent WhatsApp menjawab jadwal dokter, memeriksa slot kosong di kalender klinik, mencatat booking pasien, dan mengirimkan pengingat sebelum jadwal periksa.',
+          'Selama musim pendaftaran tahun ajaran baru, ratusan pertanyaan mengenai syarat berkas, jadwal tes masuk, dan rincian program sering membanjiri nomor panitia. AI agent WhatsApp menjawab sesuai brosur resmi lembaga secara konsisten dan meneruskan pertanyaan khusus wali murid kepada staf tata usaha.',
         narrativeEn:
-          'Patients often ask about evening or weekend doctor hours while the receptionist is busy assisting walk-in visitors. A WhatsApp AI agent answers schedule questions, checks open slots on the clinic calendar, logs bookings, and sends appointment reminders.',
-      },
-      {
-        serviceSlug: 'software-custom',
-        serviceLabelId: 'Software Custom',
-        serviceLabelEn: 'Custom Software',
-        titleId: 'Sistem antrean pesanan dan langganan mingguan untuk usaha katering',
-        titleEn: 'Order queue and weekly subscription system for a catering kitchen',
-        businessTypeId: 'Kafe dan kuliner di Jurang Mangu',
-        businessTypeEn: 'Cafe and catering business in Jurang Mangu',
-        narrativeId:
-          'Usaha kuliner yang melayani pesanan rantangan atau katering keluarga sering bingung melacak perubahan menu dan alamat kirim tiap hari. Kami merancang aplikasi web tempat admin mencetak daftar masak harian per menu dan kurir melihat urutan pengantaran dari HP.',
-        narrativeEn:
-          'Catering kitchens serving daily family meals often struggle to track menu swaps and delivery addresses day by day. We build a web app where admins print daily prep counts per menu and drivers view their delivery sequence on their phones.',
+          'During peak enrollment seasons, hundreds of inquiries about document checklists, entrance test dates, and program tracks flood admissions numbers. A WhatsApp AI agent answers consistently from verified brochures and escalates specialized parent consultations to administrative staff.',
       },
       {
         serviceSlug: 'otomasi-workflow',
         serviceLabelId: 'Otomasi Workflow',
         serviceLabelEn: 'Workflow Automation',
-        titleId: 'Rekap otomatis pengajuan jadwal survei dan pembuatan draf penawaran',
-        titleEn: 'Automated survey request logging and quotation draft generation',
-        businessTypeId: 'Jasa profesional dan kontraktor di Jurang Mangu',
-        businessTypeEn: 'Professional service and contractor in Jurang Mangu',
+        titleId: 'Otomasi rekap formulir pendaftaran, surat keterangan, dan pengingat SPP bulanan',
+        titleEn: 'Automated enrollment logging, certificate drafts, and monthly tuition reminders',
+        businessTypeId: 'Lembaga pendidikan & UMKM jasa bertumbuh di Jurang Mangu',
+        businessTypeEn: 'Educational institutions & growing service SMEs in Jurang Mangu',
         narrativeId:
-          'Setiap kali calon pelanggan mengisi detail ukuran ruangan dan jenis pekerjaan, otomasi workflow langsung menyimpannya ke tabel prospek, membuat draf dokumen estimasi awal, dan memberi notifikasi ke pemilik usaha di WhatsApp.',
+          'Staf administrasi sering menyalin ulang data pendaftar dari formulir ke spreadsheet, membuat draf surat, lalu mengirim pengingat pembayaran satu per satu. Otomasi workflow menyatukan alur tersebut sehingga setiap pendaftaran tercatat otomatis dan pengingat WhatsApp terkirim tertib dengan persetujuan tim Anda.',
         narrativeEn:
-          'Whenever a prospective client submits room dimensions and work types, workflow automation logs the entry into the lead sheet, generates a draft estimate document, and notifies the business owner on WhatsApp.',
+          'Administrative staff routinely re-type registration forms into spreadsheets, format letters, and send tuition reminders individually. Workflow automation unifies these steps so new enrollments log automatically and WhatsApp notifications dispatch accurately under staff supervision.',
       },
     ],
     howWeWorkHeadingId: 'Cara kami bekerja dengan klien di Jurang Mangu',
     howWeWorkHeadingEn: 'How we work with clients in Jurang Mangu',
     howWeWorkParagraphsId: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan. Seluruh komunikasi harian untuk proyek di Jurang Mangu berjalan secara online melalui WhatsApp dan video call agar kamu tetap bisa fokus menjalankan usaha.',
-      'Apabila diperlukan diskusi langsung, pertemuan tatap muka di area Tangerang Selatan dapat dijadwalkan sesuai kesepakatan. Pengerjaan dilakukan melalui empat tahap yang jelas bersama Chesta Azka dan Zeeshan.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan berjarak dekat dengan wilayah Jurang Mangu, Pondok Aren. Diskusi rutin, pemetaan alur tata usaha, dan uji coba modul dilakukan secara online melalui WhatsApp dan video call agar tidak mengganggu jam layanan lembaga Anda.',
+      'Apabila pengurus yayasan atau pimpinan UMKM jasa memerlukan diskusi tatap muka di Tangerang Selatan untuk membedah alur administrasi, jadwal dapat disepakati bersama. Seluruh pengerjaan ditangani langsung oleh Chesta Azka dan Zeeshan dalam empat langkah jelas.',
     ],
     howWeWorkParagraphsEn: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang. All day-to-day communication for projects in Jurang Mangu runs online via WhatsApp and video call so you can stay focused on running your business.',
-      'Whenever an in-person discussion is helpful, meetings in the South Tangerang area can be scheduled by agreement. Every project follows four clear stages with Chesta Azka and Zeeshan.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang, close to Jurang Mangu and Pondok Aren. Regular scoping discussions, workflow reviews, and module tests run online via WhatsApp and video call without disrupting daily institutional operations.',
+      'Whenever foundation directors or service SME owners prefer an in-person scoping session in South Tangerang to map administrative procedures, meetings can be scheduled by agreement. Chesta Azka and Zeeshan lead every stage directly.',
     ],
     processStepsId: [
       {
         stepNumber: '1',
         title: 'Audit gratis (30 menit)',
         sentence:
-          'Kami memetakan kebutuhan halaman web atau titik kerja manual di usahamu di Jurang Mangu tanpa biaya awal.',
+          'Kami memetakan alur administrasi lembaga pendidikan, pesantren, atau UMKM jasa Anda di Jurang Mangu sebelum ada biaya apa pun.',
       },
       {
         stepNumber: '2',
         title: 'Rancang dan prototipe',
         sentence:
-          'Kamu meninjau struktur halaman, alur chat, atau tampilan sistem sebelum kami mulai menulis kode penuh.',
+          'Pengurus atau pimpinan usaha meninjau struktur menu, peran pengguna, dan alur tampilan sistem sebelum penulisan kode penuh.',
       },
       {
         stepNumber: '3',
         title: 'Bangun dan uji',
         sentence:
-          'Sistem dibangun dan diuji coba langsung di perangkat HP serta skenario operasional harianmu.',
+          'Sistem dibangun secara bertahap dan diuji langsung bersama staf tata usaha atau admin operasional pada perangkat harian mereka.',
       },
       {
         stepNumber: '4',
-        title: 'Rilis dan rawat',
+        title: 'Rilis dan pendampingan',
         sentence:
-          'Halaman atau aplikasi tayang di akun milikmu sendiri dan dipantau agar berjalan lancar.',
+          'Aplikasi dan website tayang di atas domain dan infrastruktur milik lembaga Anda sendiri lengkap dengan panduan penggunaan praktis.',
       },
     ],
     processStepsEn: [
@@ -842,71 +898,99 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
         stepNumber: '1',
         title: 'Free audit (30 minutes)',
         sentence:
-          'We map out your website needs or manual workflow bottlenecks in Jurang Mangu at no upfront cost.',
+          'We map your school, boarding school, or growing service SME administrative bottlenecks in Jurang Mangu at no upfront cost.',
       },
       {
         stepNumber: '2',
         title: 'Design and prototype',
         sentence:
-          'You review the page layout, chat flow, or system screens before full coding begins.',
+          'Administrators or business owners review module layouts, user roles, and workflow prototypes before full engineering begins.',
       },
       {
         stepNumber: '3',
         title: 'Build and test',
         sentence:
-          'The system is built and tested directly on mobile devices and against your daily operational scenarios.',
+          'The platform is built iteratively and validated directly with administrative staff across their daily desktop and mobile devices.',
       },
       {
         stepNumber: '4',
-        title: 'Launch and maintain',
+        title: 'Launch and handover',
         sentence:
-          'Your website or application goes live on your own accounts and is monitored for smooth operation.',
+          'Your website and administration system deploy on your institution’s own domain and accounts with clear handover documentation.',
       },
     ],
     servicesIntroId:
-      'Empat layanan yang tersedia untuk bisnis di Jurang Mangu, lengkap dengan halaman khusus pembuatan website dan AI agent di Jurang Mangu:',
+      'Empat layanan inti untuk lembaga pendidikan, pesantren, dan UMKM jasa bertumbuh di Jurang Mangu, lengkap dengan halaman khusus pembuatan website dan AI agent di Jurang Mangu:',
     servicesIntroEn:
-      'Four services available for businesses in Jurang Mangu, complete with dedicated Jurang Mangu pages for website development and AI agents:',
+      'Four core services built for schools, boarding schools, and growing service SMEs in Jurang Mangu, including dedicated Jurang Mangu website development and AI agent pages:',
     faqsId: [
       {
-        question: 'Berapa biaya awal untuk membuat website usaha di Jurang Mangu?',
+        question: 'Apakah CHESTAADOTCOM berpengalaman membangun sistem administrasi pesantren dan lembaga pendidikan di Jurang Mangu?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Angka pastinya kami sampaikan secara transparan setelah audit gratis 30 menit, sebelum kamu membayar apa pun.',
+          'Ya. Kami memiliki rekam jejak nyata membangun sistem administrasi pesantren (Proyek nyata · klien dirahasiakan) yang merapikan data santri, keuangan SPP, serta laporan harian pengurus. Panduan sistem internal dan website pesantren serta sekolah kami menjelaskan arsitektur bertahap agar staf tata usaha di Jurang Mangu mudah mengadopsinya tanpa kerumitan teknis.',
+        linkLabel: 'Baca panduan sistem & website pesantren/sekolah',
+        linkHref: '/id/blog/sistem-internal-dan-website-pesantren-sekolah',
       },
       {
-        question: 'Apakah AI agent bisa menyerahkan chat ke admin manusia kalau ada pertanyaan khusus?',
+        question: 'Bagaimana otomasi dokumen dan asisten AI membantu staf tata usaha atau UMKM jasa di Jurang Mangu?',
         answer:
-          'Ya, setiap AI agent yang kami bangun memiliki batas aturan yang jelas. Jika pelanggan menanyakan negosiasi harga khusus atau kondisi medis di luar aturan, agent langsung menyerahkan chat ke adminmu beserta ringkasannya.',
+          'Asisten AI berpagar aturan dan otomasi workflow membantu menyaring pertanyaan pendaftaran baru di WhatsApp, mengekstrak data formulir, serta menyusun draf rekap dengan tinjauan staf manusia sebelum disahkan. Pendekatan ini kami ulas lengkap pada panduan Internal AI otomasi administrasi dan SOP agar tim kecil di Jurang Mangu tetap akurat di musim sibuk.',
+        linkLabel: 'Pelajari panduan Internal AI & otomasi SOP',
+        linkHref: '/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis',
       },
       {
-        question: 'Bagaimana jika saya belum punya materi tulisan atau struktur halaman?',
+        question: 'Bagaimana skema biaya dan kualitas kecepatan website untuk lembaga maupun UMKM jasa di Jurang Mangu?',
         answer:
-          'Saat sesi audit dan tahap perancangan, kami membantu menyusun struktur halaman serta merapikan tulisan penawaran berdasarkan fakta layanan usahamu agar mudah dipahami calon pelanggan.',
+          'Setiap implementasi merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan. Seperti yang kami buktikan pada studi kasus Rumah Tropis di koridor Bintaro–Pondok Aren, website dibangun cepat di bawah 2 detik di ponsel dengan kepemilikan penuh atas domain yayasan atau perusahaan Anda.',
+        linkLabel: 'Lihat studi kasus Rumah Tropis',
+        linkHref: '/id/portfolio/rumah-tropis',
       },
     ],
     faqsEn: [
       {
-        question: 'What is the starting cost for a business website in Jurang Mangu?',
+        question: 'Does CHESTAADOTCOM have real experience building boarding school and school administration systems in Jurang Mangu?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. We share the exact figure transparently after the free 30-minute audit, before you pay anything.',
+          'Yes. We bring proven delivery experience building a boarding school administration system (Real project · client kept confidential) that organizes student records, tuition tracking, and daily administrative reporting. Our school and boarding school systems guide details how Jurang Mangu foundations adopt modular web software smoothly without burdening non-technical staff.',
+        linkLabel: 'Read our school & boarding school systems guide',
+        linkHref: '/en/blog/internal-systems-and-websites-for-schools',
       },
       {
-        question: 'Can the AI agent hand chats over to a human admin for special questions?',
+        question: 'How do document automation and AI assistants support foundation admins and service SMEs in Jurang Mangu?',
         answer:
-          'Yes, every AI agent we build operates within strict guardrails. If a customer asks for custom price negotiations or medical advice outside the rules, the agent immediately hands the chat to your admin with a clear summary.',
+          'Guardrailed AI assistants and workflow automation answer repetitive WhatsApp admissions inquiries, organize incoming registration forms, and prepare administrative recaps under human-in-the-loop review before approval. Explained in our Internal AI admin and SOP automation guide, this architecture keeps lean Jurang Mangu administrative teams fast and accurate during enrollment peaks.',
+        linkLabel: 'Read our Internal AI & SOP automation guide',
+        linkHref: '/en/blog/internal-ai-for-admin-invoice-and-sop-automation',
       },
       {
-        question: 'What if I do not have page copy or structure prepared yet?',
+        question: 'How are scope estimation and mobile website performance handled for institutions and service SMEs in Jurang Mangu?',
         answer:
-          'During the audit and design phase, we help structure the page and organize clear copy based on your actual service facts so prospective customers understand your offer right away.',
+          'All engagements are Tailored to Business Scale, with transparent modules and timelines scoped after a free 30-minute audit directly with Chesta Azka and Zeeshan. Mirroring our Rumah Tropis case study along the adjacent Bintaro corridor, every site loads under 2 seconds on mobile while keeping full domain ownership under your organization.',
+        linkLabel: 'Explore the Rumah Tropis case study',
+        linkHref: '/en/portfolio/rumah-tropis',
       },
     ],
-    ctaHeadingId: 'Mulai dengan audit gratis 30 menit untuk usahamu di Jurang Mangu',
-    ctaHeadingEn: 'Start with a free 30-minute audit for your business in Jurang Mangu',
+    ctaHeadingId: 'Mulai dengan audit gratis 30 menit untuk lembaga atau bisnis Anda di Jurang Mangu',
+    ctaHeadingEn: 'Start with a free 30-minute audit for your institution or business in Jurang Mangu',
     ctaBodyId:
-      'Ceritakan kebutuhan website atau otomasi alur kerja usahamu di Jurang Mangu lewat WhatsApp bersama Chesta Azka dan Zeeshan.',
+      'Hubungi kami lewat WhatsApp untuk memetakan sistem administrasi pesantren, website lembaga, atau otomasi kerja UMKM jasa Anda di Jurang Mangu.',
     ctaBodyEn:
-      'Share your website or workflow automation needs in Jurang Mangu via WhatsApp with Chesta Azka and Zeeshan.',
+      'Connect on WhatsApp to scope boarding school administration software, institutional websites, or workflow automation for your Jurang Mangu organization.',
+    localB2BContext: {
+      corridorFocusId:
+        'Koridor Pondok Aren–Jurang Mangu yang dihuni lembaga pendidikan, pondok pesantren, yayasan, serta UMKM jasa bertumbuh di perbatasan Bintaro',
+      corridorFocusEn:
+        'Pondok Aren–Jurang Mangu corridor home to schools, Islamic boarding schools (pesantren), educational foundations, and growing service SMEs bordering Bintaro',
+      industryScenarioId:
+        'Pengurus pesantren, sekolah swasta, dan UMKM jasa bertumbuh di Jurang Mangu memerlukan sistem administrasi terpusat yang menggantikan rekap kertas dan spreadsheet terpecah—termasuk pengelolaan data siswa/santri, pendaftaran PPDB/PSB, dan pembayaran SPP.',
+      industryScenarioEn:
+        'Boarding schools, private schools, and growing service SMEs in Jurang Mangu need centralized administration systems replacing fragile paper logs and scattered spreadsheets—covering student records, admissions intake, and tuition tracking.',
+      rumahTropisReferenceId:
+        'Selain rekam jejak sistem administrasi pesantren (Proyek nyata · klien dirahasiakan), standar arsitektur website sub-2 detik pada studi kasus Rumah Tropis (/id/portfolio/rumah-tropis) memastikan profil lembaga dan UMKM jasa di Jurang Mangu tampil cepat dan kredibel di ponsel.',
+      rumahTropisReferenceEn:
+        'Alongside our real boarding school administration system track record (Real project · client kept confidential), the sub-2-second web standard from our Rumah Tropis case study (/en/portfolio/rumah-tropis) ensures Jurang Mangu schools and service SMEs load rapidly on mobile.',
+      primaryCaseStudySlug: 'rumah-tropis',
+      recommendedServices: ['software-custom', 'pembuatan-website', 'otomasi-workflow'],
+    },
   },
 
   // 5. SERPONG (Kecamatan di Tangsel, Wave 1 Live)
@@ -923,145 +1007,145 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     hasServiceAreaPages: false,
     nearbySlugs: ['bsd-city', 'tangerang-selatan', 'alam-sutera', 'gading-serpong', 'pamulang'],
     factsSummaryId:
-      'Kecamatan di Kota Tangerang Selatan yang mencakup kawasan permukiman dan koridor komersial.',
+      'Kecamatan strategis di Tangerang Selatan dengan pusat pergudangan, distribusi rantai dingin, dapur produksi, dan fasilitas manufaktur skala menengah.',
     factsSummaryEn:
-      'A district in South Tangerang City covering residential neighborhoods and commercial corridors.',
+      'A strategic district in South Tangerang hosting warehousing hubs, cold-chain distribution centers, central production kitchens, and mid-scale manufacturing facilities.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow di Kecamatan Serpong, Tangerang Selatan. Website mulai Rp1.200.000.',
+      'Jasa software gudang, pelacakan suhu dan stok, website cepat, dan AI agent di Kecamatan Serpong, Tangerang Selatan. Solusi terukur sesuai skala bisnis.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and workflow automation in Serpong District, South Tangerang. Websites from IDR 1,200,000.',
+      'Warehouse and cold-chain tracking software, fast websites, and AI agents in Serpong District, South Tangerang. Tailored to business scale, free 30m audit.',
     quickSummaryId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di Kecamatan Serpong. Cocok bagi klinik, kafe dan restoran, kontraktor, properti, maupun jasa profesional. Harga website mulai Rp1.200.000, sedangkan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM membangun software pencatatan stok, pemantauan suhu penyimpanan, pelacakan barang rusak, website B2B cepat, dan otomasi operasional untuk pergudangan, distribusi rantai dingin, serta produksi skala menengah di Kecamatan Serpong. Berpengalaman pada proyek nyata pencatatan suhu dan stok (Proyek nyata · klien dirahasiakan), seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis.',
     quickSummaryEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang and delivers website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Serpong District. Tailored for clinics, cafes and restaurants, contractors, property agencies, and professional services. Websites start at IDR 1,200,000, with systems quoted after a free audit.',
+      'CHESTAADOTCOM builds inventory software, cold-storage temperature monitoring, defect tracking apps, fast B2B websites, and workflow automation for warehousing, cold-chain distribution, and mid-scale production in Serpong District. Proven through real stock and temperature tracking delivery (Real project · client kept confidential), every solution is Tailored to Business Scale.',
     cekCepatId: {
       cocokKalau:
-        'Bisnismu di Kecamatan Serpong ingin tampil jelas saat dicari warga di HP, membalas chat reservasi di luar jam kerja, atau merapikan pencatatan stok dan proyek.',
+        'Gudang, distribusi rantai dingin, dapur produksi, atau pabrik skala menengah Anda di Serpong sering mengalami selisih stok, pencatatan suhu manual di kertas, dan laporan barang rusak yang terlambat.',
       mulaiDari:
-        'Audit gratis 30 menit untuk memetakan halaman web atau proses operasional yang paling butuh dirapikan terlebih dahulu.',
+        'Audit gratis 30 menit untuk memetakan titik serah terima gudang, log suhu cold storage, dan pencatatan reject harian tim operasional Anda.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai kompleksitas fitur dan integrasi sistem.',
+        'Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit sesuai jumlah gudang, modul pencatatan, dan integrasi laporan.',
     },
     cekCepatEn: {
       cocokKalau:
-        'Your business in Serpong District wants to appear clearly on mobile searches, reply to after-hours booking chats, or organize inventory and project records.',
+        'Your warehouse, cold-chain distributor, central kitchen, or mid-scale production unit in Serpong struggles with stock discrepancies, paper temperature clipboards, and delayed defect reports.',
       mulaiDari:
-        'A free 30-minute audit to map out the webpage or operational workflow that needs attention first.',
+        'A free 30-minute audit to inspect warehouse handoffs, cold-storage temperature logs, and daily spoilage or reject recording workflows.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on feature complexity and system integrations.',
+        'Tailored to Business Scale, scoped after a free 30-minute audit based on facility count, tracking modules, and reporting integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Serpong butuh ini',
     whyNeedHeadingEn: 'Why businesses in Serpong need this',
     whyNeedParagraphsId: [
-      'Serpong merupakan kecamatan di Kota Tangerang Selatan yang mencakup kawasan permukiman serta koridor komersial yang aktif. Di wilayah Kecamatan Serpong ini, umumnya beroperasi berbagai usaha seperti klinik, kafe dan restoran, kontraktor, agen properti, bimbel, toko online, dan jasa profesional yang melayani kebutuhan harian warga maupun pelaku bisnis.',
-      'Pelanggan di Serpong biasanya mencari penyedia layanan lewat ponsel dan mengharapkan informasi yang ringkas: apa saja cakupan jasanya, berapa kisaran harganya, dan bagaimana cara memesan jadwal. Apabila sebuah usaha hanya mengandalkan unggahan media sosial yang tertumpuk tanpa halaman web yang terstruktur, calon pelanggan umumnya kesulitan menemukan informasi penting.',
-      'Pada saat yang sama, tim operasional di Serpong biasanya harus mengelola komunikasi pelanggan di WhatsApp sambil mengurus jadwal lapangan atau ketersediaan barang. Membangun AI agent, software pencatatan custom, atau otomasi workflow membantu tim menyatukan data pesanan dan jadwal di satu alur yang rapi.',
+      'Kecamatan Serpong di Tangerang Selatan menjadi simpul penting bagi pergudangan komersial, distribusi bahan pangan rantai dingin (cold chain), dapur produksi terpusat, serta fasilitas produksi skala menengah yang memasok Jabodetabek. Dalam operasional berkecepatan tinggi seperti ini, akurasi pencatatan barang masuk-keluar dan kepatuhan suhu penyimpanan menentukan margin keuntungan setiap pekan.',
+      'Melalui pengalaman proyek nyata kami membangun sistem pencatatan suhu penyimpanan, pembukuan stok, dan pelacakan barang gagal (Proyek nyata · klien dirahasiakan), kami melihat langsung bagaimana lembar kertas di pintu chiller dan rekap manual di akhir shift memicu kehilangan jejak lot barang rusak (spoilage/reject). Tanpa pencatatan mobile real-time, manajer gudang baru mengetahui selisih inventaris setelah barang tidak lagi layak kirim.',
+      'Dengan membangun software operasional kustom yang dapat diinput langsung dari ponsel operator gudang, disertai website katalog B2B berkecepatan sub-2 detik dan otomasi peringatan stok menipis ke WhatsApp pimpinan, perusahaan distribusi dan produksi di Serpong memperoleh kendali penuh atas kualitas barang dan efisiensi biaya.',
     ],
     whyNeedParagraphsEn: [
-      'Serpong is a district in South Tangerang City encompassing active residential neighborhoods and commercial corridors. Across Serpong District, businesses commonly include clinics, cafes and restaurants, contractors, property agencies, tutoring centers, online shops, and professional services serving daily resident and commercial needs.',
-      'Customers in Serpong typically search for service providers on their phones and expect concise details: what the service covers, starting price ranges, and how to book. When a business relies solely on buried social media posts without a structured website, prospective customers usually struggle to find key information.',
-      'At the same time, operational teams in Serpong typically juggle WhatsApp customer inquiries while coordinating field schedules or stock availability. Building an AI agent, custom tracking software, or workflow automation helps unify order data and schedules into one reliable flow.',
+      'Serpong District in South Tangerang serves as a vital hub for commercial warehousing, cold-chain food distribution, central production kitchens, and mid-scale manufacturing supplying Greater Jakarta. In high-throughput operations like these, inbound-outbound stock precision and storage temperature compliance directly protect weekly operating margins.',
+      'Through our real project experience delivering a storage temperature, stock bookkeeping, and defective-goods tracking system (Real project · client kept confidential), we observed firsthand how clipboard sheets on chiller doors and end-of-shift manual recaps obscure spoilage causes. Without real-time mobile logging, warehouse managers discover inventory shrinkage only after batches become unsellable.',
+      'By deploying custom operational web apps built for warehouse staff smartphones alongside sub-2-second B2B catalog websites and automated WhatsApp low-stock or temperature-breach alerts, distribution and production companies in Serpong gain tight control over quality and margin leakage.',
     ],
     typicalBusinessMixId: [
-      'Klinik kesehatan dan perawatan di sepanjang koridor komersial Serpong',
-      'Kafe, restoran, dan usaha kuliner yang melayani makan di tempat maupun pesanan antar',
-      'Kontraktor, bengkel interior, dan agen properti di kawasan permukiman Serpong',
-      'Jasa profesional, bimbel, dan toko online yang beroperasi di wilayah Serpong',
+      'Pusat pergudangan komersial, logistik barang konsumsi, dan distributor B2B di Kecamatan Serpong',
+      'Distributor makanan beku, daging, bahan baku segar, dan operasional rantai dingin (cold chain)',
+      'Dapur produksi terpusat (central kitchen) dan fasilitas manufaktur atau perakitan skala menengah',
+      'Pemasok bahan bangunan, bengkel fabrikasi, dan kontraktor komersial di koridor Serpong',
     ],
     typicalBusinessMixEn: [
-      'Health and care clinics along Serpong commercial corridors',
-      'Cafes, restaurants, and food businesses serving dine-in and delivery orders',
-      'Contractors, interior workshops, and property agencies across Serpong neighborhoods',
-      'Professional services, tutoring centers, and online shops operating in Serpong',
+      'Commercial warehouses, FMCG logistics depots, and B2B distributors in Serpong District',
+      'Frozen food, fresh ingredient, and temperature-controlled cold-chain distributors',
+      'Central production kitchens and mid-scale manufacturing or assembly facilities',
+      'Building supply wholesalers, fabrication workshops, and commercial contractors along Serpong',
     ],
     scenarios: [
-      {
-        serviceSlug: 'pembuatan-website',
-        serviceLabelId: 'Pembuatan Website',
-        serviceLabelEn: 'Website Development',
-        titleId: 'Website katalog layanan dan booking survei untuk kontraktor interior',
-        titleEn: 'Service catalog and survey booking website for an interior contractor',
-        businessTypeId: 'Kontraktor di Kecamatan Serpong',
-        businessTypeEn: 'Contractor in Serpong District',
-        narrativeId:
-          'Calon klien yang baru membeli atau merenovasi hunian di Serpong umumnya ingin melihat tahapan pengerjaan, jenis material, dan cara pengajuan survei. Kami membuat website cepat dibuka di HP yang menampilkan alur kerja kontraktor serta tombol WhatsApp dengan pesan terformat.',
-        narrativeEn:
-          'Prospective clients renovating homes in Serpong usually want to see work stages, material options, and how to request a site survey. We build a fast mobile website presenting the contractor’s process and a pre-filled WhatsApp inquiry button.',
-      },
-      {
-        serviceSlug: 'ai-agent',
-        serviceLabelId: 'AI Agent',
-        serviceLabelEn: 'AI Agent',
-        titleId: 'Asisten WhatsApp untuk penjadwalan konsultasi jasa profesional',
-        titleEn: 'WhatsApp assistant for professional service consultation scheduling',
-        businessTypeId: 'Jasa profesional di Serpong',
-        businessTypeEn: 'Professional service firm in Serpong',
-        narrativeId:
-          'Kantor konsultan dan jasa profesional sering menerima pertanyaan awal di luar jam kantor. AI agent menanyakan kebutuhan dasar calon klien, memeriksa slot kosong di kalender konsultan, mengunci jadwal pertemuan online atau tatap muka, dan mengirim ringkasannya ke tim.',
-        narrativeEn:
-          'Consulting and professional service offices frequently receive initial inquiries outside business hours. An AI agent gathers baseline client needs, checks open calendar slots, locks in an online or in-person meeting, and sends a summary to the team.',
-      },
       {
         serviceSlug: 'software-custom',
         serviceLabelId: 'Software Custom',
         serviceLabelEn: 'Custom Software',
-        titleId: 'Sistem pencatatan stok bahan baku dan pengeluaran dapur untuk kafe',
-        titleEn: 'Raw ingredient inventory and kitchen expense system for a cafe',
-        businessTypeId: 'Kafe dan restoran di Serpong',
-        businessTypeEn: 'Cafe and restaurant in Serpong',
+        titleId: 'Aplikasi pencatatan suhu cold storage, mutasi stok, dan barang rusak dari HP',
+        titleEn: 'Mobile web app for cold-storage temperature logs, stock movement, and defect tracking',
+        businessTypeId: 'Pergudangan & distribusi rantai dingin di Serpong',
+        businessTypeEn: 'Warehousing & cold-chain distribution in Serpong',
         narrativeId:
-          'Selisih stok bahan baku harian sering baru ketahuan di akhir bulan ketika rekap masih dicatat di kertas. Kami merancang aplikasi web ringan agar staf dapur mencatat pemakaian bahan dari HP setiap tutup operasional dan pemilik melihat peringatan stok menipis.',
+          'Berbekal pengalaman proyek nyata kami (Proyek nyata · klien dirahasiakan), kami membangun web app operasional tempat operator gudang mencatat pembacaan suhu chiller/freezer, mutasi stok masuk-keluar, serta foto bukti barang rusak per batch langsung dari ponsel sehingga manajemen segera mendeteksi penyimpangan kualitas.',
         narrativeEn:
-          'Daily ingredient discrepancies often go unnoticed until month-end when logs are kept on paper. We build a lightweight web app so kitchen staff log ingredient usage from their phones at closing and owners receive low-stock alerts.',
+          'Built on our proven real-world delivery (Real project · client kept confidential), we engineer an operational web app where warehouse operators log chiller temperatures, inbound-outbound stock batches, and defective-item photo proofs straight from mobile devices so managers catch quality deviations immediately.',
       },
       {
         serviceSlug: 'otomasi-workflow',
         serviceLabelId: 'Otomasi Workflow',
         serviceLabelEn: 'Workflow Automation',
-        titleId: 'Otomasi pengingat kontrol ulang pasien dan rekap kunjungan klinik',
-        titleEn: 'Automated patient follow-up reminders and clinic visit summaries',
-        businessTypeId: 'Klinik di kawasan permukiman Serpong',
-        businessTypeEn: 'Clinic in a Serpong residential area',
+        titleId: 'Otomasi peringatan suhu abnormal, stok minimum, dan rekap surat jalan harian',
+        titleEn: 'Automated temperature alerts, reorder threshold triggers, and daily dispatch recaps',
+        businessTypeId: 'Distribusi & produksi skala menengah di Serpong',
+        businessTypeEn: 'Distribution & mid-scale production in Serpong',
         narrativeId:
-          'Admin klinik biasanya harus memeriksa daftar pasien minggu lalu satu per satu untuk mengingatkan jadwal kontrol berikutnya. Dengan otomasi workflow, sistem membaca tanggal kontrol dari tabel rekam jadwal lalu mengirim pesan pengingat WhatsApp secara terjadwal.',
+          'Ketika suhu ruang dingin melewati ambang aman atau bahan baku produksi menyentuh batas minimum, penundaan laporan manual berisiko merusak seluruh batch. Otomasi workflow mengirim peringatan instan ke WhatsApp kepala gudang sekaligus merekap daftar surat jalan harian ke lembar keuangan tanpa input ulang.',
         narrativeEn:
-          'Clinic admins usually review last week’s patient list manually to send follow-up visit reminders. With workflow automation, the system reads follow-up dates from the schedule table and sends scheduled WhatsApp reminders automatically.',
+          'When cold-room temperatures drift beyond safe limits or production stock hits reorder thresholds, delayed manual alerts risk spoiling entire batches. Workflow automation sends instant WhatsApp alerts to warehouse leads and compiles daily delivery-note summaries directly into finance sheets.',
+      },
+      {
+        serviceSlug: 'pembuatan-website',
+        serviceLabelId: 'Pembuatan Website',
+        serviceLabelEn: 'Website Development',
+        titleId: 'Website katalog produk B2B dan permintaan kuotasi grosir sub-2 detik',
+        titleEn: 'Sub-2-second B2B product catalog and wholesale quotation request website',
+        businessTypeId: 'Distributor & manufaktur skala menengah di Serpong',
+        businessTypeEn: 'Distributor & mid-scale manufacturer in Serpong',
+        narrativeId:
+          'Tim pengadaan restoran, hotel, atau proyek konstruksi perlu melihat spesifikasi kemasan, kapasitas pasokan, serta sertifikasi mutu secara instan sebelum meminta penawaran. Kami membangun website katalog B2B berkecepatan di bawah 2 detik yang mengarahkan permintaan RFQ langsung ke tim sales Anda melalui WhatsApp resmi.',
+        narrativeEn:
+          'Procurement teams for hotels, restaurants, and contractors need immediate access to pack specs, supply capacity, and quality certifications before requesting quotes. We build sub-2-second B2B catalog sites that route structured RFQ inquiries directly to your sales desk on official WhatsApp.',
+      },
+      {
+        serviceSlug: 'ai-agent',
+        serviceLabelId: 'AI Agent',
+        serviceLabelEn: 'AI Agent',
+        titleId: 'Asisten WhatsApp cek status pengiriman, MOQ, dan katalog grosir 24/7',
+        titleEn: '24/7 WhatsApp assistant for delivery status, MOQ checks, and wholesale inquiries',
+        businessTypeId: 'Distributor B2B & pemasok produksi di Serpong',
+        businessTypeEn: 'B2B distributor & production supplier in Serpong',
+        narrativeId:
+          'Admin distribusi di Serpong kerap kewalahan menjawab pesan berulang pelanggan toko mengenai batas pesanan minimum (MOQ), jadwal kirim rute harian, dan ketersediaan SKU. AI agent WhatsApp membaca daftar stok terkini sesuai batas aturan resmi dan meneruskan permintaan harga kontrak khusus kepada staf penjualan Anda.',
+        narrativeEn:
+          'Distribution admins in Serpong routinely field repetitive buyer chats about minimum order quantities (MOQ), route schedules, and SKU stock. A WhatsApp AI agent checks approved inventory tables under strict rules and routes custom contract pricing directly to your sales representatives.',
       },
     ],
     howWeWorkHeadingId: 'Cara kami bekerja dengan klien di Serpong',
     howWeWorkHeadingEn: 'How we work with clients in Serpong',
     howWeWorkParagraphsId: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan—tepat di wilayah Serpong. Koordinasi harian seperti diskusi rancangan, pengiriman materi, dan pengujian sistem berjalan secara online lewat WhatsApp dan video call.',
-      'Pertemuan tatap muka di area Serpong dan Tangerang Selatan juga dapat dijadwalkan sesuai kesepakatan bersama. Setiap proyek ditangani langsung oleh Chesta Azka dan Zeeshan melalui empat langkah berikut.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan—berada langsung di wilayah Serpong. Koordinasi pemetaan SOP gudang, tinjauan prototipe, dan pengujian aplikasi operasional berjalan efektif via WhatsApp dan video call.',
+      'Untuk peninjauan alur kerja operasional secara langsung di area Serpong dan Tangerang Selatan, pertemuan tatap muka dapat dijadwalkan sesuai kesepakatan bersama. Seluruh pengerjaan dipimpin langsung oleh Chesta Azka dan Zeeshan dalam empat tahapan terstruktur.',
     ],
     howWeWorkParagraphsEn: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang—right within the Serpong area. Daily coordination such as design discussions, content handoffs, and system testing runs online via WhatsApp and video call.',
-      'In-person meetings in Serpong and across South Tangerang can also be scheduled by agreement. Every project is handled directly by Chesta Azka and Zeeshan through four clear steps.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang—right inside the Serpong corridor. Warehouse SOP mapping, prototype walkthroughs, and operational app tests run efficiently over WhatsApp and video call.',
+      'For on-site operational workflow reviews in Serpong and South Tangerang, in-person sessions can be scheduled by agreement. Chesta Azka and Zeeshan lead every delivery stage across four clear milestones.',
     ],
     processStepsId: [
       {
         stepNumber: '1',
         title: 'Audit gratis (30 menit)',
         sentence:
-          'Kami memetakan kebutuhan website atau alur operasional bisnismu di Serpong sebelum kamu mengeluarkan biaya.',
+          'Kami membedah alur pencatatan stok, log suhu penyimpanan, pelacakan barang rusak, atau kebutuhan katalog B2B Anda di Serpong tanpa biaya awal.',
       },
       {
         stepNumber: '2',
         title: 'Rancang dan prototipe',
         sentence:
-          'Kamu memeriksa rancangan tampilan halaman atau alur kerja sistem sebelum tahap pembangunan penuh.',
+          'Manajemen dan kepala gudang meninjau skema input mobile, batas hak akses, serta format laporan sebelum pembangunan sistem dimulai.',
       },
       {
         stepNumber: '3',
         title: 'Bangun dan uji',
         sentence:
-          'Halaman atau aplikasi dibangun dan diuji langsung di HP serta skenario kerja timmu sehari-hari.',
+          'Aplikasi dibangun secara bertahap dan diuji langsung di lantai gudang atau ruang produksi bersama operator menggunakan ponsel harian.',
       },
       {
         stepNumber: '4',
-        title: 'Rilis dan rawat',
+        title: 'Rilis dan serah terima',
         sentence:
-          'Sistem tayang di atas domain dan akun milikmu sendiri, disertai opsi pemantauan berkala.',
+          'Sistem tayang penuh di atas infrastruktur dan domain milik perusahaan Anda sendiri disertai panduan operasional serta opsi perawatan berkala.',
       },
     ],
     processStepsEn: [
@@ -1069,71 +1153,99 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
         stepNumber: '1',
         title: 'Free audit (30 minutes)',
         sentence:
-          'We map out your website or operational workflow needs in Serpong before you spend anything.',
+          'We diagnose stock logging, cold-storage temperature checks, defect tracking, or B2B catalog gaps in Serpong at no upfront cost.',
       },
       {
         stepNumber: '2',
         title: 'Design and prototype',
         sentence:
-          'You review the page layout or system workflow design before full development begins.',
+          'Management and warehouse leads review mobile entry screens, role permissions, and reporting outputs before engineering starts.',
       },
       {
         stepNumber: '3',
         title: 'Build and test',
         sentence:
-          'The website or application is built and tested on mobile phones and against your daily team scenarios.',
+          'The web app is built iteratively and tested directly on the warehouse or production floor with operators on everyday smartphones.',
       },
       {
         stepNumber: '4',
-        title: 'Launch and maintain',
+        title: 'Launch and handover',
         sentence:
-          'The system launches on your own domain and accounts, with optional ongoing monitoring.',
+          'The system deploys on your company’s own accounts and domain complete with operator guides and optional ongoing maintenance.',
       },
     ],
     servicesIntroId:
-      'Empat layanan utama yang dapat disesuaikan dengan kebutuhan bisnis di Kecamatan Serpong:',
+      'Empat layanan utama yang dirancang untuk memperkuat kendali operasional pergudangan, rantai dingin, dan produksi skala menengah di Kecamatan Serpong:',
     servicesIntroEn:
-      'Four core services tailored to the needs of businesses in Serpong District:',
+      'Four core services engineered to strengthen warehousing, cold-chain distribution, and mid-scale production control in Serpong District:',
     faqsId: [
       {
-        question: 'Apakah lokasi CHESTAADOTCOM dekat dengan Kecamatan Serpong?',
+        question: 'Apakah CHESTAADOTCOM berpengalaman membangun sistem pelacakan suhu, stok, dan barang rusak untuk gudang di Serpong?',
         answer:
-          'Ya, kami berbasis di BSD, Tangerang Selatan. Komunikasi harian dilakukan secara online via WhatsApp dan video call, dan kita bisa menjadwalkan pertemuan tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+          'Ya. Kami memiliki rekam jejak pengiriman nyata untuk sistem web mobile-first pencatatan suhu cold-storage, pembukuan stok, dan pelacakan barang gagal (Proyek nyata · klien dirahasiakan). Anda dapat meninjau arsitektur teknis serta empat masalah operasional yang kami selesaikan pada halaman proyek nyata NDA kami untuk membantu tim gudang rantai dingin di Serpong beralih dari kertas ke ponsel secara mulus.',
+        linkLabel: 'Lihat detail proyek nyata (NDA) suhu, stok & barang gagal',
+        linkHref: '/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman',
       },
       {
-        question: 'Apakah saya bisa memesan pembuatan website dulu lalu menambah AI agent belakangan?',
+        question: 'Bagaimana direksi di Serpong memantau laporan harian gudang dan produksi tanpa menunggu rekap akhir pekan?',
         answer:
-          'Tentu bisa. Banyak pelaku usaha memulai dari website mulai Rp1.200.000 agar informasi layanan rapi terlebih dahulu, lalu menambahkan AI agent atau otomasi setelah alur chat pelanggannya semakin ramai.',
+          'Melalui modul laporan operasional mobile-first, setiap data mutasi stok, pembacaan chiller, dan angka reject yang diinput staf langsung tampil sebagai ringkasan eksekutif di ponsel direksi. Pola pelaporan ini dijelaskan pada panduan dashboard operasional dari HP kami, membantu perusahaan produksi di Serpong mengambil tindakan korektif pada hari yang sama.',
+        linkLabel: 'Pelajari panduan dashboard operasional dari HP',
+        linkHref: '/id/blog/dashboard-pantau-operasional-bisnis-dari-hp',
       },
       {
-        question: 'Kapan saya mengetahui rincian biaya pasti untuk pembuatan sistem?',
+        question: 'Bagaimana skema estimasi biaya dan standar kecepatan katalog B2B untuk distributor di Serpong?',
         answer:
-          'Kamu menerima rincian biaya dan cakupan kerja secara tertulis setelah sesi audit gratis 30 menit selesai, sebelum kamu membayar atau menyepakati proyek apa pun.',
+          'Seluruh pengerjaan merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan. Selain sistem gudang, kami menerapkan arsitektur web sub-2 detik sebagaimana studi kasus Rumah Tropis agar katalog produk distributor B2B di Serpong cepat dibuka oleh tim pengadaan lewat jaringan seluler.',
+        linkLabel: 'Lihat studi kasus Rumah Tropis',
+        linkHref: '/id/portfolio/rumah-tropis',
       },
     ],
     faqsEn: [
       {
-        question: 'Is CHESTAADOTCOM located close to Serpong District?',
+        question: 'Does CHESTAADOTCOM have proven experience building temperature, stock, and defect tracking software in Serpong?',
         answer:
-          'Yes, we are based in BSD, South Tangerang. Daily communication runs online via WhatsApp and video call, and we can schedule in-person meetings in the South Tangerang area by agreement.',
+          'Yes. We have delivered a real mobile-first web application covering cold-storage temperature monitoring, batch stock bookkeeping, and defective-goods tracking (Real project · client kept confidential). You can inspect the NDA-safe architecture and four solved bottlenecks on our real project detail page to see how Serpong cold-chain and warehouse teams replace paper clipboards with smartphone logging.',
+        linkLabel: 'View the confidential real project (NDA) overview',
+        linkHref: '/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking',
       },
       {
-        question: 'Can I start with a website first and add an AI agent later?',
+        question: 'How can Serpong warehouse and production directors track daily operations without waiting for weekly recaps?',
         answer:
-          'Certainly. Many business owners start with a website from IDR 1,200,000 to organize their service information first, then add an AI agent or workflow automation once customer chat volume grows.',
+          'Through a mobile-first operational dashboard, every stock movement, chiller reading, and reject photo logged by floor operators appears instantly as a concise executive summary on management smartphones. Explained in our mobile operations reporting guide, this real-time visibility enables Serpong production leaders to fix anomalies the very same shift.',
+        linkLabel: 'Explore our mobile operations reporting guide',
+        linkHref: '/en/blog/track-daily-business-operations-and-reports-on-mobile',
       },
       {
-        question: 'When will I know the exact cost for building a custom system?',
+        question: 'How are custom software scope and B2B catalog web speed structured for Serpong distributors?',
         answer:
-          'You receive a written breakdown of pricing and scope right after the free 30-minute audit session, before you pay or commit to anything.',
+          'All builds are Tailored to Business Scale, with exact modules, milestones, and deliverables scoped after a free 30-minute audit with Chesta Azka and Zeeshan. Beyond warehouse software, we apply the sub-2-second architecture proven in our Rumah Tropis case study so Serpong B2B distributor catalogs open instantaneously for procurement buyers on mobile.',
+        linkLabel: 'View the Rumah Tropis case study',
+        linkHref: '/en/portfolio/rumah-tropis',
       },
     ],
-    ctaHeadingId: 'Mulai dari audit gratis 30 menit untuk bisnismu di Serpong',
-    ctaHeadingEn: 'Start with a free 30-minute audit for your business in Serpong',
+    ctaHeadingId: 'Mulai dengan audit gratis 30 menit untuk gudang atau operasional Anda di Serpong',
+    ctaHeadingEn: 'Start with a free 30-minute audit for your Serpong warehouse or production team',
     ctaBodyId:
-      'Hubungi kami lewat WhatsApp untuk membedah kebutuhan website, AI agent, atau sistem operasional usahamu di Serpong.',
+      'Hubungi kami lewat WhatsApp untuk memetakan software pencatatan stok dan suhu, pelacakan barang rusak, atau katalog B2B perusahaan Anda di Serpong.',
     ctaBodyEn:
-      'Contact us on WhatsApp to review your website, AI agent, or operational system needs in Serpong.',
+      'Message us on WhatsApp to scope inventory and temperature tracking software, defect logging, or a B2B catalog website for your Serpong operation.',
+    localB2BContext: {
+      corridorFocusId:
+        'Pusat pergudangan komersial, distribusi rantai dingin (cold chain), dapur produksi terpusat, dan fasilitas manufaktur skala menengah di Kecamatan Serpong',
+      corridorFocusEn:
+        'Commercial warehousing hubs, cold-chain distribution depots, central production kitchens, and mid-scale manufacturing facilities in Serpong District',
+      industryScenarioId:
+        'Operator gudang, distributor bahan pangan rantai dingin, dan unit produksi di Serpong menghadapi kebocoran margin akibat pencatatan suhu chiller manual, selisih stok antar-shift, serta keterlambatan laporan barang gagal (spoilage/reject).',
+      industryScenarioEn:
+        'Warehouse operators, cold-chain food distributors, and mid-scale production units in Serpong face margin leakage caused by manual chiller paper logs, shift stock discrepancies, and delayed defective-goods (spoilage/reject) reports.',
+      rumahTropisReferenceId:
+        'Didukung pengalaman proyek nyata sistem pencatatan suhu, stok, dan barang rusak (Proyek nyata · klien dirahasiakan) serta standar kecepatan web sub-2 detik pada studi kasus Rumah Tropis (/id/portfolio/rumah-tropis) untuk katalog distributor B2B di Serpong.',
+      rumahTropisReferenceEn:
+        'Backed by real project experience building storage temperature, stock, and defect tracking software (Real project · client kept confidential) plus the sub-2-second catalog web standard from our Rumah Tropis case study (/en/portfolio/rumah-tropis).',
+      primaryCaseStudySlug: 'rumah-tropis',
+      recommendedServices: ['software-custom', 'otomasi-workflow', 'pembuatan-website'],
+    },
   },
 
   // 6. CIPUTAT (Kecamatan di Tangsel, Wave 1 Live)
@@ -1154,20 +1266,20 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'A district in South Tangerang City with residential neighborhoods and daily local businesses.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Kecamatan Ciputat, Tangerang Selatan. Website mulai Rp1.200.000.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Kecamatan Ciputat, Tangerang Selatan. Solusi sesuai skala bisnis.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and business automation in Ciputat District, South Tangerang. Websites from IDR 1,200,000.',
+      'Website development, WhatsApp AI agents, custom software, and business automation in Ciputat District, South Tangerang. Websites for your business.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kecamatan Ciputat, Tangerang Selatan. Dirancang bagi klinik, kafe dan restoran, kos-kosan, bimbel, toko online, maupun kontraktor. Website mulai Rp1.200.000, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kecamatan Ciputat, Tangerang Selatan. Dirancang bagi klinik, kafe dan restoran, kos-kosan, bimbel, toko online, maupun kontraktor. Solusi sesuai skala bisnis, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Ciputat District, South Tangerang. Built for clinics, cafes and restaurants, boarding houses, tutoring centers, online shops, and contractors. Websites start at IDR 1,200,000, with systems quoted after a free audit.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Ciputat District, South Tangerang. Built for clinics, cafes and restaurants, boarding houses, tutoring centers, online shops, and contractors. Solutions fit your business scale, with systems quoted after a free audit.',
     cekCepatId: {
       cocokKalau:
         'Usahamu di Kecamatan Ciputat ingin mempermudah pelanggan mengecek layanan lewat HP, menanggapi chat WhatsApp dengan cepat, atau merapikan pembukuan pesanan harian.',
       mulaiDari:
         'Audit gratis 30 menit untuk melihat halaman atau alur kerja yang ada saat ini sebelum kamu memutuskan langkah berikutnya.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai kebutuhan halaman, tool, dan aturan bisnis.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai kebutuhan halaman, tool, dan aturan bisnis.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -1175,7 +1287,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to inspect your current pages or workflow before you decide on the next step.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on pages, tools, and business rules.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on pages, tools, and business rules.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Ciputat butuh ini',
     whyNeedHeadingEn: 'Why businesses in Ciputat need this',
@@ -1330,7 +1442,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan landing page untuk usaha di Ciputat?',
         answer:
-          'Landing page mulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur yang dibutuhkan. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis.',
+          'Landing page sesuai skala bisnis Anda tergantung kompleksitas halaman dan fitur yang dibutuhkan. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis.',
       },
       {
         question: 'Apakah komunikasi pengerjaan harus selalu tatap muka?',
@@ -1347,7 +1459,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       {
         question: 'How much does a landing page cost for a business in Ciputat?',
         answer:
-          'A landing page starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free audit.',
+          'A landing page is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free audit.',
       },
       {
         question: 'Does project communication always require in-person meetings?',
@@ -1381,20 +1493,20 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'A district in South Tangerang City covering residential neighborhoods and commercial corridors.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Pondok Aren, Tangerang Selatan. Mulai Rp1.200.000, audit gratis.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Pondok Aren, Tangerang Selatan. Solusi B2B & UMKM, audit gratis.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and business automation in Pondok Aren, South Tangerang. From IDR 1.2M, free 30m audit.',
+      'Website development, WhatsApp AI agents, custom software, and business automation in Pondok Aren, South Tangerang. Scoped to scale, free 30-min audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di Kecamatan Pondok Aren, Tangerang Selatan. Cocok bagi klinik, kafe dan restoran, kontraktor, bimbel, properti, maupun jasa profesional. Website mulai Rp1.200.000, sedangkan sistem dan otomasi dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di Kecamatan Pondok Aren, Tangerang Selatan. Cocok bagi klinik, kafe dan restoran, kontraktor, bimbel, properti, maupun jasa profesional. Solusi sesuai skala bisnis, sedangkan sistem dan otomasi dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Pondok Aren District, South Tangerang. Built for clinics, cafes and restaurants, contractors, tutoring centers, property agencies, and professional services. Websites start at IDR 1,200,000, with systems quoted after a free audit.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Pondok Aren District, South Tangerang. Built for clinics, cafes and restaurants, contractors, tutoring centers, property agencies, and professional services. Solutions fit your business scale, with systems quoted after a free audit.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di Kecamatan Pondok Aren ingin punya halaman web yang cepat dibuka di HP, menangani chat reservasi di luar jam kerja, atau merapikan pencatatan tim.',
       mulaiDari:
         'Audit gratis 30 menit untuk memeriksa halaman web atau alur operasional bisnismu sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai cakupan halaman, integrasi tool, dan aturan bisnis.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai cakupan halaman, integrasi tool, dan aturan bisnis.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -1402,7 +1514,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to review your current website or operational flow before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page scope, tool integrations, and business rules.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page scope, tool integrations, and business rules.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Pondok Aren butuh ini',
     whyNeedHeadingEn: 'Why businesses in Pondok Aren need this',
@@ -1557,7 +1669,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya awal untuk membuat website usaha di Pondok Aren?',
         answer:
-          'Pembuatan website dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Layanan AI agent, software custom, dan otomasi workflow dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Layanan AI agent, software custom, dan otomasi workflow dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Apakah data pelanggan yang masuk lewat website atau AI agent aman?',
@@ -1574,7 +1686,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       {
         question: 'What is the starting cost for a business website in Pondok Aren?',
         answer:
-          'Website development starts at IDR 1,200,000 depending on page and feature complexity. AI agents, custom software, and workflow automation are quoted after the free 30-minute audit.',
+          'Website development is scoped to your scale depending on page and feature complexity. AI agents, custom software, and workflow automation are quoted after the free 30-minute audit.',
       },
       {
         question: 'Is customer data collected through the website or AI agent kept secure?',

@@ -348,7 +348,7 @@ function PackageFinder({ locale }: { locale: 'id' | 'en' }) {
                 htmlFor="estimator-extra-pages"
                 className="block text-[13.5px] font-semibold text-[#17122B] mb-1.5"
               >
-                {isEn ? 'Additional Web Pages (+Rp450k/page)' : 'Tambahan Halaman (+Rp450rb/hal)'}
+                {isEn ? 'Additional Web Pages (Scoped per page)' : 'Tambahan Halaman (Sesuai cakupan halaman)'}
               </label>
               <select
                 id="estimator-extra-pages"
@@ -486,12 +486,12 @@ export default function PricingPage() {
   const softwarePrice = formatCurrency(software.from, locale);
 
   const pageTitle = isEn
-    ? 'Website & AI Agent Pricing | CHESTAADOTCOM'
-    : 'Harga Jasa Website dan AI Agent | CHESTAADOTCOM';
+    ? 'Website & AI Agent Scope & Packages | CHESTAADOTCOM'
+    : 'Estimasi Ruang Lingkup & Paket Solusi | CHESTAADOTCOM';
 
   const pageDescription = isEn
-    ? 'Website pricing starts from IDR 1,200,000, plus starting rates for AI agents, automation, and custom software. Complete with add-ons, DP, and inclusions.'
-    : 'Harga website mulai Rp1.200.000, plus harga mulai dari untuk AI agent, otomasi, dan software custom. Lengkap dengan harga satuan, DP, dan yang termasuk.';
+    ? 'Transparent project scoping for high-speed websites, WhatsApp AI agents, workflow automation, and custom software. Tailored to your business scale.'
+    : 'Model estimasi ruang lingkup transparan untuk pembuatan website cepat, AI agent, otomasi workflow, dan software custom sesuai skala bisnis Anda.';
 
   // Structured Data (JSON-LD @graph with OfferCatalog & FAQPage)
   const jsonLdGraph = useMemo(
@@ -500,109 +500,79 @@ export default function PricingPage() {
       '@graph': [
         {
           '@type': 'WebPage',
-          '@id': `https://chestaa.com${location.pathname}#webpage`,
-          url: `https://chestaa.com${location.pathname}`,
+          '@id': `https://www.chestaa.com${location.pathname}#webpage`,
+          url: `https://www.chestaa.com${location.pathname}`,
           name: pageTitle,
           description: pageDescription,
           inLanguage: isEn ? 'en' : 'id',
         },
         {
           '@type': 'BreadcrumbList',
-          '@id': `https://chestaa.com${location.pathname}#breadcrumb`,
+          '@id': `https://www.chestaa.com${location.pathname}#breadcrumb`,
           itemListElement: [
             {
               '@type': 'ListItem',
               position: 1,
               name: isEn ? 'Home' : 'Beranda',
-              item: `https://chestaa.com${homeHref}`,
+              item: `https://www.chestaa.com${homeHref}`,
             },
             {
               '@type': 'ListItem',
               position: 2,
-              name: isEn ? 'Pricing' : 'Harga',
-              item: `https://chestaa.com${location.pathname}`,
+              name: isEn ? 'Packages & Scope' : 'Paket & Ruang Lingkup',
+              item: `https://www.chestaa.com${location.pathname}`,
             },
           ],
         },
         {
           '@type': 'OfferCatalog',
-          '@id': `https://chestaa.com${location.pathname}#pricing-catalog`,
-          name: isEn ? 'CHESTAADOTCOM Service Pricing Catalog' : 'Katalog Harga Jasa CHESTAADOTCOM',
+          '@id': `https://www.chestaa.com${location.pathname}#pricing-catalog`,
+          name: isEn ? 'CHESTAADOTCOM Service Solutions Catalog' : 'Katalog Solusi Jasa CHESTAADOTCOM',
           itemListElement: [
             {
               '@type': 'Offer',
               name: starter.nameEn,
-              description: 'mulai dari',
-              priceSpecification: {
-                '@type': 'UnitPriceSpecification',
-                minPrice: starter.from,
-                priceCurrency: 'IDR',
-              },
+              description: isEn ? starter.forEn : starter.forId,
             },
             {
               '@type': 'Offer',
               name: growth.nameEn,
-              description: 'mulai dari',
-              priceSpecification: {
-                '@type': 'UnitPriceSpecification',
-                minPrice: growth.from,
-                priceCurrency: 'IDR',
-              },
+              description: isEn ? growth.forEn : growth.forId,
             },
             {
               '@type': 'Offer',
               name: customWeb.nameEn,
-              description: 'mulai dari',
-              priceSpecification: {
-                '@type': 'UnitPriceSpecification',
-                minPrice: customWeb.from,
-                priceCurrency: 'IDR',
-              },
+              description: isEn ? customWeb.forEn : customWeb.forId,
             },
             {
               '@type': 'Offer',
               name: otomasi.nameEn,
-              description: 'mulai dari',
-              priceSpecification: {
-                '@type': 'UnitPriceSpecification',
-                minPrice: otomasi.from,
-                priceCurrency: 'IDR',
-              },
+              description: isEn ? otomasi.forEn : otomasi.forId,
             },
             {
               '@type': 'Offer',
               name: aiAgent.nameEn,
-              description: 'mulai dari',
-              priceSpecification: {
-                '@type': 'UnitPriceSpecification',
-                minPrice: aiAgent.from,
-                priceCurrency: 'IDR',
-              },
+              description: isEn ? aiAgent.forEn : aiAgent.forId,
             },
             {
               '@type': 'Offer',
               name: software.nameEn,
-              description: 'mulai dari',
-              priceSpecification: {
-                '@type': 'UnitPriceSpecification',
-                minPrice: software.from,
-                priceCurrency: 'IDR',
-              },
+              description: isEn ? software.forEn : software.forId,
             },
           ],
         },
         {
           '@type': 'FAQPage',
-          '@id': `https://chestaa.com${location.pathname}#mini-faq`,
+          '@id': `https://www.chestaa.com${location.pathname}#mini-faq`,
           mainEntity: [
             {
               '@type': 'Question',
-              name: isEn ? 'What is the starting price for a website?' : 'Berapa harga mulai dari untuk website?',
+              name: isEn ? 'How is the investment for a website determined?' : 'Bagaimana estimasi biaya pembuatan website ditentukan?',
               acceptedAnswer: {
                 '@type': 'Answer',
                 text: isEn
-                  ? `Website development starts from ${starterPrice} for a fast landing page.`
-                  : `Pembuatan website mulai dari ${starterPrice} untuk 1 landing page cepat.`,
+                  ? 'Every website project is scoped transparently based on page complexity, copywriting requirements, and conversion tracking after a free 30-minute audit.'
+                  : 'Setiap proyek website dihitung secara transparan berdasarkan kompleksitas halaman, kebutuhan copywriting, dan tracking konversi setelah audit gratis 30 menit.',
               },
             },
             {
@@ -639,32 +609,32 @@ export default function PricingPage() {
         },
       ],
     }),
-    [location.pathname, isEn, pageTitle, pageDescription, homeHref, starter, growth, customWeb, otomasi, aiAgent, software, starterPrice]
+    [location.pathname, isEn, pageTitle, pageDescription, homeHref, starter, growth, customWeb, otomasi, aiAgent, software]
   );
 
   const miniFaqs = [
     {
-      question: isEn ? 'Berapa harga mulai dari untuk website?' : 'Berapa harga mulai dari untuk website?',
+      question: isEn ? 'How is the investment for a website determined?' : 'Bagaimana estimasi biaya pembuatan website ditentukan?',
       answer: isEn
-        ? `Pembuatan website mulai dari ${starterPrice} untuk 1 landing page cepat.`
-        : `Pembuatan website mulai dari ${starterPrice} untuk 1 landing page cepat.`,
+        ? 'Every website project is scoped transparently based on page complexity, copywriting requirements, and conversion tracking after a free 30-minute audit.'
+        : 'Setiap proyek website dihitung secara transparan berdasarkan kompleksitas halaman, kebutuhan copywriting, dan tracking konversi setelah audit gratis 30 menit.',
     },
     {
-      question: isEn ? 'Bayarnya gimana?' : 'Bayarnya gimana?',
+      question: isEn ? 'How does payment work?' : 'Bayarnya gimana?',
       answer: isEn
-        ? 'DP 50% sebelum pengerjaan dimulai, dan pelunasan 50% sebelum handover setelah pengujian akhir.'
+        ? '50% deposit before work begins, and 50% final balance before handover after final testing.'
         : 'DP 50% sebelum pengerjaan dimulai, dan pelunasan 50% sebelum handover setelah pengujian akhir.',
     },
     {
-      question: isEn ? 'Boleh nego harga?' : 'Boleh nego harga?',
+      question: isEn ? 'Can we adjust the scope to our budget?' : 'Boleh menyesuaikan ruang lingkup dengan anggaran?',
       answer: isEn
-        ? 'Kami tidak memberikan diskon di depan secara asal. Kalau budgetmu lebih kecil, ruang lingkup kerja kita kurangi secara adil.'
-        : 'Kami tidak memberikan diskon di depan secara asal. Kalau budgetmu lebih kecil, ruang lingkup kerja kita kurangi secara adil.',
+        ? 'We do not give arbitrary upfront discounts. If your budget is smaller, we fairly reduce the scope to focus on the highest-impact deliverables first.'
+        : 'Kami tidak memberikan diskon di depan secara asal. Kalau budgetmu lebih kecil, ruang lingkup kerja kita sesuaikan secara adil agar fokus pada fitur berdampak tertinggi.',
     },
     {
-      question: isEn ? 'Ada biaya lain di luar paket?' : 'Ada biaya lain di luar paket?',
+      question: isEn ? 'Are there any extra costs outside the package?' : 'Ada biaya lain di luar paket?',
       answer: isEn
-        ? 'Biaya tahunan domain/hosting, anggaran iklan berbayar, dan pemakaian API pihak ketiga (WhatsApp API / token AI) dibayar langsung olehmu ke penyedia.'
+        ? 'Yearly domain/hosting, paid ad spend, and third-party API usage (WhatsApp API / AI tokens) are paid directly by you to the provider.'
         : 'Biaya tahunan domain/hosting, anggaran iklan berbayar, dan pemakaian API pihak ketiga (WhatsApp API / token AI) dibayar langsung olehmu ke penyedia.',
     },
   ];
@@ -848,7 +818,7 @@ export default function PricingPage() {
                 <div className="mt-8">
                   <a
                     href={`https://wa.me/6282125447232?text=${encodeURIComponent(
-                      'Halo CHESTAADOTCOM, saya ingin tanya paket STARTER (mulai Rp1.200.000).'
+                      'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan website paket STARTER untuk perusahaan kami.'
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -856,7 +826,7 @@ export default function PricingPage() {
                     className="w-full min-h-[42px] px-4 py-2 rounded-full bg-[#FFFFFF] hover:bg-[#F8F6FE] text-[#6A3FD0] border border-[#6A3FD0]/30 font-semibold text-[13.5px] flex items-center justify-center gap-2 transition-colors cursor-pointer"
                   >
                     <MessageCircle size={15} />
-                    <span>{isEn ? 'Inquire Starter' : 'Tanya paket ini'}</span>
+                    <span>{isEn ? 'Consult & Estimate on WhatsApp' : 'Konsultasi & Estimasi via WhatsApp'}</span>
                   </a>
                 </div>
               </Card>
@@ -934,7 +904,7 @@ export default function PricingPage() {
                 <div className="mt-8">
                   <a
                     href={`https://wa.me/6282125447232?text=${encodeURIComponent(
-                      'Halo CHESTAADOTCOM, saya ingin tanya paket GROWTH (mulai Rp3.500.000).'
+                      'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan website paket GROWTH untuk perusahaan kami.'
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -942,7 +912,7 @@ export default function PricingPage() {
                     className="w-full min-h-[42px] px-4 py-2 rounded-full bg-[#6A3FD0] hover:bg-[#5230B0] text-[#FFFFFF] font-semibold text-[13.5px] flex items-center justify-center gap-2 transition-colors cursor-pointer"
                   >
                     <MessageCircle size={15} />
-                    <span>{isEn ? 'Inquire Growth' : 'Tanya paket ini'}</span>
+                    <span>{isEn ? 'Consult & Estimate on WhatsApp' : 'Konsultasi & Estimasi via WhatsApp'}</span>
                   </a>
                 </div>
               </Card>
@@ -1014,7 +984,7 @@ export default function PricingPage() {
                 <div className="mt-8">
                   <a
                     href={`https://wa.me/6282125447232?text=${encodeURIComponent(
-                      'Halo CHESTAADOTCOM, saya ingin tanya paket CUSTOM WEB (mulai Rp8.500.000).'
+                      'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan website paket CUSTOM WEB untuk perusahaan kami.'
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -1022,7 +992,7 @@ export default function PricingPage() {
                     className="w-full min-h-[42px] px-4 py-2 rounded-full bg-[#FFFFFF] hover:bg-[#F8F6FE] text-[#6A3FD0] border border-[#6A3FD0]/30 font-semibold text-[13.5px] flex items-center justify-center gap-2 transition-colors cursor-pointer"
                   >
                     <MessageCircle size={15} />
-                    <span>{isEn ? 'Inquire Custom Web' : 'Tanya paket ini'}</span>
+                    <span>{isEn ? 'Consult & Estimate on WhatsApp' : 'Konsultasi & Estimasi via WhatsApp'}</span>
                   </a>
                 </div>
               </Card>
@@ -1109,7 +1079,7 @@ export default function PricingPage() {
                 <div className="mt-8">
                   <a
                     href={`https://wa.me/6282125447232?text=${encodeURIComponent(
-                      'Halo CHESTAADOTCOM, saya ingin tanya paket OTOMASI WORKFLOW (mulai Rp3.500.000 per alur).'
+                      'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai sistem OTOMASI WORKFLOW untuk perusahaan kami.'
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -1117,7 +1087,7 @@ export default function PricingPage() {
                     className="w-full min-h-[42px] px-4 py-2 rounded-full bg-[#FFFFFF] hover:bg-[#F8F6FE] text-[#6A3FD0] border border-[#6A3FD0]/30 font-semibold text-[13.5px] flex items-center justify-center gap-2 transition-colors cursor-pointer"
                   >
                     <MessageCircle size={15} />
-                    <span>{isEn ? 'Inquire Workflow Automation' : 'Tanya paket ini'}</span>
+                    <span>{isEn ? 'Consult & Estimate on WhatsApp' : 'Konsultasi & Estimasi via WhatsApp'}</span>
                   </a>
                 </div>
               </Card>
@@ -1195,7 +1165,7 @@ export default function PricingPage() {
                 <div className="mt-8">
                   <a
                     href={`https://wa.me/6282125447232?text=${encodeURIComponent(
-                      'Halo CHESTAADOTCOM, saya ingin tanya paket AI AGENT WHATSAPP (mulai Rp7.500.000 per alur).'
+                      'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai implementasi AI AGENT WHATSAPP untuk perusahaan kami.'
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -1203,7 +1173,7 @@ export default function PricingPage() {
                     className="w-full min-h-[42px] px-4 py-2 rounded-full bg-[#6A3FD0] hover:bg-[#5230B0] text-[#FFFFFF] font-semibold text-[13.5px] flex items-center justify-center gap-2 transition-colors cursor-pointer"
                   >
                     <MessageCircle size={15} />
-                    <span>{isEn ? 'Inquire AI Agent' : 'Tanya paket ini'}</span>
+                    <span>{isEn ? 'Consult & Estimate on WhatsApp' : 'Konsultasi & Estimasi via WhatsApp'}</span>
                   </a>
                 </div>
               </Card>
@@ -1287,7 +1257,7 @@ export default function PricingPage() {
                 <div className="mt-8">
                   <a
                     href={`https://wa.me/6282125447232?text=${encodeURIComponent(
-                      'Halo CHESTAADOTCOM, saya ingin tanya paket SOFTWARE CUSTOM (mulai Rp15.000.000).'
+                      'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan SOFTWARE CUSTOM & DASHBOARD untuk perusahaan kami.'
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -1295,7 +1265,7 @@ export default function PricingPage() {
                     className="w-full min-h-[42px] px-4 py-2 rounded-full bg-[#FFFFFF] hover:bg-[#F8F6FE] text-[#6A3FD0] border border-[#6A3FD0]/30 font-semibold text-[13.5px] flex items-center justify-center gap-2 transition-colors cursor-pointer"
                   >
                     <MessageCircle size={15} />
-                    <span>{isEn ? 'Inquire Custom Software' : 'Tanya paket ini'}</span>
+                    <span>{isEn ? 'Consult & Estimate on WhatsApp' : 'Konsultasi & Estimasi via WhatsApp'}</span>
                   </a>
                 </div>
               </Card>

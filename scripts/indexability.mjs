@@ -89,7 +89,7 @@ for (const route of routes) {
   if (readyForGsc === 'YES') passedGscCount++;
 
   csvRows.push([
-    `"https://chestaa.com${url}"`,
+    `"https://www.chestaa.com${url}"`,
     type,
     wordCount,
     requiredWords,

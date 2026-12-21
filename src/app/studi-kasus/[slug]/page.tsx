@@ -41,14 +41,14 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
     author: {
       '@type': 'Organization',
       name: 'CHESTAADOTCOM',
-      url: 'https://chestaa.com',
+      url: 'https://www.chestaa.com',
     },
     publisher: {
       '@type': 'Organization',
       name: 'CHESTAADOTCOM',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://chestaa.com/favicon.svg',
+        url: 'https://www.chestaa.com/favicon.svg',
       },
     },
     about: {

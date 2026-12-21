@@ -422,7 +422,7 @@ export const CASE_STUDIES_DATA_EN: CaseStudyItem[] = [
             type: 'text',
             paragraphs: [
               'The early version of our site was too heavy on animations and did not clearly explain our newer services in AI agents and custom software. Too many decorative visual effects ran simultaneously in the background, meaning that on a mid-range phone over a 4G mobile connection, readers had to wait before the main copy felt smooth to scroll. Yet the majority of business owners clicking a link from WhatsApp or local search open our site on their phones between meetings.',
-              'Beyond visual weight, the old information architecture mixed every service onto a single long page without dedicated URLs. A business owner looking for a landing page starting from IDR 1,200,000 had to sift through the same technical notes as someone looking for a WhatsApp AI agent or custom operations dashboard. Likewise, English-speaking visitors did not have a consistent 1:1 route map matching the Indonesian pages.',
+              'Beyond visual weight, the old information architecture mixed every service onto a single long page without dedicated URLs. A business owner looking for a high-speed landing page (<2 seconds) had to sift through the same technical notes as someone looking for a WhatsApp AI agent or custom operations dashboard. Likewise, English-speaking visitors did not have a consistent 1:1 route map matching the Indonesian pages.',
             ],
           },
           {

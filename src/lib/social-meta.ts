@@ -44,7 +44,7 @@ import {
 import { PROCESS_PHASES } from '../data/process';
 import { PRICING_PACKAGES } from '../data/pricing';
 import { HOME_FAQS, ROUTES_SEO_MAP, SITE_METADATA } from '../data/seo-metadata';
-import { FAQ_THREADS } from '../data/faq';
+import { AUDIT_FAQ_CAPSULES, FAQ_THREADS } from '../data/faq';
 import { SITE_IMAGES } from '../config/images';
 import { SITE_URL } from './i18n';
 import { buildFaqSchemaNode } from './seo/faqSchema';
@@ -291,7 +291,8 @@ export function buildStructuredDataGraph(rawPathname: string): object {
       url: `${SITE_URL}/favicon.svg`,
     },
     telephone: '+62-821-2544-7232',
-    sameAs: ['https://instagram.com/softwaredev.aiagentic.agency'],
+    email: 'chestacode@gmail.com',
+    sameAs: ['https://instagram.com/chestaadotcom'],
     founder: [
       {
         '@type': 'Person',
@@ -409,24 +410,6 @@ export function buildStructuredDataGraph(rawPathname: string): object {
         },
       };
 
-      if (isWebsiteService) {
-        serviceNode.offers = {
-          '@type': 'Offer',
-          priceCurrency: 'IDR',
-          price: '1200000',
-          url: canonicalUrl,
-          priceSpecification: {
-            '@type': 'PriceSpecification',
-            priceCurrency: 'IDR',
-            minPrice: '1200000',
-            description:
-              locale === 'en'
-                ? 'Starting from IDR 1,200,000 for a landing page, depending on complexity.'
-                : 'Mulai Rp1.200.000 untuk landing page, tergantung kompleksitas.',
-          },
-        };
-      }
-
       extraNodes.push(serviceNode);
 
       const faqNode = buildFaqSchemaNode(areaPage.faqs, `${canonicalUrl}#faq`);
@@ -471,24 +454,6 @@ export function buildStructuredDataGraph(rawPathname: string): object {
         provider: { '@id': `${SITE_URL}/#org` },
         areaServed: ORG_AREA_SERVED_NODES,
       };
-
-      if (isWebsiteService) {
-        serviceNode.offers = {
-          '@type': 'Offer',
-          priceCurrency: 'IDR',
-          price: '1200000',
-          url: canonicalUrl,
-          priceSpecification: {
-            '@type': 'PriceSpecification',
-            priceCurrency: 'IDR',
-            minPrice: '1200000',
-            description:
-              locale === 'en'
-                ? 'Starting from IDR 1,200,000 for a landing page, depending on complexity.'
-                : 'Mulai Rp1.200.000 untuk landing page, tergantung kompleksitas.',
-          },
-        };
-      }
 
       extraNodes.push(serviceNode);
 
@@ -590,9 +555,17 @@ export function buildStructuredDataGraph(rawPathname: string): object {
     });
     if (realProject) {
       const rpTitle = locale === 'en' ? realProject.titleEn : realProject.titleId;
-      const rpDesc = locale === 'en' ? realProject.descriptionEn : realProject.descriptionId;
+      const rpDesc =
+        locale === 'en'
+          ? realProject.answerCapsuleEn || realProject.descriptionEn
+          : realProject.answerCapsuleId || realProject.descriptionId;
       const rpLabel =
         locale === 'en' ? realProject.confidentialLabelEn : realProject.confidentialLabelId;
+      pageName = locale === 'en' ? realProject.seoTitleEn : realProject.seoTitleId;
+      pageDesc = locale === 'en' ? realProject.seoDescriptionEn : realProject.seoDescriptionId;
+      if (realProject.updatedAt) {
+        pageModified = realProject.updatedAt;
+      }
       breadcrumbItems.push({
         '@type': 'ListItem',
         position: 3,
@@ -600,16 +573,56 @@ export function buildStructuredDataGraph(rawPathname: string): object {
         item: canonicalUrl,
       });
       extraNodes.push({
-        '@type': 'CreativeWork',
+        '@type': ['SoftwareApplication', 'CreativeWork'],
         '@id': `${canonicalUrl}#work`,
         name: `${rpTitle} (${rpLabel})`,
         headline: rpTitle,
         description: rpDesc,
         url: canonicalUrl,
         image: routeOgPngUrl,
+        applicationCategory: 'BusinessApplication',
+        operatingSystem: 'Web, Mobile Web',
+        ...(realProject.techStack?.length
+          ? { keywords: realProject.techStack.join(', ') }
+          : {}),
         inLanguage: inLang,
         creator: { '@id': `${SITE_URL}/#org` },
       });
+      extraNodes.push({
+        '@type': 'Service',
+        '@id': `${canonicalUrl}#service`,
+        name:
+          locale === 'en'
+            ? 'Custom Operational Software Development (NDA)'
+            : 'Pengembangan Software Operasional Custom (NDA)',
+        serviceType: 'Custom Software Development',
+        description: pageDesc,
+        url: `${SITE_URL}${getServicePath('software-custom', locale)}`,
+        provider: { '@id': `${SITE_URL}/#org` },
+        areaServed: [
+          'BSD City',
+          'Serpong',
+          'Alam Sutera',
+          'Bintaro',
+          'Tangerang Selatan',
+          'Jakarta Selatan',
+          'Jabodetabek',
+        ],
+      });
+      if (realProject.faqs && realProject.faqs.length > 0) {
+        extraNodes.push({
+          '@type': 'FAQPage',
+          '@id': `${canonicalUrl}#faq`,
+          mainEntity: realProject.faqs.map((faqItem) => ({
+            '@type': 'Question',
+            name: locale === 'en' ? faqItem.questionEn : faqItem.questionId,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: locale === 'en' ? faqItem.answerEn : faqItem.answerId,
+            },
+          })),
+        });
+      }
     } else if (project) {
       pageName = project.seo.title;
       pageDesc = project.seo.description;
@@ -928,32 +941,10 @@ export function buildStructuredDataGraph(rawPathname: string): object {
       name: locale === 'en' ? 'Free 30-Minute Audit' : 'Audit Gratis 30 Menit',
       item: canonicalUrl,
     });
-    const auditFaqs =
-      locale === 'en'
-        ? [
-            {
-              question: 'Is this 30-minute audit really free with no hidden commitment?',
-              answer:
-                'Yes, 100% free. We use this 30-minute session to understand your operational bottleneck and give you an honest assessment. You are under no obligation to hire us afterward.',
-            },
-            {
-              question: 'Who will I be speaking with during the audit session?',
-              answer:
-                'You speak directly with our co-founders and engineers, Chesta Azka or Zeeshan—not a sales representative reading from a script.',
-            },
-          ]
-        : [
-            {
-              question: 'Apakah audit 30 menit ini benar-benar gratis tanpa ikatan?',
-              answer:
-                'Ya, 100% gratis. Sesi 30 menit ini kami gunakan untuk membedah alur kerjamu secara jujur. Kamu tidak punya kewajiban apa pun untuk lanjut membayar proyek setelah sesi selesai.',
-            },
-            {
-              question: 'Siapa yang akan berdiskusi langsung dengan saya?',
-              answer:
-                'Kamu akan langsung berdiskusi dengan co-founder sekaligus engineer kami, Chesta Azka atau Zeeshan—bukan tim sales yang hanya membaca skrip penawaran.',
-            },
-          ];
+    const auditFaqs = AUDIT_FAQ_CAPSULES.map((item) => ({
+      question: locale === 'en' ? item.questionEn : item.questionId,
+      answer: locale === 'en' ? item.answerEn : item.answerId,
+    }));
     const auditFaqNode = buildFaqSchemaNode(auditFaqs, `${canonicalUrl}#faq`);
     if (auditFaqNode) {
       extraNodes.push(auditFaqNode);
@@ -2366,28 +2357,86 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
     const slug = pathname.replace('/portfolio/', '').trim();
     const realProject = getRealProjectBySlug(slug);
     if (realProject) {
-      const rpTitle = locale === 'en' ? realProject.titleEn : realProject.titleId;
-      const rpDesc = locale === 'en' ? realProject.descriptionEn : realProject.descriptionId;
-      const rpLabel =
-        locale === 'en' ? realProject.confidentialLabelEn : realProject.confidentialLabelId;
-      const rpValue =
-        locale === 'en' ? realProject.projectValueNoteEn : realProject.projectValueNoteId;
-      const rpWork = locale === 'en' ? realProject.workItemsEn : realProject.workItemsId;
-      const rpCta = locale === 'en' ? realProject.ctaPromptEn : realProject.ctaPromptId;
+      const isEnLoc = locale === 'en';
+      const rpTitle = isEnLoc ? realProject.titleEn : realProject.titleId;
+      const rpDesc = isEnLoc ? realProject.descriptionEn : realProject.descriptionId;
+      const rpBadge = isEnLoc ? realProject.tagEn : realProject.tagId;
+      const rpLabel = isEnLoc
+        ? realProject.confidentialLabelEn
+        : realProject.confidentialLabelId;
+      const rpValue = isEnLoc
+        ? realProject.projectValueNoteEn
+        : realProject.projectValueNoteId;
+      const rpNda = isEnLoc ? realProject.ndaNoticeEn : realProject.ndaNoticeId;
+      const rpCapsule = isEnLoc ? realProject.answerCapsuleEn : realProject.answerCapsuleId;
+      const rpChallenge = isEnLoc ? realProject.challengeEn : realProject.challengeId;
+      const rpWork = isEnLoc ? realProject.workItemsEn : realProject.workItemsId;
+      const rpImpact = isEnLoc
+        ? realProject.operationalImpactEn || []
+        : realProject.operationalImpactId || [];
+      const rpCta = isEnLoc ? realProject.ctaPromptEn : realProject.ctaPromptId;
+      const rpWaMsg = isEnLoc ? realProject.waMessageEn : realProject.waMessageId;
       const workBulletsHtml = rpWork
         .map((w) => `<li class="mb-2 text-sm text-[#17122B]">${escapeHtmlAttr(w)}</li>`)
         .join('\n');
-      const waHref = buildWhatsAppLink(
-        { type: 'case-study', title: rpTitle, url: pathname },
-        locale
-      );
+      const solvedHtml = (realProject.solvedProblems || [])
+        .map(
+          (prob) => `
+            <div class="p-5 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)] mb-4">
+              <h3 class="text-lg font-bold text-[#17122B]">${escapeHtmlAttr(
+                prob.number
+              )}. ${escapeHtmlAttr(isEnLoc ? prob.titleEn : prob.titleId)}</h3>
+              <p class="text-sm text-[#5B5675] mt-2">${escapeHtmlAttr(
+                isEnLoc ? prob.summaryEn : prob.summaryId
+              )}</p>
+            </div>
+          `
+        )
+        .join('\n');
+      const impactHtml = rpImpact
+        .map((imp) => `<li class="mb-2 text-sm text-[#17122B]">${escapeHtmlAttr(imp)}</li>`)
+        .join('\n');
+      const faqsHtml = (realProject.faqs || [])
+        .map(
+          (faq) => `
+            <div class="mb-4 p-4 rounded-xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]">
+              <h3 class="text-base font-bold text-[#17122B]">${escapeHtmlAttr(
+                isEnLoc ? faq.questionEn : faq.questionId
+              )}</h3>
+              <p class="text-sm text-[#5B5675] mt-1">${escapeHtmlAttr(
+                isEnLoc ? faq.answerEn : faq.answerId
+              )}</p>
+            </div>
+          `
+        )
+        .join('\n');
+      const waHref = rpWaMsg
+        ? `https://wa.me/6282125447232?text=${encodeURIComponent(rpWaMsg)}`
+        : buildWhatsAppLink({ type: 'case-study', title: rpTitle, url: pathname }, locale);
+
+      const softwareHref = getServicePath('software-custom', locale);
+      const automationHref = getServicePath('otomasi-workflow', locale);
+      const serpongHref = getUnifiedAreaPath('serpong', locale);
+      const bsdHref = getUnifiedAreaPath('bsd-city', locale);
+      const alamSuteraHref = getUnifiedAreaPath('alam-sutera', locale);
+      const rumahTropisHref = `/${locale}/portfolio/rumah-tropis`;
+      const auditHref = isEnLoc ? '/en/free-audit' : '/id/audit-gratis';
 
       return `
         <main class="bg-[#FFFFFF] text-[#17122B] min-h-screen">
           <article class="max-w-4xl mx-auto px-6 py-8">
-            <span class="text-xs font-mono text-[#6A3FD0]">${escapeHtmlAttr(rpLabel)}</span>
+            <span class="text-xs font-mono text-[#6A3FD0]">${escapeHtmlAttr(rpBadge)} · ${escapeHtmlAttr(rpLabel)}</span>
             <h1 class="text-3xl sm:text-5xl font-bold mt-2">${escapeHtmlAttr(rpTitle)}</h1>
-            <p class="text-lg text-[#5B5675] mt-3">${escapeHtmlAttr(rpDesc)}</p>
+            ${
+              rpCapsule
+                ? `<section data-aeo="answer-capsule" class="mt-4 p-5 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.16)]"><p class="text-base text-[#17122B]">${escapeHtmlAttr(rpCapsule)}</p></section>`
+                : `<p class="text-lg text-[#5B5675] mt-3">${escapeHtmlAttr(rpDesc)}</p>`
+            }
+            ${
+              rpNda
+                ? `<aside role="note" class="mt-4 p-4 rounded-xl bg-[#EFEAFB] border border-[rgba(91,60,196,0.2)] text-sm text-[#17122B]">${escapeHtmlAttr(rpNda)}</aside>`
+                : ''
+            }
             ${
               rpValue
                 ? `<p class="text-sm font-mono font-semibold text-[#6A3FD0] mt-3">${escapeHtmlAttr(
@@ -2395,15 +2444,57 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
                   )}</p>`
                 : ''
             }
-            <section class="mt-8">
-              <h2 class="text-xl font-bold text-[#17122B] mb-3">${
-                locale === 'en' ? 'What we worked on' : 'Yang kami kerjakan'
-              }</h2>
-              <ul class="list-disc pl-5">${workBulletsHtml}</ul>
-            </section>
-            <p class="mt-6 text-sm font-semibold text-[#5B5675]">${
-              locale === 'en' ? 'Client kept confidential' : 'Klien dirahasiakan'
-            }</p>
+            ${
+              realProject.architectureSvgPath
+                ? `<figure class="mt-6"><img src="${escapeHtmlAttr(
+                    realProject.architectureSvgPath
+                  )}" alt="${escapeHtmlAttr(
+                    isEnLoc
+                      ? realProject.architectureSvgAltEn || rpTitle
+                      : realProject.architectureSvgAltId || rpTitle
+                  )}" width="1200" height="675" /></figure>`
+                : ''
+            }
+            ${
+              rpChallenge
+                ? `<section class="mt-8"><h2 class="text-xl font-bold text-[#17122B] mb-2">${
+                    isEnLoc ? 'Initial Operational Challenge' : 'Tantangan Bisnis Awal'
+                  }</h2><p class="text-sm text-[#5B5675]">${escapeHtmlAttr(rpChallenge)}</p></section>`
+                : ''
+            }
+            ${
+              solvedHtml
+                ? `<section class="mt-8"><h2 class="text-xl font-bold text-[#17122B] mb-3">${
+                    isEnLoc ? 'Four Operational Problems Solved' : 'Empat Masalah Operasional yang Diselesaikan'
+                  }</h2>${solvedHtml}</section>`
+                : `<section class="mt-8"><h2 class="text-xl font-bold text-[#17122B] mb-3">${
+                    isEnLoc ? 'What we worked on' : 'Yang kami kerjakan'
+                  }</h2><ul class="list-disc pl-5">${workBulletsHtml}</ul></section>`
+            }
+            ${
+              impactHtml
+                ? `<section class="mt-8"><h2 class="text-xl font-bold text-[#17122B] mb-3">${
+                    isEnLoc ? 'Operational Outcomes' : 'Manfaat & Dampak Operasional'
+                  }</h2><ul class="list-disc pl-5">${impactHtml}</ul></section>`
+                : ''
+            }
+            <nav aria-label="Related links" class="mt-8 pt-6 border-t border-[rgba(91,60,196,0.14)] text-sm space-x-4">
+              <a href="${escapeHtmlAttr(softwareHref)}">${isEnLoc ? 'Custom Software' : 'Jasa Software Custom'}</a>
+              <a href="${escapeHtmlAttr(automationHref)}">${isEnLoc ? 'Workflow Automation' : 'Jasa Otomasi Workflow'}</a>
+              <a href="${escapeHtmlAttr(serpongHref)}">Serpong</a>
+              <a href="${escapeHtmlAttr(bsdHref)}">BSD City</a>
+              <a href="${escapeHtmlAttr(alamSuteraHref)}">Alam Sutera</a>
+              <a href="${escapeHtmlAttr(rumahTropisHref)}">Rumah Tropis</a>
+              <a href="${escapeHtmlAttr(auditHref)}">${isEnLoc ? 'Free 30-Min Audit' : 'Audit Gratis 30 Menit'}</a>
+            </nav>
+            ${
+              faqsHtml
+                ? `<section class="mt-8"><h2 class="text-xl font-bold text-[#17122B] mb-3">${
+                    isEnLoc ? 'FAQ: NDA & Operational Software' : 'Pertanyaan Umum: NDA & Software Operasional'
+                  }</h2>${faqsHtml}</section>`
+                : ''
+            }
+            <p class="mt-6 text-sm font-semibold text-[#5B5675]">${escapeHtmlAttr(rpLabel)}</p>
             <div class="mt-8 p-6 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]">
               <p class="text-base font-bold text-[#17122B] mb-3">${escapeHtmlAttr(rpCta)}</p>
               <a href="${escapeHtmlAttr(
@@ -2897,23 +2988,23 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
   if (pathname === '/audit-gratis') {
     const isEn = locale === 'en';
     const waHref = isEn
-      ? 'https://wa.me/6282125447232?text=Hello%20CHESTAADOTCOM%2C%20I%20would%20like%20a%20free%20consultation.'
-      : 'https://wa.me/6282125447232?text=Halo%20CHESTAADOTCOM%2C%20saya%20ingin%20konsultasi%20gratis.';
+      ? 'https://wa.me/6282125447232?text=Hello%20CHESTAADOTCOM%20team%2C%20our%20company%20would%20like%20to%20schedule%20a%20Free%2030-Minute%20Workflow%20Audit.'
+      : 'https://wa.me/6282125447232?text=Halo%20tim%20CHESTAADOTCOM%2C%20perusahaan%20kami%20ingin%20menjadwalkan%20Audit%20Gratis%2030%20Menit.';
     return `
       <main class="bg-[#FFFFFF] text-[#17122B] min-h-screen">
         <section class="max-w-4xl mx-auto px-6 py-16">
           <h1 class="text-3xl sm:text-5xl font-bold">${
             isEn
-              ? 'Free 30-minute audit for your business workflow'
-              : 'Audit gratis 30 menit untuk alur kerja bisnismu'
+              ? 'Free 30-minute audit for your company workflow'
+              : 'Audit gratis 30 menit untuk alur kerja perusahaan Anda'
           }</h1>
           <p class="text-base text-[#5B5675] mt-4">${
             isEn
-              ? "Tell us the work that tires your team the most. We'll tell you honestly whether it can be built or automated, and roughly what it will cost."
-              : 'Ceritakan kerjaan yang paling bikin capek. Kami bilang jujur apakah bisa dikerjakan, dan berapa kira-kira biayanya.'
+              ? 'Discuss your team’s operational bottlenecks directly with our co-founders. Tailored to Business Scale — scoped after your free 30-minute audit.'
+              : 'Diskusikan hambatan operasional tim Anda langsung bersama pendiri kami. Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit.'
           }</p>
           <p class="mt-6"><a href="${waHref}" target="_blank" rel="noopener">${
-      isEn ? 'Free consultation on WhatsApp' : 'Konsultasi gratis via WhatsApp'
+      isEn ? 'Consult Your Needs on WhatsApp' : 'Konsultasi Kebutuhan via WhatsApp'
     }</a></p>
         </section>
       </main>
@@ -3153,13 +3244,13 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
                 <p class="mt-4 text-xs font-mono text-[#6A3FD0]"><a href="/en/services/custom-software" class="underline font-semibold">Custom software development &rarr;</a></p>
               </div>
               <div class="p-6 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]">
-                <span class="text-xs font-mono text-[#6A3FD0] font-semibold">FROM IDR 3,500,000</span>
+                <span class="text-xs font-mono text-[#6A3FD0] font-semibold">INTERNAL AUTOMATION</span>
                 <h3 class="text-xl font-bold text-[#17122B] mt-2"><a href="/en/services/workflow-automation" class="hover:text-[#6A3FD0]">Business workflow automation</a></h3>
                 <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Connects WhatsApp, Google Sheets, calendars, and invoicing tools so recurring tasks run without manual copy-pasting.</p>
                 <p class="mt-4 text-xs font-mono text-[#6A3FD0]"><a href="/en/services/workflow-automation" class="underline font-semibold">Workflow automation service &rarr;</a></p>
               </div>
               <div class="p-6 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]">
-                <span class="text-xs font-mono text-[#6A3FD0] font-semibold">FROM IDR 1,200,000</span>
+                <span class="text-xs font-mono text-[#6A3FD0] font-semibold">HIGH-SPEED WEB (&lt;2S)</span>
                 <h3 class="text-xl font-bold text-[#17122B] mt-2"><a href="/en/services/website-development" class="hover:text-[#6A3FD0]">Website &amp; landing page development</a></h3>
                 <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Loads fast on mobile networks, presents a clear offer structure, and is ready for Google or Meta Ads campaigns.</p>
                 <p class="mt-4 text-xs font-mono text-[#6A3FD0]"><a href="/en/services/website-development" class="underline font-semibold">Website development service &rarr;</a></p>
@@ -3241,30 +3332,30 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
         <!-- 9. Harga (Pricing) -->
         <section id="harga" class="py-16 bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)]">
           <div class="max-w-6xl mx-auto px-6">
-            <span class="text-xs font-mono uppercase text-[#6A3FD0] font-semibold">COST TRANSPARENCY</span>
-            <h2 class="text-3xl font-bold mt-2">Clear pricing from day one</h2>
-            <p class="text-base text-[#5B5675] mt-2 max-w-2xl">Zero hidden fees. You know the exact system scope before development begins.</p>
+            <span class="text-xs font-mono uppercase text-[#6A3FD0] font-semibold">SCOPE &amp; ESTIMATION</span>
+            <h2 class="text-3xl font-bold mt-2">Tailored solutions for your business scale</h2>
+            <p class="text-base text-[#5B5675] mt-2 max-w-2xl">Every project is scoped transparently based on your operational workflow and conversion goals.</p>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
               <div class="p-6 rounded-2xl bg-[#FFFFFF] border border-[rgba(91,60,196,0.14)]">
-                <span class="text-xs font-mono text-[#6A3FD0] font-semibold">FAST PACKAGE</span>
-                <h3 class="text-xl font-bold text-[#17122B] mt-1">Landing Page</h3>
-                <p class="text-2xl font-bold text-[#6A3FD0] mt-3">from IDR 1,200,000</p>
-                <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">For ad campaigns, concise company profiles, and conversion-focused offer pages.</p>
+                <span class="text-xs font-mono text-[#6A3FD0] font-semibold">WEB INFRASTRUCTURE</span>
+                <h3 class="text-xl font-bold text-[#17122B] mt-1">Landing Page &amp; Website</h3>
+                <p class="text-lg font-bold text-[#6A3FD0] mt-3">Tailored to Business Scale</p>
+                <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">High-speed web infrastructure (&lt;2s load) for ad efficiency and B2B credibility.</p>
               </div>
               <div class="p-6 rounded-2xl bg-[#FFFFFF] border-2 border-[#6A3FD0]">
                 <span class="text-xs font-mono text-[#6A3FD0] font-semibold">AI AUTOMATION</span>
                 <h3 class="text-xl font-bold text-[#17122B] mt-1">AI Agent WhatsApp</h3>
-                <p class="text-2xl font-bold text-[#6A3FD0] mt-3">from IDR 7,500,000</p>
-                <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Repetitive chat replies, schedule check, automated booking, and customer follow-up.</p>
+                <p class="text-lg font-bold text-[#6A3FD0] mt-3">Consultation &amp; Estimate via WhatsApp</p>
+                <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Automated lead qualification, document extraction, and internal SOP search assistant.</p>
               </div>
               <div class="p-6 rounded-2xl bg-[#FFFFFF] border border-[rgba(91,60,196,0.14)]">
                 <span class="text-xs font-mono text-[#6A3FD0] font-semibold">CUSTOM SYSTEM</span>
                 <h3 class="text-xl font-bold text-[#17122B] mt-1">Custom Software</h3>
-                <p class="text-2xl font-bold text-[#6A3FD0] mt-3">from IDR 15,000,000</p>
+                <p class="text-lg font-bold text-[#6A3FD0] mt-3">Consultation &amp; Estimate via WhatsApp</p>
                 <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Operations dashboards, multi-role web apps, and connected business databases.</p>
               </div>
             </div>
-            <p class="mt-8 text-center"><a href="/en/harga" class="text-sm font-semibold text-[#6A3FD0] underline">View full pricing &amp; packages &rarr;</a></p>
+            <p class="mt-8 text-center"><a href="/en/harga" class="text-sm font-semibold text-[#6A3FD0] underline">View solution scopes &amp; packages &rarr;</a></p>
           </div>
         </section>
 
@@ -3417,13 +3508,13 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
               <p class="mt-4 text-xs font-mono text-[#6A3FD0]"><a href="/id/jasa/software-custom" class="underline font-semibold">Jasa software custom &rarr;</a></p>
             </div>
             <div class="p-6 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]">
-              <span class="text-xs font-mono text-[#6A3FD0] font-semibold">MULAI RP3.500.000</span>
+              <span class="text-xs font-mono text-[#6A3FD0] font-semibold">OTOMASI INTERNAL</span>
               <h3 class="text-xl font-bold text-[#17122B] mt-2"><a href="/id/jasa/otomasi-workflow" class="hover:text-[#6A3FD0]">Otomasi alur kerja (workflow)</a></h3>
               <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Menyambungkan WhatsApp, spreadsheet, kalender, dan invoice supaya tugas berulang berjalan sendiri tanpa salin-tempel manual.</p>
               <p class="mt-4 text-xs font-mono text-[#6A3FD0]"><a href="/id/jasa/otomasi-workflow" class="underline font-semibold">Jasa otomasi workflow &rarr;</a></p>
             </div>
             <div class="p-6 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]">
-              <span class="text-xs font-mono text-[#6A3FD0] font-semibold">MULAI RP1.200.000</span>
+              <span class="text-xs font-mono text-[#6A3FD0] font-semibold">INFRASTRUKTUR WEB (&lt;2 DETIK)</span>
               <h3 class="text-xl font-bold text-[#17122B] mt-2"><a href="/id/jasa/pembuatan-website" class="hover:text-[#6A3FD0]">Pembuatan website &amp; landing page</a></h3>
               <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Cepat dibuka di jaringan seluler, struktur penawaran jelas, dan siap dipasangi iklan Google atau Meta Ads.</p>
               <p class="mt-4 text-xs font-mono text-[#6A3FD0]"><a href="/id/jasa/pembuatan-website" class="underline font-semibold">Jasa pembuatan website &rarr;</a></p>
@@ -3505,30 +3596,30 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
       <!-- 9. Harga (Pricing) -->
       <section id="harga" class="py-16 bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)]">
         <div class="max-w-6xl mx-auto px-6">
-          <span class="text-xs font-mono uppercase text-[#6A3FD0] font-semibold">TRANSPARANSI BIAYA</span>
-          <h2 class="text-3xl font-bold mt-2">Harga yang jelas dari awal</h2>
-          <p class="text-base text-[#5B5675] mt-2 max-w-2xl">Tanpa biaya tersembunyi. Kamu tahu persis cakupan sistem sebelum pengerjaan dimulai.</p>
+          <span class="text-xs font-mono uppercase text-[#6A3FD0] font-semibold">RUANG LINGKUP &amp; ESTIMASI</span>
+          <h2 class="text-3xl font-bold mt-2">Solusi terukur sesuai skala bisnis</h2>
+          <p class="text-base text-[#5B5675] mt-2 max-w-2xl">Setiap sistem dirancang secara transparan mengikuti kebutuhan operasional dan target konversi perusahaan Anda.</p>
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
             <div class="p-6 rounded-2xl bg-[#FFFFFF] border border-[rgba(91,60,196,0.14)]">
-              <span class="text-xs font-mono text-[#6A3FD0] font-semibold">PAKET CEPAT</span>
-              <h3 class="text-xl font-bold text-[#17122B] mt-1">Landing Page</h3>
-              <p class="text-2xl font-bold text-[#6A3FD0] mt-3">mulai Rp1.200.000</p>
-              <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Untuk kampanye iklan, profil bisnis ringkas, dan halaman penawaran fokus konversi.</p>
+              <span class="text-xs font-mono text-[#6A3FD0] font-semibold">INFRASTRUKTUR WEB</span>
+              <h3 class="text-xl font-bold text-[#17122B] mt-1">Website &amp; Landing Page</h3>
+              <p class="text-lg font-bold text-[#6A3FD0] mt-3">Solusi Terukur Sesuai Skala Bisnis</p>
+              <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Infrastruktur web berkecepatan tinggi (&lt;2 detik) untuk efisiensi iklan dan kredibilitas B2B.</p>
             </div>
             <div class="p-6 rounded-2xl bg-[#FFFFFF] border-2 border-[#6A3FD0]">
               <span class="text-xs font-mono text-[#6A3FD0] font-semibold">OTOMASI AI</span>
               <h3 class="text-xl font-bold text-[#17122B] mt-1">AI Agent WhatsApp</h3>
-              <p class="text-2xl font-bold text-[#6A3FD0] mt-3">mulai Rp7.500.000</p>
-              <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Balasan chat, booking, dan follow-up yang berulang diselesaikan otomatis.</p>
+              <p class="text-lg font-bold text-[#6A3FD0] mt-3">Konsultasi &amp; Estimasi via WhatsApp</p>
+              <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Kualifikasi prospek otomatis, ekstraksi dokumen, dan asisten pencarian SOP internal perusahaan.</p>
             </div>
             <div class="p-6 rounded-2xl bg-[#FFFFFF] border border-[rgba(91,60,196,0.14)]">
               <span class="text-xs font-mono text-[#6A3FD0] font-semibold">SISTEM KHUSUS</span>
               <h3 class="text-xl font-bold text-[#17122B] mt-1">Software Custom</h3>
-              <p class="text-2xl font-bold text-[#6A3FD0] mt-3">mulai Rp15.000.000</p>
-              <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Dashboard operasional, sistem bisnis, dan aplikasi web khusus sesuai alur timmu.</p>
+              <p class="text-lg font-bold text-[#6A3FD0] mt-3">Konsultasi &amp; Estimasi via WhatsApp</p>
+              <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Dashboard operasional, sistem bisnis, dan aplikasi web khusus sesuai alur tim perusahaan Anda.</p>
             </div>
           </div>
-          <p class="mt-8 text-center"><a href="/id/harga" class="text-sm font-semibold text-[#6A3FD0] underline">Lihat rincian harga &amp; paket lengkap &rarr;</a></p>
+          <p class="mt-8 text-center"><a href="/id/harga" class="text-sm font-semibold text-[#6A3FD0] underline">Lihat ruang lingkup solusi &amp; paket lengkap &rarr;</a></p>
         </div>
       </section>
 

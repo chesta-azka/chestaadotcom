@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Diagram arsitektur sistem pencatatan suhu cold-storage, mutasi stok, dan pelacakan barang gagal berbasis web mobile-first oleh CHESTAADOTCOM">
+  <defs>
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F8F6FE" />
+      <stop offset="100%" stop-color="#EFEAFB" />
+    </linearGradient>
+    <linearGradient id="accentHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6A3FD0" />
+      <stop offset="100%" stop-color="#5B32B8" />
+    </linearGradient>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6A3FD0" />
+    </marker>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="1200" height="675" fill="url(#canvasBg)" />
+  <rect x="28" y="28" width="1144" height="619" rx="26" fill="#FFFFFF" stroke="#DDD4F5" stroke-width="1.5" />
+
+  <!-- Top Header Strip -->
+  <rect x="28" y="28" width="1144" height="82" rx="26" fill="#F8F6FE" />
+  <rect x="28" y="84" width="1144" height="26" fill="#F8F6FE" />
+  <line x1="28" y1="110" x2="1172" y2="110" stroke="#DDD4F5" stroke-width="1.5" />
+
+  <rect x="56" y="54" width="10" height="30" rx="5" fill="#6A3FD0" />
+  <text x="80" y="67" fill="#6A3FD0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.6">ARSITEKTUR SISTEM · PROYEK NYATA (NDA — TANPA DATA KLIEN)</text>
+  <text x="80" y="92" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="22" font-weight="700">Alur Pencatatan Suhu Cold-Storage, Mutasi Stok &amp; Barang Gagal (Mobile-First Web)</text>
+
+  <rect x="934" y="53" width="210" height="32" rx="16" fill="#17122B" />
+  <text x="1039" y="73" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="0.8">CHESTAADOTCOM · B2B</text>
+
+  <!-- Stage 1 Card: Mobile Field Input -->
+  <g transform="translate(56, 150)">
+    <rect width="244" height="350" rx="20" fill="#F8F6FE" stroke="#D5C8F5" stroke-width="1.5" />
+    <rect x="18" y="18" width="66" height="24" rx="12" fill="#6A3FD0" />
+    <text x="51" y="34" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700">01 · INPUT</text>
+    <text x="18" y="68" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="17" font-weight="700">Mobile Field Input</text>
+    <text x="18" y="89" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5">Browser ponsel staf (&lt;2 detik)</text>
+
+    <!-- Inner Mobile Mockup -->
+    <rect x="18" y="110" width="208" height="218" rx="14" fill="#FFFFFF" stroke="#DDD4F5" stroke-width="1.2" />
+    <rect x="34" y="128" width="176" height="44" rx="10" fill="#F8F6FE" stroke="#E5DDF9" />
+    <text x="46" y="146" fill="#6A3FD0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="700">CHILLER / FREEZER LOG</text>
+    <text x="46" y="163" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="600">Input suhu shift per titik</text>
+
+    <rect x="34" y="182" width="176" height="44" rx="10" fill="#F8F6FE" stroke="#E5DDF9" />
+    <text x="46" y="200" fill="#6A3FD0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="700">MUTASI STOK BATCH</text>
+    <text x="46" y="217" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="600">Barang masuk &amp; keluar</text>
+
+    <rect x="34" y="236" width="176" height="44" rx="10" fill="#F8F6FE" stroke="#E5DDF9" />
+    <text x="46" y="254" fill="#6A3FD0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="700">LAPORAN BARANG GAGAL</text>
+    <text x="46" y="271" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="600">Kategori + Foto Kamera</text>
+
+    <rect x="34" y="292" width="176" height="22" rx="11" fill="#EFEAFB" />
+    <text x="122" y="307" text-anchor="middle" fill="#6A3FD0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="700">TANPA INSTALL APLIKASI</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="300" y1="325" x2="334" y2="325" stroke="#6A3FD0" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowViolet)" />
+
+  <!-- Stage 2 Card: Server Timestamp & Cold-Chain Alert -->
+  <g transform="translate(340, 150)">
+    <rect width="244" height="350" rx="20" fill="#FFFFFF" stroke="#6A3FD0" stroke-width="1.8" />
+    <rect x="18" y="18" width="90" height="24" rx="12" fill="#EFEAFB" />
+    <text x="63" y="34" text-anchor="middle" fill="#6A3FD0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700">02 · VALIDASI</text>
+    <text x="18" y="68" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="17" font-weight="700">Server Timestamp &amp; Alert</text>
+    <text x="18" y="89" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5">Integritas &amp; batas aman suhu</text>
+
+    <rect x="18" y="110" width="208" height="96" rx="14" fill="#F8F6FE" stroke="#DDD4F5" />
+    <text x="32" y="134" fill="#6A3FD0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">ANTI-MANIPULASI WAKTU</text>
+    <text x="32" y="156" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" font-weight="600">Timestamp sisi server otomatis</text>
+    <text x="32" y="176" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5">Tercatat dengan ID operator</text>
+    <text x="32" y="193" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5">dan lokasi penyimpanan.</text>
+
+    <rect x="18" y="220" width="208" height="108" rx="14" fill="#17122B" />
+    <text x="32" y="244" fill="#B9A2F2" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">THRESHOLD COLD-CHAIN</text>
+    <text x="32" y="266" fill="#FFFFFF" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" font-weight="600">Deteksi Anomali Otomatis</text>
+    <text x="32" y="287" fill="#D5C8F5" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5">Tandai suhu di luar rentang</text>
+    <text x="32" y="305" fill="#D5C8F5" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5">aman untuk tindakan cepat.</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="584" y1="325" x2="618" y2="325" stroke="#6A3FD0" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowViolet)" />
+
+  <!-- Stage 3 Card: Centralized Inventory & Defect Categorization -->
+  <g transform="translate(624, 150)">
+    <rect width="244" height="350" rx="20" fill="#F8F6FE" stroke="#D5C8F5" stroke-width="1.5" />
+    <rect x="18" y="18" width="96" height="24" rx="12" fill="#6A3FD0" />
+    <text x="66" y="34" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700">03 · DATABASE</text>
+    <text x="18" y="68" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="17" font-weight="700">Stok &amp; Barang Gagal</text>
+    <text x="18" y="89" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5">PostgreSQL relasional terpusat</text>
+
+    <rect x="18" y="110" width="208" height="100" rx="14" fill="#FFFFFF" stroke="#DDD4F5" />
+    <text x="32" y="134" fill="#6A3FD0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">BUKU BESAR STOK</text>
+    <text x="32" y="156" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" font-weight="600">Sinkronisasi per Item &amp; Batch</text>
+    <text x="32" y="176" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5">Menghapus salin-ulang dari</text>
+    <text x="32" y="193" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5">grup chat dan kertas manual.</text>
+
+    <rect x="18" y="222" width="208" height="106" rx="14" fill="#FFFFFF" stroke="#DDD4F5" />
+    <text x="32" y="246" fill="#6A3FD0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">KLASIFIKASI BARANG GAGAL</text>
+    <text x="32" y="268" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" font-weight="600">Kategori Penyebab + Jumlah</text>
+    <text x="32" y="288" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5">Kemasan bocor, kadaluarsa,</text>
+    <text x="32" y="306" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5">suhu tidak sesuai + bukti foto.</text>
+  </g>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="868" y1="325" x2="902" y2="325" stroke="#6A3FD0" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowViolet)" />
+
+  <!-- Stage 4 Card: RBAC Dashboard & Audit Trail -->
+  <g transform="translate(908, 150)">
+    <rect width="236" height="350" rx="20" fill="#FFFFFF" stroke="#6A3FD0" stroke-width="1.8" />
+    <rect x="18" y="18" width="90" height="24" rx="12" fill="url(#accentHeader)" />
+    <text x="63" y="34" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700">04 · RBAC</text>
+    <text x="18" y="68" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="17" font-weight="700">Dashboard &amp; Audit Trail</text>
+    <text x="18" y="89" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5">Akses ketat &amp; rekap instan</text>
+
+    <rect x="18" y="110" width="200" height="62" rx="12" fill="#F8F6FE" stroke="#DDD4F5" />
+    <text x="30" y="132" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" font-weight="700">Operator Lapangan</text>
+    <text x="30" y="152" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5">Input shift &amp; unggah bukti foto</text>
+
+    <rect x="18" y="184" width="200" height="62" rx="12" fill="#F8F6FE" stroke="#DDD4F5" />
+    <text x="30" y="206" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" font-weight="700">Supervisor Operasional</text>
+    <text x="30" y="226" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5">Verifikasi batch &amp; anomali suhu</text>
+
+    <rect x="18" y="258" width="200" height="70" rx="12" fill="#EFEAFB" stroke="#6A3FD0" stroke-width="1.2" />
+    <text x="30" y="281" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" font-weight="700">Manajemen / Direksi</text>
+    <text x="30" y="301" fill="#5B5675" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="11.5">Audit trail penuh &amp; laporan</text>
+    <text x="30" y="317" fill="#6A3FD0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" font-weight="700">100% MILIK KLIEN · 0 SAAS FEE</text>
+  </g>
+
+  <!-- Bottom Governance & Stack Bar -->
+  <rect x="56" y="534" width="1088" height="82" rx="18" fill="#F8F6FE" stroke="#DDD4F5" stroke-width="1.2" />
+  <text x="80" y="564" fill="#6A3FD0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">STACK TEKNOLOGI &amp; TATA KELOLA</text>
+  <text x="80" y="591" fill="#17122B" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="14" font-weight="600">Next.js · TypeScript · Tailwind CSS · PostgreSQL · Role-Based Access Control (RBAC) · Mobile-First Web Architecture</text>
+
+  <text x="1120" y="591" text-anchor="end" fill="#5B5675" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5">www.chestaa.com · @chestaadotcom</text>
+</svg>

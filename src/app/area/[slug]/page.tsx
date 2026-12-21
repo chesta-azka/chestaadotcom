@@ -124,7 +124,7 @@ type Props = {
 };
 
 function generateOgImageUrl(title: string, cityName: string) {
-  const baseUrl = 'https://chestaa.com/api/og';
+  const baseUrl = 'https://www.chestaa.com/api/og';
   const params = new URLSearchParams({
     title: title,
     category: `Regional: ${cityName}`,
@@ -146,7 +146,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const aiContent = generatedContent[parsed.service.id];
   const title = `${parsed.service.name} di ${parsed.cityName} | Solusi Digital Enterprise Chestaa`;
   const description = aiContent?.metaDescription || `${parsed.service.description} Kami menghadirkan infrastruktur ${parsed.service.name} terbaik di ${parsed.cityName} untuk melipatgandakan profit perusahaan Anda. Jadwalkan audit sekarang.`;
-  const canonicalUrl = `https://chestaa.com/area/${slug}`;
+  const canonicalUrl = `https://www.chestaa.com/area/${slug}`;
   const ogImageUrl = generateOgImageUrl(title, parsed.cityName);
 
   return {
@@ -206,12 +206,13 @@ export default async function NationalAreaPage({ params }: Props) {
   const localBusinessJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
-    '@id': `https://chestaa.com/area/${slug}#localbusiness`,
-    'name': `Chestaa Enterprise AI - ${parsed.cityName}`,
-    'description': aiContent?.metaDescription || `Penyedia ${parsed.service.name} dan transformasi digital enterprise terdepan di ${parsed.cityName} (${geo.region}).`,
+    '@id': `https://www.chestaa.com/area/${slug}#localbusiness`,
+    'name': `CHESTAADOTCOM - ${parsed.cityName}`,
+    'description': aiContent?.metaDescription || `Penyedia ${parsed.service.name} dan transformasi digital B2B di ${parsed.cityName} (${geo.region}).`,
     'telephone': '+62-821-2544-7232',
-    'priceRange': '$$',
-    'url': `https://chestaa.com/area/${slug}`,
+    'email': 'chestacode@gmail.com',
+    'url': `https://www.chestaa.com/area/${slug}`,
+    'sameAs': ['https://instagram.com/chestaadotcom'],
     'areaServed': [
       { '@type': 'City', 'name': parsed.cityName },
       { '@type': 'AdministrativeArea', 'name': geo.region }
@@ -230,7 +231,7 @@ export default async function NationalAreaPage({ params }: Props) {
     },
     'hasOfferCatalog': {
       '@type': 'OfferCatalog',
-      'name': `Katalog Layanan Digital Chestaa - ${parsed.cityName}`,
+      'name': `Katalog Layanan Digital CHESTAADOTCOM - ${parsed.cityName}`,
       'itemListElement': SEO_SERVICES.slice(0, 15).map((service, index) => ({
         '@type': 'Offer',
         'position': index + 1,
@@ -243,9 +244,13 @@ export default async function NationalAreaPage({ params }: Props) {
     },
     'provider': {
       '@type': 'Organization',
-      'name': 'Chestaa Enterprise AI',
-      'url': 'https://chestaa.com',
-      'logo': 'https://chestaa.com/favicon.svg'
+      '@id': 'https://www.chestaa.com/#organization',
+      'name': 'CHESTAADOTCOM',
+      'url': 'https://www.chestaa.com',
+      'email': 'chestacode@gmail.com',
+      'telephone': '+62-821-2544-7232',
+      'sameAs': ['https://instagram.com/chestaadotcom'],
+      'logo': 'https://www.chestaa.com/favicon.svg'
     }
   };
 

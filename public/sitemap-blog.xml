@@ -1,823 +1,1663 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://chestaa.com/id/blog</loc>
+    <loc>https://www.chestaa.com/id/blog</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog</loc>
+    <loc>https://www.chestaa.com/en/blog</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/topik/agentic-ai</loc>
+    <loc>https://www.chestaa.com/id/blog/topik/agentic-ai</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/topik/agentic-ai" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/topic/agentic-ai" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/topik/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/agentic-ai" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/topik/agentic-ai.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/topik/agentic-ai.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/topic/agentic-ai</loc>
+    <loc>https://www.chestaa.com/en/blog/topic/agentic-ai</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/topik/agentic-ai" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/topic/agentic-ai" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/topik/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/agentic-ai" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/topic/agentic-ai.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/topic/agentic-ai.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/topik/website-dan-performa</loc>
+    <loc>https://www.chestaa.com/id/blog/topik/website-dan-performa</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/topik/website-dan-performa" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/topic/website-dan-performa" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/topik/website-dan-performa" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/website-dan-performa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/topik/website-dan-performa.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/topik/website-dan-performa.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/topic/website-dan-performa</loc>
+    <loc>https://www.chestaa.com/en/blog/topic/website-dan-performa</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/topik/website-dan-performa" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/topic/website-dan-performa" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/topik/website-dan-performa" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/website-dan-performa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/topic/website-dan-performa.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/topic/website-dan-performa.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/topik/seo-lokal-dan-geo</loc>
+    <loc>https://www.chestaa.com/id/blog/topik/seo-lokal-dan-geo</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/topic/seo-lokal-dan-geo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/seo-lokal-dan-geo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/topik/seo-lokal-dan-geo.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/topik/seo-lokal-dan-geo.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/topic/seo-lokal-dan-geo</loc>
+    <loc>https://www.chestaa.com/en/blog/topic/seo-lokal-dan-geo</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/topic/seo-lokal-dan-geo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/seo-lokal-dan-geo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/topic/seo-lokal-dan-geo.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/topic/seo-lokal-dan-geo.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/topik/otomasi-dan-software</loc>
+    <loc>https://www.chestaa.com/id/blog/topik/otomasi-dan-software</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/topik/otomasi-dan-software" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/topic/otomasi-dan-software" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/topik/otomasi-dan-software" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/otomasi-dan-software" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/topik/otomasi-dan-software.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/topik/otomasi-dan-software.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/topic/otomasi-dan-software</loc>
+    <loc>https://www.chestaa.com/en/blog/topic/otomasi-dan-software</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/topik/otomasi-dan-software" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/topic/otomasi-dan-software" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/topik/otomasi-dan-software" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/otomasi-dan-software" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/topic/otomasi-dan-software.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/topic/otomasi-dan-software.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/topik/biaya-dan-memilih-vendor</loc>
+    <loc>https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/topic/biaya-dan-memilih-vendor" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/biaya-dan-memilih-vendor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/topik/biaya-dan-memilih-vendor.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/topik/biaya-dan-memilih-vendor.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/topic/biaya-dan-memilih-vendor</loc>
+    <loc>https://www.chestaa.com/en/blog/topic/biaya-dan-memilih-vendor</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/topic/biaya-dan-memilih-vendor" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/biaya-dan-memilih-vendor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/topic/biaya-dan-memilih-vendor.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/topic/biaya-dan-memilih-vendor.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula</loc>
+    <loc>https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/b2b-company-profile-website-vs-pdf-for-corporate-clients" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis</loc>
+    <loc>https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/tool-use-function-calling-ai-agents-business" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/automate-quotes-pdf-invoices-and-payment-tracking-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/tool-use-function-calling-ai-agent-bisnis.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi</loc>
+    <loc>https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/ai-agent-memory-retention-privacy-business" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/online-booking-system-via-web-and-whatsapp-without-apps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis</loc>
+    <loc>https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/multi-agent-vs-single-agent-business-architecture" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/track-daily-business-operations-and-reports-on-mobile" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/dashboard-pantau-operasional-bisnis-dari-hp.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis</loc>
+    <loc>https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/monthly-operating-costs-ai-agents-business" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/meta-and-google-ads-not-converting-fix-web-and-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/biaya-operasional-bulanan-ai-agent-bisnis.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/penyebab-iklan-meta-dan-google-ads-boncos.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi</loc>
+    <loc>https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/landing-pages-meta-google-ads-high-conversion" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/connect-google-business-profile-to-your-website" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/landing-page-iklan-meta-google-konversi-tinggi.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/menghubungkan-google-maps-dengan-website-bisnis.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls</loc>
+    <loc>https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/core-web-vitals-business-owners-lcp-inp-cls" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-add-price-estimator-on-business-website" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/form-estimasi-harga-di-website-bisnis.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis</loc>
+    <loc>https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/webhooks-and-apis-cross-app-automation-business" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/automated-boarding-house-billing-and-rent-reminders" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah</loc>
+    <loc>https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/local-business-website-security-12-essential-steps" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/agentic-commerce-preparing-business-websites-for-ai-agents" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/keamanan-website-bisnis-lokal-12-langkah.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih</loc>
+    <loc>https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/nextjs-vs-wordpress-for-local-business-how-to-choose" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mcp-and-whatsapp-ai-agent-database-crm-integration" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional</loc>
+    <loc>https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/dashboards-for-cafe-owners-operational-metrics" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-automate-customer-whatsapp-replies" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis</loc>
+    <loc>https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-get-your-business-found-on-chatgpt-and-google" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/local-seo-for-businesses-in-south-tangerang" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/tool-use-function-calling-ai-agents-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/tool-use-function-calling-ai-agent-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-memory-retention-privacy-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/multi-agent-vs-single-agent-business-architecture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/monthly-operating-costs-ai-agents-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/biaya-operasional-bulanan-ai-agent-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/landing-pages-meta-google-ads-high-conversion" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/landing-page-iklan-meta-google-konversi-tinggi.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/core-web-vitals-business-owners-lcp-inp-cls" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/webhooks-and-apis-cross-app-automation-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/local-business-website-security-12-essential-steps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/keamanan-website-bisnis-lokal-12-langkah.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/nextjs-vs-wordpress-for-local-business-how-to-choose" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/fast-sub-2-second-b2b-web-architecture-vs-heavy-templates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/internal-ai-for-admin-invoice-and-sop-automation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/web-development-ai-agent-automation-south-tangerang" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mobile-attendance-and-shift-reporting-for-field-teams" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/automated-feedback-system-to-grow-google-maps-reviews" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/customer-repeat-order-and-loyalty-system-via-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/manage-multiple-whatsapp-admins-without-losing-leads" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/free-link-in-bio-vs-business-website" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/link-in-bio-gratisan-vs-website-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/practical-ai-agents-for-local-businesses-what-actually-works" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/business-website-pricing-1-million-vs-10-million-rupiah" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/seo-geo-aeo-strategy-for-local-businesses" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-organize-whatsapp-follow-ups-without-expensive-crms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-choose-a-web-and-software-vendor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/cara-memilih-vendor-pembuatan-website-dan-software.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/internal-systems-and-websites-for-schools" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/sistem-internal-dan-website-pesantren-sekolah.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/direct-catalog-and-order-website-for-food-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/website-katalog-dan-pesanan-usaha-kuliner.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-ad-landing-pages-load-slowly-on-mobile" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/kenapa-landing-page-iklan-lambat-di-hp.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mobile-inventory-temperature-and-defect-tracking" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/sistem-pencatatan-stok-dan-barang-rusak.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-your-business-website-gets-no-leads" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/kenapa-website-bisnis-sepi-pembeli.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/portfolio-website-for-contractors-and-architects" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/clinic-website-and-booking-flow-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/website-dan-alur-booking-untuk-klinik.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/internal-ai-system-for-business-operations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/sistem-ai-internal-untuk-operasional-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/workflow-automation-for-business-admins" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/otomasi-workflow-untuk-admin-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/benefits-of-having-your-own-business-website" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/manfaat-punya-website-sendiri-untuk-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/custom-software-for-business-operations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/software-custom-untuk-operasional-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/when-your-business-needs-a-whatsapp-ai-agent" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/business-website-development-cost-south-tangerang" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/landing-pages-for-business-ads" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/landing-page-untuk-iklan-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis</loc>
     <lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/evaluating-ai-agents-how-to-measure-business-agent-performance" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/evaluating-ai-agents-how-to-measure-business-agent-performance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis</loc>
+    <loc>https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/website-and-system-maintenance-costs-after-launch" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/website-and-system-maintenance-costs-after-launch" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis</loc>
+    <loc>https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/schema-markup-for-local-businesses-practical-guide" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/schema-markup-for-local-businesses-practical-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa</loc>
+    <loc>https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa</loc>
     <lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/ai-for-boarding-houses-and-rental-properties" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-for-boarding-houses-and-rental-properties" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/ai-untuk-kos-kosan-dan-properti-sewa.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/ai-untuk-kos-kosan-dan-properti-sewa.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent</loc>
+    <loc>https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/designing-whatsapp-conversation-flows-ai-agents" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/dashboards-for-cafe-owners-operational-metrics" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/merancang-alur-percakapan-whatsapp-ai-agent.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen</loc>
+    <loc>https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/designing-whatsapp-conversation-flows-ai-agents" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/merancang-alur-percakapan-whatsapp-ai-agent.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen</loc>
     <lastmod>2026-10-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/rag-for-business-owners-ai-answers-from-documents" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/rag-for-business-owners-ai-answers-from-documents" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional</loc>
+    <loc>https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional</loc>
     <lastmod>2026-10-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/invoice-and-billing-automation-for-professional-services" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/invoice-and-billing-automation-for-professional-services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan</loc>
+    <loc>https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan</loc>
     <lastmod>2026-10-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/how-to-choose-web-development-service-south-tangerang" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-choose-web-development-service-south-tangerang" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia</loc>
+    <loc>https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia</loc>
     <lastmod>2026-10-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/human-handoff-ai-agent-when-to-escalate-to-humans" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/human-handoff-ai-agent-when-to-escalate-to-humans" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi</loc>
+    <loc>https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/why-website-ai-chatbots-fail-7-causes-fixes" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-website-ai-chatbots-fail-7-causes-fixes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi</loc>
+    <loc>https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/n8n-make-zapier-custom-code-automation-guide" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/n8n-make-zapier-custom-code-automation-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif</loc>
+    <loc>https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/business-workflow-automation-n8n-make-repetitive-tasks" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/business-workflow-automation-n8n-make-repetitive-tasks" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis</loc>
+    <loc>https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/pdp-law-indonesia-business-whatsapp-ai" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/pdp-law-indonesia-business-whatsapp-ai" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai</loc>
+    <loc>https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/geo-and-aeo-how-local-businesses-rank-in-ai-answers" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan</loc>
+    <loc>https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/ai-agent-security-prompt-injection-customer-data" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-security-prompt-injection-customer-data" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya</loc>
+    <loc>https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/vibe-coding-for-business-when-enough-when-dangerous" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/vibe-coding-for-business-when-enough-when-dangerous" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis</loc>
+    <loc>https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/whatsapp-business-app-vs-api-for-business" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/whatsapp-business-app-vs-api-for-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/whatsapp-business-app-vs-api-untuk-bisnis.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/whatsapp-business-app-vs-api-untuk-bisnis.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis</loc>
+    <loc>https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/mcp-model-context-protocol-for-business-owners" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mcp-model-context-protocol-for-business-owners" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis</loc>
+    <loc>https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/ai-agent-vs-chatbot-difference-for-business" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-vs-chatbot-difference-for-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps</loc>
+    <loc>https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps</loc>
     <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/local-seo-guide-for-bsd-and-south-tangerang-businesses" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/local-seo-guide-for-bsd-and-south-tangerang-businesses" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa</loc>
+    <loc>https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa</loc>
     <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/high-converting-landing-page-checklist-for-service-businesses" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/high-converting-landing-page-checklist-for-service-businesses" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja</loc>
+    <loc>https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/whatsapp-ai-automation-for-clinics-and-fnb-workflows" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-much-does-a-business-website-cost-pricing-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos</loc>
     <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/whatsapp-ai-automation-for-clinics-and-fnb-workflows" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-slow-landing-pages-waste-ad-spend" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga</loc>
-    <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/how-much-does-a-business-website-cost-pricing-guide" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
-    <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga.png</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos</loc>
-    <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/why-slow-landing-pages-waste-ad-spend" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
-    <image:image>
-      <image:loc>https://chestaa.com/images/og/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos.png</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://chestaa.com/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners</loc>
+    <loc>https://www.chestaa.com/en/blog/b2b-company-profile-website-vs-pdf-for-corporate-clients</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/b2b-company-profile-website-vs-pdf-for-corporate-clients" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/b2b-company-profile-website-vs-pdf-for-corporate-clients.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/tool-use-function-calling-ai-agents-business</loc>
+    <loc>https://www.chestaa.com/en/blog/automate-quotes-pdf-invoices-and-payment-tracking-whatsapp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/tool-use-function-calling-ai-agents-business" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/automate-quotes-pdf-invoices-and-payment-tracking-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/tool-use-function-calling-ai-agents-business.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/automate-quotes-pdf-invoices-and-payment-tracking-whatsapp.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/ai-agent-memory-retention-privacy-business</loc>
+    <loc>https://www.chestaa.com/en/blog/online-booking-system-via-web-and-whatsapp-without-apps</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/ai-agent-memory-retention-privacy-business" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/online-booking-system-via-web-and-whatsapp-without-apps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/ai-agent-memory-retention-privacy-business.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/online-booking-system-via-web-and-whatsapp-without-apps.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/multi-agent-vs-single-agent-business-architecture</loc>
+    <loc>https://www.chestaa.com/en/blog/track-daily-business-operations-and-reports-on-mobile</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/multi-agent-vs-single-agent-business-architecture" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/track-daily-business-operations-and-reports-on-mobile" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/multi-agent-vs-single-agent-business-architecture.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/track-daily-business-operations-and-reports-on-mobile.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/monthly-operating-costs-ai-agents-business</loc>
+    <loc>https://www.chestaa.com/en/blog/meta-and-google-ads-not-converting-fix-web-and-whatsapp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/monthly-operating-costs-ai-agents-business" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/meta-and-google-ads-not-converting-fix-web-and-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/monthly-operating-costs-ai-agents-business.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/meta-and-google-ads-not-converting-fix-web-and-whatsapp.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/designing-whatsapp-conversation-flows-ai-agents</loc>
+    <loc>https://www.chestaa.com/en/blog/connect-google-business-profile-to-your-website</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/designing-whatsapp-conversation-flows-ai-agents" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/connect-google-business-profile-to-your-website" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/designing-whatsapp-conversation-flows-ai-agents.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/connect-google-business-profile-to-your-website.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/landing-pages-meta-google-ads-high-conversion</loc>
+    <loc>https://www.chestaa.com/en/blog/how-to-add-price-estimator-on-business-website</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/landing-pages-meta-google-ads-high-conversion" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-add-price-estimator-on-business-website" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/landing-pages-meta-google-ads-high-conversion.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/how-to-add-price-estimator-on-business-website.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/core-web-vitals-business-owners-lcp-inp-cls</loc>
+    <loc>https://www.chestaa.com/en/blog/automated-boarding-house-billing-and-rent-reminders</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/core-web-vitals-business-owners-lcp-inp-cls" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/automated-boarding-house-billing-and-rent-reminders" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/core-web-vitals-business-owners-lcp-inp-cls.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/automated-boarding-house-billing-and-rent-reminders.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/webhooks-and-apis-cross-app-automation-business</loc>
+    <loc>https://www.chestaa.com/en/blog/agentic-commerce-preparing-business-websites-for-ai-agents</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/webhooks-and-apis-cross-app-automation-business" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/agentic-commerce-preparing-business-websites-for-ai-agents" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/webhooks-and-apis-cross-app-automation-business.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/agentic-commerce-preparing-business-websites-for-ai-agents.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/local-business-website-security-12-essential-steps</loc>
+    <loc>https://www.chestaa.com/en/blog/mcp-and-whatsapp-ai-agent-database-crm-integration</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/local-business-website-security-12-essential-steps" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mcp-and-whatsapp-ai-agent-database-crm-integration" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/local-business-website-security-12-essential-steps.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/mcp-and-whatsapp-ai-agent-database-crm-integration.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/nextjs-vs-wordpress-for-local-business-how-to-choose</loc>
+    <loc>https://www.chestaa.com/en/blog/how-to-automate-customer-whatsapp-replies</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/nextjs-vs-wordpress-for-local-business-how-to-choose" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-automate-customer-whatsapp-replies" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/nextjs-vs-wordpress-for-local-business-how-to-choose.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/how-to-automate-customer-whatsapp-replies.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/dashboards-for-cafe-owners-operational-metrics</loc>
+    <loc>https://www.chestaa.com/en/blog/how-to-get-your-business-found-on-chatgpt-and-google</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/dashboards-for-cafe-owners-operational-metrics" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-get-your-business-found-on-chatgpt-and-google" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/dashboards-for-cafe-owners-operational-metrics.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/how-to-get-your-business-found-on-chatgpt-and-google.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/evaluating-ai-agents-how-to-measure-business-agent-performance</loc>
+    <loc>https://www.chestaa.com/en/blog/local-seo-for-businesses-in-south-tangerang</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/local-seo-for-businesses-in-south-tangerang" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/local-seo-for-businesses-in-south-tangerang.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/tool-use-function-calling-ai-agents-business</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/tool-use-function-calling-ai-agents-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/tool-use-function-calling-ai-agents-business.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/ai-agent-memory-retention-privacy-business</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-memory-retention-privacy-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/ai-agent-memory-retention-privacy-business.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/multi-agent-vs-single-agent-business-architecture</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/multi-agent-vs-single-agent-business-architecture" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/multi-agent-vs-single-agent-business-architecture.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/monthly-operating-costs-ai-agents-business</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/monthly-operating-costs-ai-agents-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/monthly-operating-costs-ai-agents-business.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/designing-whatsapp-conversation-flows-ai-agents</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/designing-whatsapp-conversation-flows-ai-agents" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/designing-whatsapp-conversation-flows-ai-agents.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/landing-pages-meta-google-ads-high-conversion</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/landing-pages-meta-google-ads-high-conversion" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/landing-pages-meta-google-ads-high-conversion.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/core-web-vitals-business-owners-lcp-inp-cls</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/core-web-vitals-business-owners-lcp-inp-cls" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/core-web-vitals-business-owners-lcp-inp-cls.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/webhooks-and-apis-cross-app-automation-business</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/webhooks-and-apis-cross-app-automation-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/webhooks-and-apis-cross-app-automation-business.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/local-business-website-security-12-essential-steps</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/local-business-website-security-12-essential-steps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/local-business-website-security-12-essential-steps.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/nextjs-vs-wordpress-for-local-business-how-to-choose</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/nextjs-vs-wordpress-for-local-business-how-to-choose" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/nextjs-vs-wordpress-for-local-business-how-to-choose.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/cold-chain-temperature-inventory-defect-tracking-system-b2b</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cold-chain-temperature-inventory-defect-tracking-system-b2b" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/cold-chain-temperature-inventory-defect-tracking-system-b2b" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cold-chain-temperature-inventory-defect-tracking-system-b2b" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/cold-chain-temperature-inventory-defect-tracking-system-b2b.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/fast-sub-2-second-b2b-web-architecture-vs-heavy-templates</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/fast-sub-2-second-b2b-web-architecture-vs-heavy-templates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/fast-sub-2-second-b2b-web-architecture-vs-heavy-templates.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/internal-ai-for-admin-invoice-and-sop-automation</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/internal-ai-for-admin-invoice-and-sop-automation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/internal-ai-for-admin-invoice-and-sop-automation.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/web-development-ai-agent-automation-south-tangerang</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/web-development-ai-agent-automation-south-tangerang" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/web-development-ai-agent-automation-south-tangerang.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/mobile-attendance-and-shift-reporting-for-field-teams</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mobile-attendance-and-shift-reporting-for-field-teams" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/mobile-attendance-and-shift-reporting-for-field-teams.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/automated-feedback-system-to-grow-google-maps-reviews</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/automated-feedback-system-to-grow-google-maps-reviews" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/automated-feedback-system-to-grow-google-maps-reviews.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/customer-repeat-order-and-loyalty-system-via-whatsapp</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/customer-repeat-order-and-loyalty-system-via-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/customer-repeat-order-and-loyalty-system-via-whatsapp.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/manage-multiple-whatsapp-admins-without-losing-leads</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/manage-multiple-whatsapp-admins-without-losing-leads" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/manage-multiple-whatsapp-admins-without-losing-leads.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/free-link-in-bio-vs-business-website</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/free-link-in-bio-vs-business-website" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/free-link-in-bio-vs-business-website.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/practical-ai-agents-for-local-businesses-what-actually-works</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/practical-ai-agents-for-local-businesses-what-actually-works" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/practical-ai-agents-for-local-businesses-what-actually-works.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/business-website-pricing-1-million-vs-10-million-rupiah</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/business-website-pricing-1-million-vs-10-million-rupiah" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/business-website-pricing-1-million-vs-10-million-rupiah.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/seo-geo-aeo-strategy-for-local-businesses</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/seo-geo-aeo-strategy-for-local-businesses" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/seo-geo-aeo-strategy-for-local-businesses.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/how-to-organize-whatsapp-follow-ups-without-expensive-crms</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-organize-whatsapp-follow-ups-without-expensive-crms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/how-to-organize-whatsapp-follow-ups-without-expensive-crms.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/how-to-choose-a-web-and-software-vendor</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-choose-a-web-and-software-vendor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/how-to-choose-a-web-and-software-vendor.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/internal-systems-and-websites-for-schools</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/internal-systems-and-websites-for-schools" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/internal-systems-and-websites-for-schools.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/direct-catalog-and-order-website-for-food-business</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/direct-catalog-and-order-website-for-food-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/direct-catalog-and-order-website-for-food-business.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/why-ad-landing-pages-load-slowly-on-mobile</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-ad-landing-pages-load-slowly-on-mobile" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/why-ad-landing-pages-load-slowly-on-mobile.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/mobile-inventory-temperature-and-defect-tracking</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mobile-inventory-temperature-and-defect-tracking" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/mobile-inventory-temperature-and-defect-tracking.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/why-your-business-website-gets-no-leads</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-your-business-website-gets-no-leads" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/why-your-business-website-gets-no-leads.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/portfolio-website-for-contractors-and-architects</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/portfolio-website-for-contractors-and-architects" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/portfolio-website-for-contractors-and-architects.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/clinic-website-and-booking-flow-guide</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/clinic-website-and-booking-flow-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/clinic-website-and-booking-flow-guide.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/internal-ai-system-for-business-operations</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/internal-ai-system-for-business-operations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/internal-ai-system-for-business-operations.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/workflow-automation-for-business-admins</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/workflow-automation-for-business-admins" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/workflow-automation-for-business-admins.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/benefits-of-having-your-own-business-website</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/benefits-of-having-your-own-business-website" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/benefits-of-having-your-own-business-website.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/custom-software-for-business-operations</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/custom-software-for-business-operations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/custom-software-for-business-operations.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/when-your-business-needs-a-whatsapp-ai-agent</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/when-your-business-needs-a-whatsapp-ai-agent" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/when-your-business-needs-a-whatsapp-ai-agent.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/business-website-development-cost-south-tangerang</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/business-website-development-cost-south-tangerang" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/business-website-development-cost-south-tangerang.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/landing-pages-for-business-ads</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/landing-pages-for-business-ads" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/landing-pages-for-business-ads.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/evaluating-ai-agents-how-to-measure-business-agent-performance</loc>
     <lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/evaluating-ai-agents-how-to-measure-business-agent-performance" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/evaluating-ai-agents-how-to-measure-business-agent-performance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/evaluating-ai-agents-how-to-measure-business-agent-performance.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/evaluating-ai-agents-how-to-measure-business-agent-performance.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/website-and-system-maintenance-costs-after-launch</loc>
+    <loc>https://www.chestaa.com/en/blog/website-and-system-maintenance-costs-after-launch</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/website-and-system-maintenance-costs-after-launch" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/website-and-system-maintenance-costs-after-launch" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/website-and-system-maintenance-costs-after-launch.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/website-and-system-maintenance-costs-after-launch.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/schema-markup-for-local-businesses-practical-guide</loc>
+    <loc>https://www.chestaa.com/en/blog/schema-markup-for-local-businesses-practical-guide</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/schema-markup-for-local-businesses-practical-guide" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/schema-markup-for-local-businesses-practical-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/schema-markup-for-local-businesses-practical-guide.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/schema-markup-for-local-businesses-practical-guide.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/ai-for-boarding-houses-and-rental-properties</loc>
+    <loc>https://www.chestaa.com/en/blog/ai-for-boarding-houses-and-rental-properties</loc>
     <lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/ai-for-boarding-houses-and-rental-properties" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-for-boarding-houses-and-rental-properties" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/ai-for-boarding-houses-and-rental-properties.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/ai-for-boarding-houses-and-rental-properties.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/rag-for-business-owners-ai-answers-from-documents</loc>
+    <loc>https://www.chestaa.com/en/blog/dashboards-for-cafe-owners-operational-metrics</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/dashboards-for-cafe-owners-operational-metrics" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/dashboards-for-cafe-owners-operational-metrics.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/rag-for-business-owners-ai-answers-from-documents</loc>
     <lastmod>2026-10-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/rag-for-business-owners-ai-answers-from-documents" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/rag-for-business-owners-ai-answers-from-documents" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/rag-for-business-owners-ai-answers-from-documents.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/rag-for-business-owners-ai-answers-from-documents.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/invoice-and-billing-automation-for-professional-services</loc>
+    <loc>https://www.chestaa.com/en/blog/invoice-and-billing-automation-for-professional-services</loc>
     <lastmod>2026-10-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/invoice-and-billing-automation-for-professional-services" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/invoice-and-billing-automation-for-professional-services" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/invoice-and-billing-automation-for-professional-services.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/invoice-and-billing-automation-for-professional-services.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/how-to-choose-web-development-service-south-tangerang</loc>
+    <loc>https://www.chestaa.com/en/blog/how-to-choose-web-development-service-south-tangerang</loc>
     <lastmod>2026-10-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/how-to-choose-web-development-service-south-tangerang" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-choose-web-development-service-south-tangerang" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/how-to-choose-web-development-service-south-tangerang.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/how-to-choose-web-development-service-south-tangerang.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/human-handoff-ai-agent-when-to-escalate-to-humans</loc>
+    <loc>https://www.chestaa.com/en/blog/human-handoff-ai-agent-when-to-escalate-to-humans</loc>
     <lastmod>2026-10-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/human-handoff-ai-agent-when-to-escalate-to-humans" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/human-handoff-ai-agent-when-to-escalate-to-humans" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/human-handoff-ai-agent-when-to-escalate-to-humans.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/human-handoff-ai-agent-when-to-escalate-to-humans.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/why-website-ai-chatbots-fail-7-causes-fixes</loc>
+    <loc>https://www.chestaa.com/en/blog/why-website-ai-chatbots-fail-7-causes-fixes</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/why-website-ai-chatbots-fail-7-causes-fixes" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-website-ai-chatbots-fail-7-causes-fixes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/why-website-ai-chatbots-fail-7-causes-fixes.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/why-website-ai-chatbots-fail-7-causes-fixes.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/n8n-make-zapier-custom-code-automation-guide</loc>
+    <loc>https://www.chestaa.com/en/blog/n8n-make-zapier-custom-code-automation-guide</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/n8n-make-zapier-custom-code-automation-guide" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/n8n-make-zapier-custom-code-automation-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/n8n-make-zapier-custom-code-automation-guide.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/n8n-make-zapier-custom-code-automation-guide.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/business-workflow-automation-n8n-make-repetitive-tasks</loc>
+    <loc>https://www.chestaa.com/en/blog/business-workflow-automation-n8n-make-repetitive-tasks</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/business-workflow-automation-n8n-make-repetitive-tasks" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/business-workflow-automation-n8n-make-repetitive-tasks" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/business-workflow-automation-n8n-make-repetitive-tasks.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/business-workflow-automation-n8n-make-repetitive-tasks.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/pdp-law-indonesia-business-whatsapp-ai</loc>
+    <loc>https://www.chestaa.com/en/blog/pdp-law-indonesia-business-whatsapp-ai</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/pdp-law-indonesia-business-whatsapp-ai" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/pdp-law-indonesia-business-whatsapp-ai" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/pdp-law-indonesia-business-whatsapp-ai.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/pdp-law-indonesia-business-whatsapp-ai.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/geo-and-aeo-how-local-businesses-rank-in-ai-answers</loc>
+    <loc>https://www.chestaa.com/en/blog/geo-and-aeo-how-local-businesses-rank-in-ai-answers</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/geo-and-aeo-how-local-businesses-rank-in-ai-answers" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/geo-and-aeo-how-local-businesses-rank-in-ai-answers" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/geo-and-aeo-how-local-businesses-rank-in-ai-answers.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/geo-and-aeo-how-local-businesses-rank-in-ai-answers.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/ai-agent-security-prompt-injection-customer-data</loc>
+    <loc>https://www.chestaa.com/en/blog/ai-agent-security-prompt-injection-customer-data</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/ai-agent-security-prompt-injection-customer-data" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-security-prompt-injection-customer-data" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/ai-agent-security-prompt-injection-customer-data.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/ai-agent-security-prompt-injection-customer-data.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/vibe-coding-for-business-when-enough-when-dangerous</loc>
+    <loc>https://www.chestaa.com/en/blog/vibe-coding-for-business-when-enough-when-dangerous</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/vibe-coding-for-business-when-enough-when-dangerous" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/vibe-coding-for-business-when-enough-when-dangerous" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/vibe-coding-for-business-when-enough-when-dangerous.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/vibe-coding-for-business-when-enough-when-dangerous.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/whatsapp-business-app-vs-api-for-business</loc>
+    <loc>https://www.chestaa.com/en/blog/whatsapp-business-app-vs-api-for-business</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/whatsapp-business-app-vs-api-for-business" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/whatsapp-business-app-vs-api-for-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/whatsapp-business-app-vs-api-for-business.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/whatsapp-business-app-vs-api-for-business.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/mcp-model-context-protocol-for-business-owners</loc>
+    <loc>https://www.chestaa.com/en/blog/mcp-model-context-protocol-for-business-owners</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/mcp-model-context-protocol-for-business-owners" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mcp-model-context-protocol-for-business-owners" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/mcp-model-context-protocol-for-business-owners.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/mcp-model-context-protocol-for-business-owners.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/ai-agent-vs-chatbot-difference-for-business</loc>
+    <loc>https://www.chestaa.com/en/blog/ai-agent-vs-chatbot-difference-for-business</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/ai-agent-vs-chatbot-difference-for-business" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-vs-chatbot-difference-for-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/ai-agent-vs-chatbot-difference-for-business.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/ai-agent-vs-chatbot-difference-for-business.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/local-seo-guide-for-bsd-and-south-tangerang-businesses</loc>
+    <loc>https://www.chestaa.com/en/blog/local-seo-guide-for-bsd-and-south-tangerang-businesses</loc>
     <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/local-seo-guide-for-bsd-and-south-tangerang-businesses" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/local-seo-guide-for-bsd-and-south-tangerang-businesses" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/local-seo-guide-for-bsd-and-south-tangerang-businesses.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/local-seo-guide-for-bsd-and-south-tangerang-businesses.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/high-converting-landing-page-checklist-for-service-businesses</loc>
+    <loc>https://www.chestaa.com/en/blog/high-converting-landing-page-checklist-for-service-businesses</loc>
     <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/high-converting-landing-page-checklist-for-service-businesses" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/high-converting-landing-page-checklist-for-service-businesses" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/high-converting-landing-page-checklist-for-service-businesses.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/high-converting-landing-page-checklist-for-service-businesses.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/whatsapp-ai-automation-for-clinics-and-fnb-workflows</loc>
-    <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/whatsapp-ai-automation-for-clinics-and-fnb-workflows" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
+    <loc>https://www.chestaa.com/en/blog/whatsapp-ai-automation-for-clinics-and-fnb-workflows</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/whatsapp-ai-automation-for-clinics-and-fnb-workflows" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/whatsapp-ai-automation-for-clinics-and-fnb-workflows.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/whatsapp-ai-automation-for-clinics-and-fnb-workflows.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/how-much-does-a-business-website-cost-pricing-guide</loc>
-    <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/how-much-does-a-business-website-cost-pricing-guide" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
+    <loc>https://www.chestaa.com/en/blog/how-much-does-a-business-website-cost-pricing-guide</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-much-does-a-business-website-cost-pricing-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/how-much-does-a-business-website-cost-pricing-guide.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/how-much-does-a-business-website-cost-pricing-guide.png</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://chestaa.com/en/blog/why-slow-landing-pages-waste-ad-spend</loc>
+    <loc>https://www.chestaa.com/en/blog/why-slow-landing-pages-waste-ad-spend</loc>
     <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://chestaa.com/en/blog/why-slow-landing-pages-waste-ad-spend" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-slow-landing-pages-waste-ad-spend" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
     <image:image>
-      <image:loc>https://chestaa.com/images/og/en/blog/why-slow-landing-pages-waste-ad-spend.png</image:loc>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/why-slow-landing-pages-waste-ad-spend.png</image:loc>
     </image:image>
   </url>
 </urlset>

@@ -80,7 +80,7 @@ export async function generateMetadata({ params }: PageProps) {
   const title = `${article.title} | Chestaa - Konsultan AI & Fractional CTO`;
   const description = `${article.seoDescription} Solusi jasa perbaiki website sering down, vendor IT terpercaya di Tangerang, dan konsultan IT B2B Jakarta Selatan.`;
   const keywords = "jasa perbaiki website sering down, vendor IT terpercaya di Tangerang, konsultan IT B2B Jakarta Selatan, cara otomatisasi operasional bisnis, bikin super app perusahaan, solusi iklan meta boncos, Chestaa";
-  const ogImageUrl = `https://chestaa.com/api/og?title=${encodeURIComponent(article.title)}&category=${encodeURIComponent(article.category)}`;
+  const ogImageUrl = `https://www.chestaa.com/api/og?title=${encodeURIComponent(article.title)}&category=${encodeURIComponent(article.category)}`;
 
   return {
     title,
@@ -89,7 +89,7 @@ export async function generateMetadata({ params }: PageProps) {
     openGraph: {
       title,
       description,
-      url: `https://chestaa.com/insights/${article.slug}`,
+      url: `https://www.chestaa.com/insights/${article.slug}`,
       type: 'article',
       images: [
         {
@@ -190,25 +190,25 @@ export default async function InsightServerPage({ params }: PageProps) {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://chestaa.com"
+        item: "https://www.chestaa.com"
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Insights",
-        item: "https://chestaa.com/insights"
+        item: "https://www.chestaa.com/insights"
       },
       {
         "@type": "ListItem",
         position: 3,
         name: article.category,
-        item: `https://chestaa.com/insights?category=${encodeURIComponent(article.category)}`
+        item: `https://www.chestaa.com/insights?category=${encodeURIComponent(article.category)}`
       },
       {
         "@type": "ListItem",
         position: 4,
         name: article.title,
-        item: `https://chestaa.com/insights/${article.slug}`
+        item: `https://www.chestaa.com/insights/${article.slug}`
       }
     ]
   };
@@ -232,7 +232,7 @@ export default async function InsightServerPage({ params }: PageProps) {
       sameAs: [
         "https://linkedin.com/in/chestaazka",
         "https://github.com/chestacode",
-        "https://chestaa.com/portfolio"
+        "https://www.chestaa.com/portfolio"
       ]
     },
     publisher: {
@@ -240,12 +240,12 @@ export default async function InsightServerPage({ params }: PageProps) {
       name: "Chestaa",
       logo: {
         "@type": "ImageObject",
-        url: "https://chestaa.com/favicon.ico"
+        url: "https://www.chestaa.com/favicon.ico"
       }
     },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://chestaa.com/insights/${article.slug}`
+      "@id": `https://www.chestaa.com/insights/${article.slug}`
     },
     about: [
       { "@type": "Thing", name: "Artificial Intelligence" },

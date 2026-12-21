@@ -19,20 +19,20 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'An area in Depok City adjacent to Pondok Cabe and Lebak Bulus, encompassing residential neighborhoods and commercial corridors.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow di Cinere, Kota Depok. Mulai Rp1.200.000 dengan audit gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow di Cinere, Kota Depok. Solusi B2B & UMKM dengan audit gratis 30 menit.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and workflow automation in Cinere, Depok City. From IDR 1.2M with a free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di Cinere, Kota Depok. Cocok bagi klinik, kafe dan restoran, bimbel, toko online, kontraktor, maupun jasa profesional. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di Cinere, Kota Depok. Cocok bagi klinik, kafe dan restoran, bimbel, toko online, kontraktor, maupun jasa profesional. Solusi sesuai skala bisnis, lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Cinere, Depok City. Built for clinics, cafes and restaurants, tutoring centers, online shops, contractors, and professional services. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Cinere, Depok City. Built for clinics, cafes and restaurants, tutoring centers, online shops, contractors, and professional services. Solutions fit your business scale.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di kawasan permukiman atau koridor komersial Cinere butuh website yang jelas di HP, balasan chat WhatsApp 24/7, atau sistem pencatatan kerja yang rapi.',
       mulaiDari:
         'Audit gratis 30 menit untuk memetakan kebutuhan website atau alur operasional bisnismu sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai jumlah halaman, aturan AI agent, dan integrasi sistem.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai jumlah halaman, aturan AI agent, dan integrasi sistem.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -40,7 +40,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to map your website needs or operational workflows before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page count, AI agent rules, and system integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page count, AI agent rules, and system integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Cinere butuh ini',
     whyNeedHeadingEn: 'Why businesses in Cinere need this',
@@ -195,7 +195,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website dan sistem otomasi untuk usaha di Cinere?',
         answer:
-          'Harga pembuatan website mulai dari Rp1.200.000 dengan estimasi pengerjaan 1 sampai 3 minggu. Untuk AI agent WhatsApp, software custom, dan otomasi workflow, biayanya kami hitungkan secara transparan setelah sesi audit gratis 30 menit.',
+          'Harga pembuatan website sesuai skala bisnis Anda dengan estimasi pengerjaan 1 sampai 3 minggu. Untuk AI agent WhatsApp, software custom, dan otomasi workflow, biayanya kami hitungkan secara transparan setelah sesi audit gratis 30 menit.',
       },
       {
         question: 'Apakah website atau aplikasi yang dibuat menjadi milik bisnis kami sepenuhnya?',
@@ -212,7 +212,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'How much do website development and automation systems cost for businesses in Cinere?',
         answer:
-          'Website development starts at IDR 1,200,000 with an estimated timeline of 1 to 3 weeks. For WhatsApp AI agents, custom software, and workflow automation, pricing is calculated transparently after the free 30-minute audit.',
+          'Website development is scoped to your scale with an estimated timeline of 1 to 3 weeks. For WhatsApp AI agents, custom software, and workflow automation, pricing is calculated transparently after the free 30-minute audit.',
       },
       {
         question: 'Do we fully own the website or application once it is built?',
@@ -246,20 +246,20 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'Depok City encompasses residential neighborhoods, commercial corridors, and educational and community service business areas.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Kota Depok. Mulai Rp1.200.000 dengan audit alur kerja gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Kota Depok. Solusi B2B & UMKM dengan audit alur kerja gratis 30 menit.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Depok City. Starting at IDR 1.2M with a free 30-minute workflow audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di Kota Depok. Dirancang bagi bimbel, kos-kosan, klinik, kafe dan restoran, toko online, properti, kontraktor, maupun jasa profesional. Harga mulai Rp1.200.000 untuk website, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di Kota Depok. Dirancang bagi bimbel, kos-kosan, klinik, kafe dan restoran, toko online, properti, kontraktor, maupun jasa profesional. Solusi terukur sesuai skala bisnis Anda, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Depok City. Designed for tutoring centers, boarding houses, clinics, cafes and restaurants, online shops, property, contractors, and professional services. Websites start at IDR 1,200,000, with other services quoted after a free audit.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Depok City. Designed for tutoring centers, boarding houses, clinics, cafes and restaurants, online shops, property, contractors, and professional services. Solutions fit your business scale, with other services quoted after a free audit.',
     cekCepatId: {
       cocokKalau:
         'Usahamu di Kota Depok menangani banyak chat pendaftaran atau pesanan setiap hari dan membutuhkan website resmi, asisten chat 24/7, atau sistem pencatatan terpusat.',
       mulaiDari:
         'Audit gratis 30 menit via WhatsApp atau video call untuk membedah alur akuisisi pelanggan dan pencatatan harian timmu.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai cakupan halaman, skenario AI agent, dan fitur aplikasi.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai cakupan halaman, skenario AI agent, dan fitur aplikasi.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -267,7 +267,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit via WhatsApp or video call to break down your customer intake and daily team recording flows.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page scope, AI agent scenarios, and app features.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page scope, AI agent scenarios, and app features.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Kota Depok butuh ini',
     whyNeedHeadingEn: 'Why businesses in Depok City need this',
@@ -422,7 +422,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website dan pengembangan software untuk UMKM di Kota Depok?',
         answer:
-          'Biaya pembuatan website mulai dari Rp1.200.000. Sedangkan untuk AI agent WhatsApp, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis berdasarkan kompleksitas alur dan integrasi yang dibutuhkan.',
+          'Biaya pembuatan website sesuai skala bisnis Anda. Sedangkan untuk AI agent WhatsApp, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis berdasarkan kompleksitas alur dan integrasi yang dibutuhkan.',
       },
       {
         question: 'Apakah staf kami di Kota Depok akan dibimbing cara menggunakan sistem barunya?',
@@ -439,7 +439,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'How much do website development and software projects cost for SMEs in Depok City?',
         answer:
-          'Website development starts at IDR 1,200,000. For WhatsApp AI agents, custom software, and workflow automation, pricing is calculated after the free audit based on flow complexity and required integrations.',
+          'Website development is scoped to your scale. For WhatsApp AI agents, custom software, and workflow automation, pricing is calculated after the free audit based on flow complexity and required integrations.',
       },
       {
         question: 'Will our staff in Depok City be guided on how to use the new system?',
@@ -469,145 +469,145 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
     hasServiceAreaPages: true,
     nearbySlugs: ['cilandak', 'tb-simatupang', 'pondok-indah', 'cinere', 'ciputat-timur'],
     factsSummaryId:
-      'Kawasan di Jakarta Selatan tempat beroperasinya Stasiun MRT Lebak Bulus yang menghubungkan koridor komersial dan kawasan permukiman sekitar.',
+      'Gerbang koridor perkantoran Jakarta Selatan di sekitar Stasiun MRT Lebak Bulus dan TB Simatupang yang dihuni firma jasa profesional, kantor korporasi, serta perusahaan B2B.',
     factsSummaryEn:
-      'An area in South Jakarta home to Lebak Bulus MRT Station, connecting surrounding commercial corridors and residential neighborhoods.',
+      'The South Jakarta commercial gateway around Lebak Bulus MRT Station and TB Simatupang home to professional service firms, corporate offices, and B2B enterprises.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Lebak Bulus, Jakarta Selatan. Mulai Rp1.200.000, audit gratis 30 menit.',
+      'Jasa website <2 detik untuk efisiensi ROAS, otomasi SOP internal, dan AI agent di Lebak Bulus, Jakarta Selatan. Solusi terukur sesuai skala bisnis Anda.',
     metaDescriptionEn:
-      'Website development, WhatsApp AI agents, custom software, and business automation in Lebak Bulus, South Jakarta. From IDR 1.2M, free 30-minute audit.',
+      'Sub-2s websites for ad ROAS efficiency, internal SOP automation, and WhatsApp AI agents in Lebak Bulus, South Jakarta. Tailored scope, free 30-min audit.',
     quickSummaryId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di Lebak Bulus, Jakarta Selatan. Cocok bagi klinik, kafe dan restoran, jasa profesional, properti, maupun toko online di sekitar Stasiun MRT Lebak Bulus. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis.',
+      'CHESTAADOTCOM membangun arsitektur website di bawah 2 detik untuk meningkatkan efisiensi ROAS iklan digital, otomasi SOP internal berbasis Internal AI, AI agent WhatsApp, dan software kustom bagi firma jasa serta kantor korporasi di Lebak Bulus, Jakarta Selatan. Seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Lebak Bulus, South Jakarta. Built for clinics, cafes and restaurants, professional services, property, and online shops around Lebak Bulus MRT Station. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM engineers sub-2-second websites built for paid ad ROAS efficiency, Internal AI SOP automation, WhatsApp AI agents, and custom software for professional service firms and corporate offices in Lebak Bulus, South Jakarta. Every engagement is Tailored to Business Scale and scoped after a free 30-minute audit.',
     cekCepatId: {
       cocokKalau:
-        'Bisnismu di sekitar Stasiun MRT Lebak Bulus atau koridor komersial sekitarnya butuh website cepat untuk komuter, respons chat WhatsApp instan, atau sistem kerja terpusat.',
+        'Firma jasa profesional atau kantor korporasi Anda di koridor Lebak Bulus–TB Simatupang ingin menekan kebocoran ROAS iklan seluler lewat website sub-2 detik serta mengotomasi SOP dan administrasi internal.',
       mulaiDari:
-        'Audit gratis 30 menit untuk memeriksa halaman web atau alur operasional bisnismu sebelum kamu membayar apa pun.',
+        'Audit gratis 30 menit untuk menganalisis kecepatan halaman tujuan iklan (LCP), rasio klik ke WhatsApp, dan hambatan SOP administrasi tim Anda.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan integrasi sistem.',
+        'Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit sesuai target halaman konversi, integrasi sistem, dan batas aturan AI.',
     },
     cekCepatEn: {
       cocokKalau:
-        'Your business around Lebak Bulus MRT Station or nearby commercial corridors needs a fast commuter-ready website, instant WhatsApp replies, or centralized work systems.',
+        'Your professional service firm or corporate office in the Lebak Bulus–TB Simatupang corridor wants stronger paid ad ROAS via sub-2-second landing architecture plus internal SOP automation.',
       mulaiDari:
-        'A free 30-minute audit to inspect your current webpages or operational workflows before you pay anything.',
+        'A free 30-minute audit inspecting paid landing page speed (LCP), WhatsApp conversion flow, and internal administrative SOP bottlenecks across your team.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page scope, AI agent rules, and system integrations.',
+        'Tailored to Business Scale, scoped after a free 30-minute audit based on landing architecture, system integrations, and Internal AI governance rules.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Lebak Bulus butuh ini',
     whyNeedHeadingEn: 'Why businesses in Lebak Bulus need this',
     whyNeedParagraphsId: [
-      'Lebak Bulus di Jakarta Selatan merupakan kawasan tempat beroperasinya Stasiun MRT Lebak Bulus yang menjadi titik temu arus komuter dengan koridor komersial dan kawasan permukiman. Di sekitar kawasan ini, umumnya beroperasi usaha seperti kafe dan restoran, klinik kesehatan dan gigi, jasa profesional, properti, kos-kosan, bimbel, serta toko online.',
-      'Pelanggan yang beraktivitas di sekitar Stasiun MRT Lebak Bulus biasanya mencari layanan secara cepat lewat HP saat sedang dalam perjalanan pagi atau sore hari. Halaman web yang ringan dibuka di jaringan seluler dan menampilkan daftar layanan, jam buka, kisaran harga awal, serta tombol WhatsApp yang jelas sangat membantu mereka memesan tanpa menunda.',
-      'Di sisi operasional, lonjakan pesan WhatsApp pada jam berangkat dan pulang kerja sering membuat admin kewalahan menjawab pertanyaan ketersediaan jadwal atau pesanan ambil sendiri. Mengintegrasikan AI agent WhatsApp dengan sistem pencatatan custom dan otomasi workflow membantu timmu di Lebak Bulus melayani pelanggan dengan sigap tanpa tumpukan rekap manual.',
+      'Lebak Bulus di Jakarta Selatan menempati posisi strategis sebagai gerbang utama koridor perkantoran TB Simatupang yang terhubung langsung dengan Stasiun MRT Lebak Bulus dan akses tol menuju Tangerang Selatan. Di kawasan ini beroperasi banyak firma jasa hukum, konsultan manajemen, kantor arsitektur komersial, klinik spesialis, serta perusahaan korporasi B2B yang rutin mengalokasikan anggaran pemasaran digital bernilai signifikan.',
+      'Persaingan biaya per klik (CPC) di Jakarta Selatan sangat tinggi, sehingga halaman tujuan iklan yang lambat terbuka di ponsel—di atas 3 hingga 5 detik—langsung menggerus Return on Ad Spend (ROAS) sebelum pengambil keputusan sempat membaca proposisi nilai firma Anda. Melalui arsitektur web di bawah 2 detik yang kami terapkan, halaman penawaran dan studi kasus terbuka seketika di jaringan seluler komuter dan mengarahkan prospek langsung ke konsultasi WhatsApp terstruktur.',
+      'Di balik layar kantor korporasi, produktivitas tim konsultan dan staf pendukung sering terhambat oleh SOP berulang seperti penyusunan draf proposal, ekstraksi data klien dari PDF, serta pencatatan jadwal antar-divisi. Menerapkan otomasi SOP internal dan Internal AI dengan pengawasan manusia (human-in-the-loop) membebaskan jam kerja profesional tim Anda di Lebak Bulus untuk fokus pada layanan bernilai tinggi.',
     ],
     whyNeedParagraphsEn: [
-      'Lebak Bulus in South Jakarta is home to Lebak Bulus MRT Station, serving as a transit hub connecting commuter flows with commercial corridors and residential neighborhoods. Businesses operating around this area commonly include cafes and restaurants, health and dental clinics, professional services, property agencies, boarding houses, tutoring centers, and online shops.',
-      'Customers commuting around Lebak Bulus MRT Station typically look up services on their phones during morning or evening transit hours. A webpage that loads quickly on mobile networks and clearly shows service lists, opening hours, starting prices, and a direct WhatsApp button helps them book on the spot.',
-      'Behind the scenes, spikes in WhatsApp messages during rush hours often overwhelm staff answering slot availability or pickup order questions. Integrating a WhatsApp AI agent with custom recording software and workflow automation helps your Lebak Bulus team serve customers promptly without manual recap backlogs.',
+      'Lebak Bulus in South Jakarta occupies a pivotal gateway linking the TB Simatupang corporate office corridor, Lebak Bulus MRT Station, and toll corridors toward South Tangerang. Professional law firms, management consultancies, commercial architecture practices, specialist clinics, and B2B corporate offices here routinely invest substantial budgets in digital client acquisition.',
+      'Cost-per-click competition across South Jakarta is intense, meaning landing pages that take 3 to 5 seconds to load on cellular commuter networks erode Return on Ad Spend (ROAS) before executives ever read your firm’s credentials. Our sub-2-second web architecture renders service offers and case studies instantaneously on mobile and guides decision-makers directly into structured WhatsApp consultations.',
+      'Behind the scenes, partner and support productivity inside corporate offices is often slowed by repetitive internal SOPs—formatting proposal briefs, extracting client PDFs, and updating cross-team schedules. Deploying guardrailed internal SOP automation with human-in-the-loop oversight lets your Lebak Bulus staff focus on high-margin advisory work.',
     ],
     typicalBusinessMixId: [
-      'Kafe, restoran, dan usaha kuliner di sekitar koridor Stasiun MRT Lebak Bulus',
-      'Klinik gigi, kesehatan, dan perawatan yang melayani warga serta pekerja komuter',
-      'Kantor jasa profesional, properti, dan pengelola kos-kosan di Lebak Bulus',
-      'Toko online, bimbel, dan kontraktor di kawasan permukiman Lebak Bulus',
+      'Firma jasa profesional seperti konsultan manajemen, hukum, pajak, dan akuntansi di Lebak Bulus',
+      'Kantor korporasi B2B, perusahaan teknologi, dan kantor regional di koridor TB Simatupang–Lebak Bulus',
+      'Perusahaan properti komersial, firma desain interior korporat, dan kontraktor komersial Jakarta Selatan',
+      'Klinik spesialis korporat serta lembaga pelatihan eksekutif di sekitar Stasiun MRT Lebak Bulus',
     ],
     typicalBusinessMixEn: [
-      'Cafes, restaurants, and food outlets around the Lebak Bulus MRT Station corridor',
-      'Dental, health, and care clinics serving residents and commuting workers',
-      'Professional service offices, property agencies, and boarding house managers in Lebak Bulus',
-      'Online shops, tutoring centers, and contractors across Lebak Bulus residential areas',
+      'Professional service firms including legal, tax, accounting, and management consultancies in Lebak Bulus',
+      'B2B corporate offices, technology firms, and regional headquarters along TB Simatupang–Lebak Bulus',
+      'Commercial property firms, corporate interior design studios, and South Jakarta fit-out contractors',
+      'Corporate specialist clinics and executive training institutes near Lebak Bulus MRT Station',
     ],
     scenarios: [
       {
         serviceSlug: 'pembuatan-website',
         serviceLabelId: 'Pembuatan Website',
         serviceLabelEn: 'Website Development',
-        titleId: 'Website daftar tindakan dan booking slot sore untuk klinik dekat stasiun',
-        titleEn: 'Treatment list and evening slot booking website for a clinic near the station',
-        businessTypeId: 'Klinik di Lebak Bulus',
-        businessTypeEn: 'Clinic in Lebak Bulus',
+        titleId: 'Landing page penawaran B2B sub-2 detik untuk optimasi ROAS iklan Jakarta Selatan',
+        titleEn: 'Sub-2-second B2B landing architecture engineered for South Jakarta ad ROAS',
+        businessTypeId: 'Firma jasa & kantor korporasi di Lebak Bulus',
+        businessTypeEn: 'Service firm & corporate office in Lebak Bulus',
         narrativeId:
-          'Pekerja komuter yang turun di Stasiun MRT Lebak Bulus biasanya ingin menjadwalkan pemeriksaan gigi atau perawatan sepulang kerja. Kami merancang website cepat yang menampilkan daftar perawatan, durasi tindakan, dan formulir pilih jam kunjungan yang langsung diteruskan ke WhatsApp resepsionis.',
+          'Eksekutif dan tim pengadaan yang mengeklik iklan Google saat berada di perjalanan MRT atau koridor TB Simatupang membutuhkan bukti kredibilitas yang langsung tampil tanpa jeda. Kami membangun halaman layanan berkecepatan di bawah 2 detik yang menjaga performa Core Web Vitals optimal dan mengarahkan setiap klik berbayar menuju konsultasi WhatsApp resmi.',
         narrativeEn:
-          'Commuters alighting at Lebak Bulus MRT Station often want to book dental checkups or treatments on their way home. We build a fast website displaying treatment lists, session durations, and a time-slot selector routed directly to the receptionist’s WhatsApp.',
-      },
-      {
-        serviceSlug: 'ai-agent',
-        serviceLabelId: 'AI Agent',
-        serviceLabelEn: 'AI Agent',
-        titleId: 'AI agent pre-order pesanan ambil sendiri dan reservasi ruang rapat kafe',
-        titleEn: 'WhatsApp AI agent for pickup pre-orders and cafe meeting room bookings',
-        businessTypeId: 'Kafe dan restoran di Lebak Bulus',
-        businessTypeEn: 'Cafe and restaurant in Lebak Bulus',
-        narrativeId:
-          'Pada jam sibuk pagi, kasir kafe sering kesulitan membalas chat pelanggan yang ingin memesan minuman terlebih dahulu atau menanyakan ketersediaan ruang diskusi siang. AI agent memandu pemilihan menu, mengecek slot ruangan di tabel jadwal, dan mencatat pesanan secara otomatis.',
-        narrativeEn:
-          'During morning rush hours, cafe cashiers often struggle to reply to chats from customers wanting to pre-order drinks or check afternoon meeting room slots. An AI agent guides menu selection, checks room availability on the schedule sheet, and logs orders automatically.',
-      },
-      {
-        serviceSlug: 'software-custom',
-        serviceLabelId: 'Software Custom',
-        serviceLabelEn: 'Custom Software',
-        titleId: 'Aplikasi pembukuan stok harian dan pelacakan barang gagal gerai F&B',
-        titleEn: 'Daily stock bookkeeping and spoilage tracking web app for F&B outlets',
-        businessTypeId: 'Usaha minuman dan kuliner di Lebak Bulus',
-        businessTypeEn: 'Beverage and culinary business in Lebak Bulus',
-        narrativeId:
-          'Gerai minuman dan kuliner dengan perputaran cepat di Lebak Bulus memerlukan pencatatan suhu penyimpanan, stok bahan masuk-keluar, serta barang rusak setiap pergantian shift. Kami membangun web app operasional agar staf gerai menginput data langsung dari HP tanpa kertas tercecer.',
-        narrativeEn:
-          'Fast-moving beverage and food outlets in Lebak Bulus need reliable storage temperature logs, inbound-outbound ingredient counts, and spoilage records at every shift change. We build an operational web app so outlet staff input data directly from their phones without loose paper.',
+          'Executives and procurement leads tapping search ads along the MRT or TB Simatupang corridor expect credentials to load instantaneously. We engineer sub-2-second landing pages with tight Core Web Vitals budgets so every paid click converts cleanly into an official WhatsApp consultation.',
       },
       {
         serviceSlug: 'otomasi-workflow',
         serviceLabelId: 'Otomasi Workflow',
         serviceLabelEn: 'Workflow Automation',
-        titleId: 'Otomasi pencatatan prospek konsultasi dan pengingat jadwal pertemuan klien',
-        titleEn: 'Automated consultation lead logging and client meeting reminders',
-        businessTypeId: 'Jasa profesional di Lebak Bulus',
-        businessTypeEn: 'Professional services in Lebak Bulus',
+        titleId: 'Otomasi SOP internal: ekstraksi berkas klien, penjadwalan, dan draf proposal B2B',
+        titleEn: 'Internal SOP automation: client brief extraction, scheduling, and B2B proposal drafts',
+        businessTypeId: 'Firma konsultan & kantor korporasi di Lebak Bulus',
+        businessTypeEn: 'Consulting firm & corporate office in Lebak Bulus',
         narrativeId:
-          'Kantor konsultan dan jasa profesional di Lebak Bulus sering kehilangan waktu saat menyalin data formulir web ke kalender tim dan mengirim pengingat satu per satu. Otomasi workflow mencatat jadwal baru ke kalender, mengirim pesan konfirmasi WhatsApp H-1, dan merekap prospek mingguan.',
+          'Tim operasional kantor sering menghabiskan waktu berharga menyalin formulir intake klien, mencocokkan dokumen pendukung, dan memperbarui pelacak progres proyek secara manual. Otomasi SOP internal berbasis Internal AI menyusun draf data dan dokumen terstandar yang langsung siap ditinjau oleh manajer akun Anda.',
         narrativeEn:
-          'Consulting and professional offices in Lebak Bulus often lose time copying web form data into team calendars and sending individual reminders. Workflow automation logs new appointments to the calendar, sends day-before WhatsApp confirmations, and compiles weekly lead recaps.',
+          'Corporate support teams often spend hours copying client intake forms, verifying supporting PDFs, and updating project trackers by hand. Internal AI SOP automation compiles standardized data briefs and proposal drafts ready for fast sign-off by your account managers.',
+      },
+      {
+        serviceSlug: 'ai-agent',
+        serviceLabelId: 'AI Agent',
+        serviceLabelEn: 'AI Agent',
+        titleId: 'Asisten kualifikasi prospek B2B dan asisten SOP internal berbasis dokumen resmi',
+        titleEn: 'B2B lead qualification agent and document-grounded in-house SOP assistant',
+        businessTypeId: 'Perusahaan B2B & jasa profesional di Lebak Bulus',
+        businessTypeEn: 'B2B enterprise & professional services in Lebak Bulus',
+        narrativeId:
+          'Di sisi eksternal, AI agent WhatsApp menyaring kebutuhan awal klien korporat dan mengunci slot diskusi presentasi. Di sisi internal kantor, asisten SOP membantu karyawan baru dan staf operasional menemukan prosedur resmi perusahaan dalam hitungan detik tanpa mengganggu manajer senior.',
+        narrativeEn:
+          'Externally, a WhatsApp AI agent qualifies incoming corporate inquiries and books discovery calls. Internally, an in-house SOP assistant helps staff retrieve verified company procedures in seconds without interrupting senior partners.',
+      },
+      {
+        serviceSlug: 'software-custom',
+        serviceLabelId: 'Software Custom',
+        serviceLabelEn: 'Custom Software',
+        titleId: 'Portal manajemen proyek klien, pelacakan SLA, dan persetujuan dokumen korporat',
+        titleEn: 'Client project portal, SLA tracking, and corporate document approval system',
+        businessTypeId: 'Kantor korporasi & firma jasa di Jakarta Selatan',
+        businessTypeEn: 'Corporate office & service firm in South Jakarta',
+        narrativeId:
+          'Firma jasa yang menangani puluhan akun klien aktif memerlukan visibilitas tenggat waktu, persetujuan tahapan kerja, dan rekam audit komunikasi di luar grup pesan. Kami membangun aplikasi web terpusat dengan kontrol akses berbasis peran sehingga direksi memantau kepatuhan SLA secara real-time.',
+        narrativeEn:
+          'Service firms managing dozens of active corporate retainers need clear deadline tracking, milestone sign-offs, and auditable records outside chat threads. We build role-based operational web portals giving partners real-time SLA visibility across every engagement.',
       },
     ],
     howWeWorkHeadingId: 'Cara kami bekerja dengan klien di Lebak Bulus',
     howWeWorkHeadingEn: 'How we work with clients in Lebak Bulus',
     howWeWorkParagraphsId: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan. Kolaborasi dengan pemilik bisnis dan tim di Lebak Bulus dijalankan secara online melalui WhatsApp dan video call agar efisien di tengah kesibukan operasionalmu.',
-      'Apabila diperlukan diskusi tatap muka di area Tangerang Selatan, jadwal pertemuan dapat disepakati bersama. Kami menjalankan setiap proyek melalui empat langkah kerja berikut.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan yang terhubung langsung dengan Lebak Bulus dan koridor TB Simatupang. Seluruh diskusi strategi arsitektur, tinjauan prototipe, dan pengujian sistem berjalan efektif via WhatsApp dan video call sesuai ritme jadwal eksekutif Anda.',
+      'Apabila dibutuhkan sesi pemetaan teknis tatap muka di area Tangerang Selatan, jadwal pertemuan dapat disepakati bersama. Chesta Azka dan Zeeshan mendampingi langsung seluruh proses melalui empat tahapan terukur.',
     ],
     howWeWorkParagraphsEn: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang. Collaboration with business owners and teams in Lebak Bulus runs online via WhatsApp and video call to stay efficient around your daily operations.',
-      'Whenever an in-person discussion in the South Tangerang area is needed, meetings can be scheduled by agreement. We run every project through four structured steps.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang with direct corridor access to Lebak Bulus and TB Simatupang. All architecture discussions, prototype reviews, and testing sprints run efficiently over WhatsApp and video call around executive schedules.',
+      'Whenever an in-person technical scoping session in South Tangerang is preferred, meetings can be arranged by agreement. Chesta Azka and Zeeshan lead every build directly across four structured stages.',
     ],
     processStepsId: [
       {
         stepNumber: '1',
         title: 'Audit gratis (30 menit)',
         sentence:
-          'Kami memeriksa kebutuhan halaman web atau alur operasional bisnismu di Lebak Bulus sebelum kamu membayar apa pun.',
+          'Kami memeriksa kecepatan halaman tujuan iklan, kebocoran alur konversi, dan SOP administrasi kantor Anda di Lebak Bulus sebelum ada komitmen biaya.',
       },
       {
         stepNumber: '2',
         title: 'Rancang dan prototipe',
         sentence:
-          'Kamu meninjau struktur halaman, alur percakapan AI agent, atau skema aplikasi sebelum pengerjaan teknis dimulai.',
+          'Tim Anda meninjau arsitektur halaman konversi, batas keamanan otomasi SOP internal, serta spesifikasi teknis sebelum tahap pembangunan dimulai.',
       },
       {
         stepNumber: '3',
         title: 'Bangun dan uji',
         sentence:
-          'Kami mengembangkan sistem secara bertahap dan mengujinya pada perangkat nyata bersama timmu.',
+          'Sistem dibangun secara bertahap dan diuji metrik kecepatannya pada perangkat seluler nyata serta skenario kerja tim operasional Anda.',
       },
       {
         stepNumber: '4',
         title: 'Rilis dan serah terima',
         sentence:
-          'Sistem diluncurkan penuh lengkap dengan panduan penggunaan praktis dan garansi perbaikan bug 30 hari.',
+          'Website dan sistem otomasi diluncurkan pada domain serta infrastruktur milik perusahaan Anda sendiri lengkap dengan dokumentasi dan garansi perbaikan bug 30 hari.',
       },
     ],
     processStepsEn: [
@@ -615,71 +615,99 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
         stepNumber: '1',
         title: 'Free audit (30 minutes)',
         sentence:
-          'We inspect your webpage needs or operational workflows in Lebak Bulus before you pay anything.',
+          'We inspect your paid landing speed, conversion leaks, and internal administrative SOPs in Lebak Bulus before any budget commitment.',
       },
       {
         stepNumber: '2',
         title: 'Design and prototype',
         sentence:
-          'You review the page structure, AI agent conversation flow, or application schema before technical work begins.',
+          'Your leadership reviews conversion page architecture, internal SOP automation guardrails, and technical specs before engineering starts.',
       },
       {
         stepNumber: '3',
         title: 'Build and test',
         sentence:
-          'We develop the system in stages and test it on real devices alongside your team.',
+          'We engineer iteratively and benchmark mobile load performance alongside real operational workflows with your team.',
       },
       {
         stepNumber: '4',
         title: 'Launch and handover',
         sentence:
-          'The system launches in full complete with practical usage guides and a 30-day bug-fix warranty.',
+          'Everything launches on your company’s own domain and infrastructure complete with documentation and a 30-day bug-fix warranty.',
       },
     ],
     servicesIntroId:
-      'Pilih layanan yang paling dibutuhkan bisnismu di Lebak Bulus saat ini, termasuk halaman khusus pembuatan website dan AI agent untuk area Lebak Bulus:',
+      'Pilih arsitektur digital yang paling strategis untuk meningkatkan efisiensi ROAS dan produktivitas tim perusahaan Anda di Lebak Bulus, termasuk halaman khusus pembuatan website dan AI agent untuk area Lebak Bulus:',
     servicesIntroEn:
-      'Choose the service your business in Lebak Bulus needs most right now, including dedicated website development and AI agent pages for Lebak Bulus:',
+      'Choose the digital architecture that maximizes paid ad ROAS and internal team efficiency for your company in Lebak Bulus, including dedicated website development and AI agent pages for Lebak Bulus:',
     faqsId: [
       {
-        question: 'Apakah Lebak Bulus memiliki halaman khusus untuk layanan Pembuatan Website dan AI Agent?',
+        question: 'Mengapa arsitektur web di bawah 2 detik krusial untuk efisiensi ROAS iklan firma jasa dan korporasi di Lebak Bulus?',
         answer:
-          'Ya, selain halaman ringkasan area Lebak Bulus ini, kamu dapat mengakses halaman khusus Pembuatan Website di Lebak Bulus dan AI Agent di Lebak Bulus melalui tautan pada bagian daftar layanan di atas.',
+          'Biaya klik iklan di koridor Lebak Bulus dan Jakarta Selatan sangat kompetitif, sehingga jeda muat halaman di atas 3 detik di ponsel langsung membuat calon klien menutup layar sebelum melihat penawaran Anda. Panduan website katalog visual cepat kami menjelaskan bagaimana arsitektur sub-2 detik menjaga ketajaman visual sekaligus menaikkan rasio konsultasi WhatsApp.',
+        linkLabel: 'Baca panduan arsitektur web <2 detik untuk ROAS',
+        linkHref: '/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b',
       },
       {
-        question: 'Berapa biaya pembuatan website dan sistem otomasi untuk bisnis di Lebak Bulus?',
+        question: 'Bagaimana kantor korporasi dan firma jasa di Lebak Bulus mengotomasi SOP internal tanpa kehilangan kontrol audit?',
         answer:
-          'Harga pembuatan website mulai dari Rp1.200.000. Untuk layanan AI agent WhatsApp, software custom, dan otomasi workflow, biaya dihitung secara transparan setelah sesi audit gratis 30 menit bersama timmu.',
+          'Kami merancang sistem otomasi SOP internal berbasis Internal AI dengan kontrol akses per peran, pencatatan log aktivitas, serta tahapan verifikasi manusia sebelum dokumen atau rekap disetujui. Pola tata kelola aman ini dibahas lengkap dalam panduan Internal AI untuk otomasi administrasi dan SOP kami agar tim profesional Anda terbebas dari pekerjaan salin-tempel berulang.',
+        linkLabel: 'Pelajari panduan Internal AI & otomasi SOP',
+        linkHref: '/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis',
       },
       {
-        question: 'Bagaimana koordinasi proyek dilakukan jika tempat usaha kami berada di sekitar Stasiun MRT Lebak Bulus?',
+        question: 'Bagaimana skema estimasi biaya dan bukti studi kasus performa web CHESTAADOTCOM bagi klien di Jakarta Selatan?',
         answer:
-          'Diskusi kebutuhan, tinjauan prototipe, dan serah terima panduan dilakukan secara praktis lewat WhatsApp dan video call. Jika diperlukan pertemuan langsung di area Tangerang Selatan, jadwalnya dapat disepakati bersama.',
+          'Seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan. Perusahaan jasa maupun properti di koridor Lebak Bulus–TB Simatupang dapat meninjau studi kasus Rumah Tropis sebagai bukti konkret kecepatan muat sub-2 detik dan alur konsultasi WhatsApp yang terukur.',
+        linkLabel: 'Lihat studi kasus Rumah Tropis',
+        linkHref: '/id/portfolio/rumah-tropis',
       },
     ],
     faqsEn: [
       {
-        question: 'Does Lebak Bulus have dedicated pages for Website Development and AI Agents?',
+        question: 'Why is sub-2-second web architecture essential for paid ad ROAS among Lebak Bulus service firms and corporations?',
         answer:
-          'Yes, in addition to this Lebak Bulus area overview page, you can visit the dedicated Website Development in Lebak Bulus and AI Agents in Lebak Bulus pages via the links in the services section above.',
+          'Paid search and social click costs across Lebak Bulus and South Jakarta are highly competitive, meaning mobile load delays above 3 seconds cause decision-makers to bounce before reviewing your firm’s value proposition. Our sub-2-second visual catalog web guide details how lean modern architecture protects visual fidelity while lifting qualified WhatsApp conversion rates.',
+        linkLabel: 'Read our sub-2-second web & ROAS guide',
+        linkHref: '/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b',
       },
       {
-        question: 'How much do website development and automation systems cost for businesses in Lebak Bulus?',
+        question: 'How can corporate offices and professional firms in Lebak Bulus automate internal SOPs without losing audit control?',
         answer:
-          'Website development starts at IDR 1,200,000. For WhatsApp AI agents, custom software, and workflow automation, pricing is calculated transparently after a free 30-minute audit session with your team.',
+          'We engineer Internal AI SOP automation with strict role-based permissions, auditable action logs, and mandatory human-in-the-loop sign-off before finalized outputs or ledger updates occur. Detailed in our Internal AI admin and SOP automation guide, this governance framework removes repetitive administrative copy-pasting while keeping senior partners fully in command of client deliverables.',
+        linkLabel: 'Read our Internal AI & SOP automation guide',
+        linkHref: '/en/blog/internal-ai-for-admin-invoice-and-sop-automation',
       },
       {
-        question: 'How does project coordination work if our business is near Lebak Bulus MRT Station?',
+        question: 'How are scope estimation and live web speed benchmarks structured for South Jakarta corporate clients?',
         answer:
-          'Requirements discussions, prototype reviews, and guide handovers are conducted practically via WhatsApp and video call. If an in-person meeting in the South Tangerang area is needed, we can schedule it by agreement.',
+          'Every engagement is Tailored to Business Scale, with exact deliverables and milestones scoped after a free 30-minute audit directly with Chesta Azka and Zeeshan. Corporate offices and service firms along the Lebak Bulus–TB Simatupang corridor can review our Rumah Tropis case study as a live benchmark for sub-2-second mobile speed and WhatsApp routing.',
+        linkLabel: 'Explore the Rumah Tropis case study',
+        linkHref: '/en/portfolio/rumah-tropis',
       },
     ],
-    ctaHeadingId: 'Ingin mempercepat respons chat dan operasional bisnismu di Lebak Bulus?',
-    ctaHeadingEn: 'Want to speed up chat responses and operations for your business in Lebak Bulus?',
+    ctaHeadingId: 'Optimalkan ROAS website dan otomasi SOP perusahaan Anda di Lebak Bulus',
+    ctaHeadingEn: 'Optimize website ROAS and internal SOP automation for your Lebak Bulus company',
     ctaBodyId:
-      'Mulai dari audit gratis 30 menit via WhatsApp untuk memetakan solusi website, AI agent, atau software yang paling tepat bagi usahamu di Lebak Bulus.',
+      'Mulai dari audit gratis 30 menit via WhatsApp untuk memetakan arsitektur web sub-2 detik, otomasi SOP internal, atau AI agent yang tepat bagi perusahaan Anda di Lebak Bulus.',
     ctaBodyEn:
-      'Start with a free 30-minute audit via WhatsApp to map out the right website, AI agent, or software solution for your business in Lebak Bulus.',
+      'Start with a free 30-minute audit via WhatsApp to map out sub-2-second web architecture, internal SOP automation, or AI agents tailored to your Lebak Bulus business.',
+    localB2BContext: {
+      corridorFocusId:
+        'Gerbang koridor perkantoran Jakarta Selatan sekitar Stasiun MRT Lebak Bulus dan TB Simatupang yang dihuni firma jasa profesional, konsultan, serta kantor korporasi B2B',
+      corridorFocusEn:
+        'South Jakarta corporate gateway around Lebak Bulus MRT Station and TB Simatupang home to professional service firms, consultancies, and B2B offices',
+      industryScenarioId:
+        'Firma jasa dan kantor korporasi di Lebak Bulus menghadapi tingginya biaya iklan digital di Jakarta Selatan sekaligus beban SOP administrasi internal yang menyita waktu konsultan dan staf pendukung.',
+      industryScenarioEn:
+        'Professional service firms and corporate offices in Lebak Bulus contend with high South Jakarta digital ad CPCs alongside repetitive internal SOP administration draining specialist staff hours.',
+      rumahTropisReferenceId:
+        'Standar arsitektur web sub-2 detik yang dibuktikan pada studi kasus Rumah Tropis (/id/portfolio/rumah-tropis) membantu firma jasa dan properti di koridor Lebak Bulus–TB Simatupang memaksimalkan efisiensi ROAS iklan seluler menuju konsultasi WhatsApp resmi.',
+      rumahTropisReferenceEn:
+        'The sub-2-second web architecture proven in our Rumah Tropis case study (/en/portfolio/rumah-tropis) helps Lebak Bulus–TB Simatupang service firms and corporate teams maximize mobile ad ROAS into official WhatsApp consultations.',
+      primaryCaseStudySlug: 'rumah-tropis',
+      recommendedServices: ['pembuatan-website', 'otomasi-workflow', 'ai-agent'],
+    },
   },
 
   // 26. CILANDAK (Jakarta Selatan, Wave 4)
@@ -700,20 +728,20 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'A subdistrict in South Jakarta encompassing residential neighborhoods, commercial corridors, and office areas.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Cilandak, Jakarta Selatan. Mulai Rp1.200.000 dengan audit gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Cilandak, Jakarta Selatan. Solusi B2B & UMKM dengan audit gratis 30 menit.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Cilandak, South Jakarta. From IDR 1.2M with a free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di Kecamatan Cilandak, Jakarta Selatan. Dirancang bagi jasa profesional, kontraktor, klinik, kafe dan restoran, properti, maupun toko online. Harga mulai Rp1.200.000 untuk website, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di Kecamatan Cilandak, Jakarta Selatan. Dirancang bagi jasa profesional, kontraktor, klinik, kafe dan restoran, properti, maupun toko online. Solusi terukur sesuai skala bisnis Anda, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Cilandak, South Jakarta. Built for professional services, contractors, clinics, cafes and restaurants, property, and online shops. Websites start at IDR 1,200,000, with other services quoted after a free 30-minute audit.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Cilandak, South Jakarta. Built for professional services, contractors, clinics, cafes and restaurants, property, and online shops. Solutions fit your business scale, with other services quoted after a free 30-minute audit.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di Cilandak membutuhkan website profil yang kredibel, asisten chat WhatsApp untuk menyaring prospek atau reservasi, serta aplikasi kerja yang rapi.',
       mulaiDari:
         'Audit gratis 30 menit via WhatsApp atau video call untuk memetakan alur kerja yang paling menyita waktu timmu.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai ruang lingkup fitur dan integrasi.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai ruang lingkup fitur dan integrasi.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -721,7 +749,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit via WhatsApp or video call to map the workflows taking up the most time for your team.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on feature scope and integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on feature scope and integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Cilandak butuh ini',
     whyNeedHeadingEn: 'Why businesses in Cilandak need this',
@@ -876,7 +904,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website dan layanan sistem lainnya di Cilandak?',
         answer:
-          'Harga pembuatan website mulai dari Rp1.200.000. Untuk pengembangan AI agent WhatsApp, software custom, dan otomasi workflow, rincian biayanya kami hitungkan setelah sesi audit gratis selesai.',
+          'Harga pembuatan website sesuai skala bisnis Anda. Untuk pengembangan AI agent WhatsApp, software custom, dan otomasi workflow, rincian biayanya kami hitungkan setelah sesi audit gratis selesai.',
       },
       {
         question: 'Bagaimana jika setelah sistem rilis ada kendala teknis yang ditemukan oleh tim kami?',
@@ -893,7 +921,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'How much do website development and other system services cost in Cilandak?',
         answer:
-          'Website development starts at IDR 1,200,000. For WhatsApp AI agents, custom software, and workflow automation, detailed pricing is calculated after the free audit session.',
+          'Website development is scoped to your scale. For WhatsApp AI agents, custom software, and workflow automation, detailed pricing is calculated after the free audit session.',
       },
       {
         question: 'What happens if our team finds a technical issue after the system goes live?',
@@ -927,20 +955,20 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'An office and commercial corridor in South Jakarta adjacent to Cilandak, Lebak Bulus, and Pondok Indah.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di TB Simatupang, Jakarta Selatan. Mulai Rp1.200.000, audit gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di TB Simatupang, Jakarta Selatan. Solusi B2B & UMKM, audit gratis 30 menit.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in TB Simatupang, South Jakarta. From IDR 1.2M, free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk perusahaan dan bisnis di koridor TB Simatupang, Jakarta Selatan. Cocok bagi jasa profesional, kontraktor, klinik, properti, maupun kafe dan restoran. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk perusahaan dan bisnis di koridor TB Simatupang, Jakarta Selatan. Cocok bagi jasa profesional, kontraktor, klinik, properti, maupun kafe dan restoran. Solusi sesuai skala bisnis, lainnya dihitung setelah audit gratis.',
     quickSummaryEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for companies and businesses along the TB Simatupang corridor, South Jakarta. Built for professional services, contractors, clinics, property, and cafes and restaurants. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for companies and businesses along the TB Simatupang corridor, South Jakarta. Built for professional services, contractors, clinics, property, and cafes and restaurants. Solutions fit your business scale.',
     cekCepatId: {
       cocokKalau:
         'Perusahaan atau usahamu di kawasan perkantoran TB Simatupang butuh website profil dua bahasa yang rapi, penyaringan prospek B2B via WhatsApp, atau aplikasi operasional.',
       mulaiDari:
         'Audit gratis 30 menit via WhatsApp atau video call untuk memetakan alur komunikasi klien dan administrasi timmu.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai kompleksitas halaman, AI agent, dan integrasi data.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai kompleksitas halaman, AI agent, dan integrasi data.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -948,7 +976,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit via WhatsApp or video call to map your client communication and team administration flows.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page complexity, AI agents, and data integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page complexity, AI agents, and data integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di TB Simatupang butuh ini',
     whyNeedHeadingEn: 'Why businesses in TB Simatupang need this',
@@ -1103,7 +1131,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website dan pengembangan software custom di TB Simatupang?',
         answer:
-          'Harga pembuatan website mulai dari Rp1.200.000. Untuk pengembangan AI agent WhatsApp, software web app custom, dan otomasi workflow, estimasi biaya kami susun secara transparan setelah sesi audit gratis 30 menit bersama timmu.',
+          'Harga pembuatan website sesuai skala bisnis Anda. Untuk pengembangan AI agent WhatsApp, software web app custom, dan otomasi workflow, estimasi biaya kami susun secara transparan setelah sesi audit gratis 30 menit bersama timmu.',
       },
       {
         question: 'Bagaimana proses serah terima kode dan akses sistem setelah proyek selesai?',
@@ -1120,7 +1148,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'How much do website development and custom software projects cost in TB Simatupang?',
         answer:
-          'Website development starts at IDR 1,200,000. For WhatsApp AI agents, custom web applications, and workflow automation, transparent cost estimates are prepared after a free 30-minute audit session with your team.',
+          'Website development is scoped to your scale. For WhatsApp AI agents, custom web applications, and workflow automation, transparent cost estimates are prepared after a free 30-minute audit session with your team.',
       },
       {
         question: 'How does code and system access handover work once the project is finished?',
@@ -1154,20 +1182,20 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'An area in South Jakarta encompassing residential neighborhoods and commercial corridors, adjacent to Lebak Bulus, Kebayoran Lama, and Cilandak.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Pondok Indah, Jakarta Selatan. Mulai Rp1.200.000, audit gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Pondok Indah, Jakarta Selatan. Solusi B2B & UMKM, audit gratis 30 menit.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Pondok Indah, South Jakarta. From IDR 1.2M, free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di kawasan Pondok Indah, Jakarta Selatan. Dirancang bagi klinik, properti, jasa profesional, bimbel dan kursus privat, kafe dan restoran, maupun kontraktor. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di kawasan Pondok Indah, Jakarta Selatan. Dirancang bagi klinik, properti, jasa profesional, bimbel dan kursus privat, kafe dan restoran, maupun kontraktor. Solusi sesuai skala bisnis, lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Pondok Indah, South Jakarta. Built for clinics, property agencies, professional services, private courses, cafes and restaurants, and contractors. Websites start at IDR 1,200,000, with other services quoted after a free audit.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Pondok Indah, South Jakarta. Built for clinics, property agencies, professional services, private courses, cafes and restaurants, and contractors. Solutions fit your business scale, with other services quoted after a free audit.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di Pondok Indah mengutamakan tampilan website yang bersih dan kredibel, respons reservasi WhatsApp yang sopan 24/7, serta kerapian jadwal layanan.',
       mulaiDari:
         'Audit gratis 30 menit untuk memeriksa halaman web atau alur reservasi dan operasional bisnismu sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan fitur sistem.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan fitur sistem.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -1175,7 +1203,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to inspect your current webpages or booking and operational flows before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page scope, AI agent rules, and system features.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page scope, AI agent rules, and system features.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Pondok Indah butuh ini',
     whyNeedHeadingEn: 'Why businesses in Pondok Indah need this',
@@ -1330,7 +1358,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website dan sistem otomasi untuk usaha di Pondok Indah?',
         answer:
-          'Harga pembuatan website mulai dari Rp1.200.000. Sedangkan untuk AI agent WhatsApp, software custom, dan otomasi workflow, biayanya dihitung secara transparan setelah sesi audit gratis 30 menit bersama kamu.',
+          'Harga pembuatan website sesuai skala bisnis Anda. Sedangkan untuk AI agent WhatsApp, software custom, dan otomasi workflow, biayanya dihitung secara transparan setelah sesi audit gratis 30 menit bersama kamu.',
       },
       {
         question: 'Bagaimana proses koordinasi selama pembuatan website atau aplikasi berlangsung?',
@@ -1347,7 +1375,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'How much do website development and automation systems cost for businesses in Pondok Indah?',
         answer:
-          'Website development starts at IDR 1,200,000. For WhatsApp AI agents, custom software, and workflow automation, pricing is calculated transparently after a free 30-minute audit session with you.',
+          'Website development is scoped to your scale. For WhatsApp AI agents, custom software, and workflow automation, pricing is calculated transparently after a free 30-minute audit session with you.',
       },
       {
         question: 'How does coordination work while the website or application is being built?',
@@ -1381,20 +1409,20 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'A subdistrict in South Jakarta adjacent to Pondok Indah, Bintaro, and Ciledug, encompassing commercial corridors and residential neighborhoods.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Kebayoran Lama, Jakarta Selatan. Mulai Rp1.200.000, audit gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Kebayoran Lama, Jakarta Selatan. Solusi B2B & UMKM, audit gratis 30 menit.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Kebayoran Lama, South Jakarta. From IDR 1.2M, free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di Kecamatan Kebayoran Lama, Jakarta Selatan. Cocok bagi toko online, klinik, kafe dan restoran, kos-kosan, kontraktor, maupun jasa profesional. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di Kecamatan Kebayoran Lama, Jakarta Selatan. Cocok bagi toko online, klinik, kafe dan restoran, kos-kosan, kontraktor, maupun jasa profesional. Solusi sesuai skala bisnis, lainnya dihitung setelah audit gratis.',
     quickSummaryEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Kebayoran Lama, South Jakarta. Built for online shops, clinics, cafes and restaurants, boarding houses, contractors, and professional services. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Kebayoran Lama, South Jakarta. Built for online shops, clinics, cafes and restaurants, boarding houses, contractors, and professional services. Solutions fit your business scale.',
     cekCepatId: {
       cocokKalau:
         'Usahamu di Kebayoran Lama melayani transaksi harian yang ramai dan membutuhkan katalog web yang jelas, balasan chat pesanan 24/7, atau pembukuan stok gudang yang tertib.',
       mulaiDari:
         'Audit gratis 30 menit untuk memetakan alur penerimaan pesanan atau pencatatan barang bisnismu sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai jumlah halaman, aturan AI agent, dan fitur aplikasi.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai jumlah halaman, aturan AI agent, dan fitur aplikasi.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -1402,7 +1430,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to map your order intake or inventory recording workflows before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page count, AI agent rules, and app features.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page count, AI agent rules, and app features.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Kebayoran Lama butuh ini',
     whyNeedHeadingEn: 'Why businesses in Kebayoran Lama need this',
@@ -1557,7 +1585,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website dan sistem otomasi untuk usaha di Kebayoran Lama?',
         answer:
-          'Harga pembuatan website mulai dari Rp1.200.000. Untuk layanan AI agent WhatsApp, software custom, dan otomasi workflow, biayanya kami hitungkan secara jelas setelah sesi audit gratis 30 menit.',
+          'Harga pembuatan website sesuai skala bisnis Anda. Untuk layanan AI agent WhatsApp, software custom, dan otomasi workflow, biayanya kami hitungkan secara jelas setelah sesi audit gratis 30 menit.',
       },
       {
         question: 'Apakah kami bisa memulai dari pembuatan website atau AI agent dulu sebelum membuat aplikasi gudang?',
@@ -1574,7 +1602,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'How much do website development and automation systems cost for businesses in Kebayoran Lama?',
         answer:
-          'Website development starts at IDR 1,200,000. For WhatsApp AI agents, custom software, and workflow automation, pricing is calculated clearly after the free 30-minute audit session.',
+          'Website development is scoped to your scale. For WhatsApp AI agents, custom software, and workflow automation, pricing is calculated clearly after the free 30-minute audit session.',
       },
       {
         question: 'Can we start with a website or AI agent first before building a warehouse application?',
@@ -1608,20 +1636,20 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'South Jakarta encompasses office districts, commercial corridors, residential neighborhoods, and transit nodes such as Lebak Bulus MRT Station.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Jakarta Selatan. Mulai Rp1.200.000 dengan audit alur kerja gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Jakarta Selatan. Solusi B2B & UMKM dengan audit alur kerja gratis 30 menit.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in South Jakarta. Starting at IDR 1.2M with a free 30-minute workflow audit.',
     quickSummaryId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di seluruh wilayah Jakarta Selatan. Dirancang bagi jasa profesional, klinik, kafe dan restoran, properti, kontraktor, bimbel, maupun toko online. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di seluruh wilayah Jakarta Selatan. Dirancang bagi jasa profesional, klinik, kafe dan restoran, properti, kontraktor, bimbel, maupun toko online. Solusi sesuai skala bisnis, lainnya dihitung setelah audit gratis.',
     quickSummaryEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses across South Jakarta. Built for professional services, clinics, cafes and restaurants, property, contractors, tutoring centers, and online shops. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses across South Jakarta. Built for professional services, clinics, cafes and restaurants, property, contractors, tutoring centers, and online shops. Solutions fit your business scale.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di Jakarta Selatan membutuhkan website cepat untuk konversi pengunjung, AI agent WhatsApp untuk respons pelanggan 24/7, atau sistem operasional lintas cabang.',
       mulaiDari:
         'Audit gratis 30 menit via WhatsApp atau video call untuk membedah alur akuisisi pelanggan dan proses kerja harian timmu.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan integrasi sistem.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan integrasi sistem.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -1629,7 +1657,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit via WhatsApp or video call to break down your customer acquisition and daily team workflows.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page scope, AI agent rules, and system integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page scope, AI agent rules, and system integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Jakarta Selatan butuh ini',
     whyNeedHeadingEn: 'Why businesses in South Jakarta need this',
@@ -1784,7 +1812,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website dan pengembangan sistem untuk bisnis di Jakarta Selatan?',
         answer:
-          'Harga pembuatan website mulai dari Rp1.200.000 dengan estimasi pengerjaan 1 sampai 3 minggu. Untuk AI agent WhatsApp, software custom, dan otomasi workflow, biayanya dihitung secara proporsional setelah sesi audit gratis 30 menit bersama timmu.',
+          'Harga pembuatan website sesuai skala bisnis Anda dengan estimasi pengerjaan 1 sampai 3 minggu. Untuk AI agent WhatsApp, software custom, dan otomasi workflow, biayanya dihitung secara proporsional setelah sesi audit gratis 30 menit bersama timmu.',
       },
       {
         question: 'Apakah kami bisa mengintegrasikan website, AI agent WhatsApp, dan software operasional secara bertahap?',
@@ -1801,7 +1829,7 @@ export const UNIFIED_AREAS_GREATER_B: UnifiedAreaSeed[] = [
       {
         question: 'How much do website development and system projects cost for businesses in South Jakarta?',
         answer:
-          'Website development starts at IDR 1,200,000 with an estimated timeline of 1 to 3 weeks. For WhatsApp AI agents, custom software, and workflow automation, pricing is calculated proportionally after a free 30-minute audit session with your team.',
+          'Website development is scoped to your scale with an estimated timeline of 1 to 3 weeks. For WhatsApp AI agents, custom software, and workflow automation, pricing is calculated proportionally after a free 30-minute audit session with your team.',
       },
       {
         question: 'Can we integrate a website, WhatsApp AI agent, and operational software in phases?',

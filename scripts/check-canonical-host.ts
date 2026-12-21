@@ -3,14 +3,14 @@ import path from 'path';
 
 /**
  * Verifies that:
- * 1. Canonical host https://chestaa.com is used consistently across all source, public, and dist files
- *    (no https://www.chestaa.com or http://chestaa.com in canonical, og:url, hreflang, sitemap, JSON-LD, RSS, or language switch).
- * 2. Zero plain-text email addresses (chestaadotcom@gmail.com, hello@chestaa.com) or mailto: links appear in HTML/JSON-LD/sitemaps.
+ * 1. Canonical host https://www.chestaa.com is used consistently across all source, public, and dist files
+ *    (no non-www https://chestaa.com or http://www.chestaa.com in canonical, og:url, hreflang, sitemap, JSON-LD, RSS, or language switch).
+ * 2. Zero legacy email addresses (chestaadotcom@gmail.com, hello@chestaa.com) appear in HTML/JSON-LD/sitemaps.
  */
 
 const FORBIDDEN_HOST_PATTERNS = [
-  /https?:\/\/www\.chestaa\.com/i,
-  /http:\/\/chestaa\.com/i,
+  /https?:\/\/chestaa\.com/i,
+  /http:\/\/www\.chestaa\.com/i,
 ];
 
 const FORBIDDEN_EMAIL_PATTERNS = [
@@ -58,13 +58,13 @@ for (const file of filesToScan) {
   for (const pattern of FORBIDDEN_EMAIL_PATTERNS) {
     const match = content.match(pattern);
     if (match) {
-      violations.push(`[EMAIL VIOLATION] ${rel} contains plain-text email or mailto "${match[0]}"`);
+      violations.push(`[EMAIL VIOLATION] ${rel} contains forbidden legacy email or mailto "${match[0]}"`);
     }
   }
 }
 
 if (violations.length > 0) {
-  console.error('❌ Canonical host / plain-text email check failed:');
+  console.error('❌ Canonical host / email check failed:');
   for (const v of violations) {
     console.error('  -', v);
   }
@@ -72,5 +72,5 @@ if (violations.length > 0) {
 }
 
 console.log(
-  `✅ Canonical host & email check passed across ${filesToScan.length} files (100% https://chestaa.com, 0 plain-text emails).`
+  `✅ Canonical host & email check passed across ${filesToScan.length} files (100% https://www.chestaa.com, 0 legacy emails).`
 );

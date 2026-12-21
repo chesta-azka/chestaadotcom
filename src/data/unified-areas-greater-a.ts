@@ -19,20 +19,20 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'An area in Tangerang Regency adjacent to Serpong and BSD City, encompassing commercial corridors and residential neighborhoods.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Gading Serpong. Cepat dibuka di HP, mulai Rp1.200.000, audit gratis.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Gading Serpong. Cepat dibuka di HP, sesuai skala usaha, audit gratis.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Gading Serpong. Fast mobile pages from IDR 1.2M, free 30m audit.',
     quickSummaryId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di kawasan Gading Serpong, Kabupaten Tangerang. Cocok bagi kafe dan restoran, klinik, toko online, bimbel, properti, maupun jasa profesional. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di kawasan Gading Serpong, Kabupaten Tangerang. Cocok bagi kafe dan restoran, klinik, toko online, bimbel, properti, maupun jasa profesional. Solusi sesuai skala bisnis, lainnya dihitung setelah audit gratis.',
     quickSummaryEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Gading Serpong, Tangerang Regency. Built for cafes and restaurants, clinics, online shops, tutoring centers, property, and professional services. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Gading Serpong, Tangerang Regency. Built for cafes and restaurants, clinics, online shops, tutoring centers, property, and professional services. Solutions fit your business scale.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di koridor komersial atau kawasan permukiman Gading Serpong butuh halaman web yang cepat dibuka di HP, ingin merespons chat reservasi secara otomatis, atau merapikan pencatatan tim.',
       mulaiDari:
         'Audit gratis 30 menit untuk memeriksa halaman web atau alur operasional bisnismu sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan integrasi tool.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan integrasi tool.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -40,7 +40,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to inspect your current webpages or operational workflows before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page scope, AI agent rules, and tool integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page scope, AI agent rules, and tool integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Gading Serpong butuh ini',
     whyNeedHeadingEn: 'Why businesses in Gading Serpong need this',
@@ -195,7 +195,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website dan sistem untuk bisnis di Gading Serpong?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Apakah saya mendapatkan akses penuh atas domain dan database sistem?',
@@ -212,7 +212,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'How much do websites and custom systems cost for businesses in Gading Serpong?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
       },
       {
         question: 'Do I get full ownership of the domain and system database?',
@@ -246,20 +246,20 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'An area in Tangerang Regency featuring commercial corridors and residential neighborhoods.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Summarecon Serpong. Mulai Rp1.200.000 dengan audit gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Summarecon Serpong. Solusi B2B & UMKM dengan audit gratis 30 menit.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Summarecon Serpong. From IDR 1.2M with a free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di kawasan Summarecon Serpong, Kabupaten Tangerang. Dirancang untuk kafe dan restoran, klinik, properti, kontraktor, bimbel, maupun jasa profesional. Website mulai Rp1.200.000, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di kawasan Summarecon Serpong, Kabupaten Tangerang. Dirancang untuk kafe dan restoran, klinik, properti, kontraktor, bimbel, maupun jasa profesional. Solusi sesuai skala bisnis, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Summarecon Serpong, Tangerang Regency. Built for cafes and restaurants, clinics, property, contractors, tutoring centers, and professional services. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Summarecon Serpong, Tangerang Regency. Built for cafes and restaurants, clinics, property, contractors, tutoring centers, and professional services. Solutions fit your business scale.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di kawasan Summarecon Serpong ingin punya halaman web yang jelas untuk pengunjung iklan, mengotomasi balasan chat reservasi, atau merapikan pencatatan tim.',
       mulaiDari:
         'Audit gratis 30 menit untuk memeriksa halaman web atau alur kerja harian bisnismu sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai jumlah halaman, aturan AI agent, dan integrasi sistem.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai jumlah halaman, aturan AI agent, dan integrasi sistem.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -267,7 +267,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to inspect your existing webpages or daily workflows before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page count, AI agent rules, and system integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page count, AI agent rules, and system integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Summarecon Serpong butuh ini',
     whyNeedHeadingEn: 'Why businesses in Summarecon Serpong need this',
@@ -422,7 +422,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya awal pembuatan website untuk usaha di Summarecon Serpong?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Apakah saya mendapatkan estimasi waktu pengerjaan sebelum proyek dimulai?',
@@ -439,7 +439,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'What is the starting cost for website development in Summarecon Serpong?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
       },
       {
         question: 'Will I receive a timeline estimate before the project begins?',
@@ -473,20 +473,20 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'An area in Tangerang Regency bordering closely with BSD City and Serpong.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Cisauk, Kabupaten Tangerang. Mulai Rp1.200.000 dengan audit gratis.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Cisauk, Kabupaten Tangerang. Solusi B2B & UMKM dengan audit gratis.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Cisauk, Tangerang Regency. From IDR 1.2M with a free 30m audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Cisauk, Kabupaten Tangerang. Cocok bagi kos-kosan, toko online, kafe dan restoran, kontraktor, klinik, maupun bimbel di kawasan permukiman. Website mulai Rp1.200.000, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Cisauk, Kabupaten Tangerang. Cocok bagi kos-kosan, toko online, kafe dan restoran, kontraktor, klinik, maupun bimbel di kawasan permukiman. Solusi sesuai skala bisnis, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Cisauk, Tangerang Regency. Built for boarding houses, online shops, cafes and restaurants, contractors, clinics, and tutoring centers. Websites start at IDR 1,200,000, with systems quoted after a free audit.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Cisauk, Tangerang Regency. Built for boarding houses, online shops, cafes and restaurants, contractors, clinics, and tutoring centers. Solutions fit your business scale, with systems quoted after a free audit.',
     cekCepatId: {
       cocokKalau:
         'Usahamu di Cisauk ingin mudah ditemukan warga sekitar lewat HP, membalas chat pertanyaan harga secara otomatis, atau merapikan pencatatan pesanan dan sewa.',
       mulaiDari:
         'Audit gratis 30 menit untuk memeriksa halaman web atau alur kerja harian usahamu sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai kebutuhan halaman, aturan AI agent, dan integrasi tool.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai kebutuhan halaman, aturan AI agent, dan integrasi tool.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -494,7 +494,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to inspect your current webpages or daily workflows before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on pages, AI agent rules, and tool integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on pages, AI agent rules, and tool integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Cisauk butuh ini',
     whyNeedHeadingEn: 'Why businesses in Cisauk need this',
@@ -644,7 +644,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website untuk usaha di Cisauk?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Apakah CHESTAADOTCOM memiliki kantor di Cisauk?',
@@ -661,7 +661,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'How much does website development cost for a business in Cisauk?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
       },
       {
         question: 'Does CHESTAADOTCOM have an office in Cisauk?',
@@ -700,20 +700,20 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'An area in Tangerang Regency around BSD City and Gading Serpong.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Pagedangan, Kabupaten Tangerang. Mulai Rp1.200.000, audit gratis.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Pagedangan, Kabupaten Tangerang. Solusi B2B & UMKM, audit gratis.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Pagedangan, Tangerang Regency. From IDR 1.2M, free 30m audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di Pagedangan, Kabupaten Tangerang. Cocok bagi kafe dan restoran, properti, klinik, kontraktor, kos-kosan, maupun jasa profesional. Website mulai Rp1.200.000, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di Pagedangan, Kabupaten Tangerang. Cocok bagi kafe dan restoran, properti, klinik, kontraktor, kos-kosan, maupun jasa profesional. Solusi sesuai skala bisnis, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Pagedangan, Tangerang Regency. Built for cafes and restaurants, property, clinics, contractors, boarding houses, and professional services. Websites start at IDR 1,200,000, with systems quoted after a free audit.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Pagedangan, Tangerang Regency. Built for cafes and restaurants, property, clinics, contractors, boarding houses, and professional services. Solutions fit your business scale, with systems quoted after a free audit.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di Pagedangan ingin punya halaman web yang cepat dibuka di HP, menangani reservasi pelanggan lewat WhatsApp secara terstruktur, atau merapikan pencatatan tim.',
       mulaiDari:
         'Audit gratis 30 menit untuk memeriksa halaman web atau proses operasional bisnismu sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan integrasi sistem.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan integrasi sistem.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -721,7 +721,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit to inspect your current webpages or operational workflows before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page scope, AI agent rules, and system integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page scope, AI agent rules, and system integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Pagedangan butuh ini',
     whyNeedHeadingEn: 'Why businesses in Pagedangan need this',
@@ -876,7 +876,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya awal pembuatan website untuk bisnis di Pagedangan?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Siapa yang memiliki domain dan data pelanggan setelah sistem rilis?',
@@ -893,7 +893,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'What is the starting cost for website development in Pagedangan?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
       },
       {
         question: 'Who owns the domain and customer data after launch?',
@@ -927,20 +927,20 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'An area in Tangerang City bordering closely with Pondok Aren, South Tangerang.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Ciledug, Kota Tangerang. Mulai Rp1.200.000 dengan audit gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Ciledug, Kota Tangerang. Solusi B2B & UMKM dengan audit gratis 30 menit.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Ciledug, Tangerang City. From IDR 1.2M with a free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk pelaku usaha di Ciledug, Kota Tangerang. Cocok bagi toko online, klinik, kafe dan restoran, bimbel, kontraktor, maupun jasa profesional. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk pelaku usaha di Ciledug, Kota Tangerang. Cocok bagi toko online, klinik, kafe dan restoran, bimbel, kontraktor, maupun jasa profesional. Solusi sesuai skala bisnis, lainnya dihitung setelah audit gratis.',
     quickSummaryEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Ciledug, Tangerang City. Built for online shops, clinics, cafes and restaurants, tutoring centers, contractors, and professional services. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Ciledug, Tangerang City. Built for online shops, clinics, cafes and restaurants, tutoring centers, contractors, and professional services. Solutions fit your business scale.',
     cekCepatId: {
       cocokKalau:
         'Usahamu di Ciledug ingin punya halaman katalog atau layanan yang cepat dibuka di HP, merapikan balasan chat pesanan grosir maupun eceran, atau menertibkan stok barang.',
       mulaiDari:
         'Audit gratis 30 menit via WhatsApp atau video call untuk membedah kebutuhan website atau alur operasional usahamu.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan integrasi tool.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai cakupan halaman, aturan AI agent, dan integrasi tool.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -948,7 +948,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit via WhatsApp or video call to review your website or operational workflow needs.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on pages, AI agent rules, and tool integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on pages, AI agent rules, and tool integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Ciledug butuh ini',
     whyNeedHeadingEn: 'Why businesses in Ciledug need this',
@@ -1103,7 +1103,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website untuk toko online atau klinik di Ciledug?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Apakah data pelanggan dan stok barang saya tetap aman?',
@@ -1120,7 +1120,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'How much does a website cost for an online shop or clinic in Ciledug?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
       },
       {
         question: 'Do my customer and inventory records remain private and under my control?',
@@ -1154,20 +1154,20 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'An area in Tangerang City with residential neighborhoods and daily businesses.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Karang Tengah, Kota Tangerang. Mulai Rp1.200.000, audit gratis.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Karang Tengah, Kota Tangerang. Solusi B2B & UMKM, audit gratis.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Karang Tengah, Tangerang City. From IDR 1.2M, free 30m audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Karang Tengah, Kota Tangerang. Cocok bagi klinik, kafe dan restoran, toko online, kontraktor, bimbel, maupun jasa profesional. Website mulai Rp1.200.000, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Karang Tengah, Kota Tangerang. Cocok bagi klinik, kafe dan restoran, toko online, kontraktor, bimbel, maupun jasa profesional. Solusi sesuai skala bisnis, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Karang Tengah, Tangerang City. Built for clinics, cafes and restaurants, online shops, contractors, tutoring centers, and professional services. Websites start at IDR 1,200,000, with systems quoted after a free audit.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Karang Tengah, Tangerang City. Built for clinics, cafes and restaurants, online shops, contractors, tutoring centers, and professional services. Solutions fit your business scale, with systems quoted after a free audit.',
     cekCepatId: {
       cocokKalau:
         'Usahamu di Karang Tengah ingin memiliki halaman web yang jelas di layar HP, merapikan balasan chat pelanggan di luar jam kerja, atau menyatukan catatan pesanan harian.',
       mulaiDari:
         'Audit gratis 30 menit via WhatsApp atau video call untuk memeriksa halaman web atau alur kerja timmu sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai jumlah halaman, aturan AI agent, dan integrasi tool.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai jumlah halaman, aturan AI agent, dan integrasi tool.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -1175,7 +1175,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit via WhatsApp or video call to review your website or team workflow before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on pages, AI agent rules, and tool integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on pages, AI agent rules, and tool integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Karang Tengah butuh ini',
     whyNeedHeadingEn: 'Why businesses in Karang Tengah need this',
@@ -1325,7 +1325,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya awal pembuatan website untuk usaha di Karang Tengah?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Apakah koordinasi pengerjaan bisa dilakukan sepenuhnya secara online?',
@@ -1342,7 +1342,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'What is the starting cost for website development in Karang Tengah?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
       },
       {
         question: 'Can project coordination be handled completely online?',
@@ -1381,20 +1381,20 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'An area in Tangerang City with residential neighborhoods and commercial corridors.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Karawaci, Kota Tangerang. Mulai Rp1.200.000 dengan audit gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Karawaci, Kota Tangerang. Solusi B2B & UMKM dengan audit gratis 30 menit.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Karawaci, Tangerang City. From IDR 1.2M with a free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Karawaci, Kota Tangerang. Cocok bagi klinik, kafe dan restoran, kos-kosan, jasa profesional, properti, maupun toko online. Website mulai Rp1.200.000, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Karawaci, Kota Tangerang. Cocok bagi klinik, kafe dan restoran, kos-kosan, jasa profesional, properti, maupun toko online. Solusi sesuai skala bisnis, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Karawaci, Tangerang City. Built for clinics, cafes and restaurants, boarding houses, professional services, property, and online shops. Websites start at IDR 1,200,000, with systems quoted after a free audit.',
+      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Karawaci, Tangerang City. Built for clinics, cafes and restaurants, boarding houses, professional services, property, and online shops. Solutions fit your business scale, with systems quoted after a free audit.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di Karawaci membutuhkan halaman web yang cepat dibuka di HP, ingin mengotomasi penjadwalan janji temu atau sewa, atau merapikan pencatatan operasional.',
       mulaiDari:
         'Audit gratis 30 menit via WhatsApp atau video call untuk memeriksa halaman web dan alur kerja harianmu sebelum membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai kompleksitas fitur, jumlah tool, dan aturan bisnis.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai kompleksitas fitur, jumlah tool, dan aturan bisnis.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -1402,7 +1402,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit via WhatsApp or video call to inspect your webpages and daily workflows before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on feature complexity, connected tools, and business rules.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on feature complexity, connected tools, and business rules.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Karawaci butuh ini',
     whyNeedHeadingEn: 'Why businesses in Karawaci need this',
@@ -1557,7 +1557,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website untuk bisnis di Karawaci?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Apakah saya mendapatkan rincian cakupan kerja secara tertulis sebelum membayar?',
@@ -1574,7 +1574,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'How much does website development cost for a business in Karawaci?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
       },
       {
         question: 'Do I receive a written scope breakdown before paying anything?',
@@ -1608,20 +1608,20 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
     factsSummaryEn:
       'A city in Banten Province bordering directly with South Tangerang.',
     metaDescriptionId:
-      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Kota Tangerang. Cepat di HP, mulai Rp1.200.000, audit gratis 30 menit.',
+      'Jasa pembuatan website, AI agent WhatsApp, software custom, dan otomasi bisnis di Kota Tangerang. Cepat di HP, sesuai skala usaha, audit gratis 30 menit.',
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Tangerang City. Fast mobile pages from IDR 1.2M, free 30m audit.',
     quickSummaryId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di Kota Tangerang. Cocok bagi jasa profesional, kontraktor, klinik, kafe dan restoran, toko online, maupun pengelola gudang. Website mulai Rp1.200.000, lainnya dihitung setelah audit gratis 30 menit.',
+      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk bisnis di Kota Tangerang. Cocok bagi jasa profesional, kontraktor, klinik, kafe dan restoran, toko online, maupun pengelola gudang. Solusi sesuai skala bisnis, lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Tangerang City. Built for professional services, contractors, clinics, cafes and restaurants, online shops, and warehouse operators. Websites start at IDR 1,200,000.',
+      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Tangerang City. Built for professional services, contractors, clinics, cafes and restaurants, online shops, and warehouse operators. Solutions fit your business scale.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di Kota Tangerang membutuhkan halaman web yang meyakinkan calon klien, ingin merapikan balasan chat WhatsApp, atau membutuhkan sistem operasional gudang dan stok.',
       mulaiDari:
         'Audit gratis 30 menit via WhatsApp atau video call untuk membedah alur kerja dan kebutuhan sistemmu sebelum kamu membayar apa pun.',
       harga:
-        'Harga mulai Rp1.200.000 untuk website, lainnya dihitung setelah audit gratis sesuai cakupan halaman, fitur aplikasi, dan integrasi tool.',
+        'Solusi terukur sesuai skala bisnis Anda, lainnya dihitung setelah audit gratis sesuai cakupan halaman, fitur aplikasi, dan integrasi tool.',
     },
     cekCepatEn: {
       cocokKalau:
@@ -1629,7 +1629,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       mulaiDari:
         'A free 30-minute audit via WhatsApp or video call to review your workflow and system requirements before you pay anything.',
       harga:
-        'Pricing starts at IDR 1,200,000 for websites, others calculated after the free audit based on page scope, app features, and tool integrations.',
+        'Solutions are scoped to your business scale, others calculated after the free audit based on page scope, app features, and tool integrations.',
     },
     whyNeedHeadingId: 'Kenapa bisnis di Kota Tangerang butuh ini',
     whyNeedHeadingEn: 'Why businesses in Tangerang City need this',
@@ -1784,7 +1784,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'Berapa biaya pembuatan website dan sistem untuk bisnis di Kota Tangerang?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000 tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
+          'Pembuatan website dan landing page dihitung sesuai skala bisnis tergantung kompleksitas halaman dan fitur. Untuk AI agent, software custom, dan otomasi workflow, biayanya dihitung setelah audit gratis 30 menit.',
       },
       {
         question: 'Bagaimana proses komunikasi selama proyek berlangsung?',
@@ -1801,7 +1801,7 @@ export const UNIFIED_AREAS_GREATER_A: UnifiedAreaSeed[] = [
       {
         question: 'How much do websites and custom systems cost for businesses in Tangerang City?',
         answer:
-          'Website and landing page development starts at IDR 1,200,000 depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
+          'Website and landing page development is scoped to your scale depending on page and feature complexity. For AI agents, custom software, and workflow automation, pricing is calculated after the free 30-minute audit.',
       },
       {
         question: 'How does communication work during the project?',

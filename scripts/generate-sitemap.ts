@@ -4,7 +4,7 @@ import { SERVICES_DATA } from '../src/data/servicesData';
 import { ALL_ARTICLES } from '../src/data/blogData';
 import { PORTFOLIO_PROJECTS } from '../src/data/portfolioData';
 
-const BASE_URL = 'https://chestaa.com';
+const BASE_URL = 'https://www.chestaa.com';
 
 const staticRoutes = [
   '',

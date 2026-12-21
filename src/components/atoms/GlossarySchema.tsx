@@ -12,19 +12,19 @@ export default function GlossarySchema({ item }: GlossarySchemaProps) {
     "@graph": [
       {
         "@type": "DefinedTerm",
-        "@id": `https://chestaa.com/kamus-ai-teknologi/${item.slug}#definedterm`,
+        "@id": `https://www.chestaa.com/kamus-ai-teknologi/${item.slug}#definedterm`,
         "name": item.term,
         "description": item.definition,
-        "inDefinedTermSet": "https://chestaa.com/kamus-ai-teknologi",
+        "inDefinedTermSet": "https://www.chestaa.com/kamus-ai-teknologi",
         "about": {
           "@type": "Organization",
           "name": "Chestaa B2B Digital Agency",
-          "url": "https://chestaa.com"
+          "url": "https://www.chestaa.com"
         }
       },
       {
         "@type": "Article",
-        "@id": `https://chestaa.com/kamus-ai-teknologi/${item.slug}#article`,
+        "@id": `https://www.chestaa.com/kamus-ai-teknologi/${item.slug}#article`,
         "headline": `Definisi & Penerapan ${item.term} untuk Korporat | Chestaa`,
         "description": `Panduan lengkap mengenai ${item.term} dan implementasi praktisnya oleh Chestaa B2B Digital Agency untuk klien enterprise di Indonesia.`,
         "author": {
@@ -37,7 +37,7 @@ export default function GlossarySchema({ item }: GlossarySchemaProps) {
           "name": "Chestaa",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://chestaa.com/favicon.ico"
+            "url": "https://www.chestaa.com/favicon.ico"
           }
         },
         "about": {
@@ -49,7 +49,7 @@ export default function GlossarySchema({ item }: GlossarySchemaProps) {
           {
             "@type": "Organization",
             "name": "Chestaa B2B Digital Agency",
-            "url": "https://chestaa.com"
+            "url": "https://www.chestaa.com"
           }
         ]
       }

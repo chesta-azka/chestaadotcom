@@ -374,17 +374,17 @@ export async function seedCoreKnowledgeNodes(genAI: any): Promise<number> {
     },
     {
       id: 'node_pricing_umkm',
-      title: 'Transparansi Investasi: Paket Inisiasi UMKM Rp540.000',
+      title: 'Solusi Terukur Sesuai Skala Bisnis: Website Cepat (<2 Detik)',
       category: 'pricing' as const,
-      content: 'Paket inisiasi standar UMKM ditawarkan dengan nilai promo 540 ribu rupiah all-in untuk durasi pengerjaan 1 hingga 3 hari kerja. Paket mencakup domain dot com 1 tahun, cloud hosting kilat, desain responsif mobile, dan kepemilikan penuh source code tanpa biaya langganan bulanan platform tertutup.',
-      tags: ['Harga', 'Biaya', 'Paket Promo', 'UMKM', '540K']
+      content: 'Infrastruktur website dan landing page bisnis dirancang berkecepatan tinggi (<2 detik) di perangkat mobile untuk menjaga efisiensi biaya iklan dan meningkatkan kredibilitas perusahaan. Mencakup kepemilikan penuh domain, hosting, dan source code atas nama klien, dengan ruang lingkup yang dihitung secara terukur setelah sesi audit gratis 30 menit.',
+      tags: ['Solusi Terukur', 'Website Cepat', 'B2B', 'UMKM Menengah', 'Audit Gratis']
     },
     {
       id: 'node_pricing_custom',
-      title: 'Solusi Bisnis & Arsitektur Kustom Rp2.5M Hingga Rp8M+',
+      title: 'Internal AI, Otomasi Workflow & Arsitektur Software Custom B2B',
       category: 'pricing' as const,
-      content: 'Untuk kebutuhan bisnis skala menengah ke atas, CHESTADOTCOM menyediakan arsitektur kustom dengan rentang investasi mulai dari 2.5 juta rupiah hingga 8 juta rupiah ke atas tergantung pada kompleksitas basis data produk, integrasi payment gateway, alur automasi WhatsApp, dan sistem manajemen pengguna.',
-      tags: ['Custom', 'Enterprise', 'Bespoke', 'Integrasi']
+      content: 'Untuk kebutuhan bisnis skala menengah ke atas dan B2B, CHESTAADOTCOM merancang arsitektur software custom, asisten AI internal, ekstraksi dokumen otomatis, serta integrasi alur konversi WhatsApp ke spreadsheet atau CRM. Seluruh estimasi ruang lingkup disampaikan secara tertulis di proposal setelah audit gratis 30 menit.',
+      tags: ['Custom', 'Enterprise', 'Internal AI', 'Integrasi']
     },
     {
       id: 'node_seo_bsd_tangerang',

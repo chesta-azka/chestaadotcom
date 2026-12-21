@@ -193,17 +193,18 @@ export default function ShowcasePage() {
       <div className="sticky bottom-0 z-50 border-t border-white/10 bg-[#0d0d12]/90 backdrop-blur-2xl px-6 py-4">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-center sm:text-left">
-            <span className="font-bold text-white text-sm sm:text-base">Infrastruktur sekuat ini sekarang bisa diintegrasikan ke perusahaan lo.</span>
-            <p className="text-xs text-slate-400">Hentikan pembakaran anggaran operasional dengan arsitektur otonom Chestaa.</p>
+            <span className="font-bold text-white text-sm sm:text-base">Infrastruktur terukur ini siap diintegrasikan sesuai skala perusahaan Anda.</span>
+            <p className="text-xs text-slate-400">Tingkatkan efisiensi operasional dan kecepatan akuisisi prospek bersama tim arsitek Chestaa.</p>
           </div>
-          <Link
-            href="/"
+          <a
+            href="https://wa.me/6282125447232?text=Halo%20tim%20chestaadotcom%2C%20saya%20tertarik%20berdiskusi%20mengenai%20pembuatan%20website%20%2F%20sistem%20otomasi%20bisnis%20untuk%20perusahaan%20kami."
+            target="_blank"
+            rel="noopener noreferrer"
             className="px-8 py-3.5 rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white font-bold text-sm transition-all shadow-[0_0_30px_rgba(99,102,241,0.5)] cursor-pointer flex items-center gap-2 shrink-0"
           >
-            <span>Deploy Arsitektur Gue Sekarang</span>
-            <ArrowRight size=
-{16} />
-          </Link>
+            <span>Konsultasi Kebutuhan via WhatsApp</span>
+            <ArrowRight size={16} />
+          </a>
         </div>
       </div>
     </div>

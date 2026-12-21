@@ -107,6 +107,8 @@ export interface LocalScenario {
 export interface LocalFAQ {
   question: string;
   answer: string;
+  linkLabel?: string;
+  linkHref?: string;
 }
 
 export interface ProcessStepSummary {
@@ -837,17 +839,17 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     eyebrow: 'Pembuatan website · Tangerang Selatan',
     metaTitle: 'Jasa Pembuatan Website di Tangerang Selatan | CHESTAADOTCOM',
     metaDescription:
-      'Pembuatan website dan landing page untuk klinik, kafe, bimbel, dan bisnis di Tangerang Selatan. Cepat dibuka di HP, siap iklan, mulai Rp1.200.000.',
+      'Pembuatan website dan landing page untuk klinik, kafe, bimbel, dan bisnis di Tangerang Selatan. Cepat dibuka di HP, siap iklan, sesuai skala usaha.',
     h1: 'Jasa pembuatan website untuk bisnis di Tangerang Selatan',
     quickSummary:
-      'Layanan jasa pembuatan website Tangerang Selatan dari CHESTAADOTCOM membantu praktik dokter, klinik kecantikan, kafe, bimbel, properti, jasa profesional, dan toko online UMKM memiliki halaman yang cepat dibuka di HP dan jelas menawarkan apa. Harga mulai Rp1.200.000 tergantung kompleksitas, dengan proses kerja online maupun tatap muka sesuai kesepakatan.',
+      'Layanan jasa pembuatan website Tangerang Selatan dari CHESTAADOTCOM membantu praktik dokter, klinik kecantikan, kafe, bimbel, properti, jasa profesional, dan toko online UMKM memiliki halaman yang cepat dibuka di HP dan jelas menawarkan apa. Harga sesuai skala usaha tergantung kompleksitas, dengan proses kerja online maupun tatap muka sesuai kesepakatan.',
     cekCepat: {
       cocokKalau:
         'Kamu menjalankan bisnis di wilayah Tangerang Selatan yang ingin calon pelanggan langsung menghubungi lewat WhatsApp atau melakukan booking tanpa bingung mencari informasi.',
       mulaiDari:
         'Audit gratis 30 menit untuk melihat halaman yang sudah ada, tujuan bisnismu, dan pesaing di sekitarmu sebelum kamu membayar apa pun.',
       harga:
-        'Landing page mulai Rp1.200.000 tergantung kompleksitas; company profile dan web custom dihitung setelah audit gratis.',
+        'Landing page sesuai skala usaha tergantung kompleksitas; company profile dan web custom dihitung setelah audit gratis.',
     },
     localContextHeading: 'Kenapa bisnis di Tangerang Selatan butuh website yang jelas dan cepat',
     localContextParagraphs: [
@@ -919,9 +921,9 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     priceHeading: 'Harga dan cakupan pembuatan website di Tangerang Selatan',
     priceCopy:
-      'Mulai Rp1.200.000 untuk landing page, tergantung kompleksitas. Biaya naik kalau jumlah halaman, fitur (misalnya booking atau pembayaran), atau integrasi bertambah. Angka pastinya kami sampaikan setelah audit gratis 30 menit, sebelum kamu membayar apa pun. Landing page sederhana biasanya selesai dalam hitungan hari, sedangkan website dengan banyak halaman atau fitur membutuhkan hitungan minggu. Domain dan hosting didaftarkan atas namamu sendiri.',
+      'Solusi B2B & UMKM untuk landing page, tergantung kompleksitas. Biaya naik kalau jumlah halaman, fitur (misalnya booking atau pembayaran), atau integrasi bertambah. Angka pastinya kami sampaikan setelah audit gratis 30 menit, sebelum kamu membayar apa pun. Landing page sederhana biasanya selesai dalam hitungan hari, sedangkan website dengan banyak halaman atau fitur membutuhkan hitungan minggu. Domain dan hosting didaftarkan atas namamu sendiri.',
     priceNote: {
-      startingPrice: 'Mulai Rp1.200.000',
+      startingPrice: 'Solusi B2B & UMKM',
       timeline: 'Hitungan hari untuk landing page sederhana; estimasi pasti setelah audit',
       note: 'Domain dan hosting terdaftar atas namamu sendiri.',
     },
@@ -931,7 +933,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
       {
         question: 'Apakah harga untuk bisnis di Tangerang Selatan berbeda?',
         answer:
-          'Tidak berbeda. Pembuatan website dan landing page tetap mulai dari Rp1.200.000, tergantung kompleksitas halaman dan fitur yang kamu butuhkan. Rincian biayanya kami sampaikan secara terbuka setelah audit gratis 30 menit, sebelum kamu membayar apa pun.',
+          'Tidak berbeda. Pembuatan website dan landing page tetap sesuai skala bisnis Anda, tergantung kompleksitas halaman dan fitur yang kamu butuhkan. Rincian biayanya kami sampaikan secara terbuka setelah audit gratis 30 menit, sebelum kamu membayar apa pun.',
       },
       {
         question: 'Apakah kita harus bertemu langsung?',
@@ -1078,17 +1080,17 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     eyebrow: 'Pembuatan website · BSD City',
     metaTitle: 'Jasa Pembuatan Website Bisnis di BSD City | CHESTAADOTCOM',
     metaDescription:
-      'Pembuatan website dan landing page untuk klinik estetika, restoran, properti, dan kantor di BSD City, Serpong. Cepat di HP, mulai Rp1.200.000.',
+      'Pembuatan website dan landing page untuk klinik estetika, restoran, properti, dan kantor di BSD City, Serpong. Cepat di HP, sesuai skala usaha.',
     h1: 'Jasa pembuatan website untuk bisnis di BSD City',
     quickSummary:
-      'Layanan jasa pembuatan website BSD City dari CHESTAADOTCOM dirancang untuk klinik estetika, restoran, kantor, startup, agen properti, dan studio arsitektur di kawasan Serpong, Tangerang Selatan. Setiap halaman dibuat cepat dibuka di HP, jelas menampilkan penawaran, dan mengarahkan pengunjung ke booking atau WhatsApp. Harga mulai Rp1.200.000 tergantung kompleksitas.',
+      'Layanan jasa pembuatan website BSD City dari CHESTAADOTCOM dirancang untuk klinik estetika, restoran, kantor, startup, agen properti, dan studio arsitektur di kawasan Serpong, Tangerang Selatan. Setiap halaman dibuat cepat dibuka di HP, jelas menampilkan penawaran, dan mengarahkan pengunjung ke booking atau WhatsApp. Harga sesuai skala usaha tergantung kompleksitas.',
     cekCepat: {
       cocokKalau:
         'Bisnismu di BSD City sudah menjalankan iklan atau sering dicari di Google, tetapi pengunjung pergi karena belum ada halaman yang langsung menjawab pertanyaan mereka.',
       mulaiDari:
         'Audit gratis 30 menit untuk memeriksa halaman lama, penawaran utama, dan pesaing di sekitar BSD City.',
       harga:
-        'Landing page mulai Rp1.200.000 tergantung kompleksitas; company profile dan web custom dihitung setelah audit gratis.',
+        'Landing page sesuai skala usaha tergantung kompleksitas; company profile dan web custom dihitung setelah audit gratis.',
     },
     localContextHeading: 'Kenapa bisnis di BSD City butuh halaman yang cepat dan langsung ke inti',
     localContextParagraphs: [
@@ -1159,9 +1161,9 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     priceHeading: 'Harga dan cakupan pembuatan website di BSD City',
     priceCopy:
-      'Mulai Rp1.200.000 untuk landing page, tergantung kompleksitas. Biaya naik kalau jumlah halaman, fitur (misalnya booking atau pembayaran), atau integrasi bertambah. Angka pastinya kami sampaikan setelah audit gratis 30 menit, sebelum kamu membayar apa pun. Landing page sederhana biasanya selesai dalam hitungan hari, sedangkan website multi-halaman atau fitur khusus membutuhkan hitungan minggu.',
+      'Solusi B2B & UMKM untuk landing page, tergantung kompleksitas. Biaya naik kalau jumlah halaman, fitur (misalnya booking atau pembayaran), atau integrasi bertambah. Angka pastinya kami sampaikan setelah audit gratis 30 menit, sebelum kamu membayar apa pun. Landing page sederhana biasanya selesai dalam hitungan hari, sedangkan website multi-halaman atau fitur khusus membutuhkan hitungan minggu.',
     priceNote: {
-      startingPrice: 'Mulai Rp1.200.000',
+      startingPrice: 'Solusi B2B & UMKM',
       timeline: 'Hitungan hari untuk landing page sederhana; estimasi pasti setelah audit',
       note: 'Domain dan hosting terdaftar atas namamu sendiri.',
     },
@@ -1318,17 +1320,17 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     eyebrow: 'Pembuatan website · Pamulang',
     metaTitle: 'Jasa Pembuatan Website Bisnis di Pamulang | CHESTAADOTCOM',
     metaDescription:
-      'Pembuatan website dan landing page untuk kos-kosan, bimbel, kursus, tempat makan, dan UMKM di Pamulang, Tangsel. Rapi di HP, mulai Rp1.200.000.',
+      'Pembuatan website dan landing page untuk kos-kosan, bimbel, kursus, tempat makan, dan UMKM di Pamulang, Tangsel. Rapi di HP, sesuai skala usaha.',
     h1: 'Jasa pembuatan website untuk bisnis di Pamulang',
     quickSummary:
-      'Layanan jasa pembuatan website Pamulang dari CHESTAADOTCOM membantu pemilik kos-kosan, tempat makan, bimbel dan kursus, toko online, bengkel, serta laundry di Kecamatan Pamulang, Tangerang Selatan memiliki halaman web yang cepat dibuka di HP dan langsung mengarahkan pengunjung ke WhatsApp. Harga mulai Rp1.200.000 tergantung kompleksitas.',
+      'Layanan jasa pembuatan website Pamulang dari CHESTAADOTCOM membantu pemilik kos-kosan, tempat makan, bimbel dan kursus, toko online, bengkel, serta laundry di Kecamatan Pamulang, Tangerang Selatan memiliki halaman web yang cepat dibuka di HP dan langsung mengarahkan pengunjung ke WhatsApp. Harga sesuai skala usaha tergantung kompleksitas.',
     cekCepat: {
       cocokKalau:
         'Usahamu di Pamulang sering dicari oleh mahasiswa, warga sekitar, atau pelanggan lewat HP, tetapi belum punya halaman yang merangkum harga, fasilitas, peta lokasi, dan tombol WhatsApp.',
       mulaiDari:
         'Audit gratis 30 menit untuk melihat kebutuhan halamanmu dan menentukan susunan informasi yang paling pas.',
       harga:
-        'Landing page mulai Rp1.200.000 tergantung kompleksitas; domain dan hosting didaftarkan atas namamu sendiri.',
+        'Landing page sesuai skala usaha tergantung kompleksitas; domain dan hosting didaftarkan atas namamu sendiri.',
     },
     localContextHeading: 'Kenapa usaha di Pamulang terbantu oleh halaman website yang ringan di HP',
     localContextParagraphs: [
@@ -1399,9 +1401,9 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     priceHeading: 'Harga dan cakupan pembuatan website di Pamulang',
     priceCopy:
-      'Mulai Rp1.200.000 untuk landing page, tergantung kompleksitas. Biaya naik apabila jumlah halaman, fitur khusus, atau integrasi bertambah. Angka pastinya kami sampaikan setelah audit gratis 30 menit, sebelum kamu membayar apa pun. Landing page sederhana biasanya selesai dalam hitungan hari.',
+      'Solusi B2B & UMKM untuk landing page, tergantung kompleksitas. Biaya naik apabila jumlah halaman, fitur khusus, atau integrasi bertambah. Angka pastinya kami sampaikan setelah audit gratis 30 menit, sebelum kamu membayar apa pun. Landing page sederhana biasanya selesai dalam hitungan hari.',
     priceNote: {
-      startingPrice: 'Mulai Rp1.200.000',
+      startingPrice: 'Solusi B2B & UMKM',
       timeline: 'Hitungan hari untuk landing page sederhana; estimasi pasti setelah audit',
       note: 'Domain dan hosting terdaftar langsung atas namamu.',
     },
@@ -1411,7 +1413,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
       {
         question: 'Apakah layanan ini cocok untuk usaha kos-kosan atau kursus kecil di Pamulang?',
         answer:
-          'Sangat cocok selama halaman tersebut punya tujuan yang jelas, misalnya membantu calon penghuni kos melihat kamar lalu menjadwalkan survei, atau membantu calon siswa mendaftar kursus. Untuk satu halaman landing page, harga mulai dari Rp1.200.000 tergantung kompleksitas.',
+          'Sangat cocok selama halaman tersebut punya tujuan yang jelas, misalnya membantu calon penghuni kos melihat kamar lalu menjadwalkan survei, atau membantu calon siswa mendaftar kursus. Untuk satu halaman landing page, harga sesuai skala bisnis Anda tergantung kompleksitas.',
       },
       {
         question: 'Bisa pakai domain sendiri, dan siapa yang mengurus hosting?',
@@ -1558,17 +1560,17 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     eyebrow: 'Pembuatan website · Jurang Mangu',
     metaTitle: 'Jasa Pembuatan Website di Jurang Mangu | CHESTAADOTCOM',
     metaDescription:
-      'Pembuatan website dan landing page untuk jasa renovasi, praktik dokter, kuliner, dan kursus di Jurang Mangu, Pondok Aren. Mulai Rp1.200.000.',
+      'Pembuatan website dan landing page untuk jasa renovasi, praktik dokter, kuliner, dan kursus di Jurang Mangu, Pondok Aren. Solusi B2B & UMKM.',
     h1: 'Jasa pembuatan website untuk bisnis di Jurang Mangu',
     quickSummary:
-      'Layanan jasa pembuatan website Jurang Mangu dari CHESTAADOTCOM membantu jasa renovasi, praktik dokter, kuliner rumahan atau kafe, dan tempat kursus di Kelurahan Jurang Mangu, Kecamatan Pondok Aren, Tangerang Selatan memiliki halaman yang cepat dibuka di HP dan langsung mengarahkan pengunjung ke WhatsApp. Harga mulai Rp1.200.000 tergantung kompleksitas.',
+      'Layanan jasa pembuatan website Jurang Mangu dari CHESTAADOTCOM membantu jasa renovasi, praktik dokter, kuliner rumahan atau kafe, dan tempat kursus di Kelurahan Jurang Mangu, Kecamatan Pondok Aren, Tangerang Selatan memiliki halaman yang cepat dibuka di HP dan langsung mengarahkan pengunjung ke WhatsApp. Harga sesuai skala usaha tergantung kompleksitas.',
     cekCepat: {
       cocokKalau:
         'Usahamu di Jurang Mangu dan sekitar Pondok Aren butuh halaman yang rapi untuk menampilkan portofolio renovasi, jadwal praktik, atau menu pre-order tanpa langkah rumit.',
       mulaiDari:
         'Audit gratis 30 menit untuk memeriksa materi yang sudah kamu punya dan merancang susunan halaman yang jelas.',
       harga:
-        'Landing page mulai Rp1.200.000 tergantung kompleksitas; angka pasti disampaikan setelah audit gratis.',
+        'Landing page sesuai skala usaha tergantung kompleksitas; angka pasti disampaikan setelah audit gratis.',
     },
     localContextHeading: 'Kenapa usaha di Jurang Mangu butuh website yang langsung menjawab pertanyaan warga',
     localContextParagraphs: [
@@ -1639,9 +1641,9 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     priceHeading: 'Harga dan cakupan pembuatan website di Jurang Mangu',
     priceCopy:
-      'Mulai Rp1.200.000 untuk landing page, tergantung kompleksitas. Biaya naik kalau jumlah halaman, fitur (misalnya booking atau pembayaran), atau integrasi bertambah. Angka pastinya kami sampaikan setelah audit gratis 30 menit, sebelum kamu membayar apa pun. Landing page sederhana biasanya selesai dalam hitungan hari.',
+      'Solusi B2B & UMKM untuk landing page, tergantung kompleksitas. Biaya naik kalau jumlah halaman, fitur (misalnya booking atau pembayaran), atau integrasi bertambah. Angka pastinya kami sampaikan setelah audit gratis 30 menit, sebelum kamu membayar apa pun. Landing page sederhana biasanya selesai dalam hitungan hari.',
     priceNote: {
-      startingPrice: 'Mulai Rp1.200.000',
+      startingPrice: 'Solusi B2B & UMKM',
       timeline: 'Hitungan hari untuk landing page sederhana; estimasi pasti setelah audit',
       note: 'Domain dan hosting terdaftar atas namamu sendiri.',
     },
@@ -1798,17 +1800,17 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     eyebrow: 'Pembuatan website · Lebak Bulus',
     metaTitle: 'Jasa Pembuatan Website di Lebak Bulus | CHESTAADOTCOM',
     metaDescription:
-      'Pembuatan website dan landing page untuk kafe, katering, dan jasa profesional di Lebak Bulus, Jakarta Selatan. Cepat dibuka di HP, mulai Rp1.200.000.',
+      'Pembuatan website dan landing page untuk kafe, katering, dan jasa profesional di Lebak Bulus, Jakarta Selatan. Cepat dibuka di HP, sesuai skala usaha.',
     h1: 'Jasa pembuatan website untuk bisnis di Lebak Bulus',
     quickSummary:
-      'Layanan jasa pembuatan website Lebak Bulus dari CHESTAADOTCOM membantu kafe, usaha katering, konsultan, jasa profesional, dan bisnis online di Kelurahan Lebak Bulus, Kecamatan Cilandak, Jakarta Selatan memiliki halaman yang cepat dibuka di HP dan siap mengarahkan pengunjung ke WhatsApp. Harga mulai Rp1.200.000 tergantung kompleksitas.',
+      'Layanan jasa pembuatan website Lebak Bulus dari CHESTAADOTCOM membantu kafe, usaha katering, konsultan, jasa profesional, dan bisnis online di Kelurahan Lebak Bulus, Kecamatan Cilandak, Jakarta Selatan memiliki halaman yang cepat dibuka di HP dan siap mengarahkan pengunjung ke WhatsApp. Harga sesuai skala usaha tergantung kompleksitas.',
     cekCepat: {
       cocokKalau:
         'Bisnismu di sekitar Lebak Bulus ingin memudahkan komuter maupun klien melihat menu pre-order, jam buka, atau alur layanan dan langsung menghubungi lewat WhatsApp.',
       mulaiDari:
         'Audit gratis 30 menit secara online untuk memeriksa halaman yang ada dan merumuskan tujuan utamanya.',
       harga:
-        'Landing page mulai Rp1.200.000 tergantung kompleksitas; company profile dan web custom dihitung setelah audit gratis.',
+        'Landing page sesuai skala usaha tergantung kompleksitas; company profile dan web custom dihitung setelah audit gratis.',
     },
     localContextHeading: 'Kenapa bisnis di Lebak Bulus butuh halaman web yang ringkas dan cepat di HP',
     localContextParagraphs: [
@@ -1879,9 +1881,9 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     priceHeading: 'Harga dan cakupan pembuatan website di Lebak Bulus',
     priceCopy:
-      'Mulai Rp1.200.000 untuk landing page, tergantung kompleksitas. Biaya naik kalau jumlah halaman, fitur (misalnya booking atau pembayaran), atau integrasi bertambah. Angka pastinya kami sampaikan setelah audit gratis 30 menit, sebelum kamu membayar apa pun. Landing page sederhana biasanya selesai dalam hitungan hari.',
+      'Solusi B2B & UMKM untuk landing page, tergantung kompleksitas. Biaya naik kalau jumlah halaman, fitur (misalnya booking atau pembayaran), atau integrasi bertambah. Angka pastinya kami sampaikan setelah audit gratis 30 menit, sebelum kamu membayar apa pun. Landing page sederhana biasanya selesai dalam hitungan hari.',
     priceNote: {
-      startingPrice: 'Mulai Rp1.200.000',
+      startingPrice: 'Solusi B2B & UMKM',
       timeline: 'Hitungan hari untuk landing page sederhana; estimasi pasti setelah audit',
       note: 'Domain dan hosting terdaftar atas namamu sendiri.',
     },
@@ -1901,7 +1903,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
       {
         question: 'Berapa harga awal untuk membuat landing page bagi usaha di Lebak Bulus?',
         answer:
-          'Landing page mulai dari Rp1.200.000, tergantung kompleksitas halaman. Untuk company profile beberapa halaman atau website dengan fitur khusus, biayanya kami hitungkan secara pasti setelah sesi audit gratis sebelum kamu membayar apa pun.',
+          'Landing page sesuai skala bisnis Anda, tergantung kompleksitas halaman. Untuk company profile beberapa halaman atau website dengan fitur khusus, biayanya kami hitungkan secara pasti setelah sesi audit gratis sebelum kamu membayar apa pun.',
       },
     ],
     updatedAt: '2026-03-20',
@@ -2054,20 +2056,20 @@ export const PREPARED_NON_INDEXABLE_PAGES_ID: ServiceAreaPageData[] =
           ? `Jasa Pembuatan Website di ${area.name} | CHESTAADOTCOM`
           : `Jasa AI Agent untuk Bisnis di ${area.name} | CHESTAADOTCOM`,
         metaDescription: isWeb
-          ? `Pembuatan website dan landing page untuk bisnis di ${area.name} dan Tangerang Selatan. Cepat dibuka di HP, mulai Rp1.200.000.`
+          ? `Pembuatan website dan landing page untuk bisnis di ${area.name} dan Tangerang Selatan. Cepat dibuka di HP, sesuai skala usaha.`
           : `AI agent untuk bisnis di ${area.name} dan Tangerang Selatan: balas WhatsApp, booking, dan follow-up otomatis. Audit gratis.`,
         h1: isWeb
           ? `Jasa pembuatan website untuk bisnis di ${area.name}`
           : `Jasa AI agent untuk bisnis di ${area.name}`,
         quickSummary: isWeb
-          ? `Pembuatan website dan landing page dari CHESTAADOTCOM untuk bisnis di ${area.name} dan Tangerang Selatan. Cepat dibuka di HP dan punya satu tujuan jelas. Harga mulai Rp1.200.000, tergantung kompleksitas.`
+          ? `Pembuatan website dan landing page dari CHESTAADOTCOM untuk bisnis di ${area.name} dan Tangerang Selatan. Cepat dibuka di HP dan punya satu tujuan jelas. Harga sesuai skala usaha, tergantung kompleksitas.`
           : `AI agent dari CHESTAADOTCOM untuk bisnis di ${area.name} dan Tangerang Selatan: memahami pesan pelanggan, memakai kalender atau database, dan menyerahkan kasus khusus ke manusia. Biaya dihitung setelah audit gratis.`,
         cekCepat: {
           cocokKalau: isWeb
             ? `Bisnismu di ${area.name} butuh halaman cepat untuk iklan atau pencarian lokal.`
             : `Timmu di ${area.name} sering membalas pertanyaan WhatsApp yang sama setiap hari.`,
           mulaiDari: 'Audit gratis 30 menit sebelum kamu membayar apa pun.',
-          harga: isWeb ? 'Mulai Rp1.200.000 tergantung kompleksitas.' : 'Dihitung setelah audit gratis.',
+          harga: isWeb ? 'Solusi B2B & UMKM tergantung kompleksitas.' : 'Dihitung setelah audit gratis.',
         },
         localContextHeading: `Layanan untuk bisnis di ${area.name}`,
         localContextParagraphs: [area.factsSummaryId],
@@ -2122,10 +2124,10 @@ export const PREPARED_NON_INDEXABLE_PAGES_ID: ServiceAreaPageData[] =
         ],
         priceHeading: 'Harga dan cakupan',
         priceCopy: isWeb
-          ? 'Mulai Rp1.200.000 untuk landing page, tergantung kompleksitas. Angka pasti disampaikan setelah audit gratis.'
+          ? 'Solusi B2B & UMKM untuk landing page, tergantung kompleksitas. Angka pasti disampaikan setelah audit gratis.'
           : 'Biaya dihitung setelah audit gratis 30 menit, sebelum kamu membayar apa pun.',
         priceNote: {
-          startingPrice: isWeb ? 'Mulai Rp1.200.000' : 'Dihitung setelah audit gratis',
+          startingPrice: isWeb ? 'Solusi B2B & UMKM' : 'Dihitung setelah audit gratis',
           timeline: isWeb ? 'Hitungan hari' : 'Hitungan minggu',
           note: 'Estimasi pasti setelah audit gratis.',
         },
@@ -2143,7 +2145,7 @@ export const PREPARED_NON_INDEXABLE_PAGES_ID: ServiceAreaPageData[] =
           {
             question: 'Berapa biayanya?',
             answer: isWeb
-              ? 'Landing page mulai Rp1.200.000 tergantung kompleksitas.'
+              ? 'Landing page sesuai skala usaha tergantung kompleksitas.'
               : 'Dihitung setelah audit gratis sesuai jumlah tool dan aturan.',
           },
           {

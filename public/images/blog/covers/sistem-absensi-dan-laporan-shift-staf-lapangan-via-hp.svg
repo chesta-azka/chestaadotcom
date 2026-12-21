@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none" role="img" aria-label="Diagram sistem absensi dan laporan shift staf lapangan via HP yang mengunci waktu, lokasi, dan rekap lembur otomatis">
+  <defs>
+    <pattern id="grid64" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#17122B" stroke-width="1" stroke-opacity="0.04" />
+    </pattern>
+    <radialGradient id="purpleGlow" cx="360" cy="670" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B9A2F2" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#EFEAFB" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F8F6FE" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#F8F6FE" />
+  <rect width="1600" height="900" fill="url(#purpleGlow)" />
+  <rect width="1600" height="900" fill="url(#grid64)" />
+  <g key="anchor-0">
+        <rect x="116" y="96" width="220" height="130" rx="14" fill="#17122B" stroke="#DED8F2" stroke-width="1" />
+        <rect x="134" y="116" width="160" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="134" y="136" width="120" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<g key="anchor-1">
+        <rect x="1270" y="640" width="230" height="140" rx="14" fill="#EFEAFB" stroke="#DED8F2" stroke-width="1" />
+        <rect x="1288" y="660" width="170" height="10" rx="5" fill="#5230B0" />
+             <rect x="1288" y="680" width="130" height="8" rx="4" fill="#17122B" fill-opacity="0.25" />
+      </g>
+<g key="anchor-2">
+        <rect x="1388" y="437" width="140" height="210" rx="14" fill="#17122B" stroke="#DED8F2" stroke-width="1" />
+        <rect x="1406" y="457" width="80" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="1406" y="477" width="40" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<line x1="1434" y1="628" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="291" y1="143" x2="1040" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<line x1="1307" y1="138" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="317" y1="746" x2="1040" y2="570" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<line x1="1310" y1="752" x2="560" y2="570" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="190" y1="246" x2="1040" y2="570" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<g>
+        <circle cx="1434" cy="628" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1434" cy="628" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="291" cy="143" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="291" cy="143" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="1307" cy="138" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1307" cy="138" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="317" cy="746" r="20" fill="#6A3FD0" stroke="#17122B" stroke-width="1" />
+        <circle cx="317" cy="746" r="4" fill="#FFFFFF" />
+      </g>
+<g>
+        <circle cx="1310" cy="752" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1310" cy="752" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="190" cy="246" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="190" cy="246" r="4" fill="#6A3FD0" />
+      </g>
+  <g transform="translate(1600, 0) scale(-1, 1) rotate(3 800 450)">
+    <g>
+        <rect x="290" y="185" width="1020" height="530" rx="24" fill="#17122B" stroke="#C5B8EC" stroke-width="1" />
+        <rect x="345" y="245" width="910" height="190" rx="18" fill="#FFFFFF" />
+        <!-- Monthly tick bars -->
+        <rect x="385" y="310" width="54" height="90" rx="6" fill="#EFEAFB" />
+        <rect x="465" y="295" width="54" height="105" rx="6" fill="#B9A2F2" />
+        <rect x="545" y="275" width="54" height="125" rx="6" fill="#7C54E0" />
+        <rect x="625" y="265" width="54" height="135" rx="6" fill="#5230B0" />
+        <rect x="705" y="285" width="54" height="115" rx="6" fill="#17122B" />
+        <rect x="785" y="260" width="54" height="140" rx="6" fill="#6A3FD0" />
+        <rect x="865" y="300" width="54" height="100" rx="6" fill="#9E7BF0" />
+        <!-- Right summary dial -->
+        <circle cx="1095" cy="340" r="68" fill="#17122B" />
+        <circle cx="1095" cy="340" r="32" fill="#9E7BF0" />
+        <!-- Bottom quota track -->
+        <rect x="345" y="475" width="910" height="180" rx="18" fill="#2B1763" stroke="#6A3FD0" stroke-width="1" />
+        <rect x="385" y="515" width="830" height="36" rx="18" fill="#FFFFFF" />
+        <rect x="385" y="515" width="560" height="36" rx="18" fill="#6A3FD0" />
+        <rect x="385" y="580" width="380" height="34" rx="8" fill="#9E7BF0" />
+        <rect x="815" y="580" width="400" height="34" rx="8" fill="#EFEAFB" />
+      </g>
+  </g>
+  <g transform="translate(346, 112)">
+    <rect width="122" height="26" rx="6" fill="#2B1763" stroke="#6A3FD0" stroke-width="1" />
+    <text x="61" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#FFFFFF">GPS CHECK-IN</text>
+  </g>
+<g transform="translate(751, 802)">
+    <rect width="98" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="49" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">SHIFT LOG</text>
+  </g>
+<g transform="translate(1148, 112)">
+    <rect width="90" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="45" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">OVERTIME</text>
+  </g>
+</svg>

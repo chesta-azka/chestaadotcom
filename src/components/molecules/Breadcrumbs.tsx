@@ -19,7 +19,7 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
       '@type': 'ListItem',
       position: index + 1,
       name: item.label,
-      item: item.href.startsWith('http') ? item.href : `https://chestaa.com${item.href}`
+      item: item.href.startsWith('http') ? item.href : `https://www.chestaa.com${item.href}`
     }))
   };
 
