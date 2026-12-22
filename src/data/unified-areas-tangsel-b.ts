@@ -195,11 +195,11 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
         linkHref: '/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b',
       },
       {
-        question: 'Apakah sistem ekstraksi invoice AI aman digunakan oleh tim keuangan distributor B2B di Alam Sutera?',
+        question: 'Apakah CHESTAADOTCOM membangun sistem inbound, outbound, dan surat jalan (DO) bagi distributor B2B di Alam Sutera?',
         answer:
-          'Ya, karena kami menerapkan prinsip human-in-the-loop secara ketat. Sistem Internal AI mengekstrak nomor faktur, baris barang, dan nominal dari PDF atau foto dokumen ke draf validasi, lalu staf keuangan Anda memverifikasi sebelum data masuk pembukuan. Arsitektur pengamanannya dijelaskan lengkap pada panduan Internal AI otomasi administrasi dan SOP kami.',
-        linkLabel: 'Pelajari panduan Internal AI & ekstraksi invoice',
-        linkHref: '/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis',
+          'Ya. Kami telah mengembangkan sistem manajemen operasional gudang logistik berbasis web mobile-first (<2 detik) dengan validasi surat jalan, saldo stok real-time, dan kontrol akses RBAC (Proyek nyata · klien dirahasiakan), yang juga dapat dipadukan dengan ekstraksi invoice human-in-the-loop untuk tim distribusi di Alam Sutera.',
+        linkLabel: 'Lihat proyek nyata (NDA) sistem operasional gudang logistik',
+        linkHref: '/id/portfolio/sistem-operasional-gudang-logistik',
       },
       {
         question: 'Bagaimana estimasi biaya dan acuan studi kasus nyata untuk bisnis komersial di koridor Alam Sutera?',
@@ -218,11 +218,11 @@ export const UNIFIED_AREAS_TANGSEL_B: UnifiedAreaSeed[] = [
         linkHref: '/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b',
       },
       {
-        question: 'Is AI invoice extraction safe for B2B distributor finance teams operating in Alam Sutera?',
+        question: 'Does CHESTAADOTCOM build inbound, outbound, and delivery-note (DO) tracking software for Alam Sutera distributors?',
         answer:
-          'Yes, because every pipeline enforces strict human-in-the-loop verification. Our Internal AI extracts invoice numbers, line items, and totals from supplier PDFs or photos into a structured review queue, where your finance team approves entries before ledger posting. Full guardrails are explained in our Internal AI admin and invoice automation guide.',
-        linkLabel: 'Read our Internal AI & invoice automation guide',
-        linkHref: '/en/blog/internal-ai-for-admin-invoice-and-sop-automation',
+          'Yes. We have delivered a mobile-first (<2s) warehouse and logistics web system covering inbound/outbound logging, anti-variance delivery-note validation, live stock balances, and RBAC (Real project · client kept confidential), which pairs cleanly with human-in-the-loop invoice extraction for Alam Sutera B2B distribution teams.',
+        linkLabel: 'View the confidential logistics warehouse system (NDA)',
+        linkHref: '/en/portfolio/sistem-operasional-gudang-logistik',
       },
       {
         question: 'How are scope estimation and real benchmark references structured for commercial firms in Alam Sutera?',

@@ -231,6 +231,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis': 'agentic-ai',
   'internal-ai-for-admin-invoice-and-sop-automation': 'agentic-ai',
 
+  'bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan': 'agentic-ai',
+  'shadow-ai-data-privacy-compliance-private-internal-ai-b2b': 'agentic-ai',
+
   // ============================================================================
   // CLUSTER 2: website-dan-performa
   // ============================================================================
@@ -311,6 +314,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps': 'seo-lokal-dan-geo',
   'automated-feedback-system-to-grow-google-maps-reviews': 'seo-lokal-dan-geo',
 
+  'era-zero-click-search-ai-overviews-strategi-geo-web-b2b': 'seo-lokal-dan-geo',
+  'zero-click-search-ai-overviews-b2b-geo-web-strategy': 'seo-lokal-dan-geo',
+
   // ============================================================================
   // CLUSTER 4: otomasi-dan-software
   // ============================================================================
@@ -372,6 +378,12 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
 
   'sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp': 'otomasi-dan-software',
   'mobile-attendance-and-shift-reporting-for-field-teams': 'otomasi-dan-software',
+
+  'sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi': 'otomasi-dan-software',
+  'cold-chain-temperature-inventory-defect-tracking-system-b2b': 'otomasi-dan-software',
+
+  'sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b': 'otomasi-dan-software',
+  'b2b-warehouse-operations-stock-delivery-note-web-system': 'otomasi-dan-software',
 
   // ============================================================================
   // CLUSTER 5: biaya-dan-memilih-vendor

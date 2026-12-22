@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none" role="img" aria-label="Diagram arsitektur Internal AI privat perusahaan dengan RBAC, isolasi data sensitif, dan human-in-the-loop UU PDP">
+  <defs>
+    <pattern id="grid64" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#17122B" stroke-width="1" stroke-opacity="0.04" />
+    </pattern>
+    <radialGradient id="purpleGlow" cx="1240" cy="660" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B9A2F2" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#EFEAFB" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F8F6FE" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#F8F6FE" />
+  <rect width="1600" height="900" fill="url(#purpleGlow)" />
+  <rect width="1600" height="900" fill="url(#grid64)" />
+  <g key="anchor-0">
+        <rect x="118" y="610" width="260" height="160" rx="14" fill="#17122B" stroke="#DED8F2" stroke-width="1" />
+        <rect x="136" y="630" width="200" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="136" y="650" width="160" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<g key="anchor-1">
+        <rect x="1202" y="134" width="240" height="130" rx="14" fill="#B9A2F2" stroke="#DED8F2" stroke-width="1" />
+        <rect x="1220" y="154" width="180" height="10" rx="5" fill="#5230B0" />
+             <rect x="1220" y="174" width="140" height="8" rx="4" fill="#17122B" fill-opacity="0.25" />
+      </g>
+<g key="anchor-2">
+        <rect x="697" y="788" width="360" height="48" rx="14" fill="#17122B" stroke="#DED8F2" stroke-width="1" />
+        <rect x="715" y="808" width="300" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="715" y="828" width="260" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<line x1="1320" y1="138" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="331" y1="741" x2="1040" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<line x1="1321" y1="732" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="202" y1="255" x2="1040" y2="570" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<g>
+        <circle cx="1320" cy="138" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1320" cy="138" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="331" cy="741" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="331" cy="741" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="1321" cy="732" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1321" cy="732" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="202" cy="255" r="20" fill="#6A3FD0" stroke="#17122B" stroke-width="1" />
+        <circle cx="202" cy="255" r="4" fill="#FFFFFF" />
+      </g>
+  <g transform="translate(1600, 0) scale(-1, 1) rotate(-2 800 450)">
+    <g>
+        <!-- Top Wide Dark Enterprise Vault Header (High Luminance Contrast vs Bottom) -->
+        <rect x="215" y="168" width="1170" height="224" rx="28" fill="#17122B" stroke="#6A3FD0" stroke-width="4" />
+        <!-- Left Embedded Shield Emblem inside Dark Vault -->
+        <path d="M 332 198 L 414 226 L 414 316 C 414 352 384 374 332 390 C 280 374 250 352 250 316 L 250 226 Z" fill="#6A3FD0" stroke="#FFFFFF" stroke-width="4" />
+        <rect x="302" y="280" width="60" height="50" rx="10" fill="#FFFFFF" />
+        <path d="M 314 280 L 314 260 C 314 246 350 246 350 260 L 350 280" fill="none" stroke="#B9A2F2" stroke-width="7" stroke-linecap="round" />
+        <circle cx="332" cy="304" r="8" fill="#17122B" />
+
+        <!-- Top Vault Role-Based Permission Matrix Bars -->
+        <rect x="456" y="206" width="380" height="32" rx="8" fill="#FFFFFF" />
+        <rect x="456" y="256" width="290" height="22" rx="6" fill="#B9A2F2" />
+        <rect x="456" y="294" width="210" height="22" rx="6" fill="#9E7BF0" />
+        <rect x="456" y="332" width="320" height="24" rx="7" fill="#5230B0" />
+
+        <!-- Top Right 3 Stacked RBAC Clearance Cards -->
+        <rect x="890" y="200" width="458" height="44" rx="12" fill="#6A3FD0" />
+        <circle cx="922" cy="222" r="10" fill="#FFFFFF" />
+        <rect x="948" y="214" width="220" height="16" rx="5" fill="#FFFFFF" />
+        <rect x="1240" y="212" width="84" height="20" rx="6" fill="#17122B" />
+
+        <rect x="890" y="258" width="458" height="44" rx="12" fill="#2B1763" stroke="#9E7BF0" stroke-width="2" />
+        <circle cx="922" cy="280" r="10" fill="#B9A2F2" />
+        <rect x="948" y="272" width="186" height="16" rx="5" fill="#D8C8FF" />
+        <rect x="1240" y="270" width="84" height="20" rx="6" fill="#6A3FD0" />
+
+        <rect x="890" y="316" width="458" height="44" rx="12" fill="#FFFFFF" />
+        <circle cx="922" cy="338" r="10" fill="#6A3FD0" />
+        <rect x="948" y="330" width="240" height="16" rx="5" fill="#17122B" />
+        <rect x="1240" y="328" width="84" height="20" rx="6" fill="#B9A2F2" />
+
+        <!-- Vertical Firewall Conduits Connecting Top Vault to Bottom Split -->
+        <line x1="440" y1="392" x2="440" y2="444" stroke="#17122B" stroke-width="8" stroke-dasharray="10 8" />
+        <line x1="1030" y1="392" x2="1030" y2="444" stroke="#6A3FD0" stroke-width="10" stroke-linecap="round" />
+
+        <!-- Bottom Left: Blocked Shadow AI Public Cloud Zone (Light Dashed Card) -->
+        <rect x="215" y="444" width="450" height="292" rx="26" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="4" stroke-dasharray="12 8" />
+        <circle cx="316" cy="542" r="54" fill="#EFEAFB" stroke="#17122B" stroke-width="6" />
+        <line x1="280" y1="506" x2="352" y2="578" stroke="#6A3FD0" stroke-width="9" stroke-linecap="round" />
+        <line x1="352" y1="506" x2="280" y2="578" stroke="#6A3FD0" stroke-width="9" stroke-linecap="round" />
+        <rect x="398" y="492" width="224" height="24" rx="6" fill="#17122B" />
+        <rect x="398" y="532" width="184" height="18" rx="5" fill="#9E7BF0" />
+        <rect x="398" y="564" width="142" height="18" rx="5" fill="#B9A2F2" />
+        <!-- Redacted PII/Invoice Strip -->
+        <rect x="252" y="630" width="376" height="72" rx="16" fill="#EFEAFB" stroke="#C5B8EC" stroke-width="2" />
+        <rect x="278" y="654" width="110" height="24" rx="6" fill="#17122B" />
+        <rect x="406" y="654" width="94" height="24" rx="6" fill="#5230B0" />
+        <rect x="518" y="654" width="84" height="24" rx="6" fill="#B9A2F2" />
+
+        <!-- Bottom Right: Private Internal AI + Human-in-the-Loop Approval Deck (Rich Purple/White Split) -->
+        <rect x="705" y="444" width="680" height="292" rx="26" fill="#6A3FD0" stroke="#17122B" stroke-width="4" />
+        <!-- Sub-panel 1: Isolated Company SOP & Invoice DB -->
+        <rect x="742" y="480" width="292" height="220" rx="20" fill="#FFFFFF" />
+        <rect x="770" y="508" width="236" height="44" rx="10" fill="#17122B" />
+        <rect x="770" y="570" width="190" height="18" rx="5" fill="#6A3FD0" />
+        <rect x="770" y="602" width="224" height="16" rx="5" fill="#B9A2F2" />
+        <rect x="770" y="634" width="148" height="36" rx="10" fill="#5230B0" />
+
+        <!-- Sub-panel 2: Human-in-the-Loop Verification & Audit Log -->
+        <rect x="1058" y="480" width="290" height="220" rx="20" fill="#2B1763" />
+        <circle cx="1126" cy="548" r="34" fill="#FFFFFF" />
+        <path d="M 1110 548 L 1122 560 L 1144 536" fill="none" stroke="#6A3FD0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+        <rect x="1178" y="524" width="140" height="20" rx="5" fill="#FFFFFF" />
+        <rect x="1178" y="556" width="106" height="16" rx="5" fill="#B9A2F2" />
+        <rect x="1090" y="612" width="226" height="58" rx="14" fill="#9E7BF0" />
+        <rect x="1114" y="630" width="134" height="22" rx="6" fill="#17122B" />
+        <circle cx="1282" cy="641" r="14" fill="#FFFFFF" />
+      </g>
+  </g>
+  <g transform="translate(408, 112)">
+    <rect width="98" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="49" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">SHADOW AI</text>
+  </g>
+<g transform="translate(718, 802)">
+    <rect width="163" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="82" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">RBAC &amp; UU PDP</text>
+  </g>
+<g transform="translate(1086, 112)">
+    <rect width="114" height="26" rx="6" fill="#2B1763" stroke="#6A3FD0" stroke-width="1" />
+    <text x="57" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#FFFFFF">INTERNAL AI</text>
+  </g>
+</svg>

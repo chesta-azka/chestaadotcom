@@ -297,30 +297,183 @@ export const REAL_PROJECTS_EXPERIENCE: RealProjectExperience[] = [
   },
   {
     id: 'gudang',
-    slugId: 'sistem-gudang-logistik',
-    slugEn: 'logistics-warehouse-system',
+    slugId: 'sistem-operasional-gudang-logistik',
+    slugEn: 'sistem-operasional-gudang-logistik',
+    slugAliases: ['sistem-gudang-logistik', 'logistics-warehouse-system'],
     tagId: REAL_PROJECT_BADGE.id,
     tagEn: REAL_PROJECT_BADGE.en,
-    titleId: 'Sistem gudang logistik',
-    titleEn: 'Logistics warehouse management system',
-    oneLinerId: 'Sistem untuk mengelola operasional sebuah gudang logistik.',
-    oneLinerEn: 'A system to manage operations for a logistics warehouse.',
-    descriptionId: 'Sistem untuk mengelola operasional sebuah gudang logistik.',
-    descriptionEn: 'A system to manage operations for a logistics warehouse.',
-    workItemsId: ['Sistem untuk operasional gudang'],
-    workItemsEn: ['System for warehouse operations'],
+    industryLabelId: 'Gudang Logistik, Distribusi B2B & Rantai Pasok',
+    industryLabelEn: 'Logistics Warehouse, B2B Distribution & Supply Chain',
+    titleId: 'Sistem Manajemen Operasional Gudang Logistik (Inbound, Outbound & Surat Jalan)',
+    titleEn:
+      'Warehouse & Logistics Operational Management System (Inbound, Outbound & Delivery Notes)',
+    oneLinerId:
+      'Sistem web mobile-first (<2 detik) untuk pencatatan inbound, outbound, validasi surat jalan (DO), saldo stok real-time, dan kontrol akses RBAC bagi operasional gudang logistik.',
+    oneLinerEn:
+      'A mobile-first (<2s) web system for inbound/outbound tracking, delivery-note (DO) validation, real-time SKU balances, and RBAC for a B2B logistics warehouse.',
+    descriptionId:
+      'Sistem operasional gudang logistik berbasis web mobile-first yang menggantikan formulir kertas dan foto serah terima di grup chat dengan validasi surat jalan, saldo stok real-time per SKU, serta pembatasan hak akses RBAC tanpa biaya langganan per pengguna.',
+    descriptionEn:
+      'A mobile-first warehouse and logistics operational web system replacing paper clipboards and scattered WhatsApp delivery photos with structured delivery-note validation, live SKU balances, and role-based access control without per-user subscription fees.',
+    valueNoteId: 'Solusi Terukur Sesuai Skala Bisnis · Dihitung sesuai ruang lingkup setelah audit gratis 30 menit',
+    valueNoteEn: 'Tailored to Business Scale · Scoped after a free 30-minute audit',
+    projectValueNoteId: 'Solusi Terukur Sesuai Skala Bisnis · Dihitung sesuai ruang lingkup setelah audit gratis 30 menit',
+    projectValueNoteEn: 'Tailored to Business Scale · Scoped after a free 30-minute audit',
+    ndaNoticeId:
+      'Catatan Kerahasiaan Perusahaan (NDA): Atas permintaan perusahaan klien, nama perusahaan, lokasi detail gudang, data klien akhir, dan tangkapan layar produksi tidak dipublikasikan. Halaman ini memaparkan secara terbuka masalah operasional logistik yang berhasil kami selesaikan, struktur arsitektur teknisnya, serta dampak kerja yang dicapai bersama CHESTAADOTCOM.',
+    ndaNoticeEn:
+      "Company Confidentiality Notice (NDA): Per the client company's request, the brand name, exact warehouse coordinates, end-customer records, and live production screenshots are not published. This page transparently documents the logistics bottlenecks we solved, our technical architecture, and the operational outcomes delivered by CHESTAADOTCOM.",
+    answerCapsuleId:
+      'Pada proyek nyata berkewajiban NDA ini, CHESTAADOTCOM merancang sistem web operasional gudang logistik berbasis mobile-first (<2 detik) untuk menyelesaikan empat hambatan kunci: pencatatan inbound dan outbound dari ponsel checker, validasi surat jalan otomatis, pemantauan saldo stok real-time, serta kontrol akses RBAC—bebas biaya langganan per pengguna dengan 100% kepemilikan aset klien.',
+    answerCapsuleEn:
+      'In this confidential real project under NDA, CHESTAADOTCOM engineered a mobile-first (<2s) warehouse and logistics web system solving four core bottlenecks: smartphone inbound and outbound logging, anti-variance delivery-note validation, real-time SKU stock visibility, and server-enforced RBAC—built with zero per-user SaaS fees and 100% client ownership of code, servers, and operational data.',
+    challengeId:
+      'Operasional sebuah gudang logistik mengalami hambatan harian akibat proses pencatatan barang masuk (inbound), pelepasan muatan (outbound), dan pencocokan surat jalan masih bergantung pada formulir kertas, foto serah terima di grup chat, serta penyalinan manual ke spreadsheet di akhir shift. Akibatnya, tim administrasi kewalahan merekonsiliasi stok fisik terhadap catatan komputer, kerap terjadi selisih pengiriman antar-armada, dan manajemen tidak memiliki visibilitas saldo stok aktual secara langsung saat menerima pesanan mendesak.',
+    challengeEn:
+      'A logistics warehouse faced recurring daily bottlenecks because inbound receiving, outbound dispatch, and delivery-note matching relied on paper forms, fleet handoff photos posted inside chat groups, and end-of-shift spreadsheet transcription. Administrative staff struggled to reconcile physical shelves against computer ledgers, dispatch discrepancies occurred across fleets, and management lacked real-time stock visibility when urgent commercial orders arrived.',
+    solvedProblems: [
+      {
+        number: '01',
+        titleId: 'Pencatatan Inbound & Outbound Cepat dari Ponsel (<2 Detik)',
+        titleEn: 'Fast Mobile Inbound & Outbound Logging (<2 Seconds)',
+        summaryId:
+          'Antarmuka web mobile-first yang ringan dibuka langsung di browser ponsel staf checker gudang pada jaringan seluler biasa, menggantikan formulir kertas dan memangkas penumpukan input di akhir shift.',
+        summaryEn:
+          'A lightweight mobile-first web interface opens directly inside warehouse checkers\' smartphone browsers over everyday cellular networks, replacing paper clipboards and eliminating end-of-shift data backlogs.',
+        keyControlId: 'Browser HP <2 detik · tanpa install aplikasi berat',
+        keyControlEn: 'Sub-2s mobile browser UI · zero native app install',
+      },
+      {
+        number: '02',
+        titleId: 'Validasi Surat Jalan & Delivery Order (DO) Anti-Selisih',
+        titleEn: 'Anti-Variance Delivery Note & Delivery Order (DO) Validation',
+        summaryId:
+          'Setiap pelepasan barang tercatat dengan pencocokan kuantitas sistematis, stempel waktu server otomatis (server-side timestamp), dan unggahan bukti serah terima armada langsung ke entri transaksi—bukan tercecer di grup WhatsApp.',
+        summaryEn:
+          'Every outbound dispatch records systematic quantity checks, automatic server-side timestamps, and fleet handover photo proof attached directly to each transaction entry instead of getting buried in WhatsApp threads.',
+        keyControlId: 'Server-side timestamp & foto serah terima armada',
+        keyControlEn: 'Server-side timestamp & attached fleet handover photo',
+      },
+      {
+        number: '03',
+        titleId: 'Visibilitas Saldo Stok Real-Time & Penanda Batas Minimum',
+        titleEn: 'Real-Time Stock Visibility & Minimum Threshold Alerts',
+        summaryId:
+          'Setiap mutasi masuk dan keluar langsung memperbarui saldo stok per SKU secara seketika sehingga admin logistik dan pimpinan gudang dapat mengambil keputusan pengiriman tanpa menunggu opname akhir pekan.',
+        summaryEn:
+          'Every inbound and outbound movement updates live per-SKU balances instantaneously so logistics coordinators and warehouse directors make dispatch decisions immediately without waiting for weekend physical counts.',
+        keyControlId: 'Saldo SKU real-time + peringatan stok minimum',
+        keyControlEn: 'Live per-SKU ledger + minimum threshold flags',
+      },
+      {
+        number: '04',
+        titleId: 'Kontrol Akses Berbasis Peran (RBAC) & Bebas Biaya Sewa Per Pengguna',
+        titleEn: 'Role-Based Access Control (RBAC) & Zero Per-User Fees',
+        summaryId:
+          'Pemisahan hak akses ketat antara staf checker lapangan, kepala gudang, admin operasional, dan manajemen lengkap dengan jejak audit (audit trail). Sistem dibangun mengikuti alur gudang klien tanpa biaya langganan per pengguna, dengan 100% kepemilikan domain, server, kode sumber, dan basis data di tangan perusahaan klien.',
+        summaryEn:
+          'Strict server-side permission boundaries separate floor checkers, warehouse heads, operations admins, and executives with full audit trails. Engineered around the client\'s exact warehouse SOP with zero per-user subscription fees and 100% ownership of domain, servers, source code, and database.',
+        keyControlId: 'RBAC + audit trail · 0 biaya per-user · 100% milik klien',
+        keyControlEn: 'RBAC + audit trail · zero seat fees · 100% client-owned',
+      },
+    ],
+    operationalImpactId: [
+      'Alur kerja penerimaan barang masuk (inbound) dan pelepasan muatan (outbound) di lantai gudang menjadi jauh lebih tertib, cepat, dan terukur pada setiap shift.',
+      'Staf administrasi terbebas dari penyalinan ulang kertas surat jalan dan penelusuran foto serah terima di grup chat yang sebelumnya rawan salah ketik.',
+      'Pimpinan gudang memperoleh laporan mutasi barang dan saldo stok aktual per SKU secara langsung dari perangkat seluler untuk menanggapi pesanan mendesak.',
+      'Risiko selisih stok saat audit bulanan berkurang secara nyata sekaligus menjaga kerahasiaan data distribusi perusahaan melalui arsitektur RBAC dan perjanjian NDA.',
+    ],
+    operationalImpactEn: [
+      'Makes daily inbound receiving and outbound dispatch routines significantly more disciplined, faster, and traceable across every warehouse shift.',
+      'Frees administrative staff from re-typing paper delivery notes and digging through chat groups for fleet handover photos prone to transcription errors.',
+      'Equips warehouse directors with live SKU stock balances and mutation summaries directly on smartphones to answer urgent dispatch decisions.',
+      'Meaningfully reduces monthly stock-audit variance while safeguarding proprietary distribution records through server-enforced RBAC and NDA governance.',
+    ],
+    techStack: [
+      'Next.js',
+      'TypeScript',
+      'Tailwind CSS',
+      'Relational Database (PostgreSQL)',
+      'Role-Based Access Control (RBAC)',
+      'Mobile-First Web Architecture',
+    ],
+    architectureSvgPath: '/images/portfolio/sistem-operasional-gudang-logistik-architecture.svg',
+    architectureSvgAltId:
+      'Diagram arsitektur sistem web mobile-first operasional gudang logistik mencakup alur inbound, outbound, validasi surat jalan, saldo stok real-time, dan kontrol akses RBAC oleh CHESTAADOTCOM',
+    architectureSvgAltEn:
+      'Architecture diagram of the mobile-first logistics warehouse web system illustrating inbound, outbound, delivery-note validation, live stock balances, and RBAC built by CHESTAADOTCOM',
+    faqs: [
+      {
+        questionId:
+          'Mengapa nama perusahaan gudang logistik dan tampilan data asli pada studi kasus ini dirahasiakan?',
+        questionEn:
+          'Why are the logistics warehouse company name and live data screens kept confidential in this case study?',
+        answerId:
+          'Kami mematuhi perjanjian kerahasiaan perusahaan (NDA) yang melindungi keunggulan kompetitif klien logistik B2B. Lokasi detail gudang, volume pengiriman harian, daftar pelanggan distribusi, serta tangkapan layar transaksi merupakan rahasia dagang sensitif. Karena itu, CHESTAADOTCOM hanya memaparkan arsitektur teknis, alur validasi, dan empat masalah operasional yang diselesaikan secara objektif.',
+        answerEn:
+          'We strictly honor binding Non-Disclosure Agreements (NDAs) protecting our B2B logistics client\'s commercial confidentiality. Exact warehouse coordinates, daily shipment volumes, customer directories, and live production screens are sensitive operational records. Accordingly, CHESTAADOTCOM openly documents only the system architecture, validation workflows, and four operational bottlenecks resolved.',
+      },
+      {
+        questionId:
+          'Apakah staf checker gudang bisa mencatat barang masuk, keluar, dan surat jalan langsung dari HP tanpa aplikasi berat?',
+        questionEn:
+          'Can warehouse checkers log inbound, outbound, and delivery notes straight from smartphones without heavy apps?',
+        answerId:
+          'Ya. Sistem dibangun sebagai aplikasi web mobile-first berkecepatan muat di bawah 2 detik yang langsung terbuka dari browser ponsel standar tanpa instalasi toko aplikasi maupun pembaruan manual. Staf checker cukup memilih nomor surat jalan, mencocokkan kuantitas barang, lalu mengunggah foto serah terima armada langsung dari kamera HP.',
+        answerEn:
+          'Yes. The platform runs as a lightweight mobile-first web application loading under two seconds directly inside standard smartphone browsers with zero app-store installation or manual updates. Checkers simply select the delivery order, verify unit counts, and attach fleet handover photos straight from the phone camera on the floor.',
+      },
+      {
+        questionId:
+          'Bagaimana sistem ini mencegah manipulasi data stok dan menjaga keamanan informasi logistik antar-divisi?',
+        questionEn:
+          'How does the system prevent stock tampering and protect logistics data across different departments?',
+        answerId:
+          'Setiap entri inbound, outbound, dan surat jalan langsung dikunci dengan stempel waktu server otomatis sehingga jam transaksi tidak dapat diubah manual. Pembatasan peran berbasis RBAC di sisi server memisahkan kewenangan checker lapangan, kepala gudang, admin, dan manajemen lengkap dengan jejak audit untuk setiap perubahan data penting.',
+        answerEn:
+          'Every inbound, outbound, and delivery-note entry is locked with automatic server-side timestamps so transaction times cannot be backdated manually. Server-enforced RBAC separates floor checker, warehouse lead, admin, and executive permissions while writing immutable audit trails capturing account identity and timestamps for every sensitive adjustment.',
+      },
+      {
+        questionId:
+          'Bagaimana perhitungan investasi dan kepemilikan sistem gudang custom di CHESTAADOTCOM?',
+        questionEn:
+          'How are investment scoping and system ownership structured for custom warehouse software at CHESTAADOTCOM?',
+        answerId:
+          'Kami menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan. Pembayaran dibagi DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover, bebas biaya langganan per pengguna, dengan 100% kepemilikan domain, server, kode sumber, dan data klien.',
+        answerEn:
+          'We operate under our Tailored to Business Scale policy, scoped cleanly in writing after a free 30-minute audit with Chesta Azka and Zeeshan. Billing follows 50% upfront and 50% prior to handover with zero per-user SaaS fees and 100% client ownership of domain, servers, source code, and data.',
+      },
+    ],
+    waMessageId:
+      'Halo tim chestaadotcom, saya melihat studi kasus nyata (NDA) sistem operasional gudang logistik di chestaa.com. Perusahaan kami memiliki tantangan pencatatan inbound/outbound dan stok serupa dan ingin menjadwalkan audit gratis 30 menit.',
+    waMessageEn:
+      'Hello chestaadotcom team, I reviewed your confidential real project for warehouse and logistics operations on chestaa.com. Our company faces similar inbound/outbound and stock visibility challenges and would like to schedule a free 30-minute audit.',
+    relatedAreaSlugs: ['serpong', 'alam-sutera', 'bsd-city', 'lebak-bulus'],
+    workItemsId: [
+      'Pencatatan inbound dan outbound cepat (<2 detik) langsung dari browser ponsel checker gudang',
+      'Validasi surat jalan (DO) dengan pencocokan kuantitas, server-side timestamp, dan foto armada',
+      'Visibilitas saldo stok real-time per SKU lengkap dengan penanda batas minimum otomatis',
+      'Kontrol akses peran (RBAC), jejak audit operasional, dan 100% kepemilikan aset klien',
+    ],
+    workItemsEn: [
+      'Fast (<2s) mobile browser inbound and outbound logging for warehouse floor checkers',
+      'Delivery-note (DO) validation with quantity checks, server-side timestamps, and fleet handover photos',
+      'Real-time per-SKU stock ledger visibility with automatic minimum-stock alerts',
+      'Role-based access control (RBAC), operational audit trails, and 100% client ownership',
+    ],
     confidentialLabelId: 'Klien dirahasiakan',
     confidentialLabelEn: 'Client kept confidential',
     ctaPromptId: 'Punya kebutuhan serupa? Ceritakan ke kami.',
     ctaPromptEn: 'Have a similar need? Tell us about it.',
-    seoTitleId: 'Sistem Gudang Logistik — Proyek Nyata | CHESTAADOTCOM',
-    seoTitleEn: 'Logistics Warehouse System — Real Project | CHESTAADOTCOM',
+    seoTitleId: 'Sistem Operasional Gudang Logistik B2B | CHESTAADOTCOM',
+    seoTitleEn: 'B2B Warehouse & Logistics Ops System | CHESTAADOTCOM',
     seoDescriptionId:
-      'Proyek nyata klien dirahasiakan: pengembangan sistem untuk mengelola operasional gudang logistik oleh tim rekayasa CHESTAADOTCOM di Tangsel.',
+      'Proyek nyata (klien dirahasiakan): sistem web mobile operasional gudang, surat jalan & stok real-time di Tangerang Selatan. Jadwalkan audit gratis 30 menit.',
     seoDescriptionEn:
-      'Real project (client kept confidential): an operational software system built to manage a logistics warehouse by the CHESTAADOTCOM team in BSD.',
+      'Confidential real project: mobile web warehouse system for inbound/outbound, delivery notes & live stock built in South Tangerang. Book a free 30-min audit.',
     illustrationVariant: 'automation',
     serviceSlugs: ['software-custom', 'otomasi-workflow'],
+    updatedAt: '2026-12-23',
   },
 ];
 

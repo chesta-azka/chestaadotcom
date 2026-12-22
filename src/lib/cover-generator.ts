@@ -1044,6 +1044,209 @@ function renderHeroScene(spec: CoverSpec): string {
       </g>`;
     }
 
+    case 'warehouse-4stage': {
+      // 4-Stage B2B Warehouse Operations Diagram (2x2 Interconnected Bay Architecture: Inbound Dock, DO Verification, Live SKU Racks, RBAC Audit)
+      return `<g>
+        <!-- Outer Warehouse Frame & Flow Connectors -->
+        <rect x="235" y="162" width="1130" height="576" rx="30" fill="${COVER_TOKENS.white}" stroke="${COVER_TOKENS.ink}" stroke-width="3" />
+        <line x1="765" y1="300" x2="835" y2="300" stroke="${COVER_TOKENS.purple600}" stroke-width="10" stroke-linecap="round" />
+        <line x1="1085" y1="428" x2="1085" y2="472" stroke="${COVER_TOKENS.ink}" stroke-width="10" stroke-linecap="round" />
+        <line x1="835" y1="595" x2="765" y2="595" stroke="${COVER_TOKENS.purple600}" stroke-width="10" stroke-linecap="round" />
+        <circle cx="800" cy="450" r="44" fill="${COVER_TOKENS.purple600}" stroke="${COVER_TOKENS.white}" stroke-width="8" />
+        <circle cx="800" cy="450" r="16" fill="${COVER_TOKENS.white}" />
+
+        <!-- Stage 1 (Top-Left): Mobile Inbound & Loading Dock (<2s) -->
+        <rect x="275" y="196" width="490" height="232" rx="22" fill="${COVER_TOKENS.ink}" />
+        <rect x="308" y="228" width="142" height="168" rx="18" fill="${COVER_TOKENS.purple600}" />
+        <rect x="330" y="252" width="98" height="28" rx="6" fill="${COVER_TOKENS.white}" />
+        <rect x="330" y="294" width="98" height="22" rx="6" fill="${COVER_TOKENS.purple300}" />
+        <rect x="330" y="330" width="66" height="44" rx="8" fill="${COVER_TOKENS.ink}" />
+        <!-- Dock Truck / Pallet Silhouette -->
+        <rect x="478" y="236" width="168" height="96" rx="14" fill="${COVER_TOKENS.bgTint}" />
+        <rect x="646" y="266" width="84" height="66" rx="12" fill="${COVER_TOKENS.purple400}" />
+        <circle cx="526" cy="348" r="22" fill="${COVER_TOKENS.white}" />
+        <circle cx="688" cy="348" r="22" fill="${COVER_TOKENS.white}" />
+        <rect x="478" y="380" width="252" height="14" rx="7" fill="${COVER_TOKENS.purple300}" />
+
+        <!-- Stage 2 (Top-Right): Delivery Order (DO) Verification + Photo Proof -->
+        <rect x="835" y="196" width="490" height="232" rx="22" fill="${COVER_TOKENS.bgTint}" stroke="${COVER_TOKENS.purple600}" stroke-width="4" />
+        <rect x="868" y="226" width="224" height="172" rx="16" fill="${COVER_TOKENS.white}" stroke="${COVER_TOKENS.lineStrong}" stroke-width="2" />
+        <rect x="892" y="248" width="132" height="22" rx="6" fill="${COVER_TOKENS.ink}" />
+        <rect x="892" y="284" width="176" height="16" rx="5" fill="${COVER_TOKENS.purple300}" />
+        <rect x="892" y="312" width="154" height="16" rx="5" fill="${COVER_TOKENS.purple200}" />
+        <rect x="892" y="346" width="112" height="32" rx="8" fill="${COVER_TOKENS.purple600}" />
+        <!-- Photo Proof & Timestamp Stamp -->
+        <rect x="1116" y="226" width="176" height="114" rx="16" fill="${COVER_TOKENS.purple900}" />
+        <circle cx="1204" cy="283" r="32" fill="${COVER_TOKENS.white}" />
+        <circle cx="1204" cy="283" r="14" fill="${COVER_TOKENS.purple600}" />
+        <rect x="1116" y="354" width="176" height="44" rx="10" fill="${COVER_TOKENS.ink}" />
+
+        <!-- Stage 3 (Bottom-Left): Real-Time SKU Rack Ledger & Minimum Threshold -->
+        <rect x="275" y="472" width="490" height="232" rx="22" fill="${COVER_TOKENS.purple700}" />
+        <!-- 3x2 Rack Cells -->
+        <rect x="308" y="504" width="128" height="72" rx="12" fill="${COVER_TOKENS.white}" />
+        <rect x="454" y="504" width="128" height="72" rx="12" fill="${COVER_TOKENS.purple300}" />
+        <rect x="600" y="504" width="132" height="72" rx="12" fill="${COVER_TOKENS.ink}" />
+        <rect x="308" y="596" width="128" height="76" rx="12" fill="${COVER_TOKENS.purple900}" />
+        <rect x="454" y="596" width="128" height="76" rx="12" fill="${COVER_TOKENS.white}" />
+        <rect x="600" y="596" width="132" height="76" rx="12" fill="${COVER_TOKENS.purple400}" />
+        <circle cx="666" cy="540" r="18" fill="${COVER_TOKENS.white}" />
+        <rect x="330" y="528" width="84" height="22" rx="6" fill="${COVER_TOKENS.purple600}" />
+        <rect x="476" y="622" width="84" height="24" rx="6" fill="${COVER_TOKENS.ink}" />
+
+        <!-- Stage 4 (Bottom-Right): RBAC Governance Shield & Immutable Audit Log -->
+        <rect x="835" y="472" width="490" height="232" rx="22" fill="${COVER_TOKENS.purple900}" />
+        <polygon points="948,504 1020,536 1020,612 948,668 876,612 876,536" fill="${COVER_TOKENS.purple500}" stroke="${COVER_TOKENS.white}" stroke-width="4" />
+        <circle cx="948" cy="582" r="24" fill="${COVER_TOKENS.white}" />
+        <!-- Role Access Tiers & Audit Rows -->
+        <rect x="1056" y="504" width="236" height="42" rx="10" fill="${COVER_TOKENS.white}" />
+        <rect x="1056" y="564" width="236" height="42" rx="10" fill="${COVER_TOKENS.purple300}" />
+        <rect x="1056" y="624" width="176" height="44" rx="10" fill="${COVER_TOKENS.purple600}" />
+        <circle cx="1266" cy="646" r="22" fill="${COVER_TOKENS.white}" />
+      </g>`;
+    }
+
+    case 'zero-click-geo-stack': {
+      // Zero-Click Search & AI Overviews B2B GEO/AEO/llms.txt Funnel Architecture
+      return `<g>
+        <!-- Left 3-Layer Stairstep Technical Foundation (<2s HTML, AEO Capsules, JSON-LD + llms.txt) -->
+        <!-- Layer 1: Sub-2s Clean HTML -->
+        <rect x="230" y="185" width="460" height="148" rx="22" fill="${COVER_TOKENS.ink}" />
+        <rect x="264" y="218" width="112" height="82" rx="14" fill="${COVER_TOKENS.purple600}" />
+        <circle cx="320" cy="259" r="22" fill="${COVER_TOKENS.white}" />
+        <rect x="400" y="222" width="252" height="26" rx="7" fill="${COVER_TOKENS.white}" />
+        <rect x="400" y="264" width="186" height="20" rx="6" fill="${COVER_TOKENS.purple300}" />
+
+        <!-- Layer 2: AEO 40-60w Answer Capsules -->
+        <rect x="266" y="376" width="460" height="148" rx="22" fill="${COVER_TOKENS.purple700}" />
+        <rect x="300" y="408" width="112" height="84" rx="14" fill="${COVER_TOKENS.white}" />
+        <rect x="322" y="432" width="68" height="14" rx="5" fill="${COVER_TOKENS.ink}" />
+        <rect x="322" y="456" width="46" height="14" rx="5" fill="${COVER_TOKENS.purple600}" />
+        <rect x="436" y="412" width="252" height="24" rx="7" fill="${COVER_TOKENS.bgTint}" />
+        <rect x="436" y="450" width="210" height="18" rx="6" fill="${COVER_TOKENS.purple300}" />
+        <rect x="436" y="480" width="144" height="16" rx="6" fill="${COVER_TOKENS.white}" />
+
+        <!-- Layer 3: JSON-LD @graph + llms.txt -->
+        <rect x="230" y="567" width="460" height="148" rx="22" fill="${COVER_TOKENS.purple900}" />
+        <polygon points="320,596 374,622 374,672 320,698 266,672 266,622" fill="${COVER_TOKENS.purple400}" />
+        <circle cx="320" cy="647" r="18" fill="${COVER_TOKENS.ink}" />
+        <rect x="400" y="604" width="252" height="26" rx="7" fill="${COVER_TOKENS.purple200}" />
+        <rect x="400" y="646" width="196" height="22" rx="6" fill="${COVER_TOKENS.white}" />
+
+        <!-- Converging Signal Conduits & Central GEO Synthesis Diamond -->
+        <path d="M 690 259 L 810 259 L 810 412" stroke="${COVER_TOKENS.ink}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+        <line x1="726" y1="450" x2="884" y2="450" stroke="${COVER_TOKENS.purple600}" stroke-width="10" stroke-linecap="round" />
+        <path d="M 690 641 L 810 641 L 810 488" stroke="${COVER_TOKENS.purple700}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+        <rect x="772" y="412" width="76" height="76" rx="16" transform="rotate(45 810 450)" fill="${COVER_TOKENS.purple600}" stroke="${COVER_TOKENS.white}" stroke-width="6" />
+        <circle cx="810" cy="450" r="14" fill="${COVER_TOKENS.white}" />
+
+        <!-- Right AI Overviews Citation Panel -->
+        <rect x="884" y="176" width="486" height="548" rx="28" fill="${COVER_TOKENS.white}" stroke="${COVER_TOKENS.ink}" stroke-width="4" />
+        <!-- AI Overview Header Band -->
+        <rect x="916" y="208" width="422" height="86" rx="18" fill="${COVER_TOKENS.purple600}" />
+        <circle cx="964" cy="251" r="24" fill="${COVER_TOKENS.white}" />
+        <circle cx="964" cy="251" r="10" fill="${COVER_TOKENS.ink}" />
+        <rect x="1008" y="232" width="210" height="18" rx="6" fill="${COVER_TOKENS.white}" />
+        <rect x="1008" y="260" width="142" height="14" rx="5" fill="${COVER_TOKENS.purple200}" />
+
+        <!-- Extracted Answer Summary Lines -->
+        <rect x="916" y="318" width="422" height="122" rx="18" fill="${COVER_TOKENS.bgTint}" stroke="${COVER_TOKENS.lineStrong}" stroke-width="2" />
+        <rect x="944" y="344" width="366" height="18" rx="6" fill="${COVER_TOKENS.ink}" />
+        <rect x="944" y="376" width="320" height="16" rx="5" fill="${COVER_TOKENS.purple700}" />
+        <rect x="944" y="406" width="248" height="16" rx="5" fill="${COVER_TOKENS.purple400}" />
+
+        <!-- Twin Cited Source Cards -->
+        <rect x="916" y="464" width="202" height="130" rx="18" fill="${COVER_TOKENS.ink}" />
+        <rect x="940" y="490" width="96" height="22" rx="6" fill="${COVER_TOKENS.purple400}" />
+        <rect x="940" y="528" width="154" height="16" rx="5" fill="${COVER_TOKENS.white}" />
+        <rect x="940" y="556" width="118" height="14" rx="5" fill="${COVER_TOKENS.purple300}" />
+
+        <rect x="1136" y="464" width="202" height="130" rx="18" fill="${COVER_TOKENS.purple900}" />
+        <rect x="1160" y="490" width="96" height="22" rx="6" fill="${COVER_TOKENS.white}" />
+        <rect x="1160" y="528" width="154" height="16" rx="5" fill="${COVER_TOKENS.purple300}" />
+        <rect x="1160" y="556" width="118" height="14" rx="5" fill="${COVER_TOKENS.bgTint}" />
+
+        <!-- Bottom Verified Brand Entity & WhatsApp Conversion Bar -->
+        <rect x="916" y="618" width="422" height="76" rx="18" fill="${COVER_TOKENS.purple300}" />
+        <rect x="942" y="640" width="234" height="32" rx="10" fill="${COVER_TOKENS.ink}" />
+        <rect x="1196" y="636" width="118" height="40" rx="12" fill="${COVER_TOKENS.purple600}" />
+      </g>`;
+    }
+
+    case 'shadow-ai-rbac-vault': {
+      // Asymmetric 2-Tier Security Architecture:
+      // Top Hero Dark Vault Banner (Private Internal AI + RBAC Lock Shield)
+      // Bottom Left Blocked Shadow AI Redacted Zone vs Bottom Right Isolated DB + HITL Approval
+      return `<g>
+        <!-- Top Wide Dark Enterprise Vault Header (High Luminance Contrast vs Bottom) -->
+        <rect x="215" y="168" width="1170" height="224" rx="28" fill="${COVER_TOKENS.ink}" stroke="${COVER_TOKENS.purple600}" stroke-width="4" />
+        <!-- Left Embedded Shield Emblem inside Dark Vault -->
+        <path d="M 332 198 L 414 226 L 414 316 C 414 352 384 374 332 390 C 280 374 250 352 250 316 L 250 226 Z" fill="${COVER_TOKENS.purple600}" stroke="${COVER_TOKENS.white}" stroke-width="4" />
+        <rect x="302" y="280" width="60" height="50" rx="10" fill="${COVER_TOKENS.white}" />
+        <path d="M 314 280 L 314 260 C 314 246 350 246 350 260 L 350 280" fill="none" stroke="${COVER_TOKENS.purple300}" stroke-width="7" stroke-linecap="round" />
+        <circle cx="332" cy="304" r="8" fill="${COVER_TOKENS.ink}" />
+
+        <!-- Top Vault Role-Based Permission Matrix Bars -->
+        <rect x="456" y="206" width="380" height="32" rx="8" fill="${COVER_TOKENS.white}" />
+        <rect x="456" y="256" width="290" height="22" rx="6" fill="${COVER_TOKENS.purple300}" />
+        <rect x="456" y="294" width="210" height="22" rx="6" fill="${COVER_TOKENS.purple400}" />
+        <rect x="456" y="332" width="320" height="24" rx="7" fill="${COVER_TOKENS.purple700}" />
+
+        <!-- Top Right 3 Stacked RBAC Clearance Cards -->
+        <rect x="890" y="200" width="458" height="44" rx="12" fill="${COVER_TOKENS.purple600}" />
+        <circle cx="922" cy="222" r="10" fill="${COVER_TOKENS.white}" />
+        <rect x="948" y="214" width="220" height="16" rx="5" fill="${COVER_TOKENS.white}" />
+        <rect x="1240" y="212" width="84" height="20" rx="6" fill="${COVER_TOKENS.ink}" />
+
+        <rect x="890" y="258" width="458" height="44" rx="12" fill="${COVER_TOKENS.purple900}" stroke="${COVER_TOKENS.purple400}" stroke-width="2" />
+        <circle cx="922" cy="280" r="10" fill="${COVER_TOKENS.purple300}" />
+        <rect x="948" y="272" width="186" height="16" rx="5" fill="${COVER_TOKENS.purple200}" />
+        <rect x="1240" y="270" width="84" height="20" rx="6" fill="${COVER_TOKENS.purple600}" />
+
+        <rect x="890" y="316" width="458" height="44" rx="12" fill="${COVER_TOKENS.white}" />
+        <circle cx="922" cy="338" r="10" fill="${COVER_TOKENS.purple600}" />
+        <rect x="948" y="330" width="240" height="16" rx="5" fill="${COVER_TOKENS.ink}" />
+        <rect x="1240" y="328" width="84" height="20" rx="6" fill="${COVER_TOKENS.purple300}" />
+
+        <!-- Vertical Firewall Conduits Connecting Top Vault to Bottom Split -->
+        <line x1="440" y1="392" x2="440" y2="444" stroke="${COVER_TOKENS.ink}" stroke-width="8" stroke-dasharray="10 8" />
+        <line x1="1030" y1="392" x2="1030" y2="444" stroke="${COVER_TOKENS.purple600}" stroke-width="10" stroke-linecap="round" />
+
+        <!-- Bottom Left: Blocked Shadow AI Public Cloud Zone (Light Dashed Card) -->
+        <rect x="215" y="444" width="450" height="292" rx="26" fill="${COVER_TOKENS.white}" stroke="${COVER_TOKENS.lineStrong}" stroke-width="4" stroke-dasharray="12 8" />
+        <circle cx="316" cy="542" r="54" fill="${COVER_TOKENS.bgTint}" stroke="${COVER_TOKENS.ink}" stroke-width="6" />
+        <line x1="280" y1="506" x2="352" y2="578" stroke="${COVER_TOKENS.purple600}" stroke-width="9" stroke-linecap="round" />
+        <line x1="352" y1="506" x2="280" y2="578" stroke="${COVER_TOKENS.purple600}" stroke-width="9" stroke-linecap="round" />
+        <rect x="398" y="492" width="224" height="24" rx="6" fill="${COVER_TOKENS.ink}" />
+        <rect x="398" y="532" width="184" height="18" rx="5" fill="${COVER_TOKENS.purple400}" />
+        <rect x="398" y="564" width="142" height="18" rx="5" fill="${COVER_TOKENS.purple300}" />
+        <!-- Redacted PII/Invoice Strip -->
+        <rect x="252" y="630" width="376" height="72" rx="16" fill="${COVER_TOKENS.bgTint}" stroke="${COVER_TOKENS.lineStrong}" stroke-width="2" />
+        <rect x="278" y="654" width="110" height="24" rx="6" fill="${COVER_TOKENS.ink}" />
+        <rect x="406" y="654" width="94" height="24" rx="6" fill="${COVER_TOKENS.purple700}" />
+        <rect x="518" y="654" width="84" height="24" rx="6" fill="${COVER_TOKENS.purple300}" />
+
+        <!-- Bottom Right: Private Internal AI + Human-in-the-Loop Approval Deck (Rich Purple/White Split) -->
+        <rect x="705" y="444" width="680" height="292" rx="26" fill="${COVER_TOKENS.purple600}" stroke="${COVER_TOKENS.ink}" stroke-width="4" />
+        <!-- Sub-panel 1: Isolated Company SOP & Invoice DB -->
+        <rect x="742" y="480" width="292" height="220" rx="20" fill="${COVER_TOKENS.white}" />
+        <rect x="770" y="508" width="236" height="44" rx="10" fill="${COVER_TOKENS.ink}" />
+        <rect x="770" y="570" width="190" height="18" rx="5" fill="${COVER_TOKENS.purple600}" />
+        <rect x="770" y="602" width="224" height="16" rx="5" fill="${COVER_TOKENS.purple300}" />
+        <rect x="770" y="634" width="148" height="36" rx="10" fill="${COVER_TOKENS.purple700}" />
+
+        <!-- Sub-panel 2: Human-in-the-Loop Verification & Audit Log -->
+        <rect x="1058" y="480" width="290" height="220" rx="20" fill="${COVER_TOKENS.purple900}" />
+        <circle cx="1126" cy="548" r="34" fill="${COVER_TOKENS.white}" />
+        <path d="M 1110 548 L 1122 560 L 1144 536" fill="none" stroke="${COVER_TOKENS.purple600}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+        <rect x="1178" y="524" width="140" height="20" rx="5" fill="${COVER_TOKENS.white}" />
+        <rect x="1178" y="556" width="106" height="16" rx="5" fill="${COVER_TOKENS.purple300}" />
+        <rect x="1090" y="612" width="226" height="58" rx="14" fill="${COVER_TOKENS.purple400}" />
+        <rect x="1114" y="630" width="134" height="22" rx="6" fill="${COVER_TOKENS.ink}" />
+        <circle cx="1282" cy="641" r="14" fill="${COVER_TOKENS.white}" />
+      </g>`;
+    }
+
     case 'vendor-matrix':
     default: {
       // Automation / Vendor Decision Matrix (4 quadrant comparison)

@@ -15,6 +15,7 @@
   - **Internal AI dengan Guardrails & Human-in-the-Loop**: Ekstraksi dokumen/invoice ke spreadsheet atau database dengan layar verifikasi manusia sebelum disahkan, asisten pencarian SOP resmi perusahaan berbasis hak akses peran (RBAC), serta kualifikasi prospek WhatsApp 24/7.
   - **Studi Kasus Unggulan — Rumah Tropis**: https://www.chestaa.com/id/portfolio/rumah-tropis (https://www.chestaa.com/en/portfolio/rumah-tropis) — PropTech Web Architecture untuk perusahaan arsitektur dan desain-bangun di Bintaro, BSD City, dan Tangerang Selatan dengan waktu muat mobile <2 detik, optimasi gambar dinamis, dan jalur konsultasi WhatsApp terstruktur.
   - **Proyek Nyata NDA — Sistem Pencatatan Suhu, Stok & Barang Gagal (Brand Minuman)**: https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman (https://www.chestaa.com/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking) — Label resmi "Proyek nyata · klien dirahasiakan" ("Real project · client kept confidential"). Sistem web mobile-first (<2 detik di ponsel staf) untuk pencatatan suhu chiller/freezer anti-manipulasi (server-side timestamp & threshold alert), pembukuan mutasi stok keluar-masuk per batch, pelacakan barang gagal dengan kategori penyebab wajib & bukti foto kamera, serta kontrol akses RBAC + 100% kepemilikan klien tanpa biaya langganan per pengguna (Solusi Terukur Sesuai Skala Bisnis).
+  - **Proyek Nyata NDA — Sistem Manajemen Operasional Gudang Logistik (Inbound, Outbound & Surat Jalan)**: https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik (https://www.chestaa.com/en/portfolio/sistem-operasional-gudang-logistik) — Label resmi "Proyek nyata · klien dirahasiakan" ("Real project · client kept confidential"). Sistem web mobile-first (<2 detik) bagi gudang logistik & distribusi B2B (Serpong, Alam Sutera, BSD City, Lebak Bulus, Tangerang Selatan & Jabodetabek) yang menyelesaikan 4 hambatan operasional: (1) input inbound/outbound cepat dari browser HP checker, (2) validasi surat jalan (DO) anti-selisih dengan stempel waktu server & bukti foto serah terima armada, (3) saldo stok real-time per SKU dengan penanda batas minimum, serta (4) kontrol akses RBAC + audit trail tanpa biaya langganan per pengguna dan 100% kepemilikan aset di tangan klien (Solusi Terukur Sesuai Skala Bisnis; WhatsApp +62 821-2544-7232, Instagram @chestaadotcom, Email chestacode@gmail.com).
   - **30-Minute Free Workflow Audit & WhatsApp B2B Configurator** (https://www.chestaa.com/id/audit-gratis | https://www.chestaa.com/en/free-audit | disematkan juga di beranda): Sesi diagnostik 30 menit tanpa ikatan bersama Chesta Azka & Zeeshan dengan agenda transparan (00–10 menit bedah alur & titik bocor, 10–20 menit rancangan arsitektur <2 detik/HITL/custom software tanpa biaya per pengguna, 20–30 menit kunci ruang lingkup Solusi Terukur Sesuai Skala Bisnis, DP 50% + pelunasan 50% sebelum serah terima, dan 100% kepemilikan aset). Dilengkapi konfigurator WhatsApp B2B tanpa login untuk menyusun brief kebutuhan, area Jabodetabek/Tangsel, serta preferensi diskusi online atau tatap muka.
   - **Interactive B2B Proof Sandbox**: Terpasang pada halaman layanan https://www.chestaa.com/id/jasa/pembuatan-website, https://www.chestaa.com/id/jasa/ai-agent, dan https://www.chestaa.com/id/jasa/otomasi-workflow (beserta padanan EN) untuk menguji simulasi ekstraksi invoice & guardrail deterministik Human-in-the-Loop (HITL) serta menghitung estimasi penghematan jam kerja admin bulanan tanpa nominal harga rupiah.
   - **Desktop WhatsApp Bridge**: Jembatan konsultasi desktop (>= 1024px) pada tombol konsultasi utama yang menyediakan tombol buka WhatsApp Web, salin ringkasan brief B2B terstruktur, dan QR Code SVG murni menuju https://wa.me/6282125447232 (+62 821-2544-7232) untuk pemindaian langsung dari ponsel.
@@ -376,12 +377,33 @@ Calculated after the free audit, based on the number of workflows, connected too
   - Sistem untuk operasional pondok pesantren
 - **Klien**: Klien dirahasiakan
 
-### Sistem gudang logistik [Proyek nyata · klien dirahasiakan]
-- **URL**: https://www.chestaa.com/id/portfolio/sistem-gudang-logistik
+### Sistem Manajemen Operasional Gudang Logistik (Inbound, Outbound & Surat Jalan) [Proyek nyata · klien dirahasiakan]
+- **URL**: https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik
 - **Label**: Proyek nyata · klien dirahasiakan
-- **Deskripsi**: Sistem untuk mengelola operasional sebuah gudang logistik.
-- **Yang kami kerjakan**:
-  - Sistem untuk operasional gudang
+- **NDA**: Catatan Kerahasiaan Perusahaan (NDA): Atas permintaan perusahaan klien, nama perusahaan, lokasi detail gudang, data klien akhir, dan tangkapan layar produksi tidak dipublikasikan. Halaman ini memaparkan secara terbuka masalah operasional logistik yang berhasil kami selesaikan, struktur arsitektur teknisnya, serta dampak kerja yang dicapai bersama CHESTAADOTCOM.
+- **Ringkasan Eksekutif**: Pada proyek nyata berkewajiban NDA ini, CHESTAADOTCOM merancang sistem web operasional gudang logistik berbasis mobile-first (<2 detik) untuk menyelesaikan empat hambatan kunci: pencatatan inbound dan outbound dari ponsel checker, validasi surat jalan otomatis, pemantauan saldo stok real-time, serta kontrol akses RBAC—bebas biaya langganan per pengguna dengan 100% kepemilikan aset klien.
+- **Kebijakan Investasi**: Solusi Terukur Sesuai Skala Bisnis · Dihitung sesuai ruang lingkup setelah audit gratis 30 menit
+- **Tantangan Awal**: Operasional sebuah gudang logistik mengalami hambatan harian akibat proses pencatatan barang masuk (inbound), pelepasan muatan (outbound), dan pencocokan surat jalan masih bergantung pada formulir kertas, foto serah terima di grup chat, serta penyalinan manual ke spreadsheet di akhir shift. Akibatnya, tim administrasi kewalahan merekonsiliasi stok fisik terhadap catatan komputer, kerap terjadi selisih pengiriman antar-armada, dan manajemen tidak memiliki visibilitas saldo stok aktual secara langsung saat menerima pesanan mendesak.
+- **4 Masalah Operasional yang Diselesaikan**:
+  01. **Pencatatan Inbound & Outbound Cepat dari Ponsel (<2 Detik)**: Antarmuka web mobile-first yang ringan dibuka langsung di browser ponsel staf checker gudang pada jaringan seluler biasa, menggantikan formulir kertas dan memangkas penumpukan input di akhir shift. (Browser HP <2 detik · tanpa install aplikasi berat)
+  02. **Validasi Surat Jalan & Delivery Order (DO) Anti-Selisih**: Setiap pelepasan barang tercatat dengan pencocokan kuantitas sistematis, stempel waktu server otomatis (server-side timestamp), dan unggahan bukti serah terima armada langsung ke entri transaksi—bukan tercecer di grup WhatsApp. (Server-side timestamp & foto serah terima armada)
+  03. **Visibilitas Saldo Stok Real-Time & Penanda Batas Minimum**: Setiap mutasi masuk dan keluar langsung memperbarui saldo stok per SKU secara seketika sehingga admin logistik dan pimpinan gudang dapat mengambil keputusan pengiriman tanpa menunggu opname akhir pekan. (Saldo SKU real-time + peringatan stok minimum)
+  04. **Kontrol Akses Berbasis Peran (RBAC) & Bebas Biaya Sewa Per Pengguna**: Pemisahan hak akses ketat antara staf checker lapangan, kepala gudang, admin operasional, dan manajemen lengkap dengan jejak audit (audit trail). Sistem dibangun mengikuti alur gudang klien tanpa biaya langganan per pengguna, dengan 100% kepemilikan domain, server, kode sumber, dan basis data di tangan perusahaan klien. (RBAC + audit trail · 0 biaya per-user · 100% milik klien)
+- **Manfaat & Dampak Operasional**:
+  - Alur kerja penerimaan barang masuk (inbound) dan pelepasan muatan (outbound) di lantai gudang menjadi jauh lebih tertib, cepat, dan terukur pada setiap shift.
+  - Staf administrasi terbebas dari penyalinan ulang kertas surat jalan dan penelusuran foto serah terima di grup chat yang sebelumnya rawan salah ketik.
+  - Pimpinan gudang memperoleh laporan mutasi barang dan saldo stok aktual per SKU secara langsung dari perangkat seluler untuk menanggapi pesanan mendesak.
+  - Risiko selisih stok saat audit bulanan berkurang secara nyata sekaligus menjaga kerahasiaan data distribusi perusahaan melalui arsitektur RBAC dan perjanjian NDA.
+- **Tech Stack**: Next.js, TypeScript, Tailwind CSS, Relational Database (PostgreSQL), Role-Based Access Control (RBAC), Mobile-First Web Architecture
+- **FAQ (NDA & Scope)**:
+  - **Q:** Mengapa nama perusahaan gudang logistik dan tampilan data asli pada studi kasus ini dirahasiakan?
+    **A:** Kami mematuhi perjanjian kerahasiaan perusahaan (NDA) yang melindungi keunggulan kompetitif klien logistik B2B. Lokasi detail gudang, volume pengiriman harian, daftar pelanggan distribusi, serta tangkapan layar transaksi merupakan rahasia dagang sensitif. Karena itu, CHESTAADOTCOM hanya memaparkan arsitektur teknis, alur validasi, dan empat masalah operasional yang diselesaikan secara objektif.
+  - **Q:** Apakah staf checker gudang bisa mencatat barang masuk, keluar, dan surat jalan langsung dari HP tanpa aplikasi berat?
+    **A:** Ya. Sistem dibangun sebagai aplikasi web mobile-first berkecepatan muat di bawah 2 detik yang langsung terbuka dari browser ponsel standar tanpa instalasi toko aplikasi maupun pembaruan manual. Staf checker cukup memilih nomor surat jalan, mencocokkan kuantitas barang, lalu mengunggah foto serah terima armada langsung dari kamera HP.
+  - **Q:** Bagaimana sistem ini mencegah manipulasi data stok dan menjaga keamanan informasi logistik antar-divisi?
+    **A:** Setiap entri inbound, outbound, dan surat jalan langsung dikunci dengan stempel waktu server otomatis sehingga jam transaksi tidak dapat diubah manual. Pembatasan peran berbasis RBAC di sisi server memisahkan kewenangan checker lapangan, kepala gudang, admin, dan manajemen lengkap dengan jejak audit untuk setiap perubahan data penting.
+  - **Q:** Bagaimana perhitungan investasi dan kepemilikan sistem gudang custom di CHESTAADOTCOM?
+    **A:** Kami menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan. Pembayaran dibagi DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover, bebas biaya langganan per pengguna, dengan 100% kepemilikan domain, server, kode sumber, dan data klien.
 - **Klien**: Klien dirahasiakan
 
 ### Cold-Storage Temperature, Inventory & Defective-Goods Tracking System — Beverage Brand Operations [Real project · client kept confidential]
@@ -421,12 +443,33 @@ Calculated after the free audit, based on the number of workflows, connected too
   - System for boarding school operations
 - **Client**: Client kept confidential
 
-### Logistics warehouse management system [Real project · client kept confidential]
-- **URL**: https://www.chestaa.com/en/portfolio/logistics-warehouse-system
+### Warehouse & Logistics Operational Management System (Inbound, Outbound & Delivery Notes) [Real project · client kept confidential]
+- **URL**: https://www.chestaa.com/en/portfolio/sistem-operasional-gudang-logistik
 - **Label**: Real project · client kept confidential
-- **Description**: A system to manage operations for a logistics warehouse.
-- **What we worked on**:
-  - System for warehouse operations
+- **NDA**: Company Confidentiality Notice (NDA): Per the client company's request, the brand name, exact warehouse coordinates, end-customer records, and live production screenshots are not published. This page transparently documents the logistics bottlenecks we solved, our technical architecture, and the operational outcomes delivered by CHESTAADOTCOM.
+- **Answer Capsule**: In this confidential real project under NDA, CHESTAADOTCOM engineered a mobile-first (<2s) warehouse and logistics web system solving four core bottlenecks: smartphone inbound and outbound logging, anti-variance delivery-note validation, real-time SKU stock visibility, and server-enforced RBAC—built with zero per-user SaaS fees and 100% client ownership of code, servers, and operational data.
+- **Commercial Policy**: Tailored to Business Scale · Scoped after a free 30-minute audit
+- **Initial Challenge**: A logistics warehouse faced recurring daily bottlenecks because inbound receiving, outbound dispatch, and delivery-note matching relied on paper forms, fleet handoff photos posted inside chat groups, and end-of-shift spreadsheet transcription. Administrative staff struggled to reconcile physical shelves against computer ledgers, dispatch discrepancies occurred across fleets, and management lacked real-time stock visibility when urgent commercial orders arrived.
+- **4 Operational Problems Solved**:
+  01. **Fast Mobile Inbound & Outbound Logging (<2 Seconds)**: A lightweight mobile-first web interface opens directly inside warehouse checkers' smartphone browsers over everyday cellular networks, replacing paper clipboards and eliminating end-of-shift data backlogs. (Sub-2s mobile browser UI · zero native app install)
+  02. **Anti-Variance Delivery Note & Delivery Order (DO) Validation**: Every outbound dispatch records systematic quantity checks, automatic server-side timestamps, and fleet handover photo proof attached directly to each transaction entry instead of getting buried in WhatsApp threads. (Server-side timestamp & attached fleet handover photo)
+  03. **Real-Time Stock Visibility & Minimum Threshold Alerts**: Every inbound and outbound movement updates live per-SKU balances instantaneously so logistics coordinators and warehouse directors make dispatch decisions immediately without waiting for weekend physical counts. (Live per-SKU ledger + minimum threshold flags)
+  04. **Role-Based Access Control (RBAC) & Zero Per-User Fees**: Strict server-side permission boundaries separate floor checkers, warehouse heads, operations admins, and executives with full audit trails. Engineered around the client's exact warehouse SOP with zero per-user subscription fees and 100% ownership of domain, servers, source code, and database. (RBAC + audit trail · zero seat fees · 100% client-owned)
+- **Operational Outcomes**:
+  - Makes daily inbound receiving and outbound dispatch routines significantly more disciplined, faster, and traceable across every warehouse shift.
+  - Frees administrative staff from re-typing paper delivery notes and digging through chat groups for fleet handover photos prone to transcription errors.
+  - Equips warehouse directors with live SKU stock balances and mutation summaries directly on smartphones to answer urgent dispatch decisions.
+  - Meaningfully reduces monthly stock-audit variance while safeguarding proprietary distribution records through server-enforced RBAC and NDA governance.
+- **Tech Stack**: Next.js, TypeScript, Tailwind CSS, Relational Database (PostgreSQL), Role-Based Access Control (RBAC), Mobile-First Web Architecture
+- **FAQ (NDA & Scope)**:
+  - **Q:** Why are the logistics warehouse company name and live data screens kept confidential in this case study?
+    **A:** We strictly honor binding Non-Disclosure Agreements (NDAs) protecting our B2B logistics client's commercial confidentiality. Exact warehouse coordinates, daily shipment volumes, customer directories, and live production screens are sensitive operational records. Accordingly, CHESTAADOTCOM openly documents only the system architecture, validation workflows, and four operational bottlenecks resolved.
+  - **Q:** Can warehouse checkers log inbound, outbound, and delivery notes straight from smartphones without heavy apps?
+    **A:** Yes. The platform runs as a lightweight mobile-first web application loading under two seconds directly inside standard smartphone browsers with zero app-store installation or manual updates. Checkers simply select the delivery order, verify unit counts, and attach fleet handover photos straight from the phone camera on the floor.
+  - **Q:** How does the system prevent stock tampering and protect logistics data across different departments?
+    **A:** Every inbound, outbound, and delivery-note entry is locked with automatic server-side timestamps so transaction times cannot be backdated manually. Server-enforced RBAC separates floor checker, warehouse lead, admin, and executive permissions while writing immutable audit trails capturing account identity and timestamps for every sensitive adjustment.
+  - **Q:** How are investment scoping and system ownership structured for custom warehouse software at CHESTAADOTCOM?
+    **A:** We operate under our Tailored to Business Scale policy, scoped cleanly in writing after a free 30-minute audit with Chesta Azka and Zeeshan. Billing follows 50% upfront and 50% prior to handover with zero per-user SaaS fees and 100% client ownership of domain, servers, source code, and data.
 - **Client**: Client kept confidential
 
 ---

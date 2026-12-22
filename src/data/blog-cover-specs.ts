@@ -21,6 +21,9 @@ export type CoverMotifFamily =
   | 'roi-timeline';
 
 export type CoverHeroId =
+  | 'shadow-ai-rbac-vault'
+  | 'zero-click-geo-stack'
+  | 'warehouse-4stage'
   | 'cold-chain-4stage'
   | 'sub2s-benchmark'
   | 'mcp-hub'
@@ -1245,6 +1248,51 @@ const RAW_COVER_ENTRIES: RawCoverEntry[] = [
     alt: 'Diagram sistem pencatatan suhu pendingin, mutasi stok, dan barang gagal berbasis web mobile untuk F&B dan distribusi',
     altEn: 'Mobile-first B2B system diagram for cold-storage temperature logs, stock tracking, and defect reporting with RBAC',
     legacyImagePath: '/images/blog/cluster-workflow-software.svg',
+  },
+  {
+    coverId: 'cover-73-warehouse-ops-do-stock',
+    canonicalSlug: 'sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b',
+    enSlug: 'b2b-warehouse-operations-stock-delivery-note-web-system',
+    cluster: 'automation',
+    hero: 'warehouse-4stage',
+    variant: 'A',
+    motif: 'architecture-stack',
+    layoutVariant: 'D',
+    accentToken: 'indigo',
+    labels: ['INBOUND / DO', 'STOK REAL-TIME', 'RBAC <2S'],
+    alt: 'Diagram arsitektur sistem operasional gudang logistik B2B: inbound, surat jalan, stok real-time, dan RBAC',
+    altEn: 'B2B warehouse web architecture diagram showing mobile inbound, delivery note check, live SKU stock, and RBAC',
+    legacyImagePath: '/images/blog/cluster-workflow-software.svg',
+  },
+  {
+    coverId: 'cover-74-zero-click-geo-aeo-web',
+    canonicalSlug: 'era-zero-click-search-ai-overviews-strategi-geo-web-b2b',
+    enSlug: 'zero-click-search-ai-overviews-b2b-geo-web-strategy',
+    cluster: 'local-seo',
+    hero: 'zero-click-geo-stack',
+    variant: 'B',
+    motif: 'architecture-stack',
+    layoutVariant: 'C',
+    accentToken: 'indigo',
+    labels: ['ZERO-CLICK GEO', 'AEO & JSON-LD', 'LLMS.TXT <2S'],
+    alt: 'Diagram arsitektur website B2B sub-2 detik dengan struktur AEO, JSON-LD, dan llms.txt untuk Google AI Overviews',
+    altEn: 'Sub-2-second B2B web architecture diagram showing AEO capsules, JSON-LD graph, and llms.txt for AI Overviews',
+    legacyImagePath: '/images/blog/cluster-local-seo.svg',
+  },
+  {
+    coverId: 'cover-75-shadow-ai-uupdp-internal-ai',
+    canonicalSlug: 'bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan',
+    enSlug: 'shadow-ai-data-privacy-compliance-private-internal-ai-b2b',
+    cluster: 'agentic-ai',
+    hero: 'shadow-ai-rbac-vault',
+    variant: 'A',
+    motif: 'security-shield',
+    layoutVariant: 'C',
+    accentToken: 'indigo',
+    labels: ['SHADOW AI', 'RBAC & UU PDP', 'INTERNAL AI'],
+    alt: 'Diagram arsitektur Internal AI privat perusahaan dengan RBAC, isolasi data sensitif, dan human-in-the-loop UU PDP',
+    altEn: 'Private enterprise Internal AI architecture diagram with server-side RBAC, data isolation, and human-in-the-loop',
+    legacyImagePath: '/images/blog/cluster-agentic-ai.svg',
   },
 ];
 

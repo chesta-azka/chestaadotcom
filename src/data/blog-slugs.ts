@@ -79,7 +79,11 @@ export const BLOG_SLUGS_ID: readonly string[] = [
   "panduan-jasa-website-ai-agent-otomasi-tangerang-selatan",
   "website-katalog-visual-cepat-sub-2-detik-bisnis-b2b",
   "internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis",
-  "arsitektur-website-b2b-cepat-sub-2-detik-vs-template"
+  "arsitektur-website-b2b-cepat-sub-2-detik-vs-template",
+  "sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi",
+  "sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b",
+  "era-zero-click-search-ai-overviews-strategi-geo-web-b2b",
+  "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan"
 ] as const;
 
 export const BLOG_SLUGS_EN: readonly string[] = [
@@ -158,7 +162,11 @@ export const BLOG_SLUGS_EN: readonly string[] = [
   "web-development-ai-agent-automation-south-tangerang",
   "fast-sub-2-second-visual-catalog-websites-for-b2b",
   "internal-ai-for-admin-invoice-and-sop-automation",
-  "fast-sub-2-second-b2b-web-architecture-vs-heavy-templates"
+  "fast-sub-2-second-b2b-web-architecture-vs-heavy-templates",
+  "cold-chain-temperature-inventory-defect-tracking-system-b2b",
+  "b2b-warehouse-operations-stock-delivery-note-web-system",
+  "zero-click-search-ai-overviews-b2b-geo-web-strategy",
+  "shadow-ai-data-privacy-compliance-private-internal-ai-b2b"
 ] as const;
 
 export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
@@ -239,7 +247,11 @@ export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
   "panduan-jasa-website-ai-agent-otomasi-tangerang-selatan": "web-development-ai-agent-automation-south-tangerang",
   "website-katalog-visual-cepat-sub-2-detik-bisnis-b2b": "fast-sub-2-second-visual-catalog-websites-for-b2b",
   "internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis": "internal-ai-for-admin-invoice-and-sop-automation",
-  "arsitektur-website-b2b-cepat-sub-2-detik-vs-template": "fast-sub-2-second-b2b-web-architecture-vs-heavy-templates"
+  "arsitektur-website-b2b-cepat-sub-2-detik-vs-template": "fast-sub-2-second-b2b-web-architecture-vs-heavy-templates",
+  "sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi": "cold-chain-temperature-inventory-defect-tracking-system-b2b",
+  "sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b": "b2b-warehouse-operations-stock-delivery-note-web-system",
+  "era-zero-click-search-ai-overviews-strategi-geo-web-b2b": "zero-click-search-ai-overviews-b2b-geo-web-strategy",
+  "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan": "shadow-ai-data-privacy-compliance-private-internal-ai-b2b"
 };
 
 export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
@@ -320,7 +332,11 @@ export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
   "web-development-ai-agent-automation-south-tangerang": "panduan-jasa-website-ai-agent-otomasi-tangerang-selatan",
   "fast-sub-2-second-visual-catalog-websites-for-b2b": "website-katalog-visual-cepat-sub-2-detik-bisnis-b2b",
   "internal-ai-for-admin-invoice-and-sop-automation": "internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis",
-  "fast-sub-2-second-b2b-web-architecture-vs-heavy-templates": "arsitektur-website-b2b-cepat-sub-2-detik-vs-template"
+  "fast-sub-2-second-b2b-web-architecture-vs-heavy-templates": "arsitektur-website-b2b-cepat-sub-2-detik-vs-template",
+  "cold-chain-temperature-inventory-defect-tracking-system-b2b": "sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi",
+  "b2b-warehouse-operations-stock-delivery-note-web-system": "sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b",
+  "zero-click-search-ai-overviews-b2b-geo-web-strategy": "era-zero-click-search-ai-overviews-strategi-geo-web-b2b",
+  "shadow-ai-data-privacy-compliance-private-internal-ai-b2b": "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan"
 };
 
 export function isValidBlogSlug(slug: string): boolean {

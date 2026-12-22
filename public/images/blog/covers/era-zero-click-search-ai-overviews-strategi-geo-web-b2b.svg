@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none" role="img" aria-label="Diagram arsitektur website B2B sub-2 detik dengan struktur AEO, JSON-LD, dan llms.txt untuk Google AI Overviews">
+  <defs>
+    <pattern id="grid64" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#17122B" stroke-width="1" stroke-opacity="0.04" />
+    </pattern>
+    <radialGradient id="purpleGlow" cx="340" cy="230" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B9A2F2" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#EFEAFB" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F8F6FE" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#F8F6FE" />
+  <rect width="1600" height="900" fill="url(#purpleGlow)" />
+  <rect width="1600" height="900" fill="url(#grid64)" />
+  <g key="anchor-0">
+        <rect x="96" y="610" width="260" height="160" rx="14" fill="#17122B" stroke="#DED8F2" stroke-width="1" />
+        <rect x="114" y="630" width="200" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="114" y="650" width="160" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<g key="anchor-1">
+        <rect x="1230" y="158" width="240" height="130" rx="14" fill="#B9A2F2" stroke="#DED8F2" stroke-width="1" />
+        <rect x="1248" y="178" width="180" height="10" rx="5" fill="#5230B0" />
+             <rect x="1248" y="198" width="140" height="8" rx="4" fill="#17122B" fill-opacity="0.25" />
+      </g>
+<g key="anchor-2">
+        <rect x="676" y="64" width="340" height="48" rx="14" fill="#2B1763" stroke="#DED8F2" stroke-width="1" />
+        <rect x="694" y="84" width="280" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="694" y="104" width="240" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<line x1="212" y1="241" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="1447" y1="236" x2="1040" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<line x1="203" y1="621" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<g>
+        <circle cx="212" cy="241" r="20" fill="#6A3FD0" stroke="#17122B" stroke-width="1" />
+        <circle cx="212" cy="241" r="4" fill="#FFFFFF" />
+      </g>
+<g>
+        <circle cx="1447" cy="236" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1447" cy="236" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="203" cy="621" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="203" cy="621" r="4" fill="#6A3FD0" />
+      </g>
+  <g transform="rotate(2 800 450)">
+    <g>
+        <!-- Left 3-Layer Stairstep Technical Foundation (<2s HTML, AEO Capsules, JSON-LD + llms.txt) -->
+        <!-- Layer 1: Sub-2s Clean HTML -->
+        <rect x="230" y="185" width="460" height="148" rx="22" fill="#17122B" />
+        <rect x="264" y="218" width="112" height="82" rx="14" fill="#6A3FD0" />
+        <circle cx="320" cy="259" r="22" fill="#FFFFFF" />
+        <rect x="400" y="222" width="252" height="26" rx="7" fill="#FFFFFF" />
+        <rect x="400" y="264" width="186" height="20" rx="6" fill="#B9A2F2" />
+
+        <!-- Layer 2: AEO 40-60w Answer Capsules -->
+        <rect x="266" y="376" width="460" height="148" rx="22" fill="#5230B0" />
+        <rect x="300" y="408" width="112" height="84" rx="14" fill="#FFFFFF" />
+        <rect x="322" y="432" width="68" height="14" rx="5" fill="#17122B" />
+        <rect x="322" y="456" width="46" height="14" rx="5" fill="#6A3FD0" />
+        <rect x="436" y="412" width="252" height="24" rx="7" fill="#EFEAFB" />
+        <rect x="436" y="450" width="210" height="18" rx="6" fill="#B9A2F2" />
+        <rect x="436" y="480" width="144" height="16" rx="6" fill="#FFFFFF" />
+
+        <!-- Layer 3: JSON-LD @graph + llms.txt -->
+        <rect x="230" y="567" width="460" height="148" rx="22" fill="#2B1763" />
+        <polygon points="320,596 374,622 374,672 320,698 266,672 266,622" fill="#9E7BF0" />
+        <circle cx="320" cy="647" r="18" fill="#17122B" />
+        <rect x="400" y="604" width="252" height="26" rx="7" fill="#D8C8FF" />
+        <rect x="400" y="646" width="196" height="22" rx="6" fill="#FFFFFF" />
+
+        <!-- Converging Signal Conduits & Central GEO Synthesis Diamond -->
+        <path d="M 690 259 L 810 259 L 810 412" stroke="#17122B" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+        <line x1="726" y1="450" x2="884" y2="450" stroke="#6A3FD0" stroke-width="10" stroke-linecap="round" />
+        <path d="M 690 641 L 810 641 L 810 488" stroke="#5230B0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+        <rect x="772" y="412" width="76" height="76" rx="16" transform="rotate(45 810 450)" fill="#6A3FD0" stroke="#FFFFFF" stroke-width="6" />
+        <circle cx="810" cy="450" r="14" fill="#FFFFFF" />
+
+        <!-- Right AI Overviews Citation Panel -->
+        <rect x="884" y="176" width="486" height="548" rx="28" fill="#FFFFFF" stroke="#17122B" stroke-width="4" />
+        <!-- AI Overview Header Band -->
+        <rect x="916" y="208" width="422" height="86" rx="18" fill="#6A3FD0" />
+        <circle cx="964" cy="251" r="24" fill="#FFFFFF" />
+        <circle cx="964" cy="251" r="10" fill="#17122B" />
+        <rect x="1008" y="232" width="210" height="18" rx="6" fill="#FFFFFF" />
+        <rect x="1008" y="260" width="142" height="14" rx="5" fill="#D8C8FF" />
+
+        <!-- Extracted Answer Summary Lines -->
+        <rect x="916" y="318" width="422" height="122" rx="18" fill="#EFEAFB" stroke="#C5B8EC" stroke-width="2" />
+        <rect x="944" y="344" width="366" height="18" rx="6" fill="#17122B" />
+        <rect x="944" y="376" width="320" height="16" rx="5" fill="#5230B0" />
+        <rect x="944" y="406" width="248" height="16" rx="5" fill="#9E7BF0" />
+
+        <!-- Twin Cited Source Cards -->
+        <rect x="916" y="464" width="202" height="130" rx="18" fill="#17122B" />
+        <rect x="940" y="490" width="96" height="22" rx="6" fill="#9E7BF0" />
+        <rect x="940" y="528" width="154" height="16" rx="5" fill="#FFFFFF" />
+        <rect x="940" y="556" width="118" height="14" rx="5" fill="#B9A2F2" />
+
+        <rect x="1136" y="464" width="202" height="130" rx="18" fill="#2B1763" />
+        <rect x="1160" y="490" width="96" height="22" rx="6" fill="#FFFFFF" />
+        <rect x="1160" y="528" width="154" height="16" rx="5" fill="#B9A2F2" />
+        <rect x="1160" y="556" width="118" height="14" rx="5" fill="#EFEAFB" />
+
+        <!-- Bottom Verified Brand Entity & WhatsApp Conversion Bar -->
+        <rect x="916" y="618" width="422" height="76" rx="18" fill="#B9A2F2" />
+        <rect x="942" y="640" width="234" height="32" rx="10" fill="#17122B" />
+        <rect x="1196" y="636" width="118" height="40" rx="12" fill="#6A3FD0" />
+      </g>
+  </g>
+  <g transform="translate(377, 112)">
+    <rect width="139" height="26" rx="6" fill="#2B1763" stroke="#6A3FD0" stroke-width="1" />
+    <text x="69" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#FFFFFF">ZERO-CLICK GEO</text>
+  </g>
+<g transform="translate(718, 802)">
+    <rect width="163" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="82" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">AEO &amp; JSON-LD</text>
+  </g>
+<g transform="translate(1081, 112)">
+    <rect width="147" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="74" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">LLMS.TXT &lt;2S</text>
+  </g>
+</svg>

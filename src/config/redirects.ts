@@ -484,12 +484,16 @@ export function resolveRedirectTarget(rawPathname: string): string | null {
         en: 'islamic-boarding-school-system',
       },
       'sistem-gudang-logistik': {
-        id: 'sistem-gudang-logistik',
-        en: 'logistics-warehouse-system',
+        id: 'sistem-operasional-gudang-logistik',
+        en: 'sistem-operasional-gudang-logistik',
       },
       'logistics-warehouse-system': {
-        id: 'sistem-gudang-logistik',
-        en: 'logistics-warehouse-system',
+        id: 'sistem-operasional-gudang-logistik',
+        en: 'sistem-operasional-gudang-logistik',
+      },
+      'sistem-operasional-gudang-logistik': {
+        id: 'sistem-operasional-gudang-logistik',
+        en: 'sistem-operasional-gudang-logistik',
       },
     };
 

@@ -753,6 +753,7 @@ function RealProjectDetailView({
         serpong: { id: 'Area Layanan Serpong', en: 'Serpong Service Area' },
         'bsd-city': { id: 'Area Layanan BSD City', en: 'BSD City Service Area' },
         'alam-sutera': { id: 'Area Layanan Alam Sutera', en: 'Alam Sutera Service Area' },
+        'lebak-bulus': { id: 'Area Layanan Lebak Bulus', en: 'Lebak Bulus Service Area' },
       };
       return {
         slug: areaSlug,
@@ -951,11 +952,17 @@ function RealProjectDetailView({
                 </div>
                 <p className="text-[#5B5675]">
                   <strong className="text-[#17122B]">
-                    {isEn ? 'Client Confidentiality Notice (NDA): ' : 'Catatan Kerahasiaan Klien (NDA): '}
+                    {ndaNotice.startsWith('Catatan Kerahasiaan Perusahaan')
+                      ? 'Catatan Kerahasiaan Perusahaan (NDA): '
+                      : ndaNotice.startsWith('Company Confidentiality Notice')
+                        ? 'Company Confidentiality Notice (NDA): '
+                        : isEn
+                          ? 'Client Confidentiality Notice (NDA): '
+                          : 'Catatan Kerahasiaan Klien (NDA): '}
                   </strong>
                   {ndaNotice
-                    .replace(/^Catatan Kerahasiaan Klien \(NDA\):\s*/i, '')
-                    .replace(/^Client Confidentiality Notice \(NDA\):\s*/i, '')}
+                    .replace(/^Catatan Kerahasiaan (?:Klien|Perusahaan) \(NDA\):\s*/i, '')
+                    .replace(/^(?:Client|Company) Confidentiality Notice \(NDA\):\s*/i, '')}
                 </p>
               </div>
             )}

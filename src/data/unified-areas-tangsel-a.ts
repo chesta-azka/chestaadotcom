@@ -1187,11 +1187,11 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
         linkHref: '/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman',
       },
       {
-        question: 'Bagaimana direksi di Serpong memantau laporan harian gudang dan produksi tanpa menunggu rekap akhir pekan?',
+        question: 'Bagaimana gudang logistik di Serpong memantau inbound, outbound, dan validasi surat jalan (DO) secara real-time?',
         answer:
-          'Melalui modul laporan operasional mobile-first, setiap data mutasi stok, pembacaan chiller, dan angka reject yang diinput staf langsung tampil sebagai ringkasan eksekutif di ponsel direksi. Pola pelaporan ini dijelaskan pada panduan dashboard operasional dari HP kami, membantu perusahaan produksi di Serpong mengambil tindakan korektif pada hari yang sama.',
-        linkLabel: 'Pelajari panduan dashboard operasional dari HP',
-        linkHref: '/id/blog/dashboard-pantau-operasional-bisnis-dari-hp',
+          'Melalui sistem operasional gudang mobile-first (<2 detik), setiap pencatatan barang masuk, pelepasan muatan, dan bukti foto surat jalan langsung memperbarui saldo stok per SKU dengan stempel waktu server dan RBAC (Proyek nyata · klien dirahasiakan). Direksi di Serpong dapat memantau mutasi gudang langsung dari HP tanpa menunggu rekap akhir pekan.',
+        linkLabel: 'Lihat proyek nyata (NDA) sistem operasional gudang logistik',
+        linkHref: '/id/portfolio/sistem-operasional-gudang-logistik',
       },
       {
         question: 'Bagaimana skema estimasi biaya dan standar kecepatan katalog B2B untuk distributor di Serpong?',
@@ -1210,11 +1210,11 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
         linkHref: '/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking',
       },
       {
-        question: 'How can Serpong warehouse and production directors track daily operations without waiting for weekly recaps?',
+        question: 'How do logistics warehouses in Serpong track inbound, outbound, and delivery notes (DO) in real time?',
         answer:
-          'Through a mobile-first operational dashboard, every stock movement, chiller reading, and reject photo logged by floor operators appears instantly as a concise executive summary on management smartphones. Explained in our mobile operations reporting guide, this real-time visibility enables Serpong production leaders to fix anomalies the very same shift.',
-        linkLabel: 'Explore our mobile operations reporting guide',
-        linkHref: '/en/blog/track-daily-business-operations-and-reports-on-mobile',
+          'Through a mobile-first (<2s) warehouse web system, every inbound receipt, outbound dispatch, and fleet delivery-note photo updates live per-SKU stock balances with server timestamps and RBAC (Real project · client kept confidential). Serpong warehouse directors view daily mutations straight from mobile without waiting for weekend counts.',
+        linkLabel: 'View the confidential logistics warehouse system (NDA)',
+        linkHref: '/en/portfolio/sistem-operasional-gudang-logistik',
       },
       {
         question: 'How are custom software scope and B2B catalog web speed structured for Serpong distributors?',

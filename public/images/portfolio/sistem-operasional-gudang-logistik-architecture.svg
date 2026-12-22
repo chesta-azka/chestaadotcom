@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Diagram arsitektur sistem operasional gudang logistik NDA: Inbound/Outbound mobile di bawah 2 detik, validasi surat jalan, saldo stok real-time, dan kontrol akses RBAC oleh CHESTAADOTCOM">
+  <defs>
+    <radialGradient id="purpleGlow" cx="600" cy="110" r="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D8C8FF" stop-opacity="0.55" />
+      <stop offset="65%" stop-color="#EFEAFB" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#F8F6FE" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="stageDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B1763" />
+      <stop offset="100%" stop-color="#17122B" />
+    </linearGradient>
+    <linearGradient id="stageViolet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6A3FD0" />
+      <stop offset="100%" stop-color="#5230B0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="675" fill="#F8F6FE" />
+  <rect width="1200" height="675" fill="url(#purpleGlow)" />
+
+  <!-- Subtle Structural Grid -->
+  <g stroke="#DED8F2" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="575" x2="1200" y2="575" />
+    <line x1="48" y1="0" x2="48" y2="675" />
+    <line x1="1152" y1="0" x2="1152" y2="675" />
+  </g>
+
+  <!-- Top Header Bar -->
+  <rect x="48" y="34" width="290" height="32" rx="16" fill="#EFEAFB" stroke="#C5B8EC" stroke-width="1.2" />
+  <text x="193" y="54" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.08em" fill="#6A3FD0">PROYEK NYATA · KLIEN DIRAHASIAKAN</text>
+
+  <rect x="862" y="34" width="290" height="32" rx="16" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1.2" />
+  <text x="1007" y="54" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.08em" fill="#17122B">ARSITEKTUR AMAN NDA · TANPA DATA KLIEN</text>
+
+  <text x="48" y="102" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#17122B">Alur Sistem Operasional Gudang Logistik (Inbound, Outbound &amp; Surat Jalan)</text>
+
+  <!-- Horizontal Connector Pipeline -->
+  <g stroke="#6A3FD0" stroke-width="3" fill="none">
+    <line x1="296" y1="345" x2="332" y2="345" />
+    <polygon points="326,337 338,345 326,353" fill="#6A3FD0" stroke="none" />
+    <line x1="582" y1="345" x2="618" y2="345" />
+    <polygon points="612,337 624,345 612,353" fill="#6A3FD0" stroke="none" />
+    <line x1="868" y1="345" x2="904" y2="345" />
+    <polygon points="898,337 910,345 898,353" fill="#6A3FD0" stroke="none" />
+  </g>
+
+  <!-- STAGE 1: Mobile Inbound & Outbound (<2s) -->
+  <g transform="translate(48, 152)">
+    <rect width="248" height="392" rx="22" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1.5" />
+    <rect x="16" y="16" width="216" height="44" rx="12" fill="url(#stageDark)" />
+    <text x="32" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#D8C8FF">TAHAP 01 · MOBILE WEB &lt;2S</text>
+    <text x="32" y="51" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Inbound &amp; Outbound HP</text>
+
+    <!-- Smartphone Mock Frame -->
+    <rect x="52" y="82" width="144" height="176" rx="18" fill="#17122B" />
+    <rect x="62" y="96" width="124" height="148" rx="10" fill="#F8F6FE" />
+    <rect x="72" y="108" width="104" height="24" rx="6" fill="#6A3FD0" />
+    <text x="124" y="124" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">CHECKER SHIFT</text>
+    <rect x="72" y="142" width="104" height="20" rx="5" fill="#FFFFFF" stroke="#DED8F2" />
+    <text x="80" y="155" font-family="system-ui, sans-serif" font-size="9.5" fill="#17122B">SKU · Qty Masuk</text>
+    <rect x="72" y="170" width="104" height="20" rx="5" fill="#FFFFFF" stroke="#DED8F2" />
+    <text x="80" y="183" font-family="system-ui, sans-serif" font-size="9.5" fill="#17122B">Armada · Tujuan</text>
+    <rect x="72" y="200" width="104" height="30" rx="7" fill="#EFEAFB" stroke="#6A3FD0" stroke-width="1.2" />
+    <text x="124" y="219" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#5230B0">SIMPAN MUTASI</text>
+
+    <!-- Bottom Bullet Notes -->
+    <text x="20" y="290" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#17122B">Input Langsung di Browser</text>
+    <text x="20" y="312" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Tanpa unduh aplikasi berat</text>
+    <text x="20" y="332" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Ringan di jaringan seluler 4G</text>
+    <text x="20" y="352" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Gantikan formulir kertas shift</text>
+    <text x="20" y="372" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Nol salin ulang akhir hari</text>
+  </g>
+
+  <!-- STAGE 2: Validasi Surat Jalan (DO) Anti-Selisih -->
+  <g transform="translate(334, 152)">
+    <rect width="248" height="392" rx="22" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1.5" />
+    <rect x="16" y="16" width="216" height="44" rx="12" fill="url(#stageViolet)" />
+    <text x="32" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#EFEAFB">TAHAP 02 · VALIDASI DO</text>
+    <text x="32" y="51" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Surat Jalan Anti-Selisih</text>
+
+    <!-- Document & Verification Card -->
+    <rect x="24" y="82" width="200" height="176" rx="16" fill="#F8F6FE" stroke="#DED8F2" stroke-width="1.2" />
+    <rect x="38" y="96" width="172" height="34" rx="8" fill="#FFFFFF" stroke="#C5B8EC" />
+    <circle cx="54" cy="113" r="8" fill="#6A3FD0" />
+    <path d="M50 113 L53 116 L58 110" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="70" y="117" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#17122B">COCOK QTY &amp; NO. DO</text>
+
+    <rect x="38" y="142" width="172" height="44" rx="8" fill="#2B1763" />
+    <text x="50" y="160" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#D8C8FF">SERVER-SIDE TIMESTAMP</text>
+    <text x="50" y="176" font-family="ui-monospace, monospace" font-size="10.5" fill="#FFFFFF">ANTI-MANIPULASI JAM</text>
+
+    <rect x="38" y="198" width="172" height="46" rx="8" fill="#EFEAFB" stroke="#6A3FD0" stroke-width="1.2" />
+    <text x="50" y="217" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#5230B0">Bukti Foto Serah Terima</text>
+    <text x="50" y="233" font-family="system-ui, sans-serif" font-size="10" fill="#5B5675">Terkait langsung ke transaksi</text>
+
+    <text x="20" y="290" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#17122B">Kendali Pelepasan Armada</text>
+    <text x="20" y="312" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Pencocokan kuantitas otomatis</text>
+    <text x="20" y="332" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Stempel waktu server terkunci</text>
+    <text x="20" y="352" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Foto armada tidak hilang di chat</text>
+    <text x="20" y="372" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Cegah selisih pengiriman DO</text>
+  </g>
+
+  <!-- STAGE 3: Saldo Stok Real-Time & Penanda Minimum -->
+  <g transform="translate(620, 152)">
+    <rect width="248" height="392" rx="22" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1.5" />
+    <rect x="16" y="16" width="216" height="44" rx="12" fill="url(#stageDark)" />
+    <text x="32" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#D8C8FF">TAHAP 03 · LEDGER LIVE</text>
+    <text x="32" y="51" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Saldo Stok Real-Time</text>
+
+    <!-- Live SKU Rows -->
+    <rect x="24" y="82" width="200" height="176" rx="16" fill="#F8F6FE" stroke="#DED8F2" stroke-width="1.2" />
+    <text x="38" y="104" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#5B5675">BUKU BESAR POSTGRESQL</text>
+
+    <rect x="38" y="114" width="172" height="36" rx="8" fill="#FFFFFF" stroke="#DED8F2" />
+    <text x="48" y="136" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#17122B">SKU-A01</text>
+    <rect x="144" y="122" width="56" height="20" rx="6" fill="#EFEAFB" />
+    <text x="172" y="136" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#5230B0">AMAN</text>
+
+    <rect x="38" y="158" width="172" height="36" rx="8" fill="#FFFFFF" stroke="#6A3FD0" stroke-width="1.5" />
+    <text x="48" y="180" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#17122B">SKU-B14</text>
+    <rect x="132" y="166" width="68" height="20" rx="6" fill="#6A3FD0" />
+    <text x="166" y="180" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#FFFFFF">MIN ALERT</text>
+
+    <rect x="38" y="202" width="172" height="42" rx="8" fill="#EFEAFB" />
+    <text x="50" y="220" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#17122B">Sinkron Seketika</text>
+    <text x="50" y="235" font-family="system-ui, sans-serif" font-size="10" fill="#5B5675">Inbound (+) / Outbound (−)</text>
+
+    <text x="20" y="290" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#17122B">Keputusan Kirim Cepat</text>
+    <text x="20" y="312" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Saldo akurat per SKU &amp; batch</text>
+    <text x="20" y="332" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Penanda batas stok minimum</text>
+    <text x="20" y="352" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Pantau dari HP tanpa opname</text>
+    <text x="20" y="372" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Siap tangani pesanan mendesak</text>
+  </g>
+
+  <!-- STAGE 4: RBAC & Audit Dashboard -->
+  <g transform="translate(906, 152)">
+    <rect width="246" height="392" rx="22" fill="#FFFFFF" stroke="#6A3FD0" stroke-width="2" />
+    <rect x="16" y="16" width="214" height="44" rx="12" fill="url(#stageViolet)" />
+    <text x="32" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#EFEAFB">TAHAP 04 · RBAC &amp; AUDIT</text>
+    <text x="32" y="51" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Kontrol Akses &amp; Direksi</text>
+
+    <!-- Role Shield Stack -->
+    <rect x="24" y="82" width="198" height="176" rx="16" fill="#2B1763" />
+    <polygon points="123,98 158,112 158,144 123,164 88,144 88,112" fill="#6A3FD0" stroke="#D8C8FF" stroke-width="1.5" />
+    <text x="123" y="137" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FFFFFF">RBAC</text>
+
+    <rect x="38" y="176" width="80" height="28" rx="6" fill="#FFFFFF" />
+    <text x="78" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#17122B">Checker</text>
+    <rect x="128" y="176" width="80" height="28" rx="6" fill="#EFEAFB" />
+    <text x="168" y="194" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#5230B0">Ka. Gudang</text>
+
+    <rect x="38" y="214" width="80" height="28" rx="6" fill="#EFEAFB" />
+    <text x="78" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#5230B0">Admin Ops</text>
+    <rect x="128" y="214" width="80" height="28" rx="6" fill="#D8C8FF" />
+    <text x="168" y="232" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#17122B">Manajemen</text>
+
+    <text x="20" y="290" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#17122B">Tata Kelola &amp; Kepemilikan</text>
+    <text x="20" y="312" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Izin ketat per peran divisi</text>
+    <text x="20" y="332" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Jejak audit (audit trail) penuh</text>
+    <text x="20" y="352" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• Bebas biaya sewa per pengguna</text>
+    <text x="20" y="372" font-family="system-ui, sans-serif" font-size="11.5" fill="#5B5675">• 100% milik perusahaan klien</text>
+  </g>
+
+  <!-- Bottom Attribution & Stack Bar -->
+  <rect x="48" y="592" width="1104" height="50" rx="14" fill="#FFFFFF" stroke="#DED8F2" stroke-width="1.2" />
+  <text x="70" y="622" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#17122B">STACK: NEXT.JS · TYPESCRIPT · TAILWIND CSS · POSTGRESQL · RBAC · MOBILE-FIRST</text>
+  <text x="1130" y="622" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#6A3FD0">CHESTAADOTCOM · www.chestaa.com</text>
+</svg>
