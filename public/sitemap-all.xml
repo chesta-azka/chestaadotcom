@@ -3,7 +3,7 @@
   <url>
     <loc>https://www.chestaa.com/id</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id" />
     <image:image>
@@ -13,7 +13,7 @@
   <url>
     <loc>https://www.chestaa.com/en</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id" />
     <image:image>
@@ -22,8 +22,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/audit-gratis</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/audit-gratis" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/audit-gratis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/free-audit" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/audit-gratis" />
     <image:image>
@@ -32,8 +32,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/free-audit</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/audit-gratis" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/audit-gratis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/free-audit" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/audit-gratis" />
     <image:image>
@@ -43,7 +43,7 @@
   <url>
     <loc>https://www.chestaa.com/id/tentang</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/tentang" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/tentang" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/about" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/tentang" />
     <image:image>
@@ -53,7 +53,7 @@
   <url>
     <loc>https://www.chestaa.com/en/about</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/tentang" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/tentang" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/about" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/tentang" />
     <image:image>
@@ -62,8 +62,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/harga</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/harga" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/harga" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/pricing" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/harga" />
     <image:image>
@@ -72,8 +72,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/pricing</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/harga" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/harga" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/pricing" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/harga" />
     <image:image>
@@ -83,7 +83,7 @@
   <url>
     <loc>https://www.chestaa.com/id/cara-kerja</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/cara-kerja" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/cara-kerja" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/how-it-works" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/cara-kerja" />
     <image:image>
@@ -93,7 +93,7 @@
   <url>
     <loc>https://www.chestaa.com/en/how-it-works</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/cara-kerja" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/cara-kerja" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/how-it-works" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/cara-kerja" />
     <image:image>
@@ -102,8 +102,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/faq</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/faq" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/faq" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/faq" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/faq" />
     <image:image>
@@ -112,8 +112,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/faq</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/faq" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/faq" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/faq" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/faq" />
     <image:image>
@@ -123,7 +123,7 @@
   <url>
     <loc>https://www.chestaa.com/id/privasi</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/privasi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/privasi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/privasi" />
     <image:image>
@@ -133,7 +133,7 @@
   <url>
     <loc>https://www.chestaa.com/en/privacy</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/privasi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/privasi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/privasi" />
     <image:image>
@@ -143,7 +143,7 @@
   <url>
     <loc>https://www.chestaa.com/id/workflow</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/workflow" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/workflow" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/workflow" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/workflow" />
     <image:image>
@@ -153,7 +153,7 @@
   <url>
     <loc>https://www.chestaa.com/en/workflow</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/workflow" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/workflow" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/workflow" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/workflow" />
     <image:image>
@@ -162,8 +162,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/jasa/pembuatan-website</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
     <image:image>
@@ -172,8 +172,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/services/website-development</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
     <image:image>
@@ -182,8 +182,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/jasa/ai-agent</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent" />
     <image:image>
@@ -192,8 +192,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/services/ai-agents</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent" />
     <image:image>
@@ -202,8 +202,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/jasa/software-custom</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/software-custom" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/software-custom" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/custom-software" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/software-custom" />
     <image:image>
@@ -212,8 +212,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/services/custom-software</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/software-custom" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/software-custom" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/custom-software" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/software-custom" />
     <image:image>
@@ -222,8 +222,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/jasa/otomasi-workflow</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/workflow-automation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
     <image:image>
@@ -232,8 +232,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/services/workflow-automation</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/workflow-automation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
     <image:image>
@@ -243,7 +243,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio" />
     <image:image>
@@ -253,7 +253,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio" />
     <image:image>
@@ -263,7 +263,7 @@
   <url>
     <loc>https://www.chestaa.com/id/studi-kasus</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus" />
     <image:image>
@@ -273,7 +273,7 @@
   <url>
     <loc>https://www.chestaa.com/en/case-studies</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus" />
     <image:image>
@@ -281,9 +281,29 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.chestaa.com/id/portfolio/rumah-tropis</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/rumah-tropis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/rumah-tropis" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/rumah-tropis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/portfolio/rumah-tropis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/portfolio/rumah-tropis</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/rumah-tropis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/rumah-tropis" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/rumah-tropis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/portfolio/rumah-tropis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman" />
     <image:image>
@@ -292,8 +312,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman" />
     <image:image>
@@ -302,8 +322,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/islamic-boarding-school-system" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren" />
     <image:image>
@@ -312,8 +332,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/portfolio/islamic-boarding-school-system</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/islamic-boarding-school-system" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren" />
     <image:image>
@@ -322,8 +342,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/sistem-operasional-gudang-logistik" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik" />
     <image:image>
@@ -332,8 +352,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/portfolio/sistem-operasional-gudang-logistik</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/sistem-operasional-gudang-logistik" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik" />
     <image:image>
@@ -343,7 +363,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio/wa-concierge-klinik</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/wa-concierge-klinik" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/wa-concierge-klinik" />
     <image:image>
@@ -353,7 +373,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio/wa-concierge-klinik</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/wa-concierge-klinik" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/wa-concierge-klinik" />
     <image:image>
@@ -363,7 +383,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio/dashboard-kafe</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/dashboard-kafe" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/dashboard-kafe" />
     <image:image>
@@ -373,7 +393,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio/dashboard-kafe</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/dashboard-kafe" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/dashboard-kafe" />
     <image:image>
@@ -383,7 +403,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio/lead-properti</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/lead-properti" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/lead-properti" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/lead-properti" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/lead-properti" />
     <image:image>
@@ -393,7 +413,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio/lead-properti</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/lead-properti" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/lead-properti" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/lead-properti" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/lead-properti" />
     <image:image>
@@ -403,7 +423,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio/landing-klinik-estetika</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/landing-klinik-estetika" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/landing-klinik-estetika" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/landing-klinik-estetika" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/landing-klinik-estetika" />
     <image:image>
@@ -413,7 +433,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio/landing-klinik-estetika</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/landing-klinik-estetika" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/landing-klinik-estetika" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/landing-klinik-estetika" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/landing-klinik-estetika" />
     <image:image>
@@ -423,7 +443,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio/chestaa-v2</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/chestaa-v2" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/chestaa-v2" />
     <image:image>
@@ -433,7 +453,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio/chestaa-v2</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/chestaa-v2" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/chestaa-v2" />
     <image:image>
@@ -443,7 +463,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio/pemroses-dokumen</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/pemroses-dokumen" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/pemroses-dokumen" />
     <image:image>
@@ -453,7 +473,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio/pemroses-dokumen</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/pemroses-dokumen" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/pemroses-dokumen" />
     <image:image>
@@ -463,7 +483,7 @@
   <url>
     <loc>https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik" />
     <image:image>
@@ -473,7 +493,7 @@
   <url>
     <loc>https://www.chestaa.com/en/case-studies/wa-concierge-klinik</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik" />
     <image:image>
@@ -483,7 +503,7 @@
   <url>
     <loc>https://www.chestaa.com/id/studi-kasus/chestaa-v2</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/chestaa-v2" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/chestaa-v2" />
     <image:image>
@@ -493,7 +513,7 @@
   <url>
     <loc>https://www.chestaa.com/en/case-studies/chestaa-v2</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/chestaa-v2" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/chestaa-v2" />
     <image:image>
@@ -503,7 +523,7 @@
   <url>
     <loc>https://www.chestaa.com/id/studi-kasus/lead-properti</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/lead-properti" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/lead-properti" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/lead-properti" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/lead-properti" />
     <image:image>
@@ -513,7 +533,7 @@
   <url>
     <loc>https://www.chestaa.com/en/case-studies/lead-properti</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/lead-properti" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/lead-properti" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/lead-properti" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/lead-properti" />
     <image:image>
@@ -523,7 +543,7 @@
   <url>
     <loc>https://www.chestaa.com/id/studi-kasus/dashboard-kafe</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/dashboard-kafe" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/dashboard-kafe" />
     <image:image>
@@ -533,7 +553,7 @@
   <url>
     <loc>https://www.chestaa.com/en/case-studies/dashboard-kafe</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/dashboard-kafe" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/dashboard-kafe" />
     <image:image>
@@ -543,7 +563,7 @@
   <url>
     <loc>https://www.chestaa.com/id/studi-kasus/pemroses-dokumen</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/pemroses-dokumen" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/pemroses-dokumen" />
     <image:image>
@@ -553,7 +573,7 @@
   <url>
     <loc>https://www.chestaa.com/en/case-studies/pemroses-dokumen</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/pemroses-dokumen" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/pemroses-dokumen" />
     <image:image>
@@ -563,7 +583,7 @@
   <url>
     <loc>https://www.chestaa.com/id/area</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area" />
     <image:image>
@@ -573,7 +593,7 @@
   <url>
     <loc>https://www.chestaa.com/en/areas</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area" />
     <image:image>
@@ -583,7 +603,7 @@
   <url>
     <loc>https://www.chestaa.com/id/area/tangerang-selatan</loc>
     <lastmod>2026-10-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/tangerang-selatan" />
     <image:image>
@@ -593,7 +613,7 @@
   <url>
     <loc>https://www.chestaa.com/en/areas/tangerang-selatan</loc>
     <lastmod>2026-10-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/tangerang-selatan" />
     <image:image>
@@ -603,7 +623,7 @@
   <url>
     <loc>https://www.chestaa.com/id/area/bsd-city</loc>
     <lastmod>2026-10-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/bsd-city" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/bsd-city" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/bsd-city" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/bsd-city" />
     <image:image>
@@ -613,7 +633,7 @@
   <url>
     <loc>https://www.chestaa.com/en/areas/bsd-city</loc>
     <lastmod>2026-10-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/bsd-city" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/bsd-city" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/bsd-city" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/bsd-city" />
     <image:image>
@@ -623,7 +643,7 @@
   <url>
     <loc>https://www.chestaa.com/id/area/pamulang</loc>
     <lastmod>2026-10-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/pamulang" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/pamulang" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/pamulang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/pamulang" />
     <image:image>
@@ -633,7 +653,7 @@
   <url>
     <loc>https://www.chestaa.com/en/areas/pamulang</loc>
     <lastmod>2026-10-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/pamulang" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/pamulang" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/pamulang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/pamulang" />
     <image:image>
@@ -643,7 +663,7 @@
   <url>
     <loc>https://www.chestaa.com/id/area/jurang-mangu</loc>
     <lastmod>2026-10-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/jurang-mangu" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/jurang-mangu" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/jurang-mangu" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/jurang-mangu" />
     <image:image>
@@ -653,7 +673,7 @@
   <url>
     <loc>https://www.chestaa.com/en/areas/jurang-mangu</loc>
     <lastmod>2026-10-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/jurang-mangu" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/jurang-mangu" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/jurang-mangu" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/jurang-mangu" />
     <image:image>
@@ -663,7 +683,7 @@
   <url>
     <loc>https://www.chestaa.com/id/area/serpong</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/serpong" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/serpong" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/serpong" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/serpong" />
     <image:image>
@@ -673,7 +693,7 @@
   <url>
     <loc>https://www.chestaa.com/en/areas/serpong</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/serpong" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/serpong" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/serpong" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/serpong" />
     <image:image>
@@ -683,7 +703,7 @@
   <url>
     <loc>https://www.chestaa.com/id/area/ciputat</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/ciputat" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/ciputat" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/ciputat" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/ciputat" />
     <image:image>
@@ -693,7 +713,7 @@
   <url>
     <loc>https://www.chestaa.com/en/areas/ciputat</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/ciputat" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/ciputat" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/ciputat" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/ciputat" />
     <image:image>
@@ -703,7 +723,7 @@
   <url>
     <loc>https://www.chestaa.com/id/area/pondok-aren</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/pondok-aren" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/pondok-aren" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/pondok-aren" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/pondok-aren" />
     <image:image>
@@ -713,7 +733,7 @@
   <url>
     <loc>https://www.chestaa.com/en/areas/pondok-aren</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/pondok-aren" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/pondok-aren" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/pondok-aren" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/pondok-aren" />
     <image:image>
@@ -723,7 +743,7 @@
   <url>
     <loc>https://www.chestaa.com/id/area/alam-sutera</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/alam-sutera" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/alam-sutera" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/alam-sutera" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/alam-sutera" />
     <image:image>
@@ -733,7 +753,7 @@
   <url>
     <loc>https://www.chestaa.com/en/areas/alam-sutera</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/alam-sutera" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/alam-sutera" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/alam-sutera" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/alam-sutera" />
     <image:image>
@@ -743,7 +763,7 @@
   <url>
     <loc>https://www.chestaa.com/id/area/bintaro</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/bintaro" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/bintaro" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/bintaro" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/bintaro" />
     <image:image>
@@ -753,7 +773,7 @@
   <url>
     <loc>https://www.chestaa.com/en/areas/bintaro</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/bintaro" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/bintaro" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/bintaro" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/bintaro" />
     <image:image>
@@ -763,7 +783,7 @@
   <url>
     <loc>https://www.chestaa.com/id/area/gading-serpong</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/gading-serpong" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/gading-serpong" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/gading-serpong" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/gading-serpong" />
     <image:image>
@@ -773,7 +793,7 @@
   <url>
     <loc>https://www.chestaa.com/en/areas/gading-serpong</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/gading-serpong" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/gading-serpong" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/gading-serpong" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/gading-serpong" />
     <image:image>
@@ -783,7 +803,7 @@
   <url>
     <loc>https://www.chestaa.com/id/area/lebak-bulus</loc>
     <lastmod>2026-10-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/lebak-bulus" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/lebak-bulus" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/lebak-bulus" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/lebak-bulus" />
     <image:image>
@@ -793,7 +813,7 @@
   <url>
     <loc>https://www.chestaa.com/en/areas/lebak-bulus</loc>
     <lastmod>2026-10-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/area/lebak-bulus" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/area/lebak-bulus" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/areas/lebak-bulus" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/area/lebak-bulus" />
     <image:image>
@@ -803,7 +823,7 @@
   <url>
     <loc>https://www.chestaa.com/id/jasa/pembuatan-website/tangerang-selatan</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website/tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website/tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development/tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website/tangerang-selatan" />
     <image:image>
@@ -813,7 +833,7 @@
   <url>
     <loc>https://www.chestaa.com/en/services/website-development/tangerang-selatan</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website/tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website/tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development/tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website/tangerang-selatan" />
     <image:image>
@@ -823,7 +843,7 @@
   <url>
     <loc>https://www.chestaa.com/id/jasa/ai-agent/tangerang-selatan</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent/tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent/tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents/tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent/tangerang-selatan" />
     <image:image>
@@ -833,7 +853,7 @@
   <url>
     <loc>https://www.chestaa.com/en/services/ai-agents/tangerang-selatan</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent/tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent/tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents/tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent/tangerang-selatan" />
     <image:image>
@@ -843,7 +863,7 @@
   <url>
     <loc>https://www.chestaa.com/id/jasa/pembuatan-website/bsd-city</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website/bsd-city" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website/bsd-city" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development/bsd-city" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website/bsd-city" />
     <image:image>
@@ -853,7 +873,7 @@
   <url>
     <loc>https://www.chestaa.com/en/services/website-development/bsd-city</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website/bsd-city" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website/bsd-city" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development/bsd-city" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website/bsd-city" />
     <image:image>
@@ -863,7 +883,7 @@
   <url>
     <loc>https://www.chestaa.com/id/jasa/ai-agent/bsd-city</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent/bsd-city" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent/bsd-city" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents/bsd-city" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent/bsd-city" />
     <image:image>
@@ -873,7 +893,7 @@
   <url>
     <loc>https://www.chestaa.com/en/services/ai-agents/bsd-city</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent/bsd-city" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent/bsd-city" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents/bsd-city" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent/bsd-city" />
     <image:image>
@@ -883,7 +903,7 @@
   <url>
     <loc>https://www.chestaa.com/id/jasa/pembuatan-website/pamulang</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website/pamulang" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website/pamulang" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development/pamulang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website/pamulang" />
     <image:image>
@@ -893,7 +913,7 @@
   <url>
     <loc>https://www.chestaa.com/en/services/website-development/pamulang</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website/pamulang" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website/pamulang" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development/pamulang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website/pamulang" />
     <image:image>
@@ -903,7 +923,7 @@
   <url>
     <loc>https://www.chestaa.com/id/jasa/ai-agent/pamulang</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent/pamulang" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent/pamulang" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents/pamulang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent/pamulang" />
     <image:image>
@@ -913,7 +933,7 @@
   <url>
     <loc>https://www.chestaa.com/en/services/ai-agents/pamulang</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent/pamulang" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent/pamulang" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents/pamulang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent/pamulang" />
     <image:image>
@@ -923,7 +943,7 @@
   <url>
     <loc>https://www.chestaa.com/id/jasa/pembuatan-website/jurang-mangu</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website/jurang-mangu" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website/jurang-mangu" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development/jurang-mangu" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website/jurang-mangu" />
     <image:image>
@@ -933,7 +953,7 @@
   <url>
     <loc>https://www.chestaa.com/en/services/website-development/jurang-mangu</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website/jurang-mangu" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website/jurang-mangu" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development/jurang-mangu" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website/jurang-mangu" />
     <image:image>
@@ -943,7 +963,7 @@
   <url>
     <loc>https://www.chestaa.com/id/jasa/ai-agent/jurang-mangu</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent/jurang-mangu" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent/jurang-mangu" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents/jurang-mangu" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent/jurang-mangu" />
     <image:image>
@@ -953,7 +973,7 @@
   <url>
     <loc>https://www.chestaa.com/en/services/ai-agents/jurang-mangu</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent/jurang-mangu" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent/jurang-mangu" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents/jurang-mangu" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent/jurang-mangu" />
     <image:image>
@@ -963,7 +983,7 @@
   <url>
     <loc>https://www.chestaa.com/id/jasa/pembuatan-website/lebak-bulus</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website/lebak-bulus" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website/lebak-bulus" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development/lebak-bulus" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website/lebak-bulus" />
     <image:image>
@@ -973,7 +993,7 @@
   <url>
     <loc>https://www.chestaa.com/en/services/website-development/lebak-bulus</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website/lebak-bulus" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website/lebak-bulus" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development/lebak-bulus" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website/lebak-bulus" />
     <image:image>
@@ -983,7 +1003,7 @@
   <url>
     <loc>https://www.chestaa.com/id/jasa/ai-agent/lebak-bulus</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent/lebak-bulus" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent/lebak-bulus" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents/lebak-bulus" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent/lebak-bulus" />
     <image:image>
@@ -993,7 +1013,7 @@
   <url>
     <loc>https://www.chestaa.com/en/services/ai-agents/lebak-bulus</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent/lebak-bulus" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent/lebak-bulus" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents/lebak-bulus" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent/lebak-bulus" />
     <image:image>
@@ -1003,7 +1023,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog" />
     <image:image>
@@ -1013,7 +1033,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog" />
     <image:image>
@@ -1023,7 +1043,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/topik/agentic-ai</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/agentic-ai" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/agentic-ai" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/agentic-ai" />
     <image:image>
@@ -1033,7 +1053,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/topic/agentic-ai</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/agentic-ai" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/agentic-ai" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/agentic-ai" />
     <image:image>
@@ -1043,7 +1063,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/topik/website-dan-performa</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/website-dan-performa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
     <image:image>
@@ -1053,7 +1073,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/topic/website-dan-performa</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/website-dan-performa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
     <image:image>
@@ -1063,7 +1083,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/topik/seo-lokal-dan-geo</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/seo-lokal-dan-geo" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
     <image:image>
@@ -1073,7 +1093,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/topic/seo-lokal-dan-geo</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/seo-lokal-dan-geo" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/seo-lokal-dan-geo" />
     <image:image>
@@ -1083,7 +1103,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/topik/otomasi-dan-software</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/otomasi-dan-software" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
     <image:image>
@@ -1093,7 +1113,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/topic/otomasi-dan-software</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/otomasi-dan-software" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
     <image:image>
@@ -1103,7 +1123,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/biaya-dan-memilih-vendor" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
     <image:image>
@@ -1113,7 +1133,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/topic/biaya-dan-memilih-vendor</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/biaya-dan-memilih-vendor" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
     <image:image>
@@ -1123,7 +1143,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/b2b-company-profile-website-vs-pdf-for-corporate-clients" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi" />
     <image:image>
@@ -1133,7 +1153,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/automate-quotes-pdf-invoices-and-payment-tracking-whatsapp" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp" />
     <image:image>
@@ -1143,7 +1163,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/online-booking-system-via-web-and-whatsapp-without-apps" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet" />
     <image:image>
@@ -1153,7 +1173,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/track-daily-business-operations-and-reports-on-mobile" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp" />
     <image:image>
@@ -1163,7 +1183,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/meta-and-google-ads-not-converting-fix-web-and-whatsapp" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos" />
     <image:image>
@@ -1173,7 +1193,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/connect-google-business-profile-to-your-website" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis" />
     <image:image>
@@ -1183,7 +1203,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-add-price-estimator-on-business-website" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis" />
     <image:image>
@@ -1193,7 +1213,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/automated-boarding-house-billing-and-rent-reminders" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis" />
     <image:image>
@@ -1203,7 +1223,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/agentic-commerce-preparing-business-websites-for-ai-agents" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent" />
     <image:image>
@@ -1213,7 +1233,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mcp-and-whatsapp-ai-agent-database-crm-integration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis" />
     <image:image>
@@ -1223,7 +1243,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-automate-customer-whatsapp-replies" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis" />
     <image:image>
@@ -1233,7 +1253,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-get-your-business-found-on-chatgpt-and-google" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google" />
     <image:image>
@@ -1243,7 +1263,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/local-seo-for-businesses-in-south-tangerang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan" />
     <image:image>
@@ -1253,7 +1273,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
     <image:image>
@@ -1263,7 +1283,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/tool-use-function-calling-ai-agents-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
     <image:image>
@@ -1273,7 +1293,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-memory-retention-privacy-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
     <image:image>
@@ -1283,7 +1303,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/multi-agent-vs-single-agent-business-architecture" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
     <image:image>
@@ -1293,7 +1313,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/monthly-operating-costs-ai-agents-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
     <image:image>
@@ -1303,7 +1323,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/landing-pages-meta-google-ads-high-conversion" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
     <image:image>
@@ -1313,7 +1333,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/core-web-vitals-business-owners-lcp-inp-cls" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
     <image:image>
@@ -1323,7 +1343,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/webhooks-and-apis-cross-app-automation-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
     <image:image>
@@ -1333,7 +1353,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/local-business-website-security-12-essential-steps" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
     <image:image>
@@ -1343,7 +1363,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/nextjs-vs-wordpress-for-local-business-how-to-choose" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
     <image:image>
@@ -1351,9 +1371,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.chestaa.com/id/blog/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.chestaa.com/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/shadow-ai-data-privacy-compliance-private-internal-ai-b2b" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan" />
     <image:image>
@@ -1363,7 +1393,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/era-zero-click-search-ai-overviews-strategi-geo-web-b2b</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/era-zero-click-search-ai-overviews-strategi-geo-web-b2b" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/era-zero-click-search-ai-overviews-strategi-geo-web-b2b" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/zero-click-search-ai-overviews-b2b-geo-web-strategy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/era-zero-click-search-ai-overviews-strategi-geo-web-b2b" />
     <image:image>
@@ -1373,7 +1403,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/b2b-warehouse-operations-stock-delivery-note-web-system" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b" />
     <image:image>
@@ -1383,7 +1413,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/cold-chain-temperature-inventory-defect-tracking-system-b2b" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi" />
     <image:image>
@@ -1393,7 +1423,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/fast-sub-2-second-b2b-web-architecture-vs-heavy-templates" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template" />
     <image:image>
@@ -1403,7 +1433,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/internal-ai-for-admin-invoice-and-sop-automation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis" />
     <image:image>
@@ -1413,7 +1443,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b" />
     <image:image>
@@ -1423,7 +1453,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/web-development-ai-agent-automation-south-tangerang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan" />
     <image:image>
@@ -1433,7 +1463,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mobile-attendance-and-shift-reporting-for-field-teams" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp" />
     <image:image>
@@ -1443,7 +1473,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/automated-feedback-system-to-grow-google-maps-reviews" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps" />
     <image:image>
@@ -1453,7 +1483,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/customer-repeat-order-and-loyalty-system-via-whatsapp" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp" />
     <image:image>
@@ -1463,7 +1493,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/manage-multiple-whatsapp-admins-without-losing-leads" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan" />
     <image:image>
@@ -1473,7 +1503,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/free-link-in-bio-vs-business-website" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis" />
     <image:image>
@@ -1483,7 +1513,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/practical-ai-agents-for-local-businesses-what-actually-works" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna" />
     <image:image>
@@ -1493,7 +1523,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/business-website-pricing-1-million-vs-10-million-rupiah" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta" />
     <image:image>
@@ -1503,7 +1533,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/seo-geo-aeo-strategy-for-local-businesses" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal" />
     <image:image>
@@ -1513,7 +1543,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-organize-whatsapp-follow-ups-without-expensive-crms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis" />
     <image:image>
@@ -1523,7 +1553,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-choose-a-web-and-software-vendor" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software" />
     <image:image>
@@ -1533,7 +1563,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/internal-systems-and-websites-for-schools" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah" />
     <image:image>
@@ -1543,7 +1573,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/direct-catalog-and-order-website-for-food-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner" />
     <image:image>
@@ -1553,7 +1583,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-ad-landing-pages-load-slowly-on-mobile" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp" />
     <image:image>
@@ -1563,7 +1593,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mobile-inventory-temperature-and-defect-tracking" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak" />
     <image:image>
@@ -1573,7 +1603,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-your-business-website-gets-no-leads" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli" />
     <image:image>
@@ -1583,7 +1613,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/portfolio-website-for-contractors-and-architects" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek" />
     <image:image>
@@ -1593,7 +1623,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/clinic-website-and-booking-flow-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik" />
     <image:image>
@@ -1603,7 +1633,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/internal-ai-system-for-business-operations" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis" />
     <image:image>
@@ -1613,7 +1643,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/workflow-automation-for-business-admins" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis" />
     <image:image>
@@ -1623,7 +1653,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/benefits-of-having-your-own-business-website" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis" />
     <image:image>
@@ -1633,7 +1663,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/custom-software-for-business-operations" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis" />
     <image:image>
@@ -1643,7 +1673,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/when-your-business-needs-a-whatsapp-ai-agent" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp" />
     <image:image>
@@ -1653,7 +1683,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/business-website-development-cost-south-tangerang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan" />
     <image:image>
@@ -1663,7 +1693,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/landing-pages-for-business-ads" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis" />
     <image:image>
@@ -1673,7 +1703,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis</loc>
     <lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/evaluating-ai-agents-how-to-measure-business-agent-performance" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
     <image:image>
@@ -1683,7 +1713,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/website-and-system-maintenance-costs-after-launch" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
     <image:image>
@@ -1693,7 +1723,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/schema-markup-for-local-businesses-practical-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
     <image:image>
@@ -1703,7 +1733,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa</loc>
     <lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-for-boarding-houses-and-rental-properties" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
     <image:image>
@@ -1713,7 +1743,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/dashboards-for-cafe-owners-operational-metrics" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
     <image:image>
@@ -1723,7 +1753,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/designing-whatsapp-conversation-flows-ai-agents" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
     <image:image>
@@ -1733,7 +1763,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen</loc>
     <lastmod>2026-10-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/rag-for-business-owners-ai-answers-from-documents" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
     <image:image>
@@ -1743,7 +1773,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional</loc>
     <lastmod>2026-10-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/invoice-and-billing-automation-for-professional-services" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
     <image:image>
@@ -1753,7 +1783,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan</loc>
     <lastmod>2026-10-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-choose-web-development-service-south-tangerang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
     <image:image>
@@ -1763,7 +1793,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia</loc>
     <lastmod>2026-10-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/human-handoff-ai-agent-when-to-escalate-to-humans" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
     <image:image>
@@ -1773,7 +1803,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-website-ai-chatbots-fail-7-causes-fixes" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
     <image:image>
@@ -1783,7 +1813,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/n8n-make-zapier-custom-code-automation-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
     <image:image>
@@ -1793,7 +1823,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/business-workflow-automation-n8n-make-repetitive-tasks" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
     <image:image>
@@ -1803,7 +1833,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/pdp-law-indonesia-business-whatsapp-ai" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
     <image:image>
@@ -1813,7 +1843,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
     <image:image>
@@ -1823,7 +1853,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-security-prompt-injection-customer-data" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
     <image:image>
@@ -1833,7 +1863,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/vibe-coding-for-business-when-enough-when-dangerous" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
     <image:image>
@@ -1843,7 +1873,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/whatsapp-business-app-vs-api-for-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
     <image:image>
@@ -1853,7 +1883,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mcp-model-context-protocol-for-business-owners" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
     <image:image>
@@ -1863,7 +1893,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-vs-chatbot-difference-for-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
     <image:image>
@@ -1873,7 +1903,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps</loc>
     <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/local-seo-guide-for-bsd-and-south-tangerang-businesses" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
     <image:image>
@@ -1883,7 +1913,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa</loc>
     <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/high-converting-landing-page-checklist-for-service-businesses" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
     <image:image>
@@ -1893,7 +1923,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/whatsapp-ai-automation-for-clinics-and-fnb-workflows" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
     <image:image>
@@ -1903,7 +1933,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-much-does-a-business-website-cost-pricing-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
     <image:image>
@@ -1913,7 +1943,7 @@
   <url>
     <loc>https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos</loc>
     <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-slow-landing-pages-waste-ad-spend" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
     <image:image>
@@ -1923,7 +1953,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/b2b-company-profile-website-vs-pdf-for-corporate-clients</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/b2b-company-profile-website-vs-pdf-for-corporate-clients" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-company-profile-b2b-vs-pdf-untuk-klien-korporasi" />
     <image:image>
@@ -1933,7 +1963,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/automate-quotes-pdf-invoices-and-payment-tracking-whatsapp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/automate-quotes-pdf-invoices-and-payment-tracking-whatsapp" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp" />
     <image:image>
@@ -1943,7 +1973,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/online-booking-system-via-web-and-whatsapp-without-apps</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/online-booking-system-via-web-and-whatsapp-without-apps" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet" />
     <image:image>
@@ -1953,7 +1983,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/track-daily-business-operations-and-reports-on-mobile</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/track-daily-business-operations-and-reports-on-mobile" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/dashboard-pantau-operasional-bisnis-dari-hp" />
     <image:image>
@@ -1963,7 +1993,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/meta-and-google-ads-not-converting-fix-web-and-whatsapp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/meta-and-google-ads-not-converting-fix-web-and-whatsapp" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/penyebab-iklan-meta-dan-google-ads-boncos" />
     <image:image>
@@ -1973,7 +2003,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/connect-google-business-profile-to-your-website</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/connect-google-business-profile-to-your-website" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/menghubungkan-google-maps-dengan-website-bisnis" />
     <image:image>
@@ -1983,7 +2013,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/how-to-add-price-estimator-on-business-website</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-add-price-estimator-on-business-website" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/form-estimasi-harga-di-website-bisnis" />
     <image:image>
@@ -1993,7 +2023,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/automated-boarding-house-billing-and-rent-reminders</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/automated-boarding-house-billing-and-rent-reminders" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis" />
     <image:image>
@@ -2003,7 +2033,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/agentic-commerce-preparing-business-websites-for-ai-agents</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/agentic-commerce-preparing-business-websites-for-ai-agents" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/agentic-commerce-menyiapkan-website-bisnis-untuk-ai-agent" />
     <image:image>
@@ -2013,7 +2043,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/mcp-and-whatsapp-ai-agent-database-crm-integration</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mcp-and-whatsapp-ai-agent-database-crm-integration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis" />
     <image:image>
@@ -2023,7 +2053,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/how-to-automate-customer-whatsapp-replies</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-automate-customer-whatsapp-replies" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis" />
     <image:image>
@@ -2033,7 +2063,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/how-to-get-your-business-found-on-chatgpt-and-google</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-get-your-business-found-on-chatgpt-and-google" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google" />
     <image:image>
@@ -2043,7 +2073,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/local-seo-for-businesses-in-south-tangerang</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/local-seo-for-businesses-in-south-tangerang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan" />
     <image:image>
@@ -2053,7 +2083,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula" />
     <image:image>
@@ -2063,7 +2093,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/tool-use-function-calling-ai-agents-business</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/tool-use-function-calling-ai-agents-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/tool-use-function-calling-ai-agent-bisnis" />
     <image:image>
@@ -2073,7 +2103,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/ai-agent-memory-retention-privacy-business</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-memory-retention-privacy-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/memori-ai-agent-bisnis-retensi-dan-privasi" />
     <image:image>
@@ -2083,7 +2113,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/multi-agent-vs-single-agent-business-architecture</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/multi-agent-vs-single-agent-business-architecture" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/multi-agent-vs-single-agent-arsitektur-bisnis" />
     <image:image>
@@ -2093,7 +2123,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/monthly-operating-costs-ai-agents-business</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/monthly-operating-costs-ai-agents-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-operasional-bulanan-ai-agent-bisnis" />
     <image:image>
@@ -2103,7 +2133,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/designing-whatsapp-conversation-flows-ai-agents</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/designing-whatsapp-conversation-flows-ai-agents" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/merancang-alur-percakapan-whatsapp-ai-agent" />
     <image:image>
@@ -2113,7 +2143,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/landing-pages-meta-google-ads-high-conversion</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/landing-pages-meta-google-ads-high-conversion" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/landing-page-iklan-meta-google-konversi-tinggi" />
     <image:image>
@@ -2123,7 +2153,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/core-web-vitals-business-owners-lcp-inp-cls</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/core-web-vitals-business-owners-lcp-inp-cls" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls" />
     <image:image>
@@ -2133,7 +2163,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/webhooks-and-apis-cross-app-automation-business</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/webhooks-and-apis-cross-app-automation-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/webhook-dan-api-otomasi-antar-aplikasi-bisnis" />
     <image:image>
@@ -2143,7 +2173,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/local-business-website-security-12-essential-steps</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/local-business-website-security-12-essential-steps" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/keamanan-website-bisnis-lokal-12-langkah" />
     <image:image>
@@ -2153,7 +2183,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/nextjs-vs-wordpress-for-local-business-how-to-choose</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/nextjs-vs-wordpress-for-local-business-how-to-choose" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih" />
     <image:image>
@@ -2161,9 +2191,19 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.chestaa.com/en/blog/agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation</loc>
+    <lastmod>2026-10-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.chestaa.com/en/blog/shadow-ai-data-privacy-compliance-private-internal-ai-b2b</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/shadow-ai-data-privacy-compliance-private-internal-ai-b2b" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan" />
     <image:image>
@@ -2173,7 +2213,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/zero-click-search-ai-overviews-b2b-geo-web-strategy</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/era-zero-click-search-ai-overviews-strategi-geo-web-b2b" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/era-zero-click-search-ai-overviews-strategi-geo-web-b2b" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/zero-click-search-ai-overviews-b2b-geo-web-strategy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/era-zero-click-search-ai-overviews-strategi-geo-web-b2b" />
     <image:image>
@@ -2183,7 +2223,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/b2b-warehouse-operations-stock-delivery-note-web-system</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/b2b-warehouse-operations-stock-delivery-note-web-system" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b" />
     <image:image>
@@ -2193,7 +2233,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/cold-chain-temperature-inventory-defect-tracking-system-b2b</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/cold-chain-temperature-inventory-defect-tracking-system-b2b" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi" />
     <image:image>
@@ -2203,7 +2243,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/fast-sub-2-second-b2b-web-architecture-vs-heavy-templates</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/fast-sub-2-second-b2b-web-architecture-vs-heavy-templates" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template" />
     <image:image>
@@ -2213,7 +2253,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/internal-ai-for-admin-invoice-and-sop-automation</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/internal-ai-for-admin-invoice-and-sop-automation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis" />
     <image:image>
@@ -2223,7 +2263,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b" />
     <image:image>
@@ -2233,7 +2273,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/web-development-ai-agent-automation-south-tangerang</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/web-development-ai-agent-automation-south-tangerang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan" />
     <image:image>
@@ -2243,7 +2283,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/mobile-attendance-and-shift-reporting-for-field-teams</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mobile-attendance-and-shift-reporting-for-field-teams" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp" />
     <image:image>
@@ -2253,7 +2293,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/automated-feedback-system-to-grow-google-maps-reviews</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/automated-feedback-system-to-grow-google-maps-reviews" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps" />
     <image:image>
@@ -2263,7 +2303,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/customer-repeat-order-and-loyalty-system-via-whatsapp</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/customer-repeat-order-and-loyalty-system-via-whatsapp" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp" />
     <image:image>
@@ -2273,7 +2313,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/manage-multiple-whatsapp-admins-without-losing-leads</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/manage-multiple-whatsapp-admins-without-losing-leads" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan" />
     <image:image>
@@ -2283,7 +2323,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/free-link-in-bio-vs-business-website</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/free-link-in-bio-vs-business-website" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/link-in-bio-gratisan-vs-website-bisnis" />
     <image:image>
@@ -2293,7 +2333,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/practical-ai-agents-for-local-businesses-what-actually-works</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/practical-ai-agents-for-local-businesses-what-actually-works" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna" />
     <image:image>
@@ -2303,7 +2343,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/business-website-pricing-1-million-vs-10-million-rupiah</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/business-website-pricing-1-million-vs-10-million-rupiah" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta" />
     <image:image>
@@ -2313,7 +2353,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/seo-geo-aeo-strategy-for-local-businesses</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/seo-geo-aeo-strategy-for-local-businesses" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal" />
     <image:image>
@@ -2323,7 +2363,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/how-to-organize-whatsapp-follow-ups-without-expensive-crms</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-organize-whatsapp-follow-ups-without-expensive-crms" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis" />
     <image:image>
@@ -2333,7 +2373,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/how-to-choose-a-web-and-software-vendor</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-choose-a-web-and-software-vendor" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-memilih-vendor-pembuatan-website-dan-software" />
     <image:image>
@@ -2343,7 +2383,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/internal-systems-and-websites-for-schools</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/internal-systems-and-websites-for-schools" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-internal-dan-website-pesantren-sekolah" />
     <image:image>
@@ -2353,7 +2393,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/direct-catalog-and-order-website-for-food-business</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/direct-catalog-and-order-website-for-food-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-katalog-dan-pesanan-usaha-kuliner" />
     <image:image>
@@ -2363,7 +2403,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/why-ad-landing-pages-load-slowly-on-mobile</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-ad-landing-pages-load-slowly-on-mobile" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-landing-page-iklan-lambat-di-hp" />
     <image:image>
@@ -2373,7 +2413,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/mobile-inventory-temperature-and-defect-tracking</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mobile-inventory-temperature-and-defect-tracking" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-pencatatan-stok-dan-barang-rusak" />
     <image:image>
@@ -2383,7 +2423,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/why-your-business-website-gets-no-leads</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-your-business-website-gets-no-leads" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-website-bisnis-sepi-pembeli" />
     <image:image>
@@ -2393,7 +2433,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/portfolio-website-for-contractors-and-architects</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/portfolio-website-for-contractors-and-architects" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-portofolio-untuk-kontraktor-dan-arsitek" />
     <image:image>
@@ -2403,7 +2443,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/clinic-website-and-booking-flow-guide</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/clinic-website-and-booking-flow-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/website-dan-alur-booking-untuk-klinik" />
     <image:image>
@@ -2413,7 +2453,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/internal-ai-system-for-business-operations</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/internal-ai-system-for-business-operations" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-ai-internal-untuk-operasional-bisnis" />
     <image:image>
@@ -2423,7 +2463,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/workflow-automation-for-business-admins</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/workflow-automation-for-business-admins" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-workflow-untuk-admin-bisnis" />
     <image:image>
@@ -2433,7 +2473,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/benefits-of-having-your-own-business-website</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/benefits-of-having-your-own-business-website" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/manfaat-punya-website-sendiri-untuk-bisnis" />
     <image:image>
@@ -2443,7 +2483,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/custom-software-for-business-operations</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/custom-software-for-business-operations" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/software-custom-untuk-operasional-bisnis" />
     <image:image>
@@ -2453,7 +2493,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/when-your-business-needs-a-whatsapp-ai-agent</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/when-your-business-needs-a-whatsapp-ai-agent" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp" />
     <image:image>
@@ -2463,7 +2503,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/business-website-development-cost-south-tangerang</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/business-website-development-cost-south-tangerang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan" />
     <image:image>
@@ -2473,7 +2513,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/landing-pages-for-business-ads</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/landing-pages-for-business-ads" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/landing-page-untuk-iklan-bisnis" />
     <image:image>
@@ -2483,7 +2523,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/evaluating-ai-agents-how-to-measure-business-agent-performance</loc>
     <lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/evaluating-ai-agents-how-to-measure-business-agent-performance" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/evaluasi-ai-agent-cara-mengukur-kinerja-agent-bisnis" />
     <image:image>
@@ -2493,7 +2533,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/website-and-system-maintenance-costs-after-launch</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/website-and-system-maintenance-costs-after-launch" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-rawat-website-dan-sistem-setelah-rilis" />
     <image:image>
@@ -2503,7 +2543,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/schema-markup-for-local-businesses-practical-guide</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/schema-markup-for-local-businesses-practical-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis" />
     <image:image>
@@ -2513,7 +2553,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/ai-for-boarding-houses-and-rental-properties</loc>
     <lastmod>2026-10-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-for-boarding-houses-and-rental-properties" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-untuk-kos-kosan-dan-properti-sewa" />
     <image:image>
@@ -2523,7 +2563,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/dashboards-for-cafe-owners-operational-metrics</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/dashboards-for-cafe-owners-operational-metrics" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional" />
     <image:image>
@@ -2533,7 +2573,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/rag-for-business-owners-ai-answers-from-documents</loc>
     <lastmod>2026-10-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/rag-for-business-owners-ai-answers-from-documents" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/rag-untuk-pemilik-bisnis-ai-menjawab-dari-dokumen" />
     <image:image>
@@ -2543,7 +2583,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/invoice-and-billing-automation-for-professional-services</loc>
     <lastmod>2026-10-27</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/invoice-and-billing-automation-for-professional-services" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-invoice-dan-penagihan-jasa-profesional" />
     <image:image>
@@ -2553,7 +2593,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/how-to-choose-web-development-service-south-tangerang</loc>
     <lastmod>2026-10-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-to-choose-web-development-service-south-tangerang" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan" />
     <image:image>
@@ -2563,7 +2603,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/human-handoff-ai-agent-when-to-escalate-to-humans</loc>
     <lastmod>2026-10-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/human-handoff-ai-agent-when-to-escalate-to-humans" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia" />
     <image:image>
@@ -2573,7 +2613,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/why-website-ai-chatbots-fail-7-causes-fixes</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-website-ai-chatbots-fail-7-causes-fixes" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/chatbot-ai-website-gagal-7-penyebab-solusi" />
     <image:image>
@@ -2583,7 +2623,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/n8n-make-zapier-custom-code-automation-guide</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/n8n-make-zapier-custom-code-automation-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/n8n-make-zapier-kode-custom-pilih-otomasi" />
     <image:image>
@@ -2593,7 +2633,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/business-workflow-automation-n8n-make-repetitive-tasks</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/business-workflow-automation-n8n-make-repetitive-tasks" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif" />
     <image:image>
@@ -2603,7 +2643,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/pdp-law-indonesia-business-whatsapp-ai</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/pdp-law-indonesia-business-whatsapp-ai" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis" />
     <image:image>
@@ -2613,7 +2653,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/geo-and-aeo-how-local-businesses-rank-in-ai-answers</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/geo-and-aeo-how-local-businesses-rank-in-ai-answers" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai" />
     <image:image>
@@ -2623,7 +2663,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/ai-agent-security-prompt-injection-customer-data</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-security-prompt-injection-customer-data" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan" />
     <image:image>
@@ -2633,7 +2673,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/vibe-coding-for-business-when-enough-when-dangerous</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/vibe-coding-for-business-when-enough-when-dangerous" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya" />
     <image:image>
@@ -2643,7 +2683,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/whatsapp-business-app-vs-api-for-business</loc>
     <lastmod>2026-10-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/whatsapp-business-app-vs-api-for-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/whatsapp-business-app-vs-api-untuk-bisnis" />
     <image:image>
@@ -2653,7 +2693,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/mcp-model-context-protocol-for-business-owners</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/mcp-model-context-protocol-for-business-owners" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis" />
     <image:image>
@@ -2663,7 +2703,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/ai-agent-vs-chatbot-difference-for-business</loc>
     <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-vs-chatbot-difference-for-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis" />
     <image:image>
@@ -2673,7 +2713,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/local-seo-guide-for-bsd-and-south-tangerang-businesses</loc>
     <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/local-seo-guide-for-bsd-and-south-tangerang-businesses" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps" />
     <image:image>
@@ -2683,7 +2723,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/high-converting-landing-page-checklist-for-service-businesses</loc>
     <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/high-converting-landing-page-checklist-for-service-businesses" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa" />
     <image:image>
@@ -2693,7 +2733,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/whatsapp-ai-automation-for-clinics-and-fnb-workflows</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/whatsapp-ai-automation-for-clinics-and-fnb-workflows" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja" />
     <image:image>
@@ -2703,7 +2743,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/how-much-does-a-business-website-cost-pricing-guide</loc>
     <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/how-much-does-a-business-website-cost-pricing-guide" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga" />
     <image:image>
@@ -2713,7 +2753,7 @@
   <url>
     <loc>https://www.chestaa.com/en/blog/why-slow-landing-pages-waste-ad-spend</loc>
     <lastmod>2026-10-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/why-slow-landing-pages-waste-ad-spend" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
     <image:image>

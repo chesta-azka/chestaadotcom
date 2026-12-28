@@ -241,8 +241,8 @@ export default function CaseStudiesPage() {
     : PROBLEM_READING_PRINCIPLES_ID;
 
   const pageTitle = isEn
-    ? 'Sample Case Studies & System Architecture | CHESTAADOTCOM'
-    : 'Studi Kasus Contoh & Arsitektur Sistem | CHESTAADOTCOM';
+    ? 'Sample Case Studies & System Architecture | chestaadotcom'
+    : 'Studi Kasus Contoh & Arsitektur Sistem | chestaadotcom';
   const pageDescription = isEn
     ? 'Sample case studies that show how we analyze problems, make decisions, and weigh trade-offs. Our real project experience is on the About and Projects pages.'
     : 'Contoh studi kasus yang memperlihatkan cara kami menganalisis masalah, mengambil keputusan, dan menimbang kompromi. Pengalaman proyek nyata kami ada di halaman Tentang dan Proyek.';

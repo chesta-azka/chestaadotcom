@@ -171,7 +171,7 @@ const h3Matches = [...html.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/gi)].map((m) =>
 );
 
 console.log('======================================================================');
-console.log(' CHESTAADOTCOM — /id BUNDLE, REQUESTS, DOM, HEADINGS & CLS REPORT');
+console.log(' chestaadotcom — /id BUNDLE, REQUESTS, DOM, HEADINGS & CLS REPORT');
 console.log('======================================================================');
 console.table(rows);
 console.log(`Total Requests on /id:     ${totalRequests} (target <= 14)`);

@@ -19,11 +19,13 @@ import {
   FAQAccordion,
 } from '../components/ui/DesignSystem';
 import TrustStrip from '../components/atoms/TrustStrip';
+import CommercialProofAndDiagram from '../components/seo/CommercialProofAndDiagram';
+import TechnicalFactSheet from '../components/molecules/TechnicalFactSheet';
+import QuickScanJumpBar from '../components/molecules/QuickScanJumpBar';
 import { WhatsAppAuditConfigurator } from '../components/organisms/WhatsAppAuditConfigurator';
-import {
-  DesktopWhatsAppBridge,
+import WhatsAppDesktopBridge, {
   isDesktopViewport,
-} from '../components/molecules/DesktopWhatsAppBridge';
+} from '../components/molecules/WhatsAppDesktopBridge';
 import { AUDIT_FAQ_CAPSULES } from '../data/faq';
 import { useLocale } from '../hooks/useLocale';
 import { buildWhatsAppLink, getWhatsAppCtaLabel } from '../lib/whatsapp';
@@ -54,8 +56,8 @@ export default function FreeAuditPage() {
   const heroSummaryText = useMemo(
     () =>
       isEn
-        ? 'Hello CHESTAADOTCOM team, our company would like to schedule a Free 30-Minute Workflow Audit (Tailored to Business Scale).'
-        : 'Halo tim CHESTAADOTCOM, perusahaan kami ingin menjadwalkan Audit Gratis 30 Menit untuk mendiskusikan kebutuhan sistem B2B (Solusi Terukur Sesuai Skala Bisnis).',
+        ? 'Hello chestaadotcom team, our company would like to schedule a Free 30-Minute Workflow Audit (Tailored to Business Scale).'
+        : 'Halo tim chestaadotcom, perusahaan kami ingin menjadwalkan Audit Gratis 30 Menit untuk mendiskusikan kebutuhan sistem B2B (Solusi Terukur Sesuai Skala Bisnis).',
     [isEn]
   );
 
@@ -176,6 +178,15 @@ export default function FreeAuditPage() {
     [isEn]
   );
 
+  const pageTitle = t(
+    'Audit Gratis 30 Menit Alur Kerja & Otomasi B2B | chestaadotcom',
+    'Free 30-Minute B2B Workflow & AI Audit | chestaadotcom'
+  );
+  const pageDescription = t(
+    'Jadwalkan audit gratis 30 menit bersama Co-Founder chestaadotcom untuk arsitektur web <2 detik, Internal AI HITL, dan otomasi workflow B2B di Tangsel.',
+    'Book a free 30-minute workflow audit with chestaadotcom co-founders for sub-2s websites, HITL Internal AI, and B2B automation in South Tangerang.'
+  );
+
   const schemaGraph = useMemo(() => {
     const homeUrl = isEn ? 'https://www.chestaa.com/en' : 'https://www.chestaa.com/id';
     const serviceName = isEn
@@ -186,6 +197,22 @@ export default function FreeAuditPage() {
       '@context': 'https://schema.org',
       '@graph': [
         {
+          '@type': 'WebPage',
+          '@id': `${canonicalUrl}#webpage`,
+          url: canonicalUrl,
+          name: pageTitle,
+          description: pageDescription,
+          inLanguage: isEn ? 'en' : 'id-ID',
+          dateModified: '2026-12-24',
+          isPartOf: { '@id': 'https://www.chestaa.com/#website' },
+          publisher: { '@id': 'https://www.chestaa.com/#organization' },
+          about: { '@id': `${canonicalUrl}#service` },
+          speakable: {
+            '@type': 'SpeakableSpecification',
+            cssSelector: ['.aeo-answer-capsule', 'h1'],
+          },
+        },
+        {
           '@type': 'Service',
           '@id': `${canonicalUrl}#service`,
           name: serviceName,
@@ -193,13 +220,13 @@ export default function FreeAuditPage() {
             ? 'B2B Technology Architecture & Workflow Audit'
             : 'Audit Arsitektur Web, Internal AI & Otomasi Workflow B2B',
           description: isEn
-            ? 'Free 30-minute diagnostic consultation with CHESTAADOTCOM co-founders Chesta Azka and Zeeshan covering sub-2-second B2B websites, HITL Internal AI guardrails, custom software, and workflow automation.'
-            : 'Sesi audit diagnostik gratis 30 menit bersama co-founder CHESTAADOTCOM (Chesta Azka dan Zeeshan) mencakup arsitektur web <2 detik, Internal AI dengan guardrails HITL, software custom, dan otomasi workflow.',
+            ? 'Free 30-minute diagnostic consultation with chestaadotcom co-founders Chesta Azka and Zeeshan covering sub-2-second B2B websites, HITL Internal AI guardrails, custom software, and workflow automation.'
+            : 'Sesi audit diagnostik gratis 30 menit bersama co-founder chestaadotcom (Chesta Azka dan Zeeshan) mencakup arsitektur web <2 detik, Internal AI dengan guardrails HITL, software custom, dan otomasi workflow.',
           url: canonicalUrl,
           provider: {
             '@type': 'Organization',
             '@id': 'https://www.chestaa.com/#organization',
-            name: 'CHESTAADOTCOM',
+            name: 'chestaadotcom',
             url: 'https://www.chestaa.com',
             email: 'chestacode@gmail.com',
             telephone: '+62-821-2544-7232',
@@ -259,19 +286,35 @@ export default function FreeAuditPage() {
         },
       ],
     };
-  }, [canonicalUrl, faqs, isEn]);
+  }, [canonicalUrl, faqs, isEn, pageTitle, pageDescription]);
+
+  const jumpItems = isEn
+    ? [
+        { id: 'ringkasan-fakta', label: 'Fact sheet' },
+        { id: 'masalah-solusi', label: 'Takeaways' },
+        { id: 'alur-kerja', label: 'How it works' },
+        { id: 'susun-ringkasan', label: 'Configure brief' },
+        { id: 'bukti-proyek', label: 'Real proof' },
+        { id: 'faq', label: 'FAQ' },
+      ]
+    : [
+        { id: 'ringkasan-fakta', label: 'Lembar fakta' },
+        { id: 'masalah-solusi', label: 'Manfaat audit' },
+        { id: 'alur-kerja', label: 'Alur kerja' },
+        { id: 'susun-ringkasan', label: 'Susun ringkasan' },
+        { id: 'bukti-proyek', label: 'Bukti proyek' },
+        { id: 'faq', label: 'FAQ' },
+      ];
+
+  const auditCapsuleText = isEn
+    ? 'During this 30-minute free audit, chestaadotcom co-founders Chesta Azka and Zeeshan review your team workflow, identify automation or sub-2s mobile web gaps, and scope a Tailored to Business Scale blueprint with zero obligation.'
+    : 'Dalam sesi audit gratis 30 menit ini, co-founder chestaadotcom Chesta Azka dan Zeeshan membedah hambatan alur kerja tim Anda, mengevaluasi kelayakan website <2 detik atau Internal AI, lalu menyusun peta Solusi Terukur Sesuai Skala Bisnis tanpa ikatan.';
 
   return (
     <PageShell>
       <SEO
-        title={t(
-          'Audit Gratis 30 Menit Alur Kerja & Otomasi B2B | CHESTAADOTCOM',
-          'Free 30-Minute B2B Workflow & AI Audit | CHESTAADOTCOM'
-        )}
-        description={t(
-          'Jadwalkan audit gratis 30 menit bersama Co-Founder CHESTAADOTCOM untuk arsitektur web <2 detik, Internal AI HITL, dan otomasi workflow B2B di Tangsel.',
-          'Book a free 30-minute workflow audit with CHESTAADOTCOM co-founders for sub-2s websites, HITL Internal AI, and B2B automation in South Tangerang.'
-        )}
+        title={pageTitle}
+        description={pageDescription}
         path={isEn ? '/en/free-audit' : '/id/audit-gratis'}
         schemas={[schemaGraph]}
         breadcrumbs={[
@@ -284,7 +327,7 @@ export default function FreeAuditPage() {
       />
 
       {/* HERO */}
-      <Section className="pt-32 pb-16 md:pt-40 md:pb-24 border-b border-[var(--line)] bg-gradient-to-b from-[#F4F0FF]/80 via-[#F8F6FE] to-[#FFFFFF]">
+      <Section className="pt-32 pb-16 md:pt-40 md:pb-20 border-b border-[var(--line)] bg-gradient-to-b from-[#F4F0FF]/80 via-[#F8F6FE] to-[#FFFFFF]">
         <Container className="max-w-4xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EFEAFB] border border-[#6A3FD0]/20 text-[12px] font-mono uppercase tracking-[0.12em] text-[#5B32B8] mb-6">
             <Clock className="w-3.5 h-3.5" />
@@ -303,12 +346,24 @@ export default function FreeAuditPage() {
             )}
           </Headline>
 
-          <Subheadline className="mb-9 max-w-2xl text-[18px] md:text-[20px] leading-[1.6] text-[var(--ink-muted)]">
+          <Subheadline className="mb-6 max-w-2xl text-[18px] md:text-[20px] leading-[1.6] text-[var(--ink-muted)]">
             {t(
               'Diskusikan hambatan operasional tim Anda langsung bersama pendiri kami. Dapatkan rancangan sistem Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit.',
               'Discuss your team’s operational bottlenecks directly with our co-founders. Receive a Tailored to Business Scale blueprint scoped after your free 30-minute audit.'
             )}
           </Subheadline>
+
+          <div
+            data-aeo-capsule="true"
+            className="aeo-answer-capsule mb-8 p-5 rounded-[20px] bg-[#FFFFFF] border border-[rgba(91,60,196,0.18)] border-l-4 border-l-[#6A3FD0] shadow-[0_6px_20px_-8px_rgba(106,63,208,0.08)]"
+          >
+            <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold mb-1.5">
+              {isEn ? 'QUICK SUMMARY' : 'RINGKASAN SINGKAT'}
+            </p>
+            <p className="text-[15px] md:text-[16px] font-medium text-[#17122B] leading-[1.65]">
+              {auditCapsuleText}
+            </p>
+          </div>
 
           <div className="flex flex-wrap items-center gap-4">
             <a
@@ -330,6 +385,22 @@ export default function FreeAuditPage() {
               {t('Susun ringkasan B2B 1 menit', 'Configure 1-minute B2B brief')}
             </a>
           </div>
+
+          <p className="mt-4 text-[12.5px] text-[#5B5675] font-medium">
+            {isEn
+              ? 'Directly connected to Co-Founders Chesta Azka & Zeeshan · No sales team · No contract obligation'
+              : 'Langsung terhubung dengan Co-Founder Chesta Azka & Zeeshan · Tanpa tenaga sales · Tanpa ikatan kontrak'}
+          </p>
+        </Container>
+      </Section>
+
+      {/* Static Quick-Scan Jump Bar */}
+      <QuickScanJumpBar locale={locale} items={jumpItems} />
+
+      {/* Semantic Technical & Commercial Fact Sheet */}
+      <Section className="py-8 border-b border-[var(--line)] bg-[#FFFFFF]">
+        <Container className="max-w-5xl">
+          <TechnicalFactSheet locale={locale} />
         </Container>
       </Section>
 
@@ -337,7 +408,7 @@ export default function FreeAuditPage() {
       <TrustStrip locale={locale} />
 
       {/* YANG PERUSAHAAN ANDA DAPAT & COCOK UNTUK */}
-      <Section className="py-16 md:py-24 border-b border-[var(--line)]">
+      <Section id="masalah-solusi" className="py-16 md:py-24 border-b border-[var(--line)] scroll-mt-24">
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <div className="lg:col-span-7">
@@ -419,7 +490,7 @@ export default function FreeAuditPage() {
       </Section>
 
       {/* CARA KERJA AUDIT & SIAPKAN INI */}
-      <Section className="py-16 md:py-24 bg-[#F8F6FE] border-b border-[var(--line)]">
+      <Section id="alur-kerja" className="py-16 md:py-24 bg-[#F8F6FE] border-b border-[var(--line)] scroll-mt-24">
         <Container>
           <div className="mb-12 max-w-2xl">
             <Eyebrow className="mb-3">
@@ -503,6 +574,28 @@ export default function FreeAuditPage() {
         </Container>
       </Section>
 
+      {/* BUKTI PROYEK NYATA & DIAGRAM ARSITEKTUR */}
+      <Section id="bukti-proyek" className="py-16 md:py-20 bg-[#FFFFFF] border-b border-[var(--line)] scroll-mt-24">
+        <Container className="max-w-5xl">
+          <CommercialProofAndDiagram
+            variant="workflow-automation"
+            locale={locale}
+            showProofCards
+          />
+        </Container>
+      </Section>
+
+      {/* BUKTI PROYEK NYATA & DIAGRAM ARSITEKTUR */}
+      <Section id="bukti-proyek" className="py-16 md:py-20 bg-[#FFFFFF] border-b border-[var(--line)] scroll-mt-24">
+        <Container className="max-w-5xl">
+          <CommercialProofAndDiagram
+            variant="workflow-automation"
+            locale={locale}
+            showProofCards
+          />
+        </Container>
+      </Section>
+
       {/* CO-FOUNDER TRUST STRIP */}
       <Section className="py-16 md:py-20 bg-[#F8F6FE] border-b border-[var(--line)]">
         <Container className="max-w-4xl">
@@ -519,8 +612,8 @@ export default function FreeAuditPage() {
               </h3>
               <p className="text-[15px] text-[var(--ink-muted)] leading-relaxed">
                 {t(
-                  'Di CHESTAADOTCOM, pendiri yang berdiskusi dengan perusahaan Anda pada sesi audit adalah praktisi yang sama yang merancang arsitektur, guardrails AI, dan mengawal implementasinya—terbukti melalui studi kasus Rumah Tropis serta tiga sistem berlabel Proyek nyata · klien dirahasiakan.',
-                  'At CHESTAADOTCOM, the co-founders you meet during the audit are the exact builders designing your web architecture, AI guardrails, and operational software—backed by our Rumah Tropis case study and three systems labeled Real project · client kept confidential.'
+                  'Di chestaadotcom, pendiri yang berdiskusi dengan perusahaan Anda pada sesi audit adalah praktisi yang sama yang merancang arsitektur, guardrails AI, dan mengawal implementasinya—terbukti melalui studi kasus Rumah Tropis serta tiga sistem berlabel Proyek nyata · klien dirahasiakan.',
+                  'At chestaadotcom, the co-founders you meet during the audit are the exact builders designing your web architecture, AI guardrails, and operational software—backed by our Rumah Tropis case study and three systems labeled Real project · client kept confidential.'
                 )}
               </p>
               <div className="pt-2 flex flex-wrap items-center gap-5">
@@ -589,7 +682,7 @@ export default function FreeAuditPage() {
       </Section>
 
       {/* FAQ */}
-      <Section className="py-16 md:py-24">
+      <Section id="faq" className="py-16 md:py-24 scroll-mt-24">
         <Container className="max-w-3xl">
           <div className="mb-10">
             <Eyebrow className="mb-3">{t('PERTANYAAN UMUM', 'FAQ')}</Eyebrow>
@@ -606,13 +699,13 @@ export default function FreeAuditPage() {
         </Container>
       </Section>
 
-      <DesktopWhatsAppBridge
+      <WhatsAppDesktopBridge
         isOpen={heroBridgeOpen}
         onClose={() => setHeroBridgeOpen(false)}
         waUrl={heroWaUrl}
-        summaryText={heroSummaryText}
+        briefSummary={heroSummaryText}
         locale={locale}
-        onLaunchWeb={() =>
+        onOpenWhatsApp={() =>
           trackWaClick({
             page: canonicalUrl,
             locale,

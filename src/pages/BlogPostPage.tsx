@@ -53,6 +53,7 @@ import LocationGeoFaqSection, {
 import { buildWhatsAppLink, getWhatsAppCtaLabel } from '../lib/whatsapp';
 import { trackWaClick } from '../lib/analytics';
 import { parseLocalizedPath, toLocalizedHref } from '../lib/i18n';
+import { getServicePath, resolveCanonicalServiceSlug } from '../data/service-slugs';
 
 interface TocItem {
   id: string;
@@ -611,8 +612,8 @@ export default function BlogPostPage() {
 
   const shareWhatsAppUrl = `https://wa.me/?text=${encodeURIComponent(
     isEn
-      ? `${post.title} — Read on CHESTAADOTCOM: ${canonicalUrl}`
-      : `${post.title} — Baca di CHESTAADOTCOM: ${canonicalUrl}`
+      ? `${post.title} — Read on chestaadotcom: ${canonicalUrl}`
+      : `${post.title} — Baca di chestaadotcom: ${canonicalUrl}`
   )}`;
 
   const consultWaUrl = buildWhatsAppLink(
@@ -643,10 +644,11 @@ export default function BlogPostPage() {
     new Set([post.primaryKeyword, ...post.tags].filter((k): k is string => Boolean(k)))
   );
 
-  const ecosystemServicePath = post.links?.service
-    ? isEn
-      ? `/en/services/${post.links.service}`
-      : `/id/layanan/${post.links.service}`
+  const ecosystemServiceSlug = post.links?.service
+    ? resolveCanonicalServiceSlug(post.links.service)
+    : undefined;
+  const ecosystemServicePath = ecosystemServiceSlug
+    ? getServicePath(ecosystemServiceSlug, isEn ? 'en' : 'id')
     : toLocalizedHref(post.serviceLink.href, effectiveLocale, prefixMode);
 
   const ecosystemAreaSlug = post.links?.area || 'bsd-city';
@@ -728,7 +730,7 @@ export default function BlogPostPage() {
         publisher: {
           '@type': 'Organization',
           '@id': 'https://www.chestaa.com/#organization',
-          name: 'CHESTAADOTCOM',
+          name: 'chestaadotcom',
           url: 'https://www.chestaa.com',
         },
         isPartOf: {
@@ -1181,6 +1183,10 @@ export default function BlogPostPage() {
                         >
                           <div className="overflow-x-auto">
                             <table className="w-full text-left border-collapse min-w-[540px]">
+                              <caption className="sr-only">
+                                {block.caption ||
+                                  (isEn ? 'Structured comparison table' : 'Tabel perbandingan terstruktur')}
+                              </caption>
                               <thead>
                                 <tr className="bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)]">
                                   {block.headers.map((header, hIdx) => (
@@ -1200,18 +1206,24 @@ export default function BlogPostPage() {
                                     key={rIdx}
                                     className="hover:bg-[#F8F6FE]/60 transition-colors"
                                   >
-                                    {row.map((cell, cIdx) => (
-                                      <td
-                                        key={cIdx}
-                                        className={`px-4 py-3.5 align-top leading-[1.6] ${
-                                          cIdx === 0
-                                            ? 'font-semibold text-[#17122B]'
-                                            : 'text-[#3E3954]'
-                                        }`}
-                                      >
-                                        {renderInlineContent(cell)}
-                                      </td>
-                                    ))}
+                                    {row.map((cell, cIdx) =>
+                                      cIdx === 0 ? (
+                                        <th
+                                          key={cIdx}
+                                          scope="row"
+                                          className="px-4 py-3.5 align-top leading-[1.6] font-semibold text-[#17122B] text-left"
+                                        >
+                                          {renderInlineContent(cell)}
+                                        </th>
+                                      ) : (
+                                        <td
+                                          key={cIdx}
+                                          className="px-4 py-3.5 align-top leading-[1.6] text-[#3E3954]"
+                                        >
+                                          {renderInlineContent(cell)}
+                                        </td>
+                                      )
+                                    )}
                                   </tr>
                                 ))}
                               </tbody>
@@ -1438,8 +1450,8 @@ export default function BlogPostPage() {
                 <div className="space-y-1.5">
                   <Badge variant="tint">
                     {isEn
-                      ? 'RELATED CHESTAADOTCOM SERVICE'
-                      : 'LAYANAN TERKAIT CHESTAADOTCOM'}
+                      ? 'RELATED chestaadotcom SERVICE'
+                      : 'LAYANAN TERKAIT chestaadotcom'}
                   </Badge>
                   <h3 className="text-[19px] md:text-[21px] font-semibold text-[#17122B]">
                     {post.serviceLink.title}

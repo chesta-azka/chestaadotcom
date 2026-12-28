@@ -605,7 +605,7 @@ export const BLOG_POSTS_21_22_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Penerapan ini selaras dengan arsitektur yang kami dokumentasikan di [studi kasus dashboard operasional kafe](/id/studi-kasus/dashboard-operasional-kafe) dan pengembangan [software custom](/id/jasa/software-custom) untuk efisiensi bisnis lokal di kawasan [Pamulang dan sekitarnya](/id/area/pamulang).',
+        text: 'Penerapan ini selaras dengan arsitektur yang kami dokumentasikan di [studi kasus dashboard operasional kafe](/id/studi-kasus/dashboard-kafe) dan pengembangan [software custom](/id/jasa/software-custom) untuk efisiensi bisnis lokal di kawasan [Pamulang dan sekitarnya](/id/area/pamulang).',
       },
       {
         type: 'h2',
@@ -664,7 +664,7 @@ export const BLOG_POSTS_21_22_ID_RAW: RawBlogPostInput[] = [
     ],
     serviceLink: {
       slug: 'ai-agent',
-      title: 'Integrasikan Tool Use & Database Bisnismu Bersama Tim CHESTAADOTCOM',
+      title: 'Integrasikan Tool Use & Database Bisnismu Bersama Tim chestaadotcom',
       description:
         'Kami membangun sambungan API aman dari WhatsApp dan aplikasi web ke sistem inventaris, kasir, atau kalender bisnismu dengan standar keamanan enterprise.',
       href: '/id/jasa/ai-agent',

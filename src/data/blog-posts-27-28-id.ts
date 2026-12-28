@@ -12,7 +12,7 @@ export const BLOG_POSTS_27_28_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'website-dan-performa',
     title: 'Landing Page untuk Iklan Meta dan Google: Struktur yang Mengubah Klik Jadi Chat',
-    seoTitle: 'Landing Page Iklan Meta & Google Konversi | CHESTAADOTCOM',
+    seoTitle: 'Landing Page Iklan Meta & Google Konversi | chestaadotcom',
     excerpt:
       'Panduan menyusun struktur landing page khusus iklan Meta Ads dan Google Ads: keselarasan janji iklan, anatomi layar pertama di HP, bukti nyata, dan skenario klinik gigi di BSD.',
     metaDescription:
@@ -58,7 +58,7 @@ export const BLOG_POSTS_27_28_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Namun begitu halaman website terbuka, yang muncul justru halaman depan profil perusahaan umum berisi sejarah berdirinya klinik, daftar dua puluh poli spesialis dari bedah mulut hingga kawat gigi dewasa, serta formulir pendaftaran rumit yang meminta sepuluh kolom data. Karena tidak menemukan informasi paket scaling anak yang tadi dijanjikan di iklan, ia menutup halaman tersebut dalam lima detik. Sebagaimana telah kami bahas pada panduan utama tentang [kenapa landing page lambat bisa bikin iklan boncos](/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos), kegagalan di detik-detik awal ini membuat biaya per akuisisi pelanggan melambung tinggi.',
+        text: 'Namun begitu halaman website terbuka, yang muncul justru halaman depan profil perusahaan umum berisi sejarah berdirinya klinik, daftar dua puluh poli spesialis dari bedah mulut hingga kawat gigi dewasa, serta formulir pendaftaran rumit yang meminta sepuluh kolom data. Karena tidak menemukan informasi paket scaling anak yang tadi dijanjikan di iklan, ia menutup halaman tersebut dalam lima detik. Sebagaimana telah kami bahas pada panduan utama tentang [kenapa landing page lambat bisa menguras anggaran iklan](/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos), kegagalan di detik-detik awal ini membuat biaya per akuisisi pelanggan melambung tinggi.',
       },
       {
         type: 'paragraph',
@@ -272,9 +272,9 @@ export const BLOG_POSTS_27_28_ID_RAW: RawBlogPostInput[] = [
     ],
     serviceLink: {
       slug: 'pembuatan-website',
-      title: 'Bangun Landing Page Iklan Cepat & Terukur Bersama CHESTAADOTCOM',
+      title: 'Bangun Landing Page Iklan Cepat & Terukur Bersama chestaadotcom',
       description:
-        'Kami merancang dan membangun landing page khusus kampanye Meta Ads & Google Ads dengan struktur konversi rapi, cepat di jaringan seluler, mulai Rp1.200.000.',
+        'Kami merancang dan membangun landing page khusus kampanye Meta Ads & Google Ads dengan struktur konversi rapi, cepat di jaringan seluler, sesuai skala bisnis.',
       href: '/id/jasa/pembuatan-website',
       label: 'Konsultasi Landing Page Iklan',
     },
@@ -327,7 +327,7 @@ export const BLOG_POSTS_27_28_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'website-dan-performa',
     title: 'Core Web Vitals untuk Pemilik Bisnis: Arti LCP, INP, dan CLS dalam Bahasa Manusia',
-    seoTitle: 'Core Web Vitals Bisnis: Arti LCP, INP, CLS | CHESTAADOTCOM',
+    seoTitle: 'Core Web Vitals Bisnis: Arti LCP, INP, CLS | chestaadotcom',
     excerpt:
       'Penjelasan sederhana Core Web Vitals (LCP, INP, CLS) untuk pemilik bisnis: dampak nyata terhadap penjualan dan iklan, cara cek mandiri di PageSpeed Insights, dan skenario showroom di Tangerang Selatan.',
     metaDescription:
@@ -373,7 +373,7 @@ export const BLOG_POSTS_27_28_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Selama bertahun-tahun, pemilik usaha kesulitan mengukur "kenyamanan toko digital" ini secara objektif. Pengembang sering berkata bahwa websitenya sudah cepat ketika dibuka di laptop kantor yang memakai Wi-Fi serat optik kencang, padahal pelanggan di lapangan membukanya menggunakan ponsel Android kelas menengah dengan sinyal seluler yang tidak stabil. Sebagaimana telah kami kupas pada artikel pilar tentang [kenapa landing page lambat bisa bikin iklan boncos](/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos), ketimpangan pengalaman ini sering menjadi penyebab tersembunyi turunnya omzet.',
+        text: 'Selama bertahun-tahun, pemilik usaha kesulitan mengukur "kenyamanan toko digital" ini secara objektif. Pengembang sering berkata bahwa websitenya sudah cepat ketika dibuka di laptop kantor yang memakai Wi-Fi serat optik kencang, padahal pelanggan di lapangan membukanya menggunakan ponsel Android kelas menengah dengan sinyal seluler yang tidak stabil. Sebagaimana telah kami kupas pada artikel pilar tentang [kenapa landing page lambat bisa menguras anggaran iklan](/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos), ketimpangan pengalaman ini sering menjadi penyebab tersembunyi turunnya omzet.',
       },
       {
         type: 'paragraph',
@@ -524,7 +524,7 @@ export const BLOG_POSTS_27_28_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Pendekatan rekayasa yang mengutamakan kecepatan nyata seperti ini juga menjadi standar baku pada contoh proyek kami, yang dapat kamu pelajari di [studi kasus perombakan arsitektur chestaa.com v2](/id/studi-kasus/chestaa-v2-architecture) serta layanan [jasa pembuatan website di Tangerang Selatan](/id/jasa/pembuatan-website/tangerang-selatan).',
+        text: 'Pendekatan rekayasa yang mengutamakan kecepatan nyata seperti ini juga menjadi standar baku pada contoh proyek kami, yang dapat kamu pelajari di [studi kasus perombakan arsitektur chestaa.com v2](/id/studi-kasus/chestaa-v2) serta layanan [jasa pembuatan website di Tangerang Selatan](/id/jasa/pembuatan-website/tangerang-selatan).',
       },
       {
         type: 'h2',
@@ -592,7 +592,7 @@ export const BLOG_POSTS_27_28_ID_RAW: RawBlogPostInput[] = [
           'Simulasi Seluler di PageSpeed Insights sengaja membatasi kecepatan prosesor hingga 4 kali lebih lambat dan mensimulasikan koneksi jaringan 4G seluler untuk meniru kondisi ponsel rata-rata pengguna di lapangan, sedangkan tab Desktop mensimulasikan komputer kencang dengan koneksi kabel stabil.',
       },
       {
-        question: 'Apakah skor PageSpeed harus selalu mencapai angka bulat 100 agar iklan tidak boncos?',
+        question: 'Apakah skor PageSpeed harus selalu mencapai angka bulat 100 agar iklan tetap efisien?',
         answer:
           'Tidak harus bulat 100. Yang paling krusial bagi konversi bisnis adalah memastikan ketiga indikator Core Web Vitals berada di zona hijau (LCP di bawah 2,5 detik, INP di bawah 200 milidetik, dan CLS di bawah 0,1) serta halaman terasa instan saat dibuka di ponsel nyata.',
       },

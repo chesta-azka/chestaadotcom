@@ -13,9 +13,9 @@ export const BLOG_POSTS_68_EN_RAW: RawBlogPostInput[] = [
     datePublished: '2026-12-02',
     dateModified: '2026-12-02',
     coverIdea:
-      'A staged system investment diagram for local businesses in South Tangerang starting from a fast mobile website from Rp1,200,000, expanding into a WhatsApp AI agent, workflow automation, and custom software with 100% client ownership of domain and data.',
+      'A staged system investment diagram for local businesses in South Tangerang starting from a fast mobile website from a tailored starter scope, expanding into a WhatsApp AI agent, workflow automation, and custom software with 100% client ownership of domain and data.',
     keyPoints: [
-      'Local businesses in South Tangerang do not need to buy a massive system package upfront; the healthiest path is fixing your digital front door first with a fast mobile website starting from Rp1,200,000 that Google and AI assistants can read, then adding AI agents or workflow automation once chat and transaction volumes demand it.',
+      'Local businesses in South Tangerang do not need to buy a massive system package upfront; the healthiest path is fixing your digital front door first with a fast mobile website scoped transparently as Tailored to Business Scale that Google and AI assistants can read, then adding AI agents or workflow automation once chat and transaction volumes demand it.',
       'Many business owners end up frustrated with distant vendors or multi-layered agencies because communication gets stuck across intermediaries, revisions drag on, and domain or hosting access is held hostage by the vendor.',
       'At chestaadotcom, based in BSD, South Tangerang, you speak directly with both equal co-founders (Chesta Azka and Zeeshan), start with a free 30-minute audit session, receive transparent pricing without upfront discount gimmicks (smaller budgets are handled by narrowing feature scope), and retain 100% ownership of your domain, hosting, and data.',
     ],
@@ -47,17 +47,17 @@ export const BLOG_POSTS_68_EN_RAW: RawBlogPostInput[] = [
       },
     ],
     links: {
-      service: '/en/services/web-development',
-      area: '/en/areas/south-tangerang',
+      service: '/en/services/website-development',
+      area: '/en/areas/tangerang-selatan',
       posts: [
         '/en/blog/business-website-pricing-1-million-vs-10-million-rupiah',
         '/en/blog/seo-geo-aeo-strategy-for-local-businesses',
       ],
     },
     excerpt:
-      'How businesses in BSD, Bintaro, Alam Sutera, and Pamulang choose fast websites from Rp1.2M, WhatsApp AI agents, and workflow automation with full ownership.',
+      'How businesses in BSD, Bintaro, Alam Sutera, and Pamulang choose tailored fast websites, WhatsApp AI agents, and workflow automation with full client ownership.',
     metaDescription:
-      'How businesses in BSD, Bintaro, Alam Sutera, and Pamulang choose fast websites from Rp1.2M, WhatsApp AI agents, and workflow automation with full ownership.',
+      'How businesses in BSD, Bintaro, Alam Sutera, and Pamulang choose tailored fast websites, WhatsApp AI agents, and workflow automation with full client ownership.',
     category: 'Costs & Vendor Guide',
     categorySlug: 'biaya-dan-memilih-vendor',
     tags: [
@@ -76,15 +76,15 @@ export const BLOG_POSTS_68_EN_RAW: RawBlogPostInput[] = [
     coverImageKey: 'cover-68-web-ai-automation-tangsel',
     cover: SITE_IMAGES.clusterCostVendor.src,
     coverAlt:
-      'Diagram of staged web development from Rp1.2M, WhatsApp AI agents, and business automation in South Tangerang',
+      'Diagram of staged web development, WhatsApp AI agents, and business workflow automation in South Tangerang',
     beforeIntroSnapshot:
-      'Business owners across South Tangerang frequently struggle to decide the right order for their technology investments: whether to build a proper website first, deploy an AI agent to answer late-night WhatsApp inquiries, or immediately commission custom operational software, while most vendor quotes obscure exact scope and asset ownership. The safest sequence for companies operating in [South Tangerang and nearby corridors](/en/areas/south-tangerang) always starts with fixing your digital front door through [fast mobile business web development services](/en/areas/south-tangerang) on a measured budget, ensuring every rupiah you spend directly drives qualified inquiries or saves staff hours.',
+      'Business owners across South Tangerang frequently struggle to decide the right order for their technology investments: whether to build a proper website first, deploy an AI agent to answer late-night WhatsApp inquiries, or immediately commission custom operational software, while most vendor quotes obscure exact scope and asset ownership. The safest sequence for companies operating in [South Tangerang and nearby corridors](/en/areas/tangerang-selatan) always starts with fixing your digital front door through [fast mobile business web development services](/en/services/website-development) on a measured budget, ensuring every rupiah you spend directly drives qualified inquiries or saves staff hours.',
     content: [
       {
         type: 'ul',
         title: 'Key takeaways',
         items: [
-          'Local businesses in South Tangerang do not need to buy a massive system package upfront; the healthiest path is fixing your digital front door first with a fast mobile website starting from Rp1,200,000 that Google and AI assistants can read, then adding AI agents or workflow automation once chat and transaction volumes demand it.',
+          'Local businesses in South Tangerang do not need to buy a massive system package upfront; the healthiest path is fixing your digital front door first with a fast mobile website scoped transparently as Tailored to Business Scale that Google and AI assistants can read, then adding AI agents or workflow automation once chat and transaction volumes demand it.',
           'Many business owners end up frustrated with distant vendors or multi-layered agencies because communication gets stuck across intermediaries, revisions drag on, and domain or hosting access is held hostage by the vendor.',
           'At chestaadotcom, based in BSD, South Tangerang, you speak directly with both equal co-founders (Chesta Azka and Zeeshan), start with a free 30-minute audit session, receive transparent pricing without upfront discount gimmicks (smaller budgets are handled by narrowing feature scope), and retain 100% ownership of your domain, hosting, and data.',
         ],
@@ -116,20 +116,20 @@ export const BLOG_POSTS_68_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'when-is-a-rp1200000-website-enough-for-a-south-tangerang-business-and-when-do-you-need-ai-or-custom-software',
-        text: 'When is a Rp1,200,000 website enough for a South Tangerang business, and when do you need AI or custom software?',
+        id: 'when-is-a-nilai terukur-website-enough-for-a-south-tangerang-business-and-when-do-you-need-ai-or-custom-software',
+        text: 'When is a a tailored starter scope website enough for a South Tangerang business, and when do you need AI or custom software?',
       },
       {
         type: 'paragraph',
-        text: 'A South Tangerang business only needs a website starting from Rp1,200,000 when the immediate priority is presenting clear service profiles, starting prices, and capturing leads from Google or ads. Adding a WhatsApp AI agent, workflow automation, or custom software becomes necessary only when daily chat volume, admin billing, or multi-branch stock tracking outgrows manual handling.',
+        text: 'A South Tangerang business only needs a website scoped transparently as Tailored to Business Scale when the immediate priority is presenting clear service profiles, starting prices, and capturing leads from Google or ads. Adding a WhatsApp AI agent, workflow automation, or custom software becomes necessary only when daily chat volume, admin billing, or multi-branch stock tracking outgrows manual handling.',
       },
       {
         type: 'paragraph',
-        text: 'To avoid paying for features your staff will not touch, break your system roadmap into four clear stages. Stage one is deploying a fast website or landing page starting from Rp1,200,000 as your official entry point from Google Search, Google Maps, AI search engines, and ad campaigns.',
+        text: 'To avoid paying for features your staff will not touch, break your system roadmap into four clear stages. Stage one is deploying a fast website or landing page scoped transparently as Tailored to Business Scale as your official entry point from Google Search, Google Maps, AI search engines, and ad campaigns.',
       },
       {
         type: 'paragraph',
-        text: 'During stage one, your sole objective is making sure a mobile visitor understands within thirty seconds what you sell, which areas you cover, what your starting rates look like, and which WhatsApp button to tap. You can compare how project scopes scale in our breakdown of [business website pricing: Rp1 million vs tens of millions](/en/blog/business-website-pricing-1-million-vs-10-million-rupiah).',
+        text: 'During stage one, your sole objective is making sure a mobile visitor understands within thirty seconds what you sell, which areas you cover, what your starting rates look like, and which WhatsApp button to tap. You can compare how project scopes scale in our breakdown of [business website pricing: nilai terukur vs tens of millions](/en/blog/business-website-pricing-1-million-vs-10-million-rupiah).',
       },
       {
         type: 'paragraph',
@@ -161,7 +161,7 @@ export const BLOG_POSTS_68_EN_RAW: RawBlogPostInput[] = [
             'Website & Landing Page Development',
             'Too few serious inquiries from ads, Google, & Maps',
             'Early stage organizing service profile, offer, & starting prices',
-            'Starts from Rp1,200,000; domain & hosting 100% client-owned',
+            'Starts from a tailored starter scope; domain & hosting 100% client-owned',
           ],
           [
             'WhatsApp & Internal AI Agent',
@@ -202,7 +202,7 @@ export const BLOG_POSTS_68_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'When we work with clients through our [web and AI services in BSD](/en/areas/bsd), many businesses operate specialist clinics, professional firms, B2B supply companies, and commercial showrooms serving corporate buyers. Prospects in this corridor routinely compare three vendors side by side on their phones and expect a structured web profile with real project specs and prompt WhatsApp answers.',
+        text: 'When we work with clients through our [web and AI services in BSD](/en/areas/bsd-city), many businesses operate specialist clinics, professional firms, B2B supply companies, and commercial showrooms serving corporate buyers. Prospects in this corridor routinely compare three vendors side by side on their phones and expect a structured web profile with real project specs and prompt WhatsApp answers.',
       },
       {
         type: 'paragraph',
@@ -279,7 +279,7 @@ export const BLOG_POSTS_68_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Building your business system in phases lets the revenue and time saved from stage one fund stage two without straining monthly cash flow. The scenario below illustrates how a local service business in South Tangerang starts with a Rp1,200,000 website and progressively adds a WhatsApp AI agent and mobile daily reporting.',
+        text: 'Building your business system in phases lets the revenue and time saved from stage one fund stage two without straining monthly cash flow. The scenario below illustrates how a local service business in South Tangerang starts with a a tailored starter scope website and progressively adds a WhatsApp AI agent and mobile daily reporting.',
       },
       {
         type: 'paragraph',
@@ -287,7 +287,7 @@ export const BLOG_POSTS_68_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Instead, they started stage one by launching a fast mobile website starting from Rp1,200,000 that clearly listed therapy types, practitioner profiles, starting per-session rates, branch maps, and structured Q&A sections so local buyers on Google and AI assistants could find them easily. That website filtered basic price shoppers upfront so the front-desk admin only handled chats from patients ready to book.',
+        text: 'Instead, they started stage one by launching a fast mobile website scoped transparently as Tailored to Business Scale that clearly listed therapy types, practitioner profiles, starting per-session rates, branch maps, and structured Q&A sections so local buyers on Google and AI assistants could find them easily. That website filtered basic price shoppers upfront so the front-desk admin only handled chats from patients ready to book.',
       },
       {
         type: 'paragraph',
@@ -340,7 +340,7 @@ export const BLOG_POSTS_68_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Commercially, your starting point is clear from day one. Website and landing page development starts from Rp1,200,000, while our AI agent, workflow automation, and custom software services each list transparent starting prices on our Pricing page, with final figures determined after your free 30-minute audit.',
+        text: 'Commercially, your starting point is clear from day one. Website and landing page development is scoped transparently as Tailored to Business Scale, while our AI agent, workflow automation, and custom software services each list transparent starting prices on our Pricing page, with final figures determined after your free 30-minute audit.',
       },
       {
         type: 'paragraph',
@@ -354,8 +354,8 @@ export const BLOG_POSTS_68_EN_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Fast Mobile Web Development, WhatsApp AI Agents & Automation in South Tangerang',
       description:
-        'Build a fast mobile business website starting from Rp1,200,000 structured for Google and AI search engines, with a clear phased path into WhatsApp AI agents and custom operational software owned 100% by your company.',
-      href: '/en/services/web-development',
+        'Build a fast mobile business website scoped transparently as Tailored to Business Scale structured for Google and AI search engines, with a clear phased path into WhatsApp AI agents and custom operational software owned 100% by your company.',
+      href: '/en/services/website-development',
       label: 'Explore Web Development Services',
     },
     faq: [
@@ -375,7 +375,7 @@ export const BLOG_POSTS_68_EN_RAW: RawBlogPostInput[] = [
         question:
           'How does the payment structure work for website, AI agent, or custom software projects at chestaadotcom?',
         answer:
-          'Website development starts from Rp1,200,000, while AI agents, workflow automation, and custom software have transparent starting prices on our Pricing page with final pricing locked after a free 30-minute audit session. All projects use a two-step payment terms structure: 50% down payment before work begins and 50% final payment before handover.',
+          'Website development is scoped transparently as Tailored to Business Scale, while AI agents, workflow automation, and custom software have transparent starting prices on our Pricing page with final pricing locked after a free 30-minute audit session. All projects use a two-step payment terms structure: 50% down payment before work begins and 50% final payment before handover.',
       },
       {
         question:

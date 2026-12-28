@@ -41,7 +41,7 @@ export const BLOG_POSTS_39_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Pukul sebelas siang di meja operasional klinik, lembaga kursus, bengkel, atau distributor kamu di [Lebak Bulus](/area/lebak-bulus) dan Tangerang Selatan, admin baru saja mengirimkan daftar harga ke lima calon pelanggan di WhatsApp. Satu jam kemudian, dua puluh pesan baru masuk menanyakan jadwal dan alamat, sehingga kelima prospek tadi tenggelam ke bagian bawah layar dan terlupakan begitu saja. Menerapkan [layanan otomasi workflow](/layanan/otomasi-workflow) sebagai jembatan di belakang layar akan menghentikan kebocoran tindak lanjut (follow-up) sekaligus memangkas waktu staf yang habis untuk menyalin ulang data pesanan dari chat ke tabel rekap harian.',
+        text: 'Pukul sebelas siang di meja operasional klinik, lembaga kursus, bengkel, atau distributor kamu di [Lebak Bulus](/id/area/lebak-bulus) dan Tangerang Selatan, admin baru saja mengirimkan daftar harga ke lima calon pelanggan di WhatsApp. Satu jam kemudian, dua puluh pesan baru masuk menanyakan jadwal dan alamat, sehingga kelima prospek tadi tenggelam ke bagian bawah layar dan terlupakan begitu saja. Menerapkan [layanan otomasi workflow](/id/jasa/otomasi-workflow) sebagai jembatan di belakang layar akan menghentikan kebocoran tindak lanjut (follow-up) sekaligus memangkas waktu staf yang habis untuk menyalin ulang data pesanan dari chat ke tabel rekap harian.',
       },
       {
         type: 'ul',
@@ -165,7 +165,7 @@ export const BLOG_POSTS_39_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ketiga adalah pengingat jadwal kedatangan (H-1) untuk pelanggan yang sudah memesan slot klinik, kursus, atau servis bengkel agar kursi layananmu tidak kosong mendadak. Dan keempat, jika bisnis kamu juga menerima banyak pesan baru di luar jam kerja, kamu bisa menyambungkan alur rekap ini dengan panduan kami tentang [cara balas chat WhatsApp pelanggan otomatis tanpa terasa kaku](/blog/cara-balas-chat-whatsapp-pelanggan-otomatis) sehingga penanya malam hari langsung terlayani dan datanya sudah siap ditindaklanjuti admin keesokan paginya.',
+        text: 'Ketiga adalah pengingat jadwal kedatangan (H-1) untuk pelanggan yang sudah memesan slot klinik, kursus, atau servis bengkel agar kursi layananmu tidak kosong mendadak. Dan keempat, jika bisnis kamu juga menerima banyak pesan baru di luar jam kerja, kamu bisa menyambungkan alur rekap ini dengan panduan kami tentang [cara balas chat WhatsApp pelanggan otomatis tanpa terasa kaku](/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis) sehingga penanya malam hari langsung terlayani dan datanya sudah siap ditindaklanjuti admin keesokan paginya.',
       },
       {
         type: 'h2',
@@ -209,7 +209,7 @@ export const BLOG_POSTS_39_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ketika volume transaksi dan jumlah staf lapanganmu nantinya sudah tumbuh jauh lebih besar hingga tabel spreadsheet itu sendiri mulai terasa berat dibuka, barulah kamu bisa merencanakan tahap berikutnya dengan membaca panduan kami mengenai [tanda operasional bisnis sudah harus pindah dari spreadsheet ke software custom](/blog/pindah-dari-spreadsheet-ke-software-custom).',
+        text: 'Ketika volume transaksi dan jumlah staf lapanganmu nantinya sudah tumbuh jauh lebih besar hingga tabel spreadsheet itu sendiri mulai terasa berat dibuka, barulah kamu bisa merencanakan tahap berikutnya dengan membaca panduan kami mengenai [tanda operasional bisnis sudah harus pindah dari spreadsheet ke software custom](/id/blog/pindah-dari-spreadsheet-ke-software-custom).',
       },
       {
         type: 'h2',
@@ -272,7 +272,7 @@ export const BLOG_POSTS_39_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Untuk struktur harganya, pembuatan website di tempat kami dimulai dari Rp1.200.000, sedangkan layanan otomasi workflow, AI agent, dan software custom memiliki harga "mulai dari" yang tertera di halaman Harga kami. Angka finalnya selalu ditentukan setelah sesi audit gratis 30 menit bersama Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) dan Zeeshan (yang menangani operasional dan client success)—baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Untuk struktur harganya, pembuatan website di tempat kami disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan otomasi workflow, AI agent, dan software custom memiliki harga "mulai dari" yang tertera di halaman Harga kami. Angka finalnya selalu ditentukan setelah sesi audit gratis 30 menit bersama Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) dan Zeeshan (yang menangani operasional dan client success)—baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
@@ -323,7 +323,7 @@ export const BLOG_POSTS_39_ID_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'otomasi-workflow',
       title: 'Jasa Otomasi Workflow Bisnis & Integrasi Admin WhatsApp',
-      href: '/layanan/otomasi-workflow',
+      href: '/id/jasa/otomasi-workflow',
       label: 'Lihat Layanan Otomasi Workflow',
       description:
         'Hentikan kebocoran follow-up dan pangkas waktu copy-paste admin dengan otomasi workflow yang menghubungkan WhatsApp, form web, dan spreadsheet secara aman.',

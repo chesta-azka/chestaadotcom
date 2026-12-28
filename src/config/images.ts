@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * CENTRAL IMAGE CONFIGURATION — CHESTAADOTCOM
+ * CENTRAL IMAGE CONFIGURATION — chestaadotcom
  * ============================================================================
  * Visual System: White + Purple Apple-Minimal (#FFFFFF, #F8F6FE, #EFEAFB, #7C54E0)
  */
@@ -25,8 +25,8 @@ export const SITE_IMAGES: Record<string, SiteImageAsset> = {
   ogDefault: {
     key: 'ogDefault',
     src: '/images/og-default.svg',
-    alt: 'Ilustrasi layanan pembuatan website, AI agent, software custom, dan otomasi workflow CHESTAADOTCOM',
-    altEn: 'Illustration of website development, AI agent, custom software, and workflow automation by CHESTAADOTCOM',
+    alt: 'Ilustrasi layanan pembuatan website, AI agent, software custom, dan otomasi workflow chestaadotcom',
+    altEn: 'Illustration of website development, AI agent, custom software, and workflow automation by chestaadotcom',
     width: 1200,
     height: 630,
     aspectRatio: '1200:630',
@@ -792,8 +792,8 @@ export function getImageAsset(keyOrPath: string, locale: 'id' | 'en' = 'id'): Si
     src: keyOrPath || SITE_IMAGES.ogDefault.src,
     alt:
       locale === 'en'
-        ? 'Illustration of custom software and AI agent by CHESTAADOTCOM'
-        : 'Ilustrasi software custom dan AI agent CHESTAADOTCOM',
+        ? 'Illustration of custom software and AI agent by chestaadotcom'
+        : 'Ilustrasi software custom dan AI agent chestaadotcom',
     width: isBlogCover ? 1600 : 1200,
     height: isBlogCover ? 900 : 900,
     aspectRatio: isBlogCover ? '16:9' : '4:3',

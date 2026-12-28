@@ -41,7 +41,7 @@ export const BLOG_POSTS_42_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Sabtu siang di jalan raya antara [Bintaro](/area/bintaro), BSD, dan Lebak Bulus, kamu atau pengawas lapanganmu baru saja menghabiskan tiga jam mengukur ruangan rumah calon klien yang meminta survei gratis lewat media sosial. Tiga hari kemudian, saat kamu mengirimkan estimasi anggaran awal, pemilik rumah langsung tidak membalas chat lagi karena mengira biaya pembuatan kabinet custom setara dengan harga lemari jadi di toko ritel. Menyusun halaman studi kasus dan penyaring proyek melalui [layanan pembuatan website](/layanan/pembuatan-website) yang terarah akan memastikan timmu hanya turun survei ke lokasi calon klien yang anggaran dan wilayahnya benar-benar cocok.',
+        text: 'Sabtu siang di jalan raya antara [Bintaro](/id/area/bintaro), BSD, dan Lebak Bulus, kamu atau pengawas lapanganmu baru saja menghabiskan tiga jam mengukur ruangan rumah calon klien yang meminta survei gratis lewat media sosial. Tiga hari kemudian, saat kamu mengirimkan estimasi anggaran awal, pemilik rumah langsung tidak membalas chat lagi karena mengira biaya pembuatan kabinet custom setara dengan harga lemari jadi di toko ritel. Menyusun halaman studi kasus dan penyaring proyek melalui [layanan pembuatan website](/id/jasa/pembuatan-website) yang terarah akan memastikan timmu hanya turun survei ke lokasi calon klien yang anggaran dan wilayahnya benar-benar cocok.',
       },
       {
         type: 'ul',
@@ -49,7 +49,7 @@ export const BLOG_POSTS_42_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Mengunggah foto hasil render 3D atau foto proyek di Instagram memang mendatangkan banyak komentar "berapa per meter?", tetapi website portofolio yang dilengkapi penjelasan ruang lingkup kerja, area jangkauan survei, dan patokan biaya awal berfungsi menyaring peminat yang benar-benar siap membangun.',
           'Kesalahan paling umum pada website arsitek dan kontraktor adalah mengunggah puluhan foto beresolusi raksasa ditambah animasi berat sehingga halamannya gagal dimuat saat calon klien membukanya lewat jaringan HP.',
-          'Kamu bisa memulai dari website portofolio yang bersih dan cepat mulai Rp1.200.000 dengan formulir singkat sebelum chat WhatsApp (menanyakan lokasi proyek, luas perkiraan, dan rencana waktu pengerjaan) agar diskusi awal langsung terarah.',
+          'Kamu bisa memulai dari website portofolio yang bersih dan cepat sesuai skala bisnis dengan formulir singkat sebelum chat WhatsApp (menanyakan lokasi proyek, luas perkiraan, dan rencana waktu pengerjaan) agar diskusi awal langsung terarah.',
         ],
       },
       {
@@ -234,7 +234,7 @@ export const BLOG_POSTS_42_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika kamu ingin mempelajari langkah demi langkah cara mengoptimalkan profil peta dan halaman lokal secara lebih mendalam, kamu bisa membaca panduan lengkap kami mengenai [cara praktis menjalankan SEO lokal untuk bisnis di Tangerang Selatan](/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan).',
+        text: 'Jika kamu ingin mempelajari langkah demi langkah cara mengoptimalkan profil peta dan halaman lokal secara lebih mendalam, kamu bisa membaca panduan lengkap kami mengenai [cara praktis menjalankan SEO lokal untuk bisnis di Tangerang Selatan](/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan).',
       },
       {
         type: 'h2',
@@ -268,15 +268,15 @@ export const BLOG_POSTS_42_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Memulai pembuatan website portofolio sesuai anggaran dilakukan dengan membangun halaman utama dan tiga hingga lima halaman studi kasus proyek terbaik terlebih dahulu mulai dari Rp1.200.000. Setelah website tersebut mulai menyaring prospek yang serius ke WhatsApp, barulah fitur tambahan atau halaman proyek baru diperluas.',
+        text: 'Memulai pembuatan website portofolio sesuai anggaran dilakukan dengan membangun halaman utama dan tiga hingga lima halaman studi kasus proyek terbaik terlebih dahulu sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Setelah website tersebut mulai menyaring prospek yang serius ke WhatsApp, barulah fitur tambahan atau halaman proyek baru diperluas.',
       },
       {
         type: 'paragraph',
-        text: 'Sama seperti saat kamu menyarankan klien renovasi untuk memprioritaskan ruang utama terlebih dahulu ketika anggaran mereka terbatas, membangun website bisnis juga bisa dilakukan secara bertahap. Untuk memahami bagaimana komponen fitur memengaruhi anggaran web secara transparan, kamu dapat membaca ulasan kami tentang [rincian biaya pembuatan website bisnis di Tangerang Selatan dan cara mengatur ruang lingkupnya](/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
+        text: 'Sama seperti saat kamu menyarankan klien renovasi untuk memprioritaskan ruang utama terlebih dahulu ketika anggaran mereka terbatas, membangun website bisnis juga bisa dilakukan secara bertahap. Untuk memahami bagaimana komponen fitur memengaruhi anggaran web secara transparan, kamu dapat membaca ulasan kami tentang [rincian biaya pembuatan website bisnis di Tangerang Selatan dan cara mengatur ruang lingkupnya](/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, pembuatan website dan landing page dimulai dari Rp1.200.000, sedangkan layanan lain seperti AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" yang tertera di halaman Harga kami. Angka finalnya selalu dikunci setelah sesi audit gratis 30 menit bersama kedua co-founder kami: saya, Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) dan Zeeshan (yang menangani operasional dan client success)—baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Di chestaadotcom, pembuatan website dan landing page disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan lain seperti AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" yang tertera di halaman Harga kami. Angka finalnya selalu dikunci setelah sesi audit gratis 30 menit bersama kedua co-founder kami: saya, Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) dan Zeeshan (yang menangani operasional dan client success)—baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
@@ -312,7 +312,7 @@ export const BLOG_POSTS_42_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya pembuatan website portofolio kontraktor atau arsitek di chestaadotcom?',
         answer:
-          'Pembuatan website dan landing page di chestaadotcom dimulai dari Rp1.200.000, dan angka finalnya ditetapkan secara transparan setelah sesi audit gratis 30 menit sesuai jumlah halaman proyek serta fitur penyaring yang dibutuhkan. Pembayaran dilakukan dengan DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum handover (serah terima).',
+          'Pembuatan website dan landing page di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), dan angka finalnya ditetapkan secara transparan setelah sesi audit gratis 30 menit sesuai jumlah halaman proyek serta fitur penyaring yang dibutuhkan. Pembayaran dilakukan dengan DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum handover (serah terima).',
       },
       {
         question: 'Bagaimana jika studio kami baru berdiri dan baru memiliki tiga proyek selesai, apakah sudah bisa membuat website?',
@@ -328,7 +328,7 @@ export const BLOG_POSTS_42_ID_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Jasa Pembuatan Website Portofolio Kontraktor, Arsitek & Interior',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website',
       description:
         'Bangun website portofolio kontraktor dan studio interior yang cepat di HP, mudah ditemukan di pencarian lokal Tangerang Selatan, dan menyaring prospek sebelum survei lokasi.',

@@ -79,7 +79,7 @@ export const BLOG_POSTS_74_EN_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Sub-2-second B2B website architecture diagram with AEO structure, JSON-LD, and llms.txt engineered to earn Google AI Overviews and AI assistant citations',
     beforeIntroSnapshot:
-      'Mid-sized business owners and B2B marketing leads across BSD City, Bintaro, Alam Sutera, and South Jakarta increasingly report the same shift: company articles still sit on page one of Google, yet website clicks keep shrinking because buyers read instant summaries inside Google AI Overviews, ChatGPT, or Gemini. Legacy SEO tactics focused solely on keyword density no longer bring qualified leads on their own. This guide breaks down a practical **geo and aeo strategy in the zero-click search era** so your web foundation—engineered through [CHESTAADOTCOM high-speed website development services](/en/services/website-development)—remains the primary reference cited by AI systems while converting high-intent prospects directly to WhatsApp.',
+      'Mid-sized business owners and B2B marketing leads across BSD City, Bintaro, Alam Sutera, and South Jakarta increasingly report the same shift: company articles still sit on page one of Google, yet website clicks keep shrinking because buyers read instant summaries inside Google AI Overviews, ChatGPT, or Gemini. Legacy SEO tactics focused solely on keyword density no longer bring qualified leads on their own. This guide breaks down a practical **geo and aeo strategy in the zero-click search era** so your web foundation—engineered through [chestaadotcom high-speed website development services](/en/services/website-development)—remains the primary reference cited by AI systems while converting high-intent prospects directly to WhatsApp.',
     content: [
       {
         type: 'ul',
@@ -216,7 +216,7 @@ export const BLOG_POSTS_74_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Every service, portfolio, blog, and local area page should link company identity to one unified entity graph aligned with [Schema.org LocalBusiness](https://schema.org/LocalBusiness) (always verify Schema.org official documentation for property updates). Consistent brand naming (`CHESTAADOTCOM`), a single canonical host (`https://www.chestaa.com`), verified operating base, official email, and `sameAs` social profiles prevent AI models from conflating your company with unrelated entities.',
+        text: 'Every service, portfolio, blog, and local area page should link company identity to one unified entity graph aligned with [Schema.org LocalBusiness](https://schema.org/LocalBusiness) (always verify Schema.org official documentation for property updates). Consistent brand naming (`chestaadotcom`), a single canonical host (`https://www.chestaa.com`), verified operating base, official email, and `sameAs` social profiles prevent AI models from conflating your company with unrelated entities.',
       },
       {
         type: 'h3',
@@ -318,11 +318,11 @@ export const BLOG_POSTS_74_EN_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'building-seo-geo-aeo-ready-web-infrastructure-with-chestaadotcom',
-        text: 'How to build SEO, GEO, and AEO-ready B2B web infrastructure with CHESTAADOTCOM',
+        text: 'How to build SEO, GEO, and AEO-ready B2B web infrastructure with chestaadotcom',
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM (`https://www.chestaa.com`), every sub-2-second B2B website and automation build begins with a free 30-minute workflow audit alongside Co-Founders Chesta Azka and Zeeshan in BSD, South Tangerang. We deliver solutions tailored to business scale with zero per-user fees and 100% client ownership of domain, server, source code, and data.',
+        text: 'At chestaadotcom (`https://www.chestaa.com`), every sub-2-second B2B website and automation build begins with a free 30-minute workflow audit alongside Co-Founders Chesta Azka and Zeeshan in BSD, South Tangerang. We deliver solutions tailored to business scale with zero per-user fees and 100% client ownership of domain, server, source code, and data.',
       },
       {
         type: 'paragraph',
@@ -338,7 +338,7 @@ export const BLOG_POSTS_74_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'If your business in South Tangerang, BSD City, Alam Sutera, Bintaro, Serpong, or Greater Jakarta wants a B2B website cited by Google and AI assistants while generating serious WhatsApp inquiries, book a free 30-minute audit via [CHESTAADOTCOM official WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232) or follow our architecture breakdowns on Instagram [@chestaadotcom](https://instagram.com/chestaadotcom).',
+        text: 'If your business in South Tangerang, BSD City, Alam Sutera, Bintaro, Serpong, or Greater Jakarta wants a B2B website cited by Google and AI assistants while generating serious WhatsApp inquiries, book a free 30-minute audit via [chestaadotcom official WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232) or follow our architecture breakdowns on Instagram [@chestaadotcom](https://instagram.com/chestaadotcom).',
       },
     ],
     conclusion: [
@@ -372,7 +372,7 @@ export const BLOG_POSTS_74_EN_RAW: RawBlogPostInput[] = [
       },
       {
         question:
-          'How do we start revamping a B2B website and define project scope with CHESTAADOTCOM?',
+          'How do we start revamping a B2B website and define project scope with chestaadotcom?',
         answer:
           'Every engagement starts with a free 30-minute audit alongside Co-Founders Chesta Azka and Zeeshan (online or scheduled in-person in South Tangerang) to map technical and conversion gaps. Scope and investment are tailored to business scale with 50% down payment upfront and 50% before final handover.',
       },
@@ -380,7 +380,7 @@ export const BLOG_POSTS_74_EN_RAW: RawBlogPostInput[] = [
         question:
           'Who retains ownership of the domain, hosting, and source code after the website launches?',
         answer:
-          'Your company retains 100% full ownership of the domain account, server or hosting environment, source code repository, and all generated data. CHESTAADOTCOM enforces zero vendor lock-in and charges no recurring per-user software subscription fees on handed-over systems.',
+          'Your company retains 100% full ownership of the domain account, server or hosting environment, source code repository, and all generated data. chestaadotcom enforces zero vendor lock-in and charges no recurring per-user software subscription fees on handed-over systems.',
       },
     ],
     relatedSlugs: [

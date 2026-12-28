@@ -17,7 +17,7 @@ export const BLOG_POSTS_65_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Terus membakar anggaran iklan untuk mencari pembeli baru tanpa memiliki catatan kapan pelanggan lama terakhir berkunjung membuat margin keuntungan bisnismu terus tergerus setiap bulan.',
       'Kartu stempel kertas hampir selalu hilang di dompet atau lupa dibawa saat ke kasir, sedangkan menyuruh pelanggan mengunduh aplikasi member khusus hanya memicu penolakan di meja pembayaran.',
-      'Solusi paling praktis adalah sistem pencatatan member berbasis nomor WhatsApp dan halaman web ringan (mulai dari ruang lingkup website Rp1.200.000 hingga modul software custom dan otomasi workflow) dengan pengingat kunjungan berkala yang sopan.',
+      'Solusi paling praktis adalah sistem pencatatan member berbasis nomor WhatsApp dan halaman web ringan (mulai dari ruang lingkup halaman web fase pertama hingga modul software custom dan otomasi workflow) dengan pengingat kunjungan berkala yang sopan.',
     ],
     sources: [
       {
@@ -67,7 +67,7 @@ export const BLOG_POSTS_65_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram sistem repeat order dan member pelanggan via WhatsApp serta halaman web ringan tanpa aplikasi untuk bisnis lokal',
     beforeIntroSnapshot:
-      'Setiap awal bulan saldo iklan terus ditambah untuk mendatangkan pembeli baru, padahal ratusan pelanggan yang bulan lalu keluar dari tokomu dengan puas tidak pernah dihubungi lagi karena catatan kunjungan mereka hilang bersama kartu stempel kertas. Membangun sistem repeat order dan member pelanggan via whatsapp tidak mengharuskanmu memaksa pelanggan mengunduh aplikasi berat; kamu cukup menggabungkan pencatatan nomor WhatsApp di kasir dengan halaman web ringan melalui [layanan pembuatan software custom bisnis](/layanan/software-custom) untuk tim operasionalmu di [kawasan BSD dan Tangerang Selatan](/area/bsd).',
+      'Setiap awal bulan saldo iklan terus ditambah untuk mendatangkan pembeli baru, padahal ratusan pelanggan yang bulan lalu keluar dari tokomu dengan puas tidak pernah dihubungi lagi karena catatan kunjungan mereka hilang bersama kartu stempel kertas. Membangun sistem repeat order dan member pelanggan via whatsapp tidak mengharuskanmu memaksa pelanggan mengunduh aplikasi berat; kamu cukup menggabungkan pencatatan nomor WhatsApp di kasir dengan halaman web ringan melalui [layanan pembuatan software custom bisnis](/id/jasa/software-custom) untuk tim operasionalmu di [kawasan BSD dan Tangerang Selatan](/id/area/bsd-city).',
     content: [
       {
         type: 'ul',
@@ -75,7 +75,7 @@ export const BLOG_POSTS_65_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Terus membakar anggaran iklan untuk mencari pembeli baru tanpa memiliki catatan kapan pelanggan lama terakhir berkunjung membuat margin keuntungan bisnismu terus tergerus setiap bulan.',
           'Kartu stempel kertas hampir selalu hilang di dompet atau lupa dibawa saat ke kasir, sedangkan menyuruh pelanggan mengunduh aplikasi member khusus hanya memicu penolakan di meja pembayaran.',
-          'Solusi paling praktis adalah sistem pencatatan member berbasis nomor WhatsApp dan halaman web ringan (mulai dari ruang lingkup website Rp1.200.000 hingga modul software custom dan otomasi workflow) dengan pengingat kunjungan berkala yang sopan.',
+          'Solusi paling praktis adalah sistem pencatatan member berbasis nomor WhatsApp dan halaman web ringan (mulai dari ruang lingkup halaman web fase pertama hingga modul software custom dan otomasi workflow) dengan pengingat kunjungan berkala yang sopan.',
         ],
       },
       {
@@ -97,7 +97,7 @@ export const BLOG_POSTS_65_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Seperti yang kami bahas pada bedah [penyebab iklan Meta dan Google Ads boncos](/blog/penyebab-iklan-meta-dan-google-ads-boncos), mengandalkan iklan semata untuk mengisi kursi layanan setiap minggu membuat biaya akuisisi pelanggan memakan porsi keuntungan bersihmu. Keuntungan sehat sebuah bisnis jasa justru lahir dari kunjungan kedua, ketiga, dan keempat tanpa biaya iklan tambahan.',
+        text: 'Seperti yang kami bahas pada bedah [penyebab iklan Meta dan Google Ads kurang efisien](/id/blog/penyebab-iklan-meta-dan-google-ads-boncos), mengandalkan iklan semata untuk mengisi kursi layanan setiap minggu membuat biaya akuisisi pelanggan memakan porsi keuntungan bersihmu. Keuntungan sehat sebuah bisnis jasa justru lahir dari kunjungan kedua, ketiga, dan keempat tanpa biaya iklan tambahan.',
       },
       {
         type: 'h2',
@@ -225,7 +225,7 @@ export const BLOG_POSTS_65_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Agar pengiriman pengingat berkala dan balasan pelanggan tidak menumpuk di satu ponsel, padukan sistem member ini dengan [cara kelola banyak admin WhatsApp bisnis tanpa berantakan](/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan) sehingga setiap admin shift tahu persis siapa pelanggan lama yang sedang mengonfirmasi jadwal kedatangan.',
+        text: 'Agar pengiriman pengingat berkala dan balasan pelanggan tidak menumpuk di satu ponsel, padukan sistem member ini dengan [cara kelola banyak admin WhatsApp bisnis tanpa berantakan](/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan) sehingga setiap admin shift tahu persis siapa pelanggan lama yang sedang mengonfirmasi jadwal kedatangan.',
       },
       {
         type: 'h2',
@@ -263,7 +263,7 @@ export const BLOG_POSTS_65_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario:** Bayangkan sebuah usaha klinik hewan dan jasa perawatan bulu (pet grooming) di area Bintaro dan BSD, Tangerang Selatan yang setiap bulan melayani ratusan pemilik hewan peliharaan. Sebelumnya, mereka memakai kartu stempel kertas untuk promo potongan perawatan kelima (misalnya harga perawatan mulai Rp150.000 sebagai angka ilustrasi), tetapi sebagian besar pelanggan lupa membawa kartunya dan baru ingat memandikan hewannya dua bulan kemudian.',
+        text: '**Contoh skenario:** Bayangkan sebuah usaha klinik hewan dan jasa perawatan bulu (pet grooming) di area Bintaro dan BSD, Tangerang Selatan yang setiap bulan melayani ratusan pemilik hewan peliharaan. Sebelumnya, mereka memakai kartu stempel kertas untuk promo potongan perawatan kelima (misalnya harga perawatan mulai nilai terukur sebagai angka ilustrasi), tetapi sebagian besar pelanggan lupa membawa kartunya dan baru ingat memandikan hewannya dua bulan kemudian.',
       },
       {
         type: 'paragraph',
@@ -308,11 +308,11 @@ export const BLOG_POSTS_65_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Biaya membangun sistem repeat order dan pencatatan member di chestaadotcom dapat dimulai secara bertahap sesuai kebutuhan: mulai dari pembuatan website katalog layanan dan pemesanan ulang seharga Rp1.200.000, hingga modul software custom pencatatan poin member serta otomasi workflow pengingat WhatsApp yang harga mulai darinya tertera di halaman Harga.',
+        text: 'Biaya membangun sistem repeat order dan pencatatan member di chestaadotcom dapat dimulai secara bertahap sesuai kebutuhan: mulai dari pembuatan website katalog layanan dan pemesanan ulang seharga skala awal terukur, hingga modul software custom pencatatan poin member serta otomasi workflow pengingat WhatsApp yang harga mulai darinya tertera di halaman Harga.',
       },
       {
         type: 'paragraph',
-        text: 'Kami selalu menyarankan pemilik bisnis di Tangerang Selatan dan Jabodetabek untuk membangun sistem dari tahapan yang paling cepat kembali modal. Apabila kamu baru ingin menyediakan halaman informasi paket member, katalog layanan, dan formulir pemesanan ulang yang langsung terhubung ke WhatsApp admin, kamu dapat memulai dari paket pembuatan website mulai Rp1.200.000.',
+        text: 'Kami selalu menyarankan pemilik bisnis di Tangerang Selatan dan Jabodetabek untuk membangun sistem dari tahapan yang paling cepat kembali modal. Apabila kamu baru ingin menyediakan halaman informasi paket member, katalog layanan, dan formulir pemesanan ulang yang langsung terhubung ke WhatsApp admin, kamu dapat memulai dari paket pembuatan website sesuai skala bisnis.',
       },
       {
         type: 'paragraph',
@@ -339,7 +339,7 @@ export const BLOG_POSTS_65_ID_RAW: RawBlogPostInput[] = [
       title: 'Software Custom Pencatatan Member, Poin Kunjungan & Otomasi Repeat Order',
       description:
         'Bangun modul pencatatan kunjungan pelanggan berbasis nomor WhatsApp, halaman cek poin ringan di HP, dan pengingat repeat order otomatis milik bisnismu sendiri.',
-      href: '/layanan/software-custom',
+      href: '/id/jasa/software-custom',
       label: 'Lihat Layanan Software Custom',
     },
     faq: [
@@ -365,7 +365,7 @@ export const BLOG_POSTS_65_ID_RAW: RawBlogPostInput[] = [
         question:
           'Berapa biaya membangun sistem pencatatan member dan pengingat otomatis di chestaadotcom?',
         answer:
-          'Pembuatan halaman website informasi layanan dan pemesanan ulang dimulai dari Rp1.200.000, sedangkan modul software custom pencatatan member dan otomasi workflow pengingat WhatsApp memiliki harga mulai dari yang tertera di halaman Harga kami. Angka finalnya ditetapkan setelah sesi audit gratis 30 menit dengan skema DP 50% di awal dan pelunasan 50% sebelum handover.',
+          'Pembuatan halaman website informasi layanan dan pemesanan ulang disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan modul software custom pencatatan member dan otomasi workflow pengingat WhatsApp memiliki harga mulai dari yang tertera di halaman Harga kami. Angka finalnya ditetapkan setelah sesi audit gratis 30 menit dengan skema DP 50% di awal dan pelunasan 50% sebelum handover.',
       },
       {
         question:

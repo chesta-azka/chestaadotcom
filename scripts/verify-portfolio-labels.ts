@@ -90,7 +90,7 @@ function main() {
   const errors: string[] = [];
 
   console.log('======================================================================');
-  console.log(' CHESTAADOTCOM — PORTFOLIO & CASE STUDY LABELING & BANNED-WORD GATE');
+  console.log(' chestaadotcom — PORTFOLIO & CASE STUDY LABELING & BANNED-WORD GATE');
   console.log('======================================================================\n');
 
   // 1. Validate Real Projects (3 entries in data/experience)

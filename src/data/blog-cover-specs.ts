@@ -21,6 +21,7 @@ export type CoverMotifFamily =
   | 'roi-timeline';
 
 export type CoverHeroId =
+  | 'agentic-wa-handover'
   | 'shadow-ai-rbac-vault'
   | 'zero-click-geo-stack'
   | 'warehouse-4stage'
@@ -1019,9 +1020,9 @@ const RAW_COVER_ENTRIES: RawCoverEntry[] = [
     motif: 'cost-breakdown',
     layoutVariant: 'D',
     accentToken: 'emerald',
-    labels: ['FROM 1.2M', 'MULTI-PAGE', 'CUSTOM OPS'],
-    alt: 'Diagram perbandingan harga pembuatan website bisnis mulai Rp1,2 juta hingga sistem custom di Tangerang Selatan',
-    altEn: 'Diagram of business website pricing comparison from Rp1.2M starter pages to custom systems in South Tangerang',
+    labels: ['STARTER WEB', 'MULTI-PAGE', 'CUSTOM OPS'],
+    alt: 'Diagram perbandingan ruang lingkup website bisnis dari halaman awal hingga sistem kustom di Tangerang Selatan',
+    altEn: 'Diagram of business website scope comparison from starter pages to custom operational systems in South Tangerang',
     legacyImagePath: '/images/blog/biaya-bikin-website-bisnis.svg',
   },
   {
@@ -1184,9 +1185,9 @@ const RAW_COVER_ENTRIES: RawCoverEntry[] = [
     motif: 'roi-timeline',
     layoutVariant: 'B',
     accentToken: 'emerald',
-    labels: ['WEB RP1.2M', 'WA AI AGENT', '100% OWNED'],
-    alt: 'Diagram tahapan memilih jasa website mulai Rp1,2 juta, AI agent WhatsApp, dan otomasi bisnis di Tangerang Selatan',
-    altEn: 'Diagram of staged web development from Rp1.2M, WhatsApp AI agents, and business automation in South Tangerang',
+    labels: ['TAILORED WEB', 'WA AI AGENT', '100% OWNED'],
+    alt: 'Diagram tahapan memilih jasa website terukur, AI agent WhatsApp, dan otomasi bisnis di Tangerang Selatan',
+    altEn: 'Diagram of staged web development, WhatsApp AI agents, and business workflow automation in South Tangerang',
     legacyImagePath: '/images/blog/biaya-bikin-website-bisnis.svg',
   },
   {
@@ -1292,6 +1293,21 @@ const RAW_COVER_ENTRIES: RawCoverEntry[] = [
     labels: ['SHADOW AI', 'RBAC & UU PDP', 'INTERNAL AI'],
     alt: 'Diagram arsitektur Internal AI privat perusahaan dengan RBAC, isolasi data sensitif, dan human-in-the-loop UU PDP',
     altEn: 'Private enterprise Internal AI architecture diagram with server-side RBAC, data isolation, and human-in-the-loop',
+    legacyImagePath: '/images/blog/cluster-agentic-ai.svg',
+  },
+  {
+    coverId: 'cover-76-agentic-ai-vs-faq-wa',
+    canonicalSlug: 'agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b',
+    enSlug: 'agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation',
+    cluster: 'agentic-ai',
+    hero: 'agentic-wa-handover',
+    variant: 'B',
+    motif: 'wa-funnel',
+    layoutVariant: 'D',
+    accentToken: 'cyan',
+    labels: ['WHATSAPP OPS', 'TOOL-CALLING', 'HANDOVER'],
+    alt: 'Diagram arsitektur Agentic AI WhatsApp B2B berpagar SOP, tool-calling CRM, cek kalender, dan human handover chestaadotcom',
+    altEn: 'B2B WhatsApp Agentic AI architecture with SOP guardrails, CRM tool-calling, calendar checks, and human handover routing',
     legacyImagePath: '/images/blog/cluster-agentic-ai.svg',
   },
 ];
@@ -1425,8 +1441,8 @@ export function resolveCoverSpecForSlug(
     accentToken,
     seed,
     labels: ['SYSTEM', 'WORKFLOW', 'METRICS'],
-    alt: `Diagram teknis dan ilustrasi alur sistem untuk artikel ${cleanTitle} pada blog CHESTAADOTCOM`.slice(0, 120),
-    altEn: `Technical diagram and system workflow illustration for the ${cleanTitle} guide on CHESTAADOTCOM`.slice(0, 120),
+    alt: `Diagram teknis dan ilustrasi alur sistem untuk artikel ${cleanTitle} pada blog chestaadotcom`.slice(0, 120),
+    altEn: `Technical diagram and system workflow illustration for the ${cleanTitle} guide on chestaadotcom`.slice(0, 120),
   };
 }
 

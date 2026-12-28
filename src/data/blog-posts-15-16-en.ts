@@ -13,7 +13,7 @@ export const BLOG_POSTS_15_16_EN_RAW: RawBlogPostInput[] = [
     title:
       'Next.js vs WordPress for Local Businesses: How to Choose Without Falling for Trends',
     seoTitle:
-      'Next.js vs WordPress for Local Businesses: Decision Guide | CHESTAADOTCOM',
+      'Next.js vs WordPress for Local Businesses: Decision Guide | chestaadotcom',
     excerpt:
       'An objective comparison between Next.js, WordPress, and static pages for local business websites based on who edits content, security maintenance workload, and mobile speed.',
     metaDescription:
@@ -295,8 +295,8 @@ export const BLOG_POSTS_15_16_EN_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Consult on the Right Website Architecture for Your Business',
       description:
-        'We build static, lightweight, mobile-fast business websites and landing pages starting from IDR 1,200,000. Start with a free 30-minute audit session.',
-      href: '/jasa/pembuatan-website',
+        'We build static, lightweight, mobile-fast business websites and landing pages tailored to business scale. Start with a free 30-minute audit session.',
+      href: '/en/services/website-development',
       label: 'View Website Development Service',
     },
     faq: [
@@ -355,7 +355,7 @@ export const BLOG_POSTS_15_16_EN_RAW: RawBlogPostInput[] = [
     title:
       'Website and System Maintenance Costs After Launch: What You Actually Pay For',
     seoTitle:
-      'Website & System Maintenance Costs After Launch | CHESTAADOTCOM',
+      'Website & System Maintenance Costs After Launch | chestaadotcom',
     excerpt:
       'An honest breakdown of post-launch website and business system maintenance costs: which infrastructure bills are mandatory and which maintenance packages you can skip.',
     metaDescription:
@@ -637,8 +637,8 @@ export const BLOG_POSTS_15_16_EN_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Build Your Website or System with Transparent Access Ownership',
       description:
-        'At CHESTAADOTCOM, website development starts from IDR 1,200,000 with domain and hosting registered directly in your name. Start with a free 30-minute audit session.',
-      href: '/jasa/pembuatan-website',
+        'At chestaadotcom, website development is scoped transparently as Tailored to Business Scale with domain and hosting registered directly in your name. Start with a free 30-minute audit session.',
+      href: '/en/services/website-development',
       label: 'Consult on Website & Systems',
     },
     faq: [
@@ -670,7 +670,7 @@ export const BLOG_POSTS_15_16_EN_RAW: RawBlogPostInput[] = [
         question:
           'May I pay domain and server renewals directly to the official providers without going through an agency?',
         answer:
-          'Yes, and that is the healthiest practice. At CHESTAADOTCOM, domain and hosting accounts are registered under the client name so you can see the provider original invoice transparently and pay it directly.',
+          'Yes, and that is the healthiest practice. At chestaadotcom, domain and hosting accounts are registered under the client name so you can see the provider original invoice transparently and pay it directly.',
       },
       {
         question:

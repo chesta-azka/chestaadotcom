@@ -13,6 +13,7 @@ import {
   getAllSitemapRoutes,
   isKnownRoute,
   generateSitemapXml,
+  generateSitemapAllXml,
   generateSitemapIndexXml,
   generateRssXml,
   generateLlmsTxt,
@@ -27,7 +28,8 @@ import {
   getUnifiedAreaPath,
 } from '../src/data/unified-areas';
 
-const MAX_BUILD_DATE = '2026-10-29';
+const MAX_BUILD_DATE = '2026-12-24';
+const AREA_WAVE_DATE = '2026-10-29';
 const PLACEHOLDER_REGEX = /\[(ISI|KONFIRMASI|VERIFIKASI|TODO)[^\]]*\]/i;
 const TRAILING_CONNECTOR_REGEX =
   /\b(serta|dan|atau|dengan|untuk|yang|pada|dari|ke|di|and|or|with|for|to|from|in|on|by|as|at)[.!?]?$/i;
@@ -82,7 +84,7 @@ function getAllArticleLinks(post: BlogPost): string[] {
 
 function generateLinkOpportunitiesReport(): number {
   const lines: string[] = [
-    '# Internal Link Opportunities Report — CHESTAADOTCOM',
+    '# Internal Link Opportunities Report — chestaadotcom',
     '',
     'Laporan otomatis ini memindai tempat di mana sebuah artikel menyebutkan frasa kunci utama dari artikel lain atau istilah glosarium tanpa menautkannya. **Sesuai kebijakan editorial, sistem hanya melaporkan peluang ini dan tidak pernah menyisipkan tautan secara otomatis tanpa tinjauan manusia.**',
     '',
@@ -161,7 +163,7 @@ function generateFreshnessReport(): { staleCount: number } {
   let staleCount = 0;
 
   const lines: string[] = [
-    '# Content Freshness & Changelog Audit Report — CHESTAADOTCOM',
+    '# Content Freshness & Changelog Audit Report — chestaadotcom',
     '',
     'Laporan ini memantau tanggal `updatedAt` pada seluruh 70 artikel blog bilingual (35 Bahasa Indonesia dan 35 Bahasa Inggris). Sitemap `lastmod` diambil secara ketat dari field `updatedAt`. Artikel yang tidak diperbarui dalam **180 hari** akan ditandai sebagai `PERLU TINJAUAN (STALE)`.',
     '',
@@ -242,7 +244,7 @@ async function checkOutboundSources(): Promise<void> {
       const res = await fetch(url, {
         method: 'HEAD',
         signal: controller.signal,
-        headers: { 'User-Agent': 'CHESTAADOTCOM-SEO-Audit/1.0' },
+        headers: { 'User-Agent': 'chestaadotcom-SEO-Audit/1.0' },
       });
       clearTimeout(timer);
       if (res.status >= 400) {
@@ -267,7 +269,7 @@ async function main() {
   const errors: string[] = [];
 
   console.log('======================================================================');
-  console.log(' CHESTAADOTCOM — FULL-SITE SEO, HOST, OG PNG, LINK & INTEGRITY AUDIT');
+  console.log(' chestaadotcom — FULL-SITE SEO, HOST, OG PNG, LINK & INTEGRITY AUDIT');
   console.log('======================================================================\n');
 
   if (SITE_URL !== 'https://www.chestaa.com') {
@@ -513,6 +515,7 @@ async function main() {
 
   // 8. Verify Sitemap, Sitemap Index, RSS, and llms.txt Host Consistency & OG Image Enclosures
   const sitemapXml = generateSitemapXml();
+  const sitemapAllXml = generateSitemapAllXml();
   const sitemapIndexXml = generateSitemapIndexXml();
   const rssXml = generateRssXml();
   const llmsTxt = generateLlmsTxt();
@@ -520,6 +523,7 @@ async function main() {
 
   for (const [docName, content] of [
     ['sitemap.xml', sitemapXml],
+    ['sitemap-all.xml', sitemapAllXml],
     ['sitemap-index.xml', sitemapIndexXml],
     ['rss.xml', rssXml],
     ['llms.txt', llmsTxt],
@@ -530,8 +534,15 @@ async function main() {
     }
   }
 
-  if (!sitemapXml.includes('<image:loc>https://www.chestaa.com/images/og/')) {
-    errors.push('[sitemap.xml] Missing <image:image><image:loc> PNG entries.');
+  if (
+    !sitemapXml.includes('<sitemapindex') ||
+    !sitemapXml.includes('/sitemap-areas.xml') ||
+    !sitemapXml.includes('/sitemap-projects.xml')
+  ) {
+    errors.push('[sitemap.xml] Must be a <sitemapindex> pointing to child sitemaps.');
+  }
+  if (!sitemapAllXml.includes('<image:loc>https://www.chestaa.com/images/og/')) {
+    errors.push('[sitemap-all.xml] Missing <image:image><image:loc> PNG entries.');
   }
   if (!rssXml.includes('type="image/png"')) {
     errors.push('[rss.xml] Missing <enclosure type="image/png"> entries.');
@@ -575,25 +586,25 @@ async function main() {
   }
 
   // 10. Verify 30 Unified Area Pages Quality Gate & Publishing Waves
-  const areaGateMap = evaluateAllUnifiedAreaQualityGates(MAX_BUILD_DATE);
+  const areaGateMap = evaluateAllUnifiedAreaQualityGates(AREA_WAVE_DATE);
   const areaGates = Array.from(areaGateMap.values());
-  const allIdAreas = getAllUnifiedAreaPages('id', MAX_BUILD_DATE);
-  const allEnAreas = getAllUnifiedAreaPages('en', MAX_BUILD_DATE);
-  const indexableIdAreas = getIndexableUnifiedAreaPages('id', MAX_BUILD_DATE);
+  const allIdAreas = getAllUnifiedAreaPages('id', AREA_WAVE_DATE);
+  const allEnAreas = getAllUnifiedAreaPages('en', AREA_WAVE_DATE);
+  const indexableIdAreas = getIndexableUnifiedAreaPages('id', AREA_WAVE_DATE);
 
   if (areaGates.length !== 30) {
     errors.push(`[UnifiedAreas] Expected 30 unified areas, got ${areaGates.length}.`);
   }
 
   const gateReportLines: string[] = [
-    '# Unified Area Quality-Gate & Publishing Wave Report — CHESTAADOTCOM',
+    '# Unified Area Quality-Gate & Publishing Wave Report — chestaadotcom',
     '',
-    `Tanggal referensi build (\`MAX_BUILD_DATE\`): **${MAX_BUILD_DATE}**`,
+    `Tanggal referensi build gelombang area (\`AREA_WAVE_DATE\`): **${AREA_WAVE_DATE}**`,
     '',
     '## 1. Ringkasan Gerbang Kualitas (Unique-Content Gate)',
     '- Jumlah total halaman area terpadu: **30 area** (`/id/area/{slug}` & `/en/areas/{slug}`).',
-    `- Area aktif & terindeks saat ini (\`publishAt <= ${MAX_BUILD_DATE}\`): **${indexableIdAreas.length} area** (Wave 0 + Wave 1).`,
-    `- Area terjadwal gelombang berikutnya (\`publishAt > ${MAX_BUILD_DATE}\`): **${30 - indexableIdAreas.length} area** (Wave 2–5, otomatis \`noindex,follow\` dan dikecualikan dari sitemap hingga tanggal tayangnya tiba).`,
+    `- Area aktif & terindeks saat ini (\`publishAt <= ${AREA_WAVE_DATE}\`): **${indexableIdAreas.length} area** (Wave 0 + Wave 1).`,
+    `- Area terjadwal gelombang berikutnya (\`publishAt > ${AREA_WAVE_DATE}\`): **${30 - indexableIdAreas.length} area** (Wave 2–5, otomatis \`noindex,follow\` dan dikecualikan dari sitemap hingga tanggal tayangnya tiba).`,
     '',
     '| # | Slug Area | Wilayah | Wave | PublishAt | Kata (ID) | Kata (EN) | Max Similarity | Pasangan Terdekat | Inlinks | Click Depth | Content Gate | Status Indeks Saat Ini |',
     '| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: | :---: | :---: | :--- |',
@@ -634,13 +645,13 @@ async function main() {
           `[UnifiedArea ${gate.slug}] Future wave (${idPage.publishAt}) must return robots="noindex,follow", got "${scheduledMeta.robots}".`
         );
       }
-      if (sitemapXml.includes(`${SITE_URL}${idPath}</loc>`)) {
+      if (sitemapAllXml.includes(`${SITE_URL}${idPath}</loc>`)) {
         errors.push(
           `[UnifiedArea ${gate.slug}] Future wave (${idPage.publishAt}) must NOT appear in sitemap.xml before publishAt.`
         );
       }
     } else if (gate.indexable) {
-      if (!sitemapXml.includes(`${SITE_URL}${idPath}</loc>`) || !sitemapXml.includes(`${SITE_URL}${enPath}</loc>`)) {
+      if (!sitemapAllXml.includes(`${SITE_URL}${idPath}</loc>`) || !sitemapAllXml.includes(`${SITE_URL}${enPath}</loc>`)) {
         errors.push(
           `[UnifiedArea ${gate.slug}] Live indexable area (${idPage.publishAt}) missing from sitemap.xml.`
         );

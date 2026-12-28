@@ -11,7 +11,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     slugAliases: ['how-whatsapp-customer-service-ai-agents-work'],
     locale: 'en',
     title: 'AI Agent vs Chatbot: The Real Difference and Which One Your Business Needs',
-    seoTitle: 'AI Agent vs Chatbot: Real Difference for Business | CHESTAADOTCOM',
+    seoTitle: 'AI Agent vs Chatbot: Real Difference for Business | chestaadotcom',
     excerpt:
       'A standard chatbot only replies with pre-written text from a static decision tree, whereas an AI agent reads context, calls live tools like calendars and databases, executes tasks, and verifies the result.',
     metaDescription:
@@ -228,7 +228,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Whenever we architect an [AI agent system](/en/services/ai-agents) at CHESTAADOTCOM, we enforce three mandatory safety layers:',
+        text: 'Whenever we architect an [AI agent system](/en/services/ai-agents) at chestaadotcom, we enforce three mandatory safety layers:',
       },
       {
         type: 'h3',
@@ -311,7 +311,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
           'The agent is strictly instructed never to guess or invent policies. When a question falls outside approved SOP documents, it politely informs the customer and immediately escalates the thread to your human admin with a full summary.',
       },
       {
-        question: 'How much does it cost to build an AI agent at CHESTAADOTCOM?',
+        question: 'How much does it cost to build an AI agent at chestaadotcom?',
         answer:
           'Pricing depends on the number of connected tools (such as Google Calendar, Sheets, or company databases) and business rules. We calculate a transparent fixed quote after a free 30-minute workflow audit.',
       },
@@ -336,7 +336,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     alternateSlug: 'mcp-model-context-protocol-untuk-pemilik-bisnis',
     locale: 'en',
     title: 'MCP (Model Context Protocol) for Business Owners: How AI Agents Connect to Your Tools',
-    seoTitle: 'MCP (Model Context Protocol) for Business | CHESTAADOTCOM',
+    seoTitle: 'MCP (Model Context Protocol) for Business | chestaadotcom',
     excerpt:
       'Model Context Protocol (MCP) is an open standard that streamlines how AI agents read and execute business tools like calendars, spreadsheets, and databases without fragile custom glue code.',
     metaDescription:
@@ -358,7 +358,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     founderNote: {
       author: 'chesta',
       title: 'Co-Founder Architecture Note · Standardizing AI Tool Connections',
-      text: 'At CHESTAADOTCOM, we decouple tool function definitions (such as calendar slot queries and spreadsheet row updates) from the core language model layer. Using a modular architecture like Model Context Protocol (MCP) keeps read and write permissions strictly bounded without brittle one-off webhook glue code.',
+      text: 'At chestaadotcom, we decouple tool function definitions (such as calendar slot queries and spreadsheet row updates) from the core language model layer. Using a modular architecture like Model Context Protocol (MCP) keeps read and write permissions strictly bounded without brittle one-off webhook glue code.',
     },
     content: [
       {
@@ -518,7 +518,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     slugAliases: ['custom-software-development-cost-indonesia'],
     locale: 'en',
     title: 'Vibe Coding for Business: When AI-Generated Code Is Enough and When It Is Dangerous',
-    seoTitle: 'Vibe Coding for Business: Safe Uses & Risks | CHESTAADOTCOM',
+    seoTitle: 'Vibe Coding for Business: Safe Uses & Risks | chestaadotcom',
     excerpt:
       'Building software purely by prompting AI (vibe coding) is great for rapid UI prototypes and team scripts, but dangerous when handling payments, user permissions, and customer data without review.',
     metaDescription:
@@ -661,7 +661,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     },
     faq: [
       {
-        question: 'If I already built a prototype with AI tools, can CHESTAADOTCOM turn it into a secure production app?',
+        question: 'If I already built a prototype with AI tools, can chestaadotcom turn it into a secure production app?',
         answer:
           'Yes. Bringing a working visual prototype actually speeds up our discovery phase. We audit the architecture, move exposed API keys and business logic to secure backend routes, design a normalized relational database schema, and harden permissions for production launch.',
       },
@@ -671,7 +671,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
           'The two most common flaws are exposing paid API keys directly inside the frontend browser bundle and leaving database tables open without server-side role-based access control (RBAC).',
       },
       {
-        question: 'How much does custom software development cost at CHESTAADOTCOM?',
+        question: 'How much does custom software development cost at chestaadotcom?',
         answer:
           'Pricing depends on the number of operational modules, user roles, and external integrations. We provide a transparent fixed quote after a free 30-minute workflow and architecture audit.',
       },
@@ -695,7 +695,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     ],
     locale: 'en',
     title: 'GEO and AEO: How Local Businesses Show Up in ChatGPT, Gemini, and Perplexity Answers',
-    seoTitle: 'GEO & AEO for Local Business in ChatGPT & Gemini | CHESTAADOTCOM',
+    seoTitle: 'GEO & AEO for Local Business in ChatGPT & Gemini | chestaadotcom',
     excerpt:
       'Buyers now ask ChatGPT, Gemini, and Perplexity directly for local clinic, contractor, or software vendor recommendations. Learn how to structure your facts, schema, and HTML so AI cites your business.',
     metaDescription:
@@ -717,7 +717,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     founderNote: {
       author: 'chesta',
       title: 'Co-Founder Architecture Note · AI Crawler Readability',
-      text: 'When we rebuilt the CHESTAADOTCOM V2 architecture, we ensured every service and location page delivers complete server-rendered HTML with a 40–60 word factual summary, a unified JSON-LD @graph, and an /llms.txt index so search crawlers and AI assistants can parse our entity details without hitting an empty JavaScript shell.',
+      text: 'When we rebuilt the chestaadotcom V2 architecture, we ensured every service and location page delivers complete server-rendered HTML with a 40–60 word factual summary, a unified JSON-LD @graph, and an /llms.txt index so search crawlers and AI assistants can parse our entity details without hitting an empty JavaScript shell.',
     },
     content: [
       {
@@ -768,7 +768,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
           [
             'Pricing & scope transparency',
             'Frequently hidden behind "Contact Us for Quote" forms',
-            'Explicitly states starting prices (e.g., from IDR 1,200,000) or audit model',
+            'Explicitly states transparent project scoping, audit flow, and milestone terms',
           ],
           [
             'HTML delivery architecture',
@@ -823,7 +823,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Build a High-Speed Business Website Engineered for SEO, GEO & AEO',
       description:
-        'We hand-code fast websites and landing pages (<1.2s load) complete with unified JSON-LD @graph, server-rendered HTML for AI crawlers, and /llms.txt. Starting from IDR 1,200,000.',
+        'We hand-code fast websites and landing pages (<2s mobile load) complete with unified JSON-LD @graph, server-rendered HTML for AI crawlers, and /llms.txt—Tailored to Business Scale after a free 30-minute audit.',
       href: '/en/services/website-development',
       label: 'Explore Website Development',
     },
@@ -860,7 +860,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     slugAliases: ['repetitive-business-tasks-automate-n8n-make'],
     locale: 'en',
     title: 'Business Workflow Automation (n8n, Make, Zapier): 5 Repetitive Tasks That Can Run on Their Own',
-    seoTitle: 'Business Workflow Automation with n8n & Make | CHESTAADOTCOM',
+    seoTitle: 'Business Workflow Automation with n8n & Make | chestaadotcom',
     excerpt:
       'Admin teams lose hours every week copying rows between forms, Google Sheets, PDF invoices, and WhatsApp. Learn the 5 highest-ROI workflows to automate first.',
     metaDescription:
@@ -882,7 +882,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     founderNote: {
       author: 'zeeshan',
       title: 'Co-Founder Operations Note · Mapping Admin Workflows',
-      text: 'During our 30-minute workflow audit sessions at CHESTAADOTCOM, we start by mapping the repetitive copy-paste steps that consume admin time every day—from logging WhatsApp leads into spreadsheets to sending appointment reminders—before deciding which steps to automate first.',
+      text: 'During our 30-minute workflow audit sessions at chestaadotcom, we start by mapping the repetitive copy-paste steps that consume admin time every day—from logging WhatsApp leads into spreadsheets to sending appointment reminders—before deciding which steps to automate first.',
     },
     content: [
       {
@@ -986,7 +986,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'The biggest flaw in DIY automation is silent failure: if the Google Sheets API times out for thirty seconds while a customer submits an order, a naive workflow simply drops the data without warning. In every production workflow we engineer at CHESTAADOTCOM, we configure **automatic exponential-backoff retries**, a **dead-letter fallback log** (so failed payloads are safely stored for replay), and instant WhatsApp/email error alerts if any node fails repeatedly.',
+        text: 'The biggest flaw in DIY automation is silent failure: if the Google Sheets API times out for thirty seconds while a customer submits an order, a naive workflow simply drops the data without warning. In every production workflow we engineer at chestaadotcom, we configure **automatic exponential-backoff retries**, a **dead-letter fallback log** (so failed payloads are safely stored for replay), and instant WhatsApp/email error alerts if any node fails repeatedly.',
       },
       {
         type: 'h2',
@@ -1017,7 +1017,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
           'No. Most business teams keep using Google Sheets because their staff already know it well. Automation runs in the background to populate rows, validate phone numbers, generate PDFs, and trigger WhatsApp notifications automatically.',
       },
       {
-        question: 'Why does CHESTAADOTCOM often recommend self-hosted n8n over Zapier?',
+        question: 'Why does chestaadotcom often recommend self-hosted n8n over Zapier?',
         answer:
           'Zapier bills in USD per task, which quickly snowballs when a workflow runs thousands of times per month. Self-hosted n8n runs on a predictable flat server cost and keeps your customer data inside your own infrastructure.',
       },
@@ -1048,7 +1048,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     title:
       'Complete Guide on How Agentic AI Works for Beginners: Concepts, ReAct Loops, Tool Calling, and Business Applications',
     seoTitle:
-      'How Agentic AI Works: Complete Guide for Beginners | CHESTAADOTCOM',
+      'How Agentic AI Works: Complete Guide for Beginners | chestaadotcom',
     excerpt:
       'Learn how Agentic AI operates from foundational principles: differences from standard LLMs, the ReAct (Reasoning + Acting) loop, tool calling integrations and Model Context Protocol (MCP), contextual memory architecture, and production security guardrails for business operations.',
     metaDescription:
@@ -1077,7 +1077,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     founderNote: {
       author: 'chesta',
       title: 'Co-Founder Field Note · Taming the Agent Execution Loop in Production',
-      text: 'When we first architected agentic workflows at CHESTAADOTCOM, our toughest engineering challenge was never getting the AI model to output answers—it was preventing the agent from getting trapped in infinite tool execution loops whenever external APIs returned unexpected schema variants. In production environments, an AI agent’s true intelligence is not measured by the length of prose it generates, but by the discipline with which it honors authorization boundaries and promptly, gracefully hands off complex edge cases to human staff.',
+      text: 'When we first architected agentic workflows at chestaadotcom, our toughest engineering challenge was never getting the AI model to output answers—it was preventing the agent from getting trapped in infinite tool execution loops whenever external APIs returned unexpected schema variants. In production environments, an AI agent’s true intelligence is not measured by the length of prose it generates, but by the discipline with which it honors authorization boundaries and promptly, gracefully hands off complex edge cases to human staff.',
     },
     content: [
       {
@@ -1122,7 +1122,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Deploying an enterprise-ready AI agent involves far more than piping an API key into a web interface. In the production architectures we implement at CHESTAADOTCOM, a resilient Agentic AI system is composed of three interconnected architectural pillars:',
+        text: 'Deploying an enterprise-ready AI agent involves far more than piping an API key into a web interface. In the production architectures we implement at chestaadotcom, a resilient Agentic AI system is composed of three interconnected architectural pillars:',
       },
       {
         type: 'ul',
@@ -1262,7 +1262,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
         type: 'blockquote',
         quote:
           'Effective automation does not aim to eliminate human oversight, but rather repositions human professionals at high-leverage decision junctures while autonomous agents handle repetitive context assembly.',
-        attribution: 'CHESTAADOTCOM Systems Engineering Principle',
+        attribution: 'chestaadotcom Systems Engineering Principle',
       },
       {
         type: 'h2',
@@ -1284,7 +1284,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'In our sample project, which you can examine in detail in our [WA Concierge Clinic case study](/case-studies/wa-concierge-klinik), we architected an agent connected directly to the official WhatsApp Business Platform and therapist appointment calendars. The agent interprets informal colloquial Indonesian messages, verifies open calendar slots in real time, generates pending reservation holds, schedules automated reminder messages 24 hours prior to visits (D-1), and seamlessly escalates conversations to human clinic staff whenever questions venture outside standard procedure boundaries.',
+        text: 'In our sample project, which you can examine in detail in our [WA Concierge Clinic case study](/en/case-studies/wa-concierge-klinik), we architected an agent connected directly to the official WhatsApp Business Platform and therapist appointment calendars. The agent interprets informal colloquial Indonesian messages, verifies open calendar slots in real time, generates pending reservation holds, schedules automated reminder messages 24 hours prior to visits (D-1), and seamlessly escalates conversations to human clinic staff whenever questions venture outside standard procedure boundaries.',
       },
       {
         type: 'h3',
@@ -1297,7 +1297,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Utilizing the intelligent agentic approach demonstrated in our sample project [AI Document Processor](/portfolio/pemroses-dokumen), an autonomous agent monitors incoming billing inboxes, extracts structured line-item arrays, validates tax identification numbers against mathematical checksum rules, and delivers an audit-ready reconciliation dashboard to the finance manager for one-click approval prior to ledger posting.',
+        text: 'Utilizing the intelligent agentic approach demonstrated in our sample project [AI Document Processor](/en/portfolio/pemroses-dokumen), an autonomous agent monitors incoming billing inboxes, extracts structured line-item arrays, validates tax identification numbers against mathematical checksum rules, and delivers an audit-ready reconciliation dashboard to the finance manager for one-click approval prior to ledger posting.',
       },
       {
         type: 'h2',
@@ -1388,7 +1388,7 @@ export const NEW_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     conclusion: [
       'Agentic AI is not a fleeting marketing trend, but a fundamental paradigm shift in how modern software is engineered and how digital workflows interact with human operators.',
       'By marrying the reasoning capabilities of foundation models with securely isolated tools and open standards like MCP, you can build systems that do not merely talk about work, but actively perform it to expand your business efficiency.',
-      'If you would like to explore the feasibility of implementing custom AI agents for your clinic, professional practice, or customer operations in BSD City, South Tangerang, or Greater Jakarta, our engineering team at CHESTAADOTCOM is ready to map out your architecture with complete transparency.',
+      'If you would like to explore the feasibility of implementing custom AI agents for your clinic, professional practice, or customer operations in BSD City, South Tangerang, or Greater Jakarta, our engineering team at chestaadotcom is ready to map out your architecture with complete transparency.',
     ],
     serviceLink: {
       slug: 'ai-agent',

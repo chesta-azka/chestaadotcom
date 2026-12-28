@@ -176,7 +176,7 @@ export default function AcademyQuizPage() {
       <div className="min-h-screen flex items-center justify-center bg-[#fbfbfd]">
 
       <SEOMetadata 
-        title="Interactive Coding Quiz di BSD City & Cisauk | CHESTAADOTCOM"
+        title="Interactive Coding Quiz di BSD City & Cisauk | chestaadotcom"
         description="Evaluasi pemahaman tech stack Next.js dan AI Anda dengan tes interaktif dari software house elit di BSD City & Cisauk."
         path="/academyquiz"
         breadcrumbs={[{ name: 'Home', item: '/' }, { name: 'Academy', item: '/academy' }, { name: 'Quiz', item: '/academy/quiz' }]}
@@ -202,7 +202,7 @@ export default function AcademyQuizPage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 relative z-10 flex flex-col items-center">
           <div className="w-full flex justify-between items-center mb-8">
             <Link 
-              to="/quiz" 
+              to="/id/quiz" 
               className="inline-flex items-center gap-2 text-sm font-semibold text-slate-500 hover:text-slate-900 transition-colors"
             >
               <ArrowLeft size={16} /> Kembali ke Beranda Evaluasi
@@ -252,7 +252,7 @@ export default function AcademyQuizPage() {
                       <RotateCcw size={18} /> Ulangi Evaluasi
                     </button>
                     <Link
-                      to="/quiz"
+                      to="/id/quiz"
                       className="w-full px-6 py-4 bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 font-medium rounded-xl text-sm transition-shadow shadow-sm flex items-center justify-center gap-2"
                     >
                       <BookOpen size={18} /> Kembali ke Menu
@@ -417,7 +417,7 @@ export default function AcademyQuizPage() {
         {/* Navigation Breadcrumb & Meta */}
         <div className="flex items-center justify-between mb-8">
           <Link 
-            to="/quiz" 
+            to="/id/quiz" 
             className="inline-flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors bg-white px-4 py-2 rounded-full shadow-sm border border-slate-200"
           >
             <ArrowLeft size={16} /> Batal

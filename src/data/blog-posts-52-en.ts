@@ -8,7 +8,7 @@ export const BLOG_POSTS_52_EN_RAW: RawBlogPostInput[] = [
     locale: 'en',
     clusterId: 'website-dan-performa',
     title: 'How to Add a Price Estimator on Your Website for Better Leads',
-    seoTitle: 'How to Add a Website Price Estimator Form | CHESTAADOTCOM',
+    seoTitle: 'How to Add a Website Price Estimator Form | chestaadotcom',
     primaryKeyword: 'how to add a price estimator on your website',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
@@ -17,7 +17,7 @@ export const BLOG_POSTS_52_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Prospective customers who disappear after asking for prices on WhatsApp are not always window shopping; most are simply surprised because your website gave them zero budget anchors before they tapped the chat button.',
       'You never need to expose your internal cost margins; a 3-to-5 option website estimator that displays a realistic price range and copies those selections into a pre-filled WhatsApp message is enough to filter serious buyers.',
-      'At CHESTAADOTCOM, you can start with a lightweight business website (starting from Rp1,200,000) or a custom estimator and workflow automation module scoped during a free 30-minute audit with 100% client ownership of domain, hosting, and data.',
+      'At chestaadotcom, you can start with a lightweight business website (scoped transparently as Tailored to Business Scale) or a custom estimator and workflow automation module scoped during a free 30-minute audit with 100% client ownership of domain, hosting, and data.',
     ],
     sources: [
       {
@@ -71,7 +71,7 @@ export const BLOG_POSTS_52_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Your admin just spent twenty minutes on WhatsApp asking a prospect for room dimensions, material preferences, and delivery location one question at a time, only for the chat to end in two blue read ticks the moment the price quote was sent. This frustrating cycle repeats every day not because online buyers are stingy, but because your website offers no budget estimation tool before visitors tap the chat button. Knowing **how to add a price estimator on your website** through [business web development services](/en/services/web-development) helps service owners in areas like [Bintaro](/en/areas/bintaro), BSD, Alam Sutera, Pamulang, and Jurang Mangu pre-qualify customer budgets before a single manual reply is typed.',
+        text: 'Your admin just spent twenty minutes on WhatsApp asking a prospect for room dimensions, material preferences, and delivery location one question at a time, only for the chat to end in two blue read ticks the moment the price quote was sent. This frustrating cycle repeats every day not because online buyers are stingy, but because your website offers no budget estimation tool before visitors tap the chat button. Knowing **how to add a price estimator on your website** through [business web development services](/en/services/website-development) helps service owners in areas like [Bintaro](/en/areas/bintaro), BSD, Alam Sutera, Pamulang, and Jurang Mangu pre-qualify customer budgets before a single manual reply is typed.',
       },
       {
         type: 'ul',
@@ -79,7 +79,7 @@ export const BLOG_POSTS_52_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Prospective customers who disappear after asking for prices on WhatsApp are not always window shopping; most are simply surprised because your website gave them zero budget anchors before they tapped the chat button.',
           'You never need to expose your internal cost margins; a 3-to-5 option website estimator that displays a realistic price range and copies those selections into a pre-filled WhatsApp message is enough to filter serious buyers.',
-          'At CHESTAADOTCOM, you can start with a lightweight business website (starting from Rp1,200,000) or a custom estimator and workflow automation module scoped during a free 30-minute audit with 100% client ownership of domain, hosting, and data.',
+          'At chestaadotcom, you can start with a lightweight business website (scoped transparently as Tailored to Business Scale) or a custom estimator and workflow automation module scoped during a free 30-minute audit with 100% client ownership of domain, hosting, and data.',
         ],
       },
       {
@@ -260,7 +260,7 @@ export const BLOG_POSTS_52_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Example scenario:** Imagine a kitchen cabinet and interior renovation workshop serving Bintaro and Lebak Bulus that receives dozens of WhatsApp messages every day asking "how much does a kitchen set cost?". Their admin had to repeatedly ask for room length, material tier, and house location one by one, only for many prospects to stop replying once they heard the price. After adding a simple estimator form on their website (selecting room type, approximate length in meters, and material tier) that immediately displays an illustrative budget range (for example Rp12,000,000 to Rp16,000,000 as an illustration) alongside a WhatsApp button carrying those exact selections, the admin now spends time strictly on prospects who already agree with that budget bracket.',
+        text: '**Example scenario:** Imagine a kitchen cabinet and interior renovation workshop serving Bintaro and Lebak Bulus that receives dozens of WhatsApp messages every day asking "how much does a kitchen set cost?". Their admin had to repeatedly ask for room length, material tier, and house location one by one, only for many prospects to stop replying once they heard the price. After adding a simple estimator form on their website (selecting room type, approximate length in meters, and material tier) that immediately displays an illustrative budget range (for example nilai terukur to nilai terukur as an illustration) alongside a WhatsApp button carrying those exact selections, the admin now spends time strictly on prospects who already agree with that budget bracket.',
       },
       {
         type: 'paragraph',
@@ -268,7 +268,7 @@ export const BLOG_POSTS_52_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'This discipline of designing concise, error-resistant mobile inputs directly reflects our real project experience at CHESTAADOTCOM (client names remain confidential by agreement): including a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. Whether the user is a warehouse operator or a prospective buyer on a mobile landing page, fewer manual text boxes always produce higher completion rates.',
+        text: 'This discipline of designing concise, error-resistant mobile inputs directly reflects our real project experience at chestaadotcom (client names remain confidential by agreement): including a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. Whether the user is a warehouse operator or a prospective buyer on a mobile landing page, fewer manual text boxes always produce higher completion rates.',
       },
       {
         type: 'h2',
@@ -302,15 +302,15 @@ export const BLOG_POSTS_52_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, business website development starts from Rp1,200,000, while adding custom price estimator logic, workflow automation, or custom software modules has transparent starting-from pricing on our Pricing page, with the exact final quote locked after a free 30-minute audit session.',
+        text: 'At chestaadotcom, business website development is scoped transparently as Tailored to Business Scale, while adding custom price estimator logic, workflow automation, or custom software modules has transparent starting-from pricing on our Pricing page, with the exact final quote locked after a free 30-minute audit session.',
       },
       {
         type: 'paragraph',
-        text: 'Every project at CHESTAADOTCOM is handled directly by two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success. Based in BSD, South Tangerang, we work with business owners across South Tangerang and Greater Jakarta via WhatsApp, video call, or in-person meetings in the South Tangerang area by agreement.',
+        text: 'Every project at chestaadotcom is handled directly by two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success. Based in BSD, South Tangerang, we work with business owners across South Tangerang and Greater Jakarta via WhatsApp, video call, or in-person meetings in the South Tangerang area by agreement.',
       },
       {
         type: 'paragraph',
-        text: 'During your free 30-minute audit session, we review how your team currently calculates quotes and determine whether your business only needs a fast website starting from Rp1,200,000 with a lightweight WhatsApp estimator, or a deeper workflow automation and custom database module. We publish clear starting-from prices on our Pricing page so you never have to guess our baseline rates either.',
+        text: 'During your free 30-minute audit session, we review how your team currently calculates quotes and determine whether your business only needs a fast website scoped transparently as Tailored to Business Scale with a lightweight WhatsApp estimator, or a deeper workflow automation and custom database module. We publish clear starting-from prices on our Pricing page so you never have to guess our baseline rates either.',
       },
       {
         type: 'paragraph',
@@ -319,7 +319,7 @@ export const BLOG_POSTS_52_EN_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Stopping the daily cycle of WhatsApp leads ghosting after asking for prices does not require exposing your secret cost margins or forcing visitors through a ten-page registration form. By placing a fast, three-to-five-input price estimator on your website that forwards a structured summary directly to WhatsApp, your admin team can focus on prospects who already agree with your budget range.',
-      'If you want better-qualified WhatsApp inquiries for your service business in Bintaro, BSD, South Tangerang, or Greater Jakarta, book a free 30-minute audit session with Chesta Azka and Zeeshan at CHESTAADOTCOM to map out the right website and price estimator scope for your operations.',
+      'If you want better-qualified WhatsApp inquiries for your service business in Bintaro, BSD, South Tangerang, or Greater Jakarta, book a free 30-minute audit session with Chesta Azka and Zeeshan at chestaadotcom to map out the right website and price estimator scope for your operations.',
     ],
     faq: [
       {
@@ -340,7 +340,7 @@ export const BLOG_POSTS_52_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much does it cost to build a business website with a price estimator form at chestaadotcom?',
         answer:
-          'Business website development at CHESTAADOTCOM starts from Rp1,200,000, while custom workflow automation, custom software, or AI agent modules have starting-from prices on our Pricing page with final pricing determined after a free 30-minute audit. Payment follows a 50% down payment and 50% completion structure before handover.',
+          'Business website development at chestaadotcom is scoped transparently as Tailored to Business Scale, while custom workflow automation, custom software, or AI agent modules have starting-from prices on our Pricing page with final pricing determined after a free 30-minute audit. Payment follows a 50% down payment and 50% completion structure before handover.',
       },
       {
         question: 'Who holds ownership of the domain, hosting, and customer data when chestaadotcom builds the website?',
@@ -352,9 +352,9 @@ export const BLOG_POSTS_52_EN_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Business Website & Price Estimator Development',
       description:
-        'Build a fast business website starting from Rp1,200,000 with an interactive WhatsApp price estimator flow so your admin receives budget-ready leads.',
+        'Build a fast business website scoped transparently as Tailored to Business Scale with an interactive WhatsApp price estimator flow so your admin receives budget-ready leads.',
       label: 'Explore Business Website Development Services',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
     },
     relatedSlugs: [
       'landing-pages-for-business-ads',

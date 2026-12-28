@@ -74,7 +74,7 @@ export default function ArtPlaceholder({ src, alt = 'Visual Showcase', className
               <Sparkles className="w-5 h-5 text-purple-700" />
             </div>
             <p className="text-xs tracking-wider font-semibold uppercase text-purple-900">
-              CHESTADOTCOM &bull; {hasError ? 'Asset Error' : 'Visual Showcase'}
+              chestaadotcom &bull; {hasError ? 'Asset Error' : 'Visual Showcase'}
             </p>
           </div>
         </>

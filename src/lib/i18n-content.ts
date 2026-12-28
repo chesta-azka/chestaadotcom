@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * BILINGUAL (ID | EN) CONTENT & SEO RESOLVER — CHESTAADOTCOM
+ * BILINGUAL (ID | EN) CONTENT & SEO RESOLVER — chestaadotcom
  * ============================================================================
  * Resolves localized services, service-area pages, problem selectors, and
  * core route SEO directly from the single sources of truth:
@@ -24,127 +24,127 @@ import { LocaleCode, parseLocalizedPath } from './i18n';
 
 export const ENGLISH_ROUTES_SEO: Record<string, { title: string; description: string }> = {
   '/': {
-    title: 'Websites, AI Agents & Software in Tangsel | CHESTAADOTCOM',
+    title: 'Websites, AI Agents & Software in Tangsel | chestaadotcom',
     description:
       'High-speed web infrastructure (<2s), WhatsApp AI agents, internal workflow automation, and custom software for businesses in BSD, Tangsel & Greater Jakarta.',
   },
   '/portfolio': {
-    title: 'Real & Sample Projects — Software & AI | CHESTAADOTCOM',
+    title: 'Real & Sample Projects — Software & AI | chestaadotcom',
     description:
-      'Real projects (client kept confidential) and sample projects by CHESTAADOTCOM: beverage recording systems, boarding school systems, and WhatsApp AI agents.',
+      'Real projects (client kept confidential) and sample projects by chestaadotcom: beverage recording systems, boarding school systems, and WhatsApp AI agents.',
   },
   '/case-studies': {
-    title: 'Sample Case Studies & System Architecture | CHESTAADOTCOM',
+    title: 'Sample Case Studies & System Architecture | chestaadotcom',
     description:
-      'Sample case studies that show how CHESTAADOTCOM analyzes problems, makes decisions, and weighs trade-offs across WhatsApp AI agents, dashboards, and web.',
+      'Sample case studies that show how chestaadotcom analyzes problems, makes decisions, and weighs trade-offs across WhatsApp AI agents, dashboards, and web.',
   },
   '/blog': {
-    title: 'Blog on AI Agents, Websites & Automation | CHESTAADOTCOM',
+    title: 'Blog on AI Agents, Websites & Automation | chestaadotcom',
     description:
       'Practical engineering notes on AI agents, fast websites, and workflow automation for businesses in South Tangerang and Greater Jakarta by our co-founders.',
   },
   '/about': {
-    title: 'About CHESTAADOTCOM — Web & AI Studio in BSD South Tangerang',
+    title: 'About chestaadotcom — Web & AI Studio in BSD South Tangerang',
     description:
-      'Meet Chesta Azka and Zeeshan, co-founders of CHESTAADOTCOM: a custom software engineering, WhatsApp AI agent, and web studio based in BSD, South Tangerang.',
+      'Meet Chesta Azka and Zeeshan, co-founders of chestaadotcom: a custom software engineering, WhatsApp AI agent, and web studio based in BSD, South Tangerang.',
   },
   '/audit-gratis': {
-    title: 'Free 30-Minute B2B Workflow & AI Audit | CHESTAADOTCOM',
+    title: 'Free 30-Minute B2B Workflow & AI Audit | chestaadotcom',
     description:
-      'Book a free 30-minute B2B workflow audit with CHESTAADOTCOM co-founders for sub-2s web architecture, HITL Internal AI, and workflow automation in BSD.',
+      'Book a free 30-minute B2B workflow audit with chestaadotcom co-founders for sub-2s web architecture, HITL Internal AI, and workflow automation in BSD.',
   },
   '/harga': {
-    title: 'Solution Scope for Websites & AI Agents | CHESTAADOTCOM',
+    title: 'Solution Scope for Websites & AI Agents | chestaadotcom',
     description:
       'Tailored solution scopes and project estimation for high-speed websites (<2s), WhatsApp AI agents, custom software, and internal workflow automation in BSD.',
   },
   '/cara-kerja': {
-    title: 'How We Work — Our 4-Step Delivery Process | CHESTAADOTCOM',
+    title: 'How We Work — Our 4-Step Delivery Process | chestaadotcom',
     description:
-      'Explore our 4-step delivery process at CHESTAADOTCOM in BSD: 30-minute free workflow audit, design and prototype, build and test, and release and maintain.',
+      'Explore our 4-step delivery process at chestaadotcom in BSD: 30-minute free workflow audit, design and prototype, build and test, and release and maintain.',
   },
   '/faq': {
-    title: 'Frequently Asked Questions — Web & AI Agents | CHESTAADOTCOM',
+    title: 'Frequently Asked Questions — Web & AI Agents | chestaadotcom',
     description:
       'Answers to 21 common questions on website pricing, WhatsApp AI agent guardrails, custom software ownership, delivery timelines, and support in Tangsel.',
   },
   '/privasi': {
-    title: 'Privacy Policy & Data Protection (UU PDP) | CHESTAADOTCOM',
+    title: 'Privacy Policy & Data Protection (UU PDP) | chestaadotcom',
     description:
-      'Plain-language privacy policy of CHESTAADOTCOM aligned with Indonesian Data Protection Law (UU PDP No. 27/2022): cookieless analytics and zero data selling.',
+      'Plain-language privacy policy of chestaadotcom aligned with Indonesian Data Protection Law (UU PDP No. 27/2022): cookieless analytics and zero data selling.',
   },
   '/workflow': {
-    title: 'How We Work & 4-Step Engineering Process | CHESTAADOTCOM',
+    title: 'How We Work & 4-Step Engineering Process | chestaadotcom',
     description:
-      'Our 4-step engineering process at CHESTAADOTCOM in BSD, South Tangerang: 30-minute free audit, design and prototype, build and test, and release and maintain.',
+      'Our 4-step engineering process at chestaadotcom in BSD, South Tangerang: 30-minute free audit, design and prototype, build and test, and release and maintain.',
   },
   '/area': {
-    title: 'Service Areas in South Tangerang & Jakarta | CHESTAADOTCOM',
+    title: 'Service Areas in South Tangerang & Jakarta | chestaadotcom',
     description:
-      'CHESTAADOTCOM serves businesses in South Tangerang, BSD City, Pamulang, Jurang Mangu, and Lebak Bulus for website development, software, and AI agents.',
+      'chestaadotcom serves businesses in South Tangerang, BSD City, Pamulang, Jurang Mangu, and Lebak Bulus for website development, software, and AI agents.',
   },
 };
 
 export const INDONESIAN_ROUTES_SEO: Record<string, { title: string; description: string }> = {
   '/': {
-    title: 'Jasa Website, AI Agent & Software di Tangsel | CHESTAADOTCOM',
+    title: 'Jasa Website, AI Agent & Software di Tangsel | chestaadotcom',
     description:
       'Infrastruktur website cepat (<2 detik), AI agent WhatsApp, otomasi workflow internal, dan software custom untuk efisiensi bisnis di BSD, Tangsel & Jabodetabek.',
   },
   '/portfolio': {
-    title: 'Proyek Nyata & Contoh Proyek Sistem | CHESTAADOTCOM',
+    title: 'Proyek Nyata & Contoh Proyek Sistem | chestaadotcom',
     description:
-      'Daftar proyek nyata (klien dirahasiakan) dan contoh proyek CHESTAADOTCOM: sistem brand minuman, pondok pesantren, gudang logistik, dan AI agent di Tangsel.',
+      'Daftar proyek nyata (klien dirahasiakan) dan contoh proyek chestaadotcom: sistem brand minuman, pondok pesantren, gudang logistik, dan AI agent di Tangsel.',
   },
   '/case-studies': {
-    title: 'Studi Kasus Contoh & Arsitektur Sistem | CHESTAADOTCOM',
+    title: 'Studi Kasus Contoh & Arsitektur Sistem | chestaadotcom',
     description:
-      'Contoh studi kasus yang memperlihatkan cara CHESTAADOTCOM menganalisis masalah, mengambil keputusan, dan menimbang kompromi teknis di Tangerang Selatan.',
+      'Contoh studi kasus yang memperlihatkan cara chestaadotcom menganalisis masalah, mengambil keputusan, dan menimbang kompromi teknis di Tangerang Selatan.',
   },
   '/blog': {
-    title: 'Blog AI Agent, Website & Otomasi Bisnis | CHESTAADOTCOM',
+    title: 'Blog AI Agent, Website & Otomasi Bisnis | chestaadotcom',
     description:
       'Panduan praktis dari Chesta Azka dan Zeeshan seputar software custom, AI agent WhatsApp, otomasi workflow, dan pembuatan website cepat di Tangerang Selatan.',
   },
   '/about': {
-    title: 'Tentang CHESTAADOTCOM — Chesta Azka & Zeeshan | BSD',
+    title: 'Tentang chestaadotcom — Chesta Azka & Zeeshan | BSD',
     description:
-      'Kenali Chesta Azka (Arsitektur, Produk, Teknologi) dan Zeeshan (Operasional, Client Success), co-founder studio rekayasa CHESTAADOTCOM di BSD, Tangsel.',
+      'Kenali Chesta Azka (Arsitektur, Produk, Teknologi) dan Zeeshan (Operasional, Client Success), co-founder studio rekayasa chestaadotcom di BSD, Tangsel.',
   },
   '/audit-gratis': {
-    title: 'Audit Gratis 30 Menit Alur Kerja & Otomasi B2B | CHESTAADOTCOM',
+    title: 'Audit Gratis 30 Menit Alur Kerja & Otomasi B2B | chestaadotcom',
     description:
-      'Jadwalkan audit gratis 30 menit bersama Co-Founder CHESTAADOTCOM untuk arsitektur web <2 detik, Internal AI HITL, dan otomasi workflow B2B di Tangsel.',
+      'Jadwalkan audit gratis 30 menit bersama Co-Founder chestaadotcom untuk arsitektur web <2 detik, Internal AI HITL, dan otomasi workflow B2B di Tangsel.',
   },
   '/harga': {
-    title: 'Estimasi Solusi Website, AI Agent & Software | CHESTAADOTCOM',
+    title: 'Model Solusi & Termin Kerja B2B Tangsel | chestaadotcom',
     description:
-      'Panduan ruang lingkup solusi pembuatan website cepat (<2 detik), AI agent WhatsApp, otomasi workflow internal, dan software custom sesuai skala bisnis Anda.',
+      'Solusi Terukur Sesuai Skala Bisnis: website <2 detik, Internal AI & software custom tanpa biaya per-user. Termin DP 50%/50% & 100% aset milikmu. Audit gratis.',
   },
   '/cara-kerja': {
-    title: 'Cara Kerja & Proses Pengerjaan 4 Langkah | CHESTAADOTCOM',
+    title: 'Cara Kerja & Proses Pengerjaan 4 Langkah | chestaadotcom',
     description:
-      'Pelajari empat langkah kerja CHESTAADOTCOM di BSD, Tangerang Selatan: audit gratis 30 menit, rancang dan prototipe, bangun dan uji, serta rilis dan rawat.',
+      'Pelajari empat langkah kerja chestaadotcom di BSD, Tangerang Selatan: audit gratis 30 menit, rancang dan prototipe, bangun dan uji, serta rilis dan rawat.',
   },
   '/faq': {
-    title: 'Pertanyaan Umum (FAQ) Website & AI Agent | CHESTAADOTCOM',
+    title: 'FAQ B2B: Kepemilikan Kode, DP & AI Agent | chestaadotcom',
     description:
-      'Jawaban jujur untuk 21 pertanyaan seputar harga pembuatan website, batas keamanan AI agent WhatsApp, kepemilikan kode, dan garansi di Tangerang Selatan.',
+      'Jawaban resmi 23 pertanyaan B2B: 100% kepemilikan kode, termin DP 50%/50%, tanpa biaya per-user, guardrails Internal AI, serta jadwal Audit Gratis 30 Menit.',
   },
   '/privasi': {
-    title: 'Kebijakan Privasi & Pelindungan Data (UU PDP) | CHESTAADOTCOM',
+    title: 'Kebijakan Privasi & Pelindungan Data (UU PDP) | chestaadotcom',
     description:
-      'Kebijakan privasi CHESTAADOTCOM dalam bahasa lugas sesuai UU PDP No. 27 Tahun 2022: analitik tanpa cookie, tidak ada cookie dari situs, dan tanpa jual data.',
+      'Kebijakan privasi chestaadotcom dalam bahasa lugas sesuai UU PDP No. 27 Tahun 2022: analitik tanpa cookie, tidak ada cookie dari situs, dan tanpa jual data.',
   },
   '/workflow': {
-    title: 'Alur Kerja Teknis & Tahap Implementasi | CHESTAADOTCOM',
+    title: 'Alur Kerja Teknis & Tahap Implementasi | chestaadotcom',
     description:
-      'Empat langkah kerja teknis CHESTAADOTCOM di BSD, Tangsel: audit gratis 30 menit, rancang dan prototipe, bangun dan uji, serta rilis dan rawat bersama timmu.',
+      'Empat langkah kerja teknis chestaadotcom di BSD, Tangsel: audit gratis 30 menit, rancang dan prototipe, bangun dan uji, serta rilis dan rawat bersama timmu.',
   },
   '/area': {
-    title: 'Area Layanan Tangerang Selatan & Jakarta | CHESTAADOTCOM',
+    title: 'Area Layanan Tangerang Selatan & Jakarta | chestaadotcom',
     description:
-      'CHESTAADOTCOM melayani jasa pembuatan website, software custom, dan AI agent di Tangerang Selatan, BSD City, Pamulang, Jurang Mangu, dan Lebak Bulus.',
+      'chestaadotcom melayani jasa pembuatan website, software custom, dan AI agent di Tangerang Selatan, BSD City, Pamulang, Jurang Mangu, dan Lebak Bulus.',
   },
 };
 

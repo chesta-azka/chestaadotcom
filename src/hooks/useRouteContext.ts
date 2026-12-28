@@ -20,7 +20,7 @@ export function useRouteContext(): RouteContextInfo {
   return useMemo(() => {
     const path = location.pathname;
     const meta = ROUTE_METADATA[path] || {
-      title: document.title || 'CHESTADOTCOM | Arsitek Web & AI',
+      title: document.title || 'chestaadotcom | Arsitek Web & AI',
       description: 'Layanan pengembangan website profesional dan automasi AI.'
     };
 

@@ -28,28 +28,25 @@ export const generateLocalBusinessSchema = () => {
     "@context": "https://schema.org",
     "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
     "@id": "https://www.chestaa.com/#localbusiness",
-    "name": "CHESTAADOTCOM",
-    "legalName": "CHESTAADOTCOM (Chesta Azka Sofyan)",
-    "alternateName": ["CHESTAADOTCOM"],
+    "name": "chestaadotcom",
+    "legalName": "chestaadotcom (Chesta Azka & Zeeshan)",
+    "alternateName": ["CHESTAADOTCOM", "chestaa.com"],
     "image": "https://www.chestaa.com/favicon.svg",
     "logo": "https://www.chestaa.com/favicon.svg",
-    "description": "Elite B2B Software House dan Studio Arsitektur Web Next.js 15, Karyawan AI 24/7, dan Sistem Otonom di BSD City, Cisauk, Tangerang, dan Jakarta.",
+    "description": "Studio rekayasa produk digital B2B di BSD, Tangerang Selatan untuk website cepat (<2 detik), Internal AI WhatsApp dengan guardrails, dan software operasional custom tanpa biaya per-user.",
     "url": "https://www.chestaa.com",
     "telephone": "+62-821-2544-7232",
     "email": "chestacode@gmail.com",
-    "currenciesAccepted": "IDR",
+    "founder": [
+      { "@type": "Person", "@id": "https://www.chestaa.com/#founder-chesta-azka", "name": "Chesta Azka", "jobTitle": "Co-founder (Arsitektur, Produk, Teknologi)" },
+      { "@type": "Person", "@id": "https://www.chestaa.com/#founder-zeeshan", "name": "Zeeshan", "jobTitle": "Co-founder (Operasional & Client Success)" }
+    ],
     "paymentAccepted": "Bank Transfer",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "BSD, Tangerang Selatan",
       "addressRegion": "Banten",
-      "postalCode": "15345",
       "addressCountry": "ID"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": -6.3024,
-      "longitude": 106.6522
     },
     "openingHoursSpecification": [
       {
@@ -60,49 +57,59 @@ export const generateLocalBusinessSchema = () => {
       }
     ],
     "areaServed": [
-      { "@type": "City", "name": "BSD City" },
-      { "@type": "City", "name": "Cisauk" },
-      { "@type": "City", "name": "Tangerang" },
-      { "@type": "City", "name": "Tangerang Selatan" },
-      { "@type": "City", "name": "Gading Serpong" },
-      { "@type": "City", "name": "Alam Sutera" },
-      { "@type": "City", "name": "Jakarta Selatan" },
-      { "@type": "City", "name": "Jakarta Pusat" }
+      { "@type": "AdministrativeArea", "name": "Kota Tangerang Selatan" },
+      { "@type": "Place", "name": "BSD City" },
+      { "@type": "AdministrativeArea", "name": "Serpong" },
+      { "@type": "AdministrativeArea", "name": "Alam Sutera" },
+      { "@type": "AdministrativeArea", "name": "Bintaro" },
+      { "@type": "AdministrativeArea", "name": "Pamulang" },
+      { "@type": "AdministrativeArea", "name": "Jurang Mangu" },
+      { "@type": "AdministrativeArea", "name": "Ciputat" },
+      { "@type": "AdministrativeArea", "name": "Pondok Aren" },
+      { "@type": "AdministrativeArea", "name": "Lebak Bulus" },
+      { "@type": "AdministrativeArea", "name": "Jakarta Selatan" },
+      { "@type": "AdministrativeArea", "name": "Jabodetabek" }
     ],
     "sameAs": [
       "https://instagram.com/chestaadotcom"
     ],
     "knowsAbout": [
-      "Next.js Web Development",
-      "Agentic AI Automation",
-      "Enterprise System Architecture",
-      "Cloud Infrastructure SLA 99.99%",
-      "Technical SEO and AEO Optimization",
-      "Core Web Vitals Optimization",
-      "Progressive Web Apps"
+      "High-Speed Website Architecture (<2s)",
+      "WhatsApp AI Agent & Tool-Calling",
+      "Internal AI Knowledge Base with HITL Guardrails",
+      "Custom B2B Operational Software & RBAC",
+      "Workflow Automation (n8n & Cloud API)",
+      "Technical SEO, GEO & AEO Optimization",
+      "Indonesian Data Protection (UU PDP No. 27/2022)",
+      "Mobile-First Web Performance Engineering"
     ]
   };
 };
 
 export const generateCityGeoSchema = (cityName: string) => {
-  const geoMap: Record<string, { lat: number; lng: number; region: string; postalCode?: string }> = {
-    'CISAUK': { lat: -6.3262, lng: 106.6433, region: 'Kabupaten Tangerang, Banten', postalCode: '15341' },
-    'RAWA-BUNTU': { lat: -6.3195, lng: 106.6896, region: 'Serpong, Kota Tangerang Selatan', postalCode: '15318' },
-    'PEMALANG': { lat: -6.8927, lng: 109.3807, region: 'Kabupaten Pemalang, Jawa Tengah', postalCode: '52319' },
-    'BSD-CITY': { lat: -6.3015, lng: 106.6534, region: 'Tangerang Selatan, Banten', postalCode: '15321' },
-    'TANGERANG-SELATAN': { lat: -6.2888, lng: 106.7179, region: 'Banten', postalCode: '15411' },
-    'GADING-SERPONG': { lat: -6.2411, lng: 106.6288, region: 'Kabupaten Tangerang', postalCode: '15810' },
+  const geoMap: Record<string, { region: string }> = {
+    'BSD-CITY': { region: 'Tangerang Selatan, Banten' },
+    'TANGERANG-SELATAN': { region: 'Banten' },
+    'ALAM-SUTERA': { region: 'Tangerang Selatan, Banten' },
+    'BINTARO': { region: 'Tangerang Selatan, Banten' },
+    'SERPONG': { region: 'Tangerang Selatan, Banten' },
+    'PAMULANG': { region: 'Tangerang Selatan, Banten' },
+    'JURANG-MANGU': { region: 'Pondok Aren, Tangerang Selatan' },
+    'CIPUTAT': { region: 'Tangerang Selatan, Banten' },
+    'LEBAK-BULUS': { region: 'Jakarta Selatan, DKI Jakarta' },
+    'JAKARTA-SELATAN': { region: 'DKI Jakarta' },
+    'JABODETABEK': { region: 'Greater Jakarta, Indonesia' },
   };
 
   const normalized = cityName.toUpperCase().replace(/\s+/g, '-');
-  const geo = geoMap[normalized] || { lat: -6.3015, lng: 106.6534, region: 'Indonesia' };
+  const geo = geoMap[normalized] || { region: 'Tangerang Selatan & Jabodetabek' };
 
   return {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "name": `Jasa Pembuatan Website ${cityName} & Otomasi AI | CHESTAADOTCOM`,
+    "name": `Jasa Pembuatan Website ${cityName} & Otomasi AI | chestaadotcom`,
     "image": "https://www.chestaa.com/favicon.svg",
-    "description": `Mitra transformasi digital, jasa pembuatan website berkecepatan tinggi, dan automasi AI bisnis terbaik di wilayah ${cityName} (${geo.region}). Siap meeting tatap muka langsung.`,
+    "description": `Mitra teknologi & studio rekayasa produk digital B2B untuk website cepat (<2 detik), Internal AI guardrails, dan software operasional custom di wilayah ${cityName} (${geo.region}).`,
     "telephone": "+62-821-2544-7232",
     "email": "chestacode@gmail.com",
     "sameAs": [
@@ -110,7 +117,7 @@ export const generateCityGeoSchema = (cityName: string) => {
     ],
     "areaServed": [
       {
-        "@type": "City",
+        "@type": "Place",
         "name": cityName
       },
       {
@@ -118,27 +125,22 @@ export const generateCityGeoSchema = (cityName: string) => {
         "name": geo.region
       }
     ],
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": geo.lat,
-      "longitude": geo.lng
-    },
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": cityName,
-      "addressRegion": geo.region,
-      "postalCode": geo.postalCode || "15341",
+      "addressLocality": "BSD, Tangerang Selatan",
+      "addressRegion": "Banten",
       "addressCountry": "ID"
     },
     "provider": {
       "@type": "ProfessionalService",
-      "name": "CHESTAADOTCOM",
+      "@id": "https://www.chestaa.com/#organization",
+      "name": "chestaadotcom",
       "url": "https://www.chestaa.com"
     },
-    "url": `https://www.chestaa.com/area/${cityName.toLowerCase()}`,
+    "url": `https://www.chestaa.com/id/area/${cityName.toLowerCase()}`,
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": `Katalog Layanan Digital Chestaa - ${cityName}`,
+      "name": `Katalog Layanan Digital chestaadotcom - ${cityName}`,
       "itemListElement": Object.values(SERVICES_DATA).map((service, index) => ({
         "@type": "Offer",
         "position": index + 1,
@@ -159,14 +161,16 @@ export const generateServiceSchema = (serviceName: string, serviceDescription: s
     "serviceType": serviceName,
     "provider": {
       "@type": "ProfessionalService",
-      "name": "CHESTAADOTCOM"
+      "@id": "https://www.chestaa.com/#organization",
+      "name": "chestaadotcom"
     },
     "description": serviceDescription,
     "url": url,
-    "areaServed": {
-      "@type": "Country",
-      "name": "Indonesia"
-    }
+    "areaServed": [
+      { "@type": "AdministrativeArea", "name": "Tangerang Selatan" },
+      { "@type": "AdministrativeArea", "name": "Jakarta Selatan" },
+      { "@type": "AdministrativeArea", "name": "Jabodetabek" }
+    ]
   };
 };
 
@@ -174,11 +178,12 @@ export const generateWebSiteSchema = () => {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": "https://www.chestaa.com/#website",
+    "name": "chestaadotcom",
     "url": "https://www.chestaa.com",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://www.chestaa.com/search?q={search_term_string}",
-      "query-input": "required name=search_term_string"
+    "inLanguage": ["id-ID", "en"],
+    "publisher": {
+      "@id": "https://www.chestaa.com/#organization"
     }
   };
 };
@@ -189,7 +194,8 @@ export const generateOrganizationSchema = () => {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": "https://www.chestaa.com/#organization",
-    "name": "CHESTAADOTCOM",
+    "name": "chestaadotcom",
+    "alternateName": ["CHESTAADOTCOM", "chestaa.com"],
     "url": "https://www.chestaa.com",
     "logo": "https://www.chestaa.com/favicon.svg",
     "email": "chestacode@gmail.com",
@@ -208,7 +214,7 @@ export const generateOrganizationSchema = () => {
   };
 };
 
-export const generateSpeakableSchema = (cssSelectors) => {
+export const generateSpeakableSchema = (cssSelectors: string[] = ['.aeo-answer-capsule', 'h1']) => {
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -228,10 +234,10 @@ export const generateSiteNavigationElement = () => {
     "about": {
       "@type": "ItemList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Layanan Website", "item": "https://www.chestaa.com/services" },
-        { "@type": "ListItem", "position": 2, "name": "Portfolio Proyek", "item": "https://www.chestaa.com/projects" },
-        { "@type": "ListItem", "position": 3, "name": "Blog & SEO", "item": "https://www.chestaa.com/blog" },
-        { "@type": "ListItem", "position": 4, "name": "Kontak Kami", "item": "https://www.chestaa.com/contact" }
+        { "@type": "ListItem", "position": 1, "name": "Layanan Website", "item": "https://www.chestaa.com/id#layanan" },
+        { "@type": "ListItem", "position": 2, "name": "Portfolio Proyek", "item": "https://www.chestaa.com/id/portfolio" },
+        { "@type": "ListItem", "position": 3, "name": "Blog & SEO", "item": "https://www.chestaa.com/id/blog" },
+        { "@type": "ListItem", "position": 4, "name": "Audit Gratis 30 Menit", "item": "https://www.chestaa.com/id/audit-gratis" }
       ]
     }
   };
@@ -257,110 +263,110 @@ export const generateBreadcrumbs = (breadcrumbs: BreadcrumbItemSchema[]) => {
 
 export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): BreadcrumbItemSchema[] => {
   const cleanPath = pathname.replace(/\/+$/, '') || '/';
-  const homeItem: BreadcrumbItemSchema = { name: 'Beranda', item: 'https://www.chestaa.com/' };
+  const homeItem: BreadcrumbItemSchema = { name: 'Beranda', item: 'https://www.chestaa.com/id' };
 
-  if (cleanPath === '/') {
+  if (cleanPath === '/' || cleanPath === '/id') {
     return [homeItem];
   }
 
   // Layanan / Services detail: /layanan/:slug or /service/:slug
-  if (cleanPath.startsWith('/layanan/') || cleanPath.startsWith('/service/')) {
-    const slug = cleanPath.split('/')[2];
+  if (cleanPath.startsWith('/layanan/') || cleanPath.startsWith('/service/') || cleanPath.startsWith('/id/jasa/')) {
+    const slug = cleanPath.startsWith('/id/jasa/') ? cleanPath.split('/')[3] : cleanPath.split('/')[2];
     const service = slug ? SERVICES_DATA[slug] : null;
     const title = customTitle || service?.title || (slug ? slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ') : 'Detail Layanan');
     return [
       homeItem,
-      { name: 'Layanan', item: 'https://www.chestaa.com/#services' },
-      { name: title, item: `https://www.chestaa.com/layanan/${slug}` }
+      { name: 'Layanan', item: 'https://www.chestaa.com/id#layanan' },
+      { name: title, item: `https://www.chestaa.com/id/jasa/${slug}` }
     ];
   }
 
   // Case Studies archive: /case-studies
-  if (cleanPath === '/case-studies') {
+  if (cleanPath === '/case-studies' || cleanPath === '/id/studi-kasus') {
     return [
       homeItem,
-      { name: 'Studi Kasus & Rekayasa Sistem', item: 'https://www.chestaa.com/case-studies' }
+      { name: 'Studi Kasus & Rekayasa Sistem', item: 'https://www.chestaa.com/id/studi-kasus' }
     ];
   }
 
   // Case Study detail: /case-studies/:slug
-  if (cleanPath.startsWith('/case-studies/')) {
-    const slug = cleanPath.replace('/case-studies/', '').split('/')[0];
+  if (cleanPath.startsWith('/case-studies/') || cleanPath.startsWith('/id/studi-kasus/')) {
+    const slug = cleanPath.replace(/^(\/id\/studi-kasus\/|\/case-studies\/)/, '').split('/')[0];
     const study = caseStudyDB.find(s => s.slug === slug);
     const title = customTitle || (study ? `${study.client} - ${study.title}` : slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '));
     return [
       homeItem,
-      { name: 'Studi Kasus', item: 'https://www.chestaa.com/case-studies' },
-      { name: title, item: `https://www.chestaa.com/case-studies/${slug}` }
+      { name: 'Studi Kasus', item: 'https://www.chestaa.com/id/studi-kasus' },
+      { name: title, item: `https://www.chestaa.com/id/studi-kasus/${slug}` }
     ];
   }
 
   // Portfolio archive: /portfolio
-  if (cleanPath === '/portfolio') {
+  if (cleanPath === '/portfolio' || cleanPath === '/id/portfolio') {
     return [
       homeItem,
-      { name: 'Portfolio Proyek', item: 'https://www.chestaa.com/portfolio' }
+      { name: 'Portfolio Proyek', item: 'https://www.chestaa.com/id/portfolio' }
     ];
   }
 
   // Portfolio detail: /portfolio/:id
-  if (cleanPath.startsWith('/portfolio/')) {
-    const id = cleanPath.replace('/portfolio/', '').split('/')[0];
+  if (cleanPath.startsWith('/portfolio/') || cleanPath.startsWith('/id/portfolio/')) {
+    const id = cleanPath.replace(/^(\/id\/portfolio\/|\/portfolio\/)/, '').split('/')[0];
     const project = PROJECTS.find(p => p.id === id);
     const title = customTitle || (project ? project.title : id.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '));
     return [
       homeItem,
-      { name: 'Portfolio', item: 'https://www.chestaa.com/portfolio' },
-      { name: title, item: `https://www.chestaa.com/portfolio/${id}` }
+      { name: 'Portfolio', item: 'https://www.chestaa.com/id/portfolio' },
+      { name: title, item: `https://www.chestaa.com/id/portfolio/${id}` }
     ];
   }
 
   // Blog archive: /blog
-  if (cleanPath === '/blog') {
+  if (cleanPath === '/blog' || cleanPath === '/id/blog') {
     return [
       homeItem,
-      { name: 'Jurnal Teknologi & AI', item: 'https://www.chestaa.com/blog' }
+      { name: 'Jurnal Teknologi & AI', item: 'https://www.chestaa.com/id/blog' }
     ];
   }
 
   // Blog detail: /blog/:slug
-  if (cleanPath.startsWith('/blog/')) {
-    const slug = cleanPath.replace('/blog/', '').split('/')[0];
+  if (cleanPath.startsWith('/blog/') || cleanPath.startsWith('/id/blog/')) {
+    const slug = cleanPath.replace(/^(\/id\/blog\/|\/blog\/)/, '').split('/')[0];
     const article = ALL_ARTICLES.find(a => a.slug === slug);
     const title = customTitle || (article ? article.title : slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' '));
     return [
       homeItem,
-      { name: 'Blog', item: 'https://www.chestaa.com/blog' },
-      { name: title, item: `https://www.chestaa.com/blog/${slug}` }
+      { name: 'Blog', item: 'https://www.chestaa.com/id/blog' },
+      { name: title, item: `https://www.chestaa.com/id/blog/${slug}` }
     ];
   }
 
   // About: /about
-  if (cleanPath === '/about') {
+  if (cleanPath === '/about' || cleanPath === '/id/tentang') {
     return [
       homeItem,
-      { name: 'Tentang Founder & Visi', item: 'https://www.chestaa.com/about' }
+      { name: 'Tentang Founder & Visi', item: 'https://www.chestaa.com/id/tentang' }
     ];
   }
 
   // Workflow: /workflow
-  if (cleanPath === '/workflow') {
+  if (cleanPath === '/workflow' || cleanPath === '/id/cara-kerja') {
     return [
       homeItem,
-      { name: 'Alur Kerja & Metodologi', item: 'https://www.chestaa.com/workflow' }
+      { name: 'Alur Kerja & Metodologi', item: 'https://www.chestaa.com/id/cara-kerja' }
     ];
   }
 
   // Area: /area/:cityName
-  if (cleanPath.startsWith('/area/')) {
-    const rawCity = cleanPath.replace('/area/', '').split('/')[0];
+  if (cleanPath.startsWith('/area/') || cleanPath.startsWith('/id/area/')) {
+    const rawCity = cleanPath.replace(/^(\/id\/area\/|\/area\/)/, '').split('/')[0];
     const cityName = decodeURIComponent(rawCity).replace(/-/g, ' ');
     const formattedCity = cityName.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
     const title = customTitle || `Jasa Web & AI ${formattedCity}`;
     return [
       homeItem,
-      { name: 'Cakupan Layanan', item: 'https://www.chestaa.com/#areas' },
-      { name: title, item: `https://www.chestaa.com/area/${rawCity}` }
+      { name: 'Cakupan Layanan', item: 'https://www.chestaa.com/id/area' },
+      { name: title, item: `https://www.chestaa.com/id/area/${rawCity}` }
     ];
   }
 
@@ -435,7 +441,7 @@ export const getBreadcrumbsForRoute = (pathname: string, customTitle?: string): 
   return trail;
 };
 
-export const generateArticleSchema = (title: string, description: string, url: string, imageUrl: string, datePublished: string, authorName: string = "Chesta Azka Sofyan") => {
+export const generateArticleSchema = (title: string, description: string, url: string, imageUrl: string, datePublished: string, authorName: string = "Chesta Azka") => {
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -452,7 +458,8 @@ export const generateArticleSchema = (title: string, description: string, url: s
     },
     "publisher": {
       "@type": "Organization",
-      "name": "CHESTAADOTCOM",
+      "@id": "https://www.chestaa.com/#organization",
+      "name": "chestaadotcom",
       "logo": {
         "@type": "ImageObject",
         "url": "https://www.chestaa.com/favicon.svg"
@@ -466,11 +473,12 @@ export const generateBlogSchema = (articles: any[]) => {
   return {
     "@context": "https://schema.org",
     "@type": "Blog",
-    "name": "CHESTAADOTCOM Journal",
-    "description": "Deep dives into digital architecture, AI implementations, and enterprise solutions.",
+    "name": "chestaadotcom Journal",
+    "description": "Catatan praktis arsitektur web cepat (<2 detik), Internal AI guardrails, dan software operasional B2B.",
     "publisher": {
       "@type": "Organization",
-      "name": "CHESTAADOTCOM",
+      "@id": "https://www.chestaa.com/#organization",
+      "name": "chestaadotcom",
       "logo": {
         "@type": "ImageObject",
         "url": "https://www.chestaa.com/favicon.svg"
@@ -480,11 +488,11 @@ export const generateBlogSchema = (articles: any[]) => {
       "@type": "BlogPosting",
       "headline": art.title,
       "description": art.desc,
-      "url": `https://www.chestaa.com/blog/${art.slug}`,
+      "url": `https://www.chestaa.com/id/blog/${art.slug}`,
       "datePublished": art.date,
       "author": {
         "@type": "Person",
-        "name": art.author?.name || "Chesta Azka Sofyan"
+        "name": art.author?.name || "Chesta Azka"
       }
     }))
   };
@@ -497,30 +505,26 @@ export const generateCourseSchema = (courseName: string, description: string, ur
     "name": courseName,
     "description": description,
     "provider": {
-      "@type": ["Organization", "LocalBusiness", "EducationalOrganization"],
-      "name": "CHESTAADOTCOM Academy",
-      "sameAs": "https://www.chestaa.com/academy",
+      "@type": ["Organization", "EducationalOrganization"],
+      "@id": "https://www.chestaa.com/#organization",
+      "name": "chestaadotcom",
+      "sameAs": "https://www.chestaa.com/id/tentang",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "BSD Green Office Park",
-        "addressLocality": "Cisauk, Tangerang",
+        "addressLocality": "BSD, Tangerang Selatan",
         "addressRegion": "Banten",
         "addressCountry": "ID"
       },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -6.3042,
-        "longitude": 106.6439
-      },
-            "areaServed": [
-        { "@type": "City", "name": "BSD City" },
-        { "@type": "City", "name": "Cisauk" },
-        { "@type": "City", "name": "Tangerang Selatan" },
-        { "@type": "City", "name": "Tangerang" },
-        { "@type": "City", "name": "Jakarta Selatan" },
-        { "@type": "City", "name": "Jakarta Kota" },
-        { "@type": "City", "name": "Bogor" },
-        { "@type": "City", "name": "Depok" }
+      "areaServed": [
+        { "@type": "Place", "name": "BSD City" },
+        { "@type": "AdministrativeArea", "name": "Tangerang Selatan" },
+        { "@type": "AdministrativeArea", "name": "Bintaro" },
+        { "@type": "AdministrativeArea", "name": "Alam Sutera" },
+        { "@type": "AdministrativeArea", "name": "Pamulang" },
+        { "@type": "AdministrativeArea", "name": "Jurang Mangu" },
+        { "@type": "AdministrativeArea", "name": "Lebak Bulus" },
+        { "@type": "AdministrativeArea", "name": "Jakarta Selatan" },
+        { "@type": "AdministrativeArea", "name": "Jabodetabek" }
       ]
     },
     "url": url
@@ -539,30 +543,26 @@ export const generateQuizSchema = (quizName: string, description: string, url: s
       "name": "Tech & Web Development Assessment"
     },
     "provider": {
-      "@type": ["Organization", "LocalBusiness", "EducationalOrganization"],
-      "name": "CHESTAADOTCOM Academy",
-      "sameAs": "https://www.chestaa.com/academy",
+      "@type": ["Organization", "EducationalOrganization"],
+      "@id": "https://www.chestaa.com/#organization",
+      "name": "chestaadotcom",
+      "sameAs": "https://www.chestaa.com/id/tentang",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "BSD Green Office Park",
-        "addressLocality": "Cisauk, Tangerang",
+        "addressLocality": "BSD, Tangerang Selatan",
         "addressRegion": "Banten",
         "addressCountry": "ID"
       },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -6.3042,
-        "longitude": 106.6439
-      },
-            "areaServed": [
-        { "@type": "City", "name": "BSD City" },
-        { "@type": "City", "name": "Cisauk" },
-        { "@type": "City", "name": "Tangerang Selatan" },
-        { "@type": "City", "name": "Tangerang" },
-        { "@type": "City", "name": "Jakarta Selatan" },
-        { "@type": "City", "name": "Jakarta Kota" },
-        { "@type": "City", "name": "Bogor" },
-        { "@type": "City", "name": "Depok" }
+      "areaServed": [
+        { "@type": "Place", "name": "BSD City" },
+        { "@type": "AdministrativeArea", "name": "Tangerang Selatan" },
+        { "@type": "AdministrativeArea", "name": "Bintaro" },
+        { "@type": "AdministrativeArea", "name": "Alam Sutera" },
+        { "@type": "AdministrativeArea", "name": "Pamulang" },
+        { "@type": "AdministrativeArea", "name": "Jurang Mangu" },
+        { "@type": "AdministrativeArea", "name": "Lebak Bulus" },
+        { "@type": "AdministrativeArea", "name": "Jakarta Selatan" },
+        { "@type": "AdministrativeArea", "name": "Jabodetabek" }
       ]
     }
   };
@@ -578,7 +578,8 @@ export const generateCaseStudySchema = (title: string, description: string, url:
     "genre": "Case Study",
     "publisher": {
       "@type": "Organization",
-      "name": "CHESTAADOTCOM"
+      "@id": "https://www.chestaa.com/#organization",
+      "name": "chestaadotcom"
     }
   };
 };
@@ -593,12 +594,13 @@ export const generatePortfolioSchema = (projectName: string, description: string
     "image": imageUrl,
     "author": {
       "@type": "Organization",
-      "name": "CHESTAADOTCOM"
+      "@id": "https://www.chestaa.com/#organization",
+      "name": "chestaadotcom"
     }
   };
 };
 
-export const generateHowToSchema = (name, description, steps) => {
+export const generateHowToSchema = (name: string, description: string, steps: Array<{ title: string; desc: string }>) => {
   return {
     "@context": "https://schema.org",
     "@type": "HowTo",
@@ -609,7 +611,7 @@ export const generateHowToSchema = (name, description, steps) => {
       "position": index + 1,
       "name": step.title,
       "text": step.desc,
-      "url": `https://www.chestaa.com/workflow#step-${index + 1}`
+      "url": `https://www.chestaa.com/id/cara-kerja#step-${index + 1}`
     }))
   };
 };
@@ -647,11 +649,12 @@ export const generateInsightArticleSchema = (article: {
       "@type": "Person",
       "name": article.author || "Chesta Azka",
       "jobTitle": "Principal Systems Architect",
-      "url": "https://www.chestaa.com/about"
+      "url": "https://www.chestaa.com/id/tentang"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "CHESTAA",
+      "@id": "https://www.chestaa.com/#organization",
+      "name": "chestaadotcom",
       "url": "https://www.chestaa.com",
       "logo": {
         "@type": "ImageObject",
@@ -676,8 +679,8 @@ export const generateGlossarySchema = (term: {
     "description": term.definition,
     "inDefinedTermSet": {
       "@type": "DefinedTermSet",
-      "name": "Kamus AI & Arsitektur Teknologi Chestaa",
-      "url": "https://www.chestaa.com/services"
+      "name": "Kamus AI & Arsitektur Teknologi chestaadotcom",
+      "url": "https://www.chestaa.com/id#layanan"
     },
     "url": url
   };

@@ -67,7 +67,7 @@ export const BLOG_POSTS_61_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram alur otomasi quotation, pembuatan invoice PDF, dan pelacakan status pembayaran DP via WhatsApp',
     beforeIntroSnapshot:
-      'Calon klien sering meminta penawaran harga resmi pukul dua siang, tetapi admin baru sempat mengedit file template di laptop dan mengirim PDF-nya besok pagi saat klien sudah telanjur membayar DP ke kompetitor. Lambatnya penerbitan dokumen penawaran dan berantakannya rekap piutang tersebut bisa dipangkas drastis dengan menerapkan otomasi quotation dan invoice via whatsapp melalui [layanan otomasi workflow bisnis](/layanan/otomasi-workflow) untuk mendukung kecepatan tim penjualanmu di [area bisnis BSD dan Tangerang Selatan](/area/bsd).',
+      'Calon klien sering meminta penawaran harga resmi pukul dua siang, tetapi admin baru sempat mengedit file template di laptop dan mengirim PDF-nya besok pagi saat klien sudah telanjur membayar DP ke kompetitor. Lambatnya penerbitan dokumen penawaran dan berantakannya rekap piutang tersebut bisa dipangkas drastis dengan menerapkan otomasi quotation dan invoice via whatsapp melalui [layanan otomasi workflow bisnis](/id/jasa/otomasi-workflow) untuk mendukung kecepatan tim penjualanmu di [area bisnis BSD dan Tangerang Selatan](/id/area/bsd-city).',
     content: [
       {
         type: 'ul',
@@ -206,7 +206,7 @@ export const BLOG_POSTS_61_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Bagi bisnis jasa yang mengawali transaksi dari penjadwalan survei lokasi atau sesi konsultasi, langkah pertama ini bahkan bisa disambungkan langsung dengan [sistem booking jadwal online via web dan WA](/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet). Dengan begitu, data nama dan nomor kontak yang sudah diisi pelanggan saat memesan jadwal tidak perlu diketik ulang oleh admin saat menerbitkan penawaran harga.',
+        text: 'Bagi bisnis jasa yang mengawali transaksi dari penjadwalan survei lokasi atau sesi konsultasi, langkah pertama ini bahkan bisa disambungkan langsung dengan [sistem booking jadwal online via web dan WA](/id/blog/sistem-booking-jadwal-online-tanpa-aplikasi-ribet). Dengan begitu, data nama dan nomor kontak yang sudah diisi pelanggan saat memesan jadwal tidak perlu diketik ulang oleh admin saat menerbitkan penawaran harga.',
       },
       {
         type: 'paragraph',
@@ -218,7 +218,7 @@ export const BLOG_POSTS_61_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Langkah keempat adalah pembaruan otomatis pada papan pantau piutang. Setiap penawaran yang disetujui klien cukup diubah statusnya menjadi "DP Diterima" lewat satu ketukan tombol oleh bagian keuangan, dan angka tersebut langsung terhubung dengan panduan [cara pantau operasional dan laporan bisnis harian dari HP](/blog/dashboard-pantau-operasional-bisnis-dari-hp) milik pemilik usaha.',
+        text: 'Langkah keempat adalah pembaruan otomatis pada papan pantau piutang. Setiap penawaran yang disetujui klien cukup diubah statusnya menjadi "DP Diterima" lewat satu ketukan tombol oleh bagian keuangan, dan angka tersebut langsung terhubung dengan panduan [cara pantau operasional dan laporan bisnis harian dari HP](/id/blog/dashboard-pantau-operasional-bisnis-dari-hp) milik pemilik usaha.',
       },
       {
         type: 'h2',
@@ -295,7 +295,7 @@ export const BLOG_POSTS_61_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Setelah membedah titik macet tersebut dalam sesi audit gratis 30 menit, pemilik usaha beralih ke modul otomasi penawaran dan invoice ringan yang bisa diakses dari browser HP. Kini, saat permintaan masuk di WhatsApp, admin cukup membuka form internal, memilih paket menu, jumlah porsi, dan lokasi pengiriman (misalnya total paket Rp4.500.000 dengan ketentuan DP 50% sebesar Rp2.250.000 sebagai angka ilustrasi).',
+        text: 'Setelah membedah titik macet tersebut dalam sesi audit gratis 30 menit, pemilik usaha beralih ke modul otomasi penawaran dan invoice ringan yang bisa diakses dari browser HP. Kini, saat permintaan masuk di WhatsApp, admin cukup membuka form internal, memilih paket menu, jumlah porsi, dan lokasi pengiriman (misalnya total paket nilai terukur dengan ketentuan DP 50% sebesar nilai terukur sebagai angka ilustrasi).',
       },
       {
         type: 'paragraph',
@@ -332,7 +332,7 @@ export const BLOG_POSTS_61_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Memulai otomasi quotation dan invoice di chestaadotcom dapat dilakukan bertahap sesuai kebutuhan: mulai dari website Rp1.200.000 dengan form permintaan penawaran terstruktur ke WhatsApp, hingga layanan otomasi workflow dan software custom pembuat PDF tagihan otomatis yang harga mulai darinya tertera di halaman Harga dan ditetapkan setelah audit gratis 30 menit.',
+        text: 'Memulai otomasi quotation dan invoice di chestaadotcom dapat dilakukan bertahap sesuai kebutuhan: mulai dari website skala awal terukur dengan form permintaan penawaran terstruktur ke WhatsApp, hingga layanan otomasi workflow dan software custom pembuat PDF tagihan otomatis yang harga mulai darinya tertera di halaman Harga dan ditetapkan setelah audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
@@ -340,7 +340,7 @@ export const BLOG_POSTS_61_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Apabila masalah utamamu saat ini adalah calon pelanggan masih mengirim chat WhatsApp tanpa rincian kebutuhan yang jelas sehingga admin bolak-balik bertanya, kamu bisa memulai dari pembuatan website mulai dari Rp1.200.000. Di halaman web tersebut, kita pasang katalog layanan dan formulir permintaan estimasi yang mengirim spesifikasi rapi langsung ke WhatsApp adminmu.',
+        text: 'Apabila masalah utamamu saat ini adalah calon pelanggan masih mengirim chat WhatsApp tanpa rincian kebutuhan yang jelas sehingga admin bolak-balik bertanya, kamu bisa memulai dari pembuatan website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Di halaman web tersebut, kita pasang katalog layanan dan formulir permintaan estimasi yang mengirim spesifikasi rapi langsung ke WhatsApp adminmu.',
       },
       {
         type: 'paragraph',
@@ -367,7 +367,7 @@ export const BLOG_POSTS_61_ID_RAW: RawBlogPostInput[] = [
       title: 'Otomasi Workflow, Quotation PDF & Rekap Tagihan',
       description:
         'Bangun alur pembuatan PDF penawaran harga, penomoran invoice otomatis, dan papan pantau status DP serta pelunasan terhubung ke WhatsApp bisnis.',
-      href: '/layanan/otomasi-workflow',
+      href: '/id/jasa/otomasi-workflow',
       label: 'Lihat Layanan Otomasi Workflow',
     },
     faq: [
@@ -393,7 +393,7 @@ export const BLOG_POSTS_61_ID_RAW: RawBlogPostInput[] = [
         question:
           'Berapa biaya membuat otomasi quotation dan invoice di chestaadotcom?',
         answer:
-          'Harga mulai dari untuk layanan otomasi workflow dan software custom tertera secara transparan di halaman Harga kami, sementara pembuatan website mulai dari Rp1.200.000. Angka finalnya ditetapkan setelah sesi audit gratis 30 menit sesuai ruang lingkup dokumen dan integrasi yang kamu butuhkan, dengan pembayaran DP 50% di awal dan pelunasan 50% sebelum handover.',
+          'Harga mulai dari untuk layanan otomasi workflow dan software custom tertera secara transparan di halaman Harga kami, sementara pembuatan website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Angka finalnya ditetapkan setelah sesi audit gratis 30 menit sesuai ruang lingkup dokumen dan integrasi yang kamu butuhkan, dengan pembayaran DP 50% di awal dan pelunasan 50% sebelum handover.',
       },
       {
         question:

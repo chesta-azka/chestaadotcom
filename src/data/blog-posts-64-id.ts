@@ -17,7 +17,7 @@ export const BLOG_POSTS_64_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Membiarkan staf admin melayani pelanggan dengan nomor WhatsApp pribadi membuat seluruh kontak pelanggan tetap dan riwayat negosiasi harga hilang saat staf tersebut berhenti bekerja.',
       'Menambah jumlah admin tanpa dokumen SOP tunggal dan papan rekap prospek di luar aplikasi chat hanya akan memicu selisih informasi harga serta pesan yang terlewat saat pergantian shift.',
-      'Sebelum menambah anggaran gaji admin baru, rapikan tiga lapisan utamanya lebih dulu: halaman website penyaring di depan (mulai Rp1.200.000), AI agent untuk pertanyaan dasar, dan otomasi rekap prospek terpusat.',
+      'Sebelum menambah anggaran gaji admin baru, rapikan tiga lapisan utamanya lebih dulu: halaman website penyaring di depan (sesuai skala bisnis), AI agent untuk pertanyaan dasar, dan otomasi rekap prospek terpusat.',
     ],
     sources: [
       {
@@ -67,7 +67,7 @@ export const BLOG_POSTS_64_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram alur cara kelola banyak admin WhatsApp bisnis dengan SOP terpusat, AI agent, dan rekap prospek aman',
     beforeIntroSnapshot:
-      'Seorang pelanggan setia mengirim pesan pesanan ulang ke nomor admin lama yang ternyata sudah berhenti bekerja minggu lalu, sementara di kantor dua admin baru sedang kebingungan karena riwayat negosiasi harga bulan lalu tidak pernah tercatat di mana pun. Menambah jumlah staf tanpa menerapkan cara kelola banyak admin whatsapp bisnis yang tertata melalui [layanan otomasi workflow bisnis](/layanan/otomasi-workflow) hanya akan memindahkan kekacauan dari satu ponsel ke ponsel lain bagi tim operasionalmu di [kawasan bisnis Alam Sutera dan Tangerang Selatan](/area/alam-sutera).',
+      'Seorang pelanggan setia mengirim pesan pesanan ulang ke nomor admin lama yang ternyata sudah berhenti bekerja minggu lalu, sementara di kantor dua admin baru sedang kebingungan karena riwayat negosiasi harga bulan lalu tidak pernah tercatat di mana pun. Menambah jumlah staf tanpa menerapkan cara kelola banyak admin whatsapp bisnis yang tertata melalui [layanan otomasi workflow bisnis](/id/jasa/otomasi-workflow) hanya akan memindahkan kekacauan dari satu ponsel ke ponsel lain bagi tim operasionalmu di [kawasan bisnis Alam Sutera dan Tangerang Selatan](/id/area/alam-sutera).',
     content: [
       {
         type: 'ul',
@@ -75,7 +75,7 @@ export const BLOG_POSTS_64_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Membiarkan staf admin melayani pelanggan dengan nomor WhatsApp pribadi membuat seluruh kontak pelanggan tetap dan riwayat negosiasi harga hilang saat staf tersebut berhenti bekerja.',
           'Menambah jumlah admin tanpa dokumen SOP tunggal dan papan rekap prospek di luar aplikasi chat hanya akan memicu selisih informasi harga serta pesan yang terlewat saat pergantian shift.',
-          'Sebelum menambah anggaran gaji admin baru, rapikan tiga lapisan utamanya lebih dulu: halaman website penyaring di depan (mulai Rp1.200.000), AI agent untuk pertanyaan dasar, dan otomasi rekap prospek terpusat.',
+          'Sebelum menambah anggaran gaji admin baru, rapikan tiga lapisan utamanya lebih dulu: halaman website penyaring di depan (sesuai skala bisnis), AI agent untuk pertanyaan dasar, dan otomasi rekap prospek terpusat.',
         ],
       },
       {
@@ -233,7 +233,7 @@ export const BLOG_POSTS_64_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Seperti yang kami bahas secara mendalam pada panduan [AI agent untuk bisnis lokal yang benar-benar berguna](/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna), fungsi terbaik AI agent bukanlah menggantikan keramahan admin manusia saat negosiasi akhir, melainkan menjaga garda depan agar setiap pertanyaan seputar jam buka, kisaran harga dasar, dan syarat pemesanan dijawab seratus persen mengacu pada dokumen SOP resmi perusahaanmu.',
+        text: 'Seperti yang kami bahas secara mendalam pada panduan [AI agent untuk bisnis lokal yang benar-benar berguna](/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna), fungsi terbaik AI agent bukanlah menggantikan keramahan admin manusia saat negosiasi akhir, melainkan menjaga garda depan agar setiap pertanyaan seputar jam buka, kisaran harga dasar, dan syarat pemesanan dijawab seratus persen mengacu pada dokumen SOP resmi perusahaanmu.',
       },
       {
         type: 'paragraph',
@@ -241,7 +241,7 @@ export const BLOG_POSTS_64_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di sisi lain, agar tidak ada lagi chat prospek yang terlupakan saat pergantian shift pagi ke shift sore, sambungkan alur kerja timmu dengan [cara merapikan follow-up chat WhatsApp bisnis](/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis). Setiap prospek yang sudah menanyakan penawaran langsung tercatat di papan rekap bersama lengkap dengan nama admin penanggung jawab dan pengingat tindak lanjut hari kedua.',
+        text: 'Di sisi lain, agar tidak ada lagi chat prospek yang terlupakan saat pergantian shift pagi ke shift sore, sambungkan alur kerja timmu dengan [cara merapikan follow-up chat WhatsApp bisnis](/id/blog/cara-merapikan-follow-up-chat-whatsapp-bisnis). Setiap prospek yang sudah menanyakan penawaran langsung tercatat di papan rekap bersama lengkap dengan nama admin penanggung jawab dan pengingat tindak lanjut hari kedua.',
       },
       {
         type: 'h2',
@@ -279,7 +279,7 @@ export const BLOG_POSTS_64_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario:** Bayangkan sebuah usaha katering acara kantor dan penyedia paket konsumsi di area Alam Sutera dan BSD, Tangerang Selatan yang memiliki tiga admin penjualan dengan pembagian dua shift kerja. Sebelumnya, ketiga admin melayani pelanggan menggunakan nomor ponsel berbeda sehingga satu calon klien korporasi pernah menerima dua penawaran harga yang tidak sama (misalnya selisih Rp5.000 per kotak makan siang sebagai angka ilustrasi).',
+        text: '**Contoh skenario:** Bayangkan sebuah usaha katering acara kantor dan penyedia paket konsumsi di area Alam Sutera dan BSD, Tangerang Selatan yang memiliki tiga admin penjualan dengan pembagian dua shift kerja. Sebelumnya, ketiga admin melayani pelanggan menggunakan nomor ponsel berbeda sehingga satu calon klien korporasi pernah menerima dua penawaran harga yang tidak sama (misalnya selisih nilai terukur per kotak makan siang sebagai angka ilustrasi).',
       },
       {
         type: 'paragraph',
@@ -317,7 +317,7 @@ export const BLOG_POSTS_64_ID_RAW: RawBlogPostInput[] = [
           '**Susun satu dokumen SOP tanya-jawab dan daftar harga mulai dari yang menjadi pegangan tunggal seluruh shift admin:** Tuliskan jawaban baku untuk sepuluh pertanyaan paling sering, ketentuan uang muka (misalnya DP 50%), biaya kirim, dan batas garansi di satu dokumen pusat agar tidak ada lagi admin yang mengarang jawaban berbeda.',
           '**Buat aturan serah terima shift tertulis agar chat yang belum selesai pada shift pagi langsung ditangani shift sore:** Wajibkan admin yang mengakhiri jam kerjanya untuk mencantumkan daftar singkat berisi nama prospek yang sedang menunggu konfirmasi stok atau belum sempat dibalas.',
           '**Pindahkan pencatatan data prospek penting ke sistem rekap terpusat di luar aplikasi chat:** Setiap kali ada calon pembeli serius yang menanyakan ketersediaan jadwal atau harga paket, data nama, nomor WhatsApp, kebutuhan, dan nama admin penanggung jawab wajib tercatat di papan rekap bersama.',
-          '**Pasang satu halaman website informasi layanan (mulai Rp1.200.000) untuk menyaring pertanyaan dasar sebelum masuk ke admin:** Biarkan halaman website yang cepat di HP menjelaskan katalog layanan, area operasional di Tangerang Selatan dan Jabodetabek, serta FAQ dasar sehingga beban ketik admin berkurang drastis.',
+          '**Pasang satu halaman website informasi layanan (sesuai skala bisnis) untuk menyaring pertanyaan dasar sebelum masuk ke admin:** Biarkan halaman website yang cepat di HP menjelaskan katalog layanan, area operasional di Tangerang Selatan dan Jabodetabek, serta FAQ dasar sehingga beban ketik admin berkurang drastis.',
           '**Pastikan kepemilikan nomor resmi, domain, hosting, dan seluruh database pelanggan berada sepenuhnya di bawah akun pemilik bisnis:** Periksa kembali seluruh kata sandi dan email pemulihan sistem operasionalmu agar pencabutan akses saat terjadi pergantian staf dapat dilakukan dalam hitungan menit.',
         ],
       },
@@ -328,11 +328,11 @@ export const BLOG_POSTS_64_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Biaya menata sistem alur chat dan penyaringan pelanggan di chestaadotcom dapat disesuaikan secara bertahap: mulai dari pembuatan website penyaring Rp1.200.000, hingga layanan otomasi workflow, AI agent berbasis SOP, dan software custom rekap prospek yang harga mulai darinya tertera di halaman Harga dan angka finalnya ditetapkan setelah audit gratis 30 menit.',
+        text: 'Biaya menata sistem alur chat dan penyaringan pelanggan di chestaadotcom dapat disesuaikan secara bertahap: mulai dari pembuatan website penyaring skala awal terukur, hingga layanan otomasi workflow, AI agent berbasis SOP, dan software custom rekap prospek yang harga mulai darinya tertera di halaman Harga dan angka finalnya ditetapkan setelah audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
-        text: 'Kami selalu menyarankan pemilik bisnis di Tangerang Selatan dan Jabodetabek untuk menyelesaikan masalah operasional tim admin dari titik yang paling cepat menghemat waktu. Jika tim adminmu kewalahan karena pengunjung dari media sosial terus menanyakan info dasar yang sama, kamu bisa memulai dari pembuatan website penyaring mulai dari Rp1.200.000.',
+        text: 'Kami selalu menyarankan pemilik bisnis di Tangerang Selatan dan Jabodetabek untuk menyelesaikan masalah operasional tim admin dari titik yang paling cepat menghemat waktu. Jika tim adminmu kewalahan karena pengunjung dari media sosial terus menanyakan info dasar yang sama, kamu bisa memulai dari pembuatan website penyaring sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
       },
       {
         type: 'paragraph',
@@ -359,7 +359,7 @@ export const BLOG_POSTS_64_ID_RAW: RawBlogPostInput[] = [
       title: 'Otomasi Workflow, Rekap Prospek & Sistem Multi-Admin WhatsApp',
       description:
         'Tertibkan alur kerja tim admin WhatsApp bisnismu dengan papan rekap prospek terpusat, pengingat follow-up antar shift, dan AI agent berbasis SOP resmi.',
-      href: '/layanan/otomasi-workflow',
+      href: '/id/jasa/otomasi-workflow',
       label: 'Lihat Layanan Otomasi Workflow',
     },
     faq: [
@@ -385,7 +385,7 @@ export const BLOG_POSTS_64_ID_RAW: RawBlogPostInput[] = [
         question:
           'Berapa biaya membangun sistem otomasi rekap chat dan AI agent di chestaadotcom?',
         answer:
-          'Pembuatan website penyaring di bagian depan dimulai dari Rp1.200.000, sedangkan layanan otomasi workflow, AI agent, dan software custom memiliki harga mulai dari yang tertera jelas di halaman Harga kami. Angka finalnya ditentukan setelah sesi audit gratis 30 menit sesuai ruang lingkup kebutuhan timmu, dengan skema DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover.',
+          'Pembuatan website penyaring di bagian depan disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan otomasi workflow, AI agent, dan software custom memiliki harga mulai dari yang tertera jelas di halaman Harga kami. Angka finalnya ditentukan setelah sesi audit gratis 30 menit sesuai ruang lingkup kebutuhan timmu, dengan skema DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover.',
       },
       {
         question:

@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SERVICE AREAS BRIDGE & QUERY LAYER — CHESTAADOTCOM
+ * SERVICE AREAS BRIDGE & QUERY LAYER — chestaadotcom
  * ============================================================================
  * Re-exports the single source of truth from src/data/areas.ts and src/data/areas.en.ts
  * while preserving full compatibility across pages, sitemap, and SEO builders.

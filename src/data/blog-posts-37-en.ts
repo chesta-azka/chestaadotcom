@@ -41,7 +41,7 @@ export const BLOG_POSTS_37_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'At four in the afternoon inside your production kitchen or distribution warehouse in [Pamulang](/area/pamulang), the morning shift staff sends a photo of a paper stock sheet to the operational WhatsApp group, and five minutes later that photo is buried under twenty courier coordination messages. When your admin finally copies those numbers into a spreadsheet at the end of the week, a table formula accidentally shifts on a mobile screen, leaving damaged-goods discrepancies unnoticed until the end of the month. Building [custom software for business operations](/en/services/custom-software) incrementally starting from your most urgent module locks in data validation right from your field staff’s hands without disrupting their daily work rhythm.',
+        text: 'At four in the afternoon inside your production kitchen or distribution warehouse in [Pamulang](/en/areas/pamulang), the morning shift staff sends a photo of a paper stock sheet to the operational WhatsApp group, and five minutes later that photo is buried under twenty courier coordination messages. When your admin finally copies those numbers into a spreadsheet at the end of the week, a table formula accidentally shifts on a mobile screen, leaving damaged-goods discrepancies unnoticed until the end of the month. Building [custom software for business operations](/en/services/custom-software) incrementally starting from your most urgent module locks in data validation right from your field staff’s hands without disrupting their daily work rhythm.',
       },
       {
         type: 'ul',
@@ -246,7 +246,7 @@ export const BLOG_POSTS_37_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, website development starts from Rp1,200,000, while our custom software, workflow automation, and AI agent services have transparent "starting from" prices listed on our Pricing page. The final figure for custom software is always determined after a free 30-minute audit session with Chesta Azka (who leads architecture, product, and technology and has been writing code since 2021) and Zeeshan (who leads operations and client success), conducted online via WhatsApp and video call or in person across South Tangerang by agreement.',
+        text: 'At chestaadotcom, website development is scoped transparently as Tailored to Business Scale, while our custom software, workflow automation, and AI agent services have transparent "starting from" prices listed on our Pricing page. The final figure for custom software is always determined after a free 30-minute audit session with Chesta Azka (who leads architecture, product, and technology and has been writing code since 2021) and Zeeshan (who leads operations and client success), conducted online via WhatsApp and video call or in person across South Tangerang by agreement.',
       },
       {
         type: 'paragraph',

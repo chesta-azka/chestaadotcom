@@ -13,7 +13,7 @@ export const BLOG_POSTS_15_16_ID_RAW: RawBlogPostInput[] = [
     title:
       'Next.js vs WordPress untuk Bisnis Lokal: Cara Memilih Tanpa Terjebak Tren',
     seoTitle:
-      'Next.js vs WordPress untuk Bisnis Lokal: Panduan Memilih | CHESTAADOTCOM',
+      'Next.js vs WordPress untuk Bisnis Lokal: Panduan Memilih | chestaadotcom',
     excerpt:
       'Perbandingan objektif antara Next.js, WordPress, dan halaman statis untuk website bisnis lokal berdasarkan siapa yang mengedit konten, beban perawatan keamanan, dan kecepatan seluler.',
     metaDescription:
@@ -109,7 +109,7 @@ export const BLOG_POSTS_15_16_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Next.js mengizinkan pengembang merakit halaman menjadi file statis sejak tahap pembangunan kode (static generation). Ketika calon pelanggan mengklik tautanmu, server langsung mengirimkan halaman yang sudah jadi tanpa perlu merakit ulang dari database. Dampaknya terhadap penghematan anggaran iklan dapat kamu pelajari lebih lanjut pada bahasan [mengapa landing page lambat membuat biaya iklan terbuang](/blog/kenapa-landing-page-lambat-bikin-iklan-boncos).',
+        text: 'Next.js mengizinkan pengembang merakit halaman menjadi file statis sejak tahap pembangunan kode (static generation). Ketika calon pelanggan mengklik tautanmu, server langsung mengirimkan halaman yang sudah jadi tanpa perlu merakit ulang dari database. Dampaknya terhadap penghematan anggaran iklan dapat kamu pelajari lebih lanjut pada bahasan [mengapa landing page lambat membuat biaya iklan terbuang](/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos).',
       },
       {
         type: 'paragraph',
@@ -183,7 +183,7 @@ export const BLOG_POSTS_15_16_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario pertama (kafe dan kedai kopi lokal di Tangerang Selatan):** Sebuah kafe di kawasan [area layanan Tangerang Selatan](/area/tangerang-selatan) membutuhkan halaman web untuk menampilkan daftar menu PDF atau tabel minuman, jam buka, foto suasana ruang duduk, lokasi Google Maps, dan tombol pemesanan ruang rapat via WhatsApp. Informasi ini hanya berubah setiap tiga bulan sekali. Untuk skenario ini, halaman statis yang ringan atau Next.js statis jauh lebih praktis karena bebas dari kewajiban mengurus pembaruan plugin mingguan.',
+        text: '**Contoh skenario pertama (kafe dan kedai kopi lokal di Tangerang Selatan):** Sebuah kafe di kawasan [area layanan Tangerang Selatan](/id/area/tangerang-selatan) membutuhkan halaman web untuk menampilkan daftar menu PDF atau tabel minuman, jam buka, foto suasana ruang duduk, lokasi Google Maps, dan tombol pemesanan ruang rapat via WhatsApp. Informasi ini hanya berubah setiap tiga bulan sekali. Untuk skenario ini, halaman statis yang ringan atau Next.js statis jauh lebih praktis karena bebas dari kewajiban mengurus pembaruan plugin mingguan.',
       },
       {
         type: 'paragraph',
@@ -256,7 +256,7 @@ export const BLOG_POSTS_15_16_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Sebagai gambaran nyata tentang bagaimana arsitektur statis bekerja, kamu dapat melihat contoh proyek kami pada [studi kasus pembangunan ulang situs dua bahasa chestaa.com v2](/studi-kasus/chestaa-v2). Contoh proyek kami tersebut dirancang menghasilkan halaman yang langsung siap saji tanpa beban skrip yang tidak perlu, sehingga nyaman diakses dari perangkat seluler.',
+        text: 'Sebagai gambaran nyata tentang bagaimana arsitektur statis bekerja, kamu dapat melihat contoh proyek kami pada [studi kasus pembangunan ulang situs dua bahasa chestaa.com v2](/id/studi-kasus/chestaa-v2). Contoh proyek kami tersebut dirancang menghasilkan halaman yang langsung siap saji tanpa beban skrip yang tidak perlu, sehingga nyaman diakses dari perangkat seluler.',
       },
       {
         type: 'ol',
@@ -265,7 +265,7 @@ export const BLOG_POSTS_15_16_ID_RAW: RawBlogPostInput[] = [
           'Hitung berapa kali dalam sebulan kamu benar-benar akan mengubah isi halaman setelah situs resmi mengudara.',
           'Tunjuk secara spesifik siapa nama orang di dalam timmu yang akan ditugaskan memperbarui plugin keamanan jika kamu memilih memakai CMS berbasis database.',
           'Tentukan apakah situsmu akan menjadi tujuan klik iklan berbayar yang menuntut waktu muat di bawah tiga detik pada jaringan seluler.',
-          'Diskusikan ketiga jawaban di atas saat berkonsultasi pada layanan [jasa pembuatan website dan landing page](/jasa/pembuatan-website) agar arsitektur yang dipilih sesuai dengan kemampuan operasional bisnismu.',
+          'Diskusikan ketiga jawaban di atas saat berkonsultasi pada layanan [jasa pembuatan website dan landing page](/id/jasa/pembuatan-website) agar arsitektur yang dipilih sesuai dengan kemampuan operasional bisnismu.',
         ],
       },
       {
@@ -294,8 +294,8 @@ export const BLOG_POSTS_15_16_ID_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Konsultasikan Arsitektur Website yang Paling Pas untuk Bisnismu',
       description:
-        'Kami merancang website bisnis dan landing page yang statis, ringan, dan cepat di HP mulai dari Rp1.200.000. Mulai dari sesi audit gratis 30 menit.',
-      href: '/jasa/pembuatan-website',
+        'Kami merancang website bisnis dan landing page yang statis, ringan, dan cepat di HP sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Mulai dari sesi audit gratis 30 menit.',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Jasa Pembuatan Website',
     },
     faq: [
@@ -354,7 +354,7 @@ export const BLOG_POSTS_15_16_ID_RAW: RawBlogPostInput[] = [
     title:
       'Biaya Rawat Website dan Sistem Setelah Rilis: Apa yang Sebenarnya Kamu Bayar',
     seoTitle:
-      'Biaya Rawat Website & Sistem Setelah Rilis | CHESTAADOTCOM',
+      'Biaya Rawat Website & Sistem Setelah Rilis | chestaadotcom',
     excerpt:
       'Rincian jujur mengenai komponen biaya pemeliharaan website dan aplikasi bisnis setelah rilis: mana tagihan infrastruktur yang wajib dibayar dan mana paket rawat yang bisa dihemat.',
     metaDescription:
@@ -416,7 +416,7 @@ export const BLOG_POSTS_15_16_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Untuk menghindari kesalahpahaman di kemudian hari, biasakan meminta pemisahan anggaran sejak awal proyek sebagaimana yang kami jabarkan pada artikel [panduan rincian biaya pembuatan website bisnis](/blog/berapa-biaya-bikin-website-bisnis-panduan-harga). Dengan begitu, tidak ada tagihan mendadak yang mengganggu arus kas usahamu.',
+        text: 'Untuk menghindari kesalahpahaman di kemudian hari, biasakan meminta pemisahan anggaran sejak awal proyek sebagaimana yang kami jabarkan pada artikel [panduan rincian biaya pembuatan website bisnis](/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga). Dengan begitu, tidak ada tagihan mendadak yang mengganggu arus kas usahamu.',
       },
       {
         type: 'h2',
@@ -471,7 +471,7 @@ export const BLOG_POSTS_15_16_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Sebaliknya, jika bisnismu bergantung pada aplikasi web operasional setiap hari, seperti pada contoh proyek kami [studi kasus Dashboard Operasional Kafe](/studi-kasus/dashboard-kafe) yang memantau selisih stok bahan baku dan penjualan antar-cabang, gangguan beberapa jam saja saat jam sibuk akan menghambat kerja kasir dan gudang. Untuk sistem seperti ini, memiliki rekan teknis siaga jauh lebih hemat daripada merekrut satu staf pemrogram tetap.',
+        text: 'Sebaliknya, jika bisnismu bergantung pada aplikasi web operasional setiap hari, seperti pada contoh proyek kami [studi kasus Dashboard Operasional Kafe](/id/studi-kasus/dashboard-kafe) yang memantau selisih stok bahan baku dan penjualan antar-cabang, gangguan beberapa jam saja saat jam sibuk akan menghambat kerja kasir dan gudang. Untuk sistem seperti ini, memiliki rekan teknis siaga jauh lebih hemat daripada merekrut satu staf pemrogram tetap.',
       },
       {
         type: 'h2',
@@ -584,11 +584,11 @@ export const BLOG_POSTS_15_16_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario (praktik dokter bersama dan jasa renovasi rumah di Jurang Mangu):** Bayangkan kamu mengelola sebuah klinik praktik dokter atau kantor jasa renovasi bangunan di kawasan [area layanan Jurang Mangu](/area/jurang-mangu). Kamu memiliki satu halaman website profil untuk menerima pesan konsultasi dan satu tabel operasional sederhana untuk mencatat jadwal survei.',
+        text: '**Contoh skenario (praktik dokter bersama dan jasa renovasi rumah di Jurang Mangu):** Bayangkan kamu mengelola sebuah klinik praktik dokter atau kantor jasa renovasi bangunan di kawasan [area layanan Jurang Mangu](/id/area/jurang-mangu). Kamu memiliki satu halaman website profil untuk menerima pesan konsultasi dan satu tabel operasional sederhana untuk mencatat jadwal survei.',
       },
       {
         type: 'paragraph',
-        text: 'Dalam contoh skenario tersebut, untuk halaman profil web yang dibangun melalui [jasa pembuatan website](/jasa/pembuatan-website), pengeluaran rutin tahunanmu hanya berkisar pada perpanjangan alamat domain dan hosting dasar. Sementara jika di tahun berikutnya usahamu berkembang dan kamu menambah modul aplikasi khusus melalui [jasa pengembangan software custom](/jasa/software-custom), barulah kamu mengalokasikan pos pencadangan database harian dan pemeliharaan berkala sesuai skala pemakaian.',
+        text: 'Dalam contoh skenario tersebut, untuk halaman profil web yang dibangun melalui [jasa pembuatan website](/id/jasa/pembuatan-website), pengeluaran rutin tahunanmu hanya berkisar pada perpanjangan alamat domain dan hosting dasar. Sementara jika di tahun berikutnya usahamu berkembang dan kamu menambah modul aplikasi khusus melalui [jasa pengembangan software custom](/id/jasa/software-custom), barulah kamu mengalokasikan pos pencadangan database harian dan pemeliharaan berkala sesuai skala pemakaian.',
       },
       {
         type: 'h2',
@@ -635,8 +635,8 @@ export const BLOG_POSTS_15_16_ID_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Bangun Website atau Sistem dengan Kepemilikan Akses yang Jelas',
       description:
-        'Di CHESTAADOTCOM, pembuatan website dimulai dari Rp1.200.000 dengan domain dan hosting terdaftar atas nama kamu sendiri. Mulai dari sesi audit gratis 30 menit.',
-      href: '/jasa/pembuatan-website',
+        'Di chestaadotcom, pembuatan website disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) dengan domain dan hosting terdaftar atas nama kamu sendiri. Mulai dari sesi audit gratis 30 menit.',
+      href: '/id/jasa/pembuatan-website',
       label: 'Konsultasi Website & Sistem',
     },
     faq: [
@@ -668,7 +668,7 @@ export const BLOG_POSTS_15_16_ID_RAW: RawBlogPostInput[] = [
         question:
           'Bolehkah saya membayar perpanjangan domain dan server langsung ke penyedia resminya tanpa lewat agensi?',
         answer:
-          'Sangat boleh dan justru itulah praktik yang paling sehat. Di CHESTAADOTCOM, akun domain dan hosting didaftarkan atas nama klien sehingga kamu dapat melihat tagihan asli penyedia secara transparan dan membayarnya langsung.',
+          'Sangat boleh dan justru itulah praktik yang paling sehat. Di chestaadotcom, akun domain dan hosting didaftarkan atas nama klien sehingga kamu dapat melihat tagihan asli penyedia secara transparan dan membayarnya langsung.',
       },
       {
         question:

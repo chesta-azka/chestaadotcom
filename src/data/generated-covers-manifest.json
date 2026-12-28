@@ -1552,18 +1552,18 @@
     "accentToken": "emerald",
     "seed": 572271208,
     "labels": [
-      "FROM 1.2M",
+      "STARTER WEB",
       "MULTI-PAGE",
       "CUSTOM OPS"
     ],
-    "alt": "Diagram perbandingan harga pembuatan website bisnis mulai Rp1,2 juta hingga sistem custom di Tangerang Selatan",
-    "altEn": "Diagram of business website pricing comparison from Rp1.2M starter pages to custom systems in South Tangerang",
+    "alt": "Diagram perbandingan ruang lingkup website bisnis dari halaman awal hingga sistem kustom di Tangerang Selatan",
+    "altEn": "Diagram of business website scope comparison from starter pages to custom operational systems in South Tangerang",
     "coverPath": "/images/blog/covers/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta.svg",
     "ogIdPath": "/images/og/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta.png",
     "ogEnPath": "/images/og/en/blog/business-website-pricing-1-million-vs-10-million-rupiah.png",
-    "sha256": "6de92d051fb1",
+    "sha256": "5c9e9956b83d",
     "dHashHex": "0f6b2c2f3e31cd1c",
-    "byteSize": 5311,
+    "byteSize": 5313,
     "nearestNeighborSlug": "seo-lokal-bisnis-bsd-tangerang-selatan-google-maps",
     "nearestHammingDistance": 15
   },
@@ -1860,18 +1860,18 @@
     "accentToken": "emerald",
     "seed": 2760471375,
     "labels": [
-      "WEB RP1.2M",
+      "TAILORED WEB",
       "WA AI AGENT",
       "100% OWNED"
     ],
-    "alt": "Diagram tahapan memilih jasa website mulai Rp1,2 juta, AI agent WhatsApp, dan otomasi bisnis di Tangerang Selatan",
-    "altEn": "Diagram of staged web development from Rp1.2M, WhatsApp AI agents, and business automation in South Tangerang",
+    "alt": "Diagram tahapan memilih jasa website terukur, AI agent WhatsApp, dan otomasi bisnis di Tangerang Selatan",
+    "altEn": "Diagram of staged web development, WhatsApp AI agents, and business workflow automation in South Tangerang",
     "coverPath": "/images/blog/covers/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan.svg",
     "ogIdPath": "/images/og/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan.png",
     "ogEnPath": "/images/og/en/blog/web-development-ai-agent-automation-south-tangerang.png",
-    "sha256": "269e31f86250",
+    "sha256": "0df83f8fae37",
     "dHashHex": "036393a3071b7303",
-    "byteSize": 5789,
+    "byteSize": 5782,
     "nearestNeighborSlug": "ai-untuk-kos-kosan-dan-properti-sewa",
     "nearestHammingDistance": 13
   },
@@ -2068,7 +2068,35 @@
     "sha256": "c5de421e60a7",
     "dHashHex": "5c694b073f6d2370",
     "byteSize": 9166,
-    "nearestNeighborSlug": "geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai",
-    "nearestHammingDistance": 16
+    "nearestNeighborSlug": "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b",
+    "nearestHammingDistance": 14
+  },
+  {
+    "index": 75,
+    "coverId": "cover-76-agentic-ai-vs-faq-wa",
+    "canonicalSlug": "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b",
+    "enSlug": "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation",
+    "cluster": "agentic-ai",
+    "hero": "agentic-wa-handover",
+    "variant": "B",
+    "motif": "wa-funnel",
+    "layoutVariant": "D",
+    "accentToken": "cyan",
+    "seed": 3670337429,
+    "labels": [
+      "WHATSAPP OPS",
+      "TOOL-CALLING",
+      "HANDOVER"
+    ],
+    "alt": "Diagram arsitektur Agentic AI WhatsApp B2B berpagar SOP, tool-calling CRM, cek kalender, dan human handover chestaadotcom",
+    "altEn": "B2B WhatsApp Agentic AI architecture with SOP guardrails, CRM tool-calling, calendar checks, and human handover routing",
+    "coverPath": "/images/blog/covers/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b.svg",
+    "ogIdPath": "/images/og/id/blog/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b.png",
+    "ogEnPath": "/images/og/en/blog/agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation.png",
+    "sha256": "4696c446f3fa",
+    "dHashHex": "5d616b292b282970",
+    "byteSize": 8965,
+    "nearestNeighborSlug": "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan",
+    "nearestHammingDistance": 14
   }
 ]

@@ -6,14 +6,14 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 const NAV_ITEMS = [
-  { label: 'Beranda', desc: 'Halaman utama CHESTAADOTCOM', href: '/' },
-  { label: 'Layanan', desc: 'Website, AI Agent, Software Custom & Otomasi', href: '/layanan' },
-  { label: 'Portofolio', desc: 'Proyek yang sudah kami bangun', href: '/portfolio' },
-  { label: 'Studi Kasus', desc: 'Cerita di balik proyeknya', href: '/case-studies' },
-  { label: 'Cara Kerja', desc: 'Tahapan kerja dari diskusi sampai rilis', href: '/#cara-kerja' },
-  { label: 'Harga', desc: 'Estimasi investasi dan paket layanan', href: '/#harga' },
-  { label: 'Blog', desc: 'Catatan praktis seputar sistem dan AI', href: '/blog' },
-  { label: 'Tentang Kami', desc: 'Profil tim & prinsip kerja kami', href: '/about' },
+  { label: 'Beranda', desc: 'Halaman utama chestaadotcom', href: '/id' },
+  { label: 'Layanan', desc: 'Website, AI Agent, Software Custom & Otomasi', href: '/id#layanan' },
+  { label: 'Portofolio', desc: 'Proyek yang sudah kami bangun', href: '/id/portfolio' },
+  { label: 'Studi Kasus', desc: 'Cerita di balik proyeknya', href: '/id/studi-kasus' },
+  { label: 'Cara Kerja', desc: 'Tahapan kerja dari diskusi sampai rilis', href: '/id/cara-kerja' },
+  { label: 'Harga', desc: 'Estimasi investasi dan paket layanan', href: '/id/harga' },
+  { label: 'Blog', desc: 'Catatan praktis seputar sistem dan AI', href: '/id/blog' },
+  { label: 'Tentang Kami', desc: 'Profil tim & prinsip kerja kami', href: '/id/tentang' },
 ];
 
 export function Navbar() {
@@ -76,7 +76,7 @@ export function Navbar() {
             />
           </div>
           <span className="text-[15px] font-display font-semibold tracking-tight text-[#17122B]">
-            CHESTAADOTCOM
+            chestaadotcom
           </span>
         </Link>
 

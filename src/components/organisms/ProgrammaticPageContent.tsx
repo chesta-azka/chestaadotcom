@@ -88,11 +88,11 @@ export default function ProgrammaticPageContent({
           aria-label="Breadcrumb" 
           className="flex items-center gap-2 text-xs sm:text-sm text-slate-500 mb-8 font-mono"
         >
-          <Link href="/" className="hover:text-purple-700 transition-colors">
+          <Link href="/id" className="hover:text-purple-700 transition-colors">
             Home
           </Link>
           <span className="text-slate-300">/</span>
-          <Link href="/services" className="hover:text-purple-700 transition-colors">
+          <Link href="/id#layanan" className="hover:text-purple-700 transition-colors">
             Services
           </Link>
           <span className="text-slate-300">/</span>
@@ -152,7 +152,7 @@ export default function ProgrammaticPageContent({
             <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
           </a>
           <Link
-            href="/services"
+            href="/id#layanan"
             className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white hover:bg-slate-100 text-slate-900 border border-slate-200 font-semibold text-sm transition-colors"
           >
             <span>Kembali ke Layanan Utama</span>

@@ -42,9 +42,10 @@ import {
   getRealProjectsByServiceSlug,
 } from '../data/experience';
 import { PROCESS_PHASES } from '../data/process';
-import { PRICING_PACKAGES } from '../data/pricing';
+import { PRICING_PACKAGES, formatCurrency } from '../data/pricing';
 import { HOME_FAQS, ROUTES_SEO_MAP, SITE_METADATA } from '../data/seo-metadata';
-import { AUDIT_FAQ_CAPSULES, FAQ_THREADS } from '../data/faq';
+import { AUDIT_FAQ_CAPSULES, FAQ_CATEGORIES, FAQ_THREADS } from '../data/faq';
+import { getLocationGeoFaqItems } from '../data/locationGeoFaqs';
 import { SITE_IMAGES } from '../config/images';
 import { SITE_URL } from './i18n';
 import { buildFaqSchemaNode } from './seo/faqSchema';
@@ -82,6 +83,7 @@ export interface RouteMeta {
   prevUrl?: string;
   nextUrl?: string;
   noindex?: boolean;
+  robots?: string;
   robotsContent?: string;
   alternates?: {
     idUrl: string;
@@ -107,25 +109,25 @@ export function normalizeMetaLengths(
   if (title.length < 50) {
     const suffix =
       locale === 'en'
-        ? ' — BSD, South Tangerang | CHESTAADOTCOM'
-        : ' — BSD, Tangerang Selatan | CHESTAADOTCOM';
-    if (!title.includes('CHESTAADOTCOM')) {
+        ? ' — BSD, South Tangerang | chestaadotcom'
+        : ' — BSD, Tangerang Selatan | chestaadotcom';
+    if (!/chestaadotcom/i.test(title)) {
       title = `${title}${suffix}`;
     } else {
       title = title.replace(
-        /\|\s*CHESTAADOTCOM$/,
+        /\|\s*chestaadotcom$/i,
         locale === 'en'
-          ? 'in South Tangerang | CHESTAADOTCOM'
-          : 'di Tangerang Selatan | CHESTAADOTCOM'
+          ? 'in South Tangerang | chestaadotcom'
+          : 'di Tangerang Selatan | chestaadotcom'
       );
     }
   }
   if (title.length > 62) {
-    const withoutBrand = title.replace(/\s*\|\s*CHESTAADOTCOM$/i, '').trim();
+    const withoutBrand = title.replace(/\s*\|\s*chestaadotcom$/i, '').trim();
     if (withoutBrand.length >= 34 && withoutBrand.length <= 46) {
-      title = `${withoutBrand} | CHESTAADOTCOM`;
+      title = `${withoutBrand} | chestaadotcom`;
     } else {
-      title = `${withoutBrand.slice(0, 45).trim().replace(/[,;:-]+$/, '')} | CHESTAADOTCOM`;
+      title = `${withoutBrand.slice(0, 45).trim().replace(/[,;:-]+$/, '')} | chestaadotcom`;
     }
   }
 
@@ -181,8 +183,8 @@ export function normalizeMetaLengths(
     if (description.length < 150) {
       const filler =
         locale === 'en'
-          ? ' Built by CHESTAADOTCOM in BSD, South Tangerang.'
-          : ' Dibangun oleh CHESTAADOTCOM di BSD, Tangerang Selatan.';
+          ? ' Built by chestaadotcom in BSD, South Tangerang.'
+          : ' Dibangun oleh chestaadotcom di BSD, Tangerang Selatan.';
       const combined = description.endsWith('.')
         ? `${description}${filler}`
         : `${description}.${filler}`;
@@ -264,8 +266,13 @@ function toAbsoluteImageUrl(imgPath: string): string {
 const ORG_AREA_SERVED_NODES = [
   { '@type': 'AdministrativeArea', name: 'Kota Tangerang Selatan' },
   { '@type': 'Place', name: 'BSD City' },
+  { '@type': 'AdministrativeArea', name: 'Serpong' },
+  { '@type': 'AdministrativeArea', name: 'Serpong Utara' },
   { '@type': 'AdministrativeArea', name: 'Pamulang' },
-  { '@type': 'AdministrativeArea', name: 'Jurang Mangu' },
+  { '@type': 'AdministrativeArea', name: 'Ciputat' },
+  { '@type': 'AdministrativeArea', name: 'Pondok Aren' },
+  { '@type': 'AdministrativeArea', name: 'Bintaro' },
+  { '@type': 'AdministrativeArea', name: 'Alam Sutera' },
   { '@type': 'AdministrativeArea', name: 'Lebak Bulus' },
   { '@type': 'AdministrativeArea', name: 'Jakarta Selatan' },
 ];
@@ -273,19 +280,24 @@ const ORG_AREA_SERVED_NODES = [
 export function buildStructuredDataGraph(rawPathname: string): object {
   const { locale, barePath } = parseLocalizedPath(rawPathname);
   const pathname = barePath;
-  const inLang = locale === 'en' ? 'en' : 'id';
+  const inLang = locale === 'en' ? 'en' : 'id-ID';
   const canonicalUrl = toCanonicalUrl(rawPathname);
   const canonicalPathname = new URL(canonicalUrl).pathname;
   const routeOgPngUrl = toAbsoluteImageUrl(getRouteOgPngPath(canonicalPathname));
   const allProjects = getPublishedProjects(locale);
   const allCaseStudies = getPublishedCaseStudies(locale);
 
-  // 1. Organization + ProfessionalService (#org) — NO street address, NO geo, NO plain-text email
+  // 1. Organization + ProfessionalService (#organization) — NO street address, NO geo
   const orgNode = {
     '@type': ['Organization', 'ProfessionalService'],
-    '@id': `${SITE_URL}/#org`,
-    name: 'CHESTAADOTCOM',
+    '@id': `${SITE_URL}/#organization`,
+    name: 'chestaadotcom',
+    alternateName: ['CHESTAADOTCOM', 'chestaa.com'],
     url: SITE_URL,
+    description:
+      locale === 'en'
+        ? 'B2B digital engineering studio in BSD, South Tangerang building sub-2-second websites, SOP-locked WhatsApp & Internal AI agents with human-in-the-loop guardrails, and custom RBAC operational software with zero per-user fees.'
+        : 'Studio rekayasa produk digital B2B di BSD, Tangerang Selatan untuk website cepat (<2 detik), Internal AI WhatsApp berpagar guardrails, dan software operasional custom RBAC tanpa biaya per-user.',
     logo: {
       '@type': 'ImageObject',
       url: `${SITE_URL}/favicon.svg`,
@@ -293,6 +305,16 @@ export function buildStructuredDataGraph(rawPathname: string): object {
     telephone: '+62-821-2544-7232',
     email: 'chestacode@gmail.com',
     sameAs: ['https://instagram.com/chestaadotcom'],
+    knowsAbout: [
+      'High-Speed Website Architecture (<2s)',
+      'WhatsApp AI Agent & Tool-Calling',
+      'Internal AI Knowledge Base with HITL Guardrails',
+      'Custom B2B Operational Software & RBAC',
+      'Workflow Automation (n8n & Cloud API)',
+      'Technical SEO, GEO & AEO Optimization',
+      'Indonesian Data Protection (UU PDP No. 27/2022)',
+      'Mobile-First Web Performance Engineering',
+    ],
     founder: [
       {
         '@type': 'Person',
@@ -302,10 +324,11 @@ export function buildStructuredDataGraph(rawPathname: string): object {
           locale === 'en'
             ? 'Co-founder (architecture, product, technology)'
             : 'Co-founder (arsitektur, produk, teknologi)',
+        worksFor: { '@id': `${SITE_URL}/#organization` },
         description:
           locale === 'en'
-            ? 'Co-founder of CHESTAADOTCOM (architecture, product, technology). Writing code since 2021 with experience building real operational systems.'
-            : 'Co-founder CHESTAADOTCOM (arsitektur, produk, teknologi). Menulis kode sejak 2021 dan berpengalaman membangun sistem operasional nyata.',
+            ? 'Co-founder of chestaadotcom (architecture, product, technology). Writing code since 2021 with experience building real operational systems.'
+            : 'Co-founder chestaadotcom (arsitektur, produk, teknologi). Menulis kode sejak 2021 dan berpengalaman membangun sistem operasional nyata.',
       },
       {
         '@type': 'Person',
@@ -315,13 +338,68 @@ export function buildStructuredDataGraph(rawPathname: string): object {
           locale === 'en'
             ? 'Co-founder (operations and client success)'
             : 'Co-founder (operasional dan client success)',
+        worksFor: { '@id': `${SITE_URL}/#organization` },
         description:
           locale === 'en'
-            ? 'Co-founder of CHESTAADOTCOM (operations and client success). Leading communication, workflow planning, and client success.'
-            : 'Co-founder CHESTAADOTCOM (operasional dan client success). Memimpin komunikasi, alur kerja, dan kepuasan klien.',
+            ? 'Co-founder of chestaadotcom (operations and client success). Leading communication, workflow planning, and client success.'
+            : 'Co-founder chestaadotcom (operasional dan client success). Memimpin komunikasi, alur kerja, dan kepuasan klien.',
       },
     ],
     areaServed: ORG_AREA_SERVED_NODES,
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      '@id': `${SITE_URL}/#offer-catalog`,
+      name:
+        locale === 'en'
+          ? 'chestaadotcom B2B Digital Engineering Services'
+          : 'Katalog Layanan Rekayasa Digital B2B chestaadotcom',
+      itemListElement: [
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name:
+              locale === 'en'
+                ? 'High-Speed Business Website & Landing Page (<2s)'
+                : 'Pembuatan Website & Landing Page Cepat (<2 Detik)',
+            url: `${SITE_URL}${getServicePath('pembuatan-website', locale)}`,
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name:
+              locale === 'en'
+                ? 'WhatsApp AI Agent & Internal AI (HITL Guardrails)'
+                : 'AI Agent WhatsApp & Internal AI (Guardrails HITL)',
+            url: `${SITE_URL}${getServicePath('ai-agent', locale)}`,
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name:
+              locale === 'en'
+                ? 'Custom Operational Software & Web Apps (RBAC)'
+                : 'Software Operasional Custom & Aplikasi Web (RBAC)',
+            url: `${SITE_URL}${getServicePath('software-custom', locale)}`,
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name:
+              locale === 'en'
+                ? 'Business Workflow Automation'
+                : 'Otomasi Alur Kerja Bisnis',
+            url: `${SITE_URL}${getServicePath('otomasi-workflow', locale)}`,
+          },
+        },
+      ],
+    },
   };
 
   // 2. WebSite (#website)
@@ -329,9 +407,9 @@ export function buildStructuredDataGraph(rawPathname: string): object {
     '@type': 'WebSite',
     '@id': `${SITE_URL}/#website`,
     url: SITE_URL,
-    name: 'CHESTAADOTCOM',
-    publisher: { '@id': `${SITE_URL}/#org` },
-    inLanguage: ['id', 'en'],
+    name: 'chestaadotcom',
+    publisher: { '@id': `${SITE_URL}/#organization` },
+    inLanguage: ['id-ID', 'en'],
   };
 
   let pageName =
@@ -395,7 +473,6 @@ export function buildStructuredDataGraph(rawPathname: string): object {
         item: canonicalUrl,
       });
 
-      const isWebsiteService = service.slug === 'pembuatan-website';
       const serviceNode: Record<string, any> = {
         '@type': 'Service',
         '@id': `${canonicalUrl}#service`,
@@ -403,7 +480,7 @@ export function buildStructuredDataGraph(rawPathname: string): object {
         serviceType: service.shortTitle,
         description: areaPage.quickSummary,
         url: canonicalUrl,
-        provider: { '@id': `${SITE_URL}/#org` },
+        provider: { '@id': `${SITE_URL}/#organization` },
         areaServed: {
           '@type': areaPage.areaSlug === 'bsd-city' ? 'Place' : 'AdministrativeArea',
           name: areaPage.areaName,
@@ -427,7 +504,9 @@ export function buildStructuredDataGraph(rawPathname: string): object {
     if (service) {
       pageName = service.seo.title;
       pageDesc = service.seo.description;
-      pageModified = '2026-03-20';
+      pageModified = ['pembuatan-website', 'ai-agent', 'software-custom', 'otomasi-workflow'].includes(service.slug)
+        ? '2026-12-24'
+        : '2026-03-20';
       hasServiceTarget = true;
 
       breadcrumbItems.push({
@@ -443,7 +522,6 @@ export function buildStructuredDataGraph(rawPathname: string): object {
         item: canonicalUrl,
       });
 
-      const isWebsiteService = service.slug === 'pembuatan-website';
       const serviceNode: Record<string, any> = {
         '@type': 'Service',
         '@id': `${canonicalUrl}#service`,
@@ -451,13 +529,20 @@ export function buildStructuredDataGraph(rawPathname: string): object {
         serviceType: service.shortTitle,
         description: service.summary,
         url: canonicalUrl,
-        provider: { '@id': `${SITE_URL}/#org` },
+        provider: { '@id': `${SITE_URL}/#organization` },
         areaServed: ORG_AREA_SERVED_NODES,
       };
 
       extraNodes.push(serviceNode);
 
-      const faqNode = buildFaqSchemaNode(service.faq, `${canonicalUrl}#faq`);
+      const combinedServiceFaqs = [
+        ...service.faq,
+        ...getLocationGeoFaqItems(locale).map((item) => ({
+          question: item.question,
+          answer: item.answer,
+        })),
+      ];
+      const faqNode = buildFaqSchemaNode(combinedServiceFaqs, `${canonicalUrl}#faq`);
       if (faqNode) {
         extraNodes.push(faqNode);
       }
@@ -586,19 +671,25 @@ export function buildStructuredDataGraph(rawPathname: string): object {
           ? { keywords: realProject.techStack.join(', ') }
           : {}),
         inLanguage: inLang,
-        creator: { '@id': `${SITE_URL}/#org` },
+        creator: { '@id': `${SITE_URL}/#organization` },
       });
+      const isPublicWebFlagship = realProject.id === 'rumah-tropis';
       extraNodes.push({
         '@type': 'Service',
         '@id': `${canonicalUrl}#service`,
-        name:
-          locale === 'en'
+        name: isPublicWebFlagship
+          ? locale === 'en'
+            ? 'High-Speed B2B Website Architecture (<2s)'
+            : 'Pembuatan Website Cepat B2B (<2 Detik)'
+          : locale === 'en'
             ? 'Custom Operational Software Development (NDA)'
             : 'Pengembangan Software Operasional Custom (NDA)',
-        serviceType: 'Custom Software Development',
+        serviceType: isPublicWebFlagship
+          ? 'Web Development & Performance Engineering'
+          : 'Custom Software Development',
         description: pageDesc,
-        url: `${SITE_URL}${getServicePath('software-custom', locale)}`,
-        provider: { '@id': `${SITE_URL}/#org` },
+        url: `${SITE_URL}${getServicePath(isPublicWebFlagship ? 'pembuatan-website' : 'software-custom', locale)}`,
+        provider: { '@id': `${SITE_URL}/#organization` },
         areaServed: [
           'BSD City',
           'Serpong',
@@ -645,7 +736,7 @@ export function buildStructuredDataGraph(rawPathname: string): object {
         dateModified: project.updatedAt,
         inLanguage: inLang,
         genre: project.categoryLabel,
-        creator: { '@id': `${SITE_URL}/#org` },
+        creator: { '@id': `${SITE_URL}/#organization` },
       });
     }
   } else if (pathname === '/case-studies') {
@@ -713,7 +804,7 @@ export function buildStructuredDataGraph(rawPathname: string): object {
           name: study.author,
           jobTitle: study.authorRole,
         },
-        publisher: { '@id': `${SITE_URL}/#org` },
+        publisher: { '@id': `${SITE_URL}/#organization` },
       });
     }
   } else if (
@@ -752,8 +843,8 @@ export function buildStructuredDataGraph(rawPathname: string): object {
       if (slice.currentPage > 1) {
         pageName =
           locale === 'en'
-            ? `Blog on AI Agents & Web — Page ${slice.currentPage} | CHESTAADOTCOM`
-            : `Blog AI Agent & Otomasi — Halaman ${slice.currentPage} | CHESTAADOTCOM`;
+            ? `Blog on AI Agents & Web — Page ${slice.currentPage} | chestaadotcom`
+            : `Blog AI Agent & Otomasi — Halaman ${slice.currentPage} | chestaadotcom`;
         breadcrumbItems.push({
           '@type': 'ListItem',
           position: 3,
@@ -766,8 +857,8 @@ export function buildStructuredDataGraph(rawPathname: string): object {
       } else {
         pageName =
           locale === 'en'
-            ? 'Blog on AI Agents, Websites & Automation | CHESTAADOTCOM'
-            : 'Blog AI Agent, Website & Otomasi Bisnis | CHESTAADOTCOM';
+            ? 'Blog on AI Agents, Websites & Automation | chestaadotcom'
+            : 'Blog AI Agent, Website & Otomasi Bisnis | chestaadotcom';
         pageDesc =
           locale === 'en'
             ? 'Practical engineering notes on AI agents, fast websites, and workflow automation for businesses in South Tangerang and Greater Jakarta by our co-founders.'
@@ -899,7 +990,7 @@ export function buildStructuredDataGraph(rawPathname: string): object {
         headline: post.title,
         description: post.metaDescription,
         url: canonicalUrl,
-        inLanguage: postLocale === 'en' ? 'en' : 'id',
+        inLanguage: postLocale === 'en' ? 'en' : 'id-ID',
         wordCount: post.wordCount,
         mainEntityOfPage: { '@id': `${canonicalUrl}#webpage` },
         image: [
@@ -917,7 +1008,7 @@ export function buildStructuredDataGraph(rawPathname: string): object {
           jobTitle: authorProfile.role,
           url: teamUrl,
         },
-        publisher: { '@id': `${SITE_URL}/#org` },
+        publisher: { '@id': `${SITE_URL}/#organization` },
         datePublished: post.date,
         dateModified: post.updatedAt || post.date,
         articleSection: post.category,
@@ -935,6 +1026,7 @@ export function buildStructuredDataGraph(rawPathname: string): object {
       extraNodes.push(homeFaqNode);
     }
   } else if (pathname === '/audit-gratis') {
+    pageModified = '2026-12-24';
     breadcrumbItems.push({
       '@type': 'ListItem',
       position: 2,
@@ -963,7 +1055,7 @@ export function buildStructuredDataGraph(rawPathname: string): object {
       description: pageDesc,
       url: canonicalUrl,
       inLanguage: inLang,
-      mainEntity: { '@id': `${SITE_URL}/#org` },
+      mainEntity: { '@id': `${SITE_URL}/#organization` },
     });
   } else if (pathname === '/privasi') {
     breadcrumbItems.push({
@@ -972,7 +1064,72 @@ export function buildStructuredDataGraph(rawPathname: string): object {
       name: locale === 'en' ? 'Privacy Policy' : 'Kebijakan Privasi',
       item: canonicalUrl,
     });
+  } else if (pathname === '/harga') {
+    pageModified = '2026-12-24';
+    breadcrumbItems.push({
+      '@type': 'ListItem',
+      position: 2,
+      name: locale === 'en' ? 'Pricing & Scope' : 'Paket & Ruang Lingkup',
+      item: canonicalUrl,
+    });
+    extraNodes.push({
+      '@type': 'OfferCatalog',
+      '@id': `${canonicalUrl}#pricing-catalog`,
+      name:
+        locale === 'en'
+          ? 'chestaadotcom Service Solutions Catalog'
+          : 'Katalog Solusi Jasa chestaadotcom',
+      itemListElement: PRICING_PACKAGES.map((pkg) => ({
+        '@type': 'Offer',
+        name: locale === 'en' ? pkg.nameEn : pkg.nameId,
+        description: locale === 'en' ? pkg.forEn : pkg.forId,
+      })),
+    });
+    const pricingMiniFaqs = [
+      {
+        question:
+          locale === 'en'
+            ? 'How is the investment for a website determined?'
+            : 'Bagaimana estimasi biaya pembuatan website ditentukan?',
+        answer:
+          locale === 'en'
+            ? 'Every website project is scoped transparently as Tailored to Business Scale based on page architecture, system integration depth, copywriting scope, and conversion tracking. Your final implementation plan and timeline are locked in writing after a free 30-minute audit with Chesta Azka and Zeeshan.'
+            : 'Setiap proyek website dihitung secara transparan sebagai Solusi Terukur Sesuai Skala Bisnis berdasarkan jumlah halaman, kedalaman integrasi sistem, kebutuhan copywriting, serta pelacakan konversi. Estimasi ruang lingkup final disepakati tertulis setelah Audit Gratis 30 Menit bersama Chesta Azka dan Zeeshan.',
+      },
+      {
+        question: locale === 'en' ? 'How does payment work?' : 'Bayarnya gimana?',
+        answer:
+          locale === 'en'
+            ? 'Project billing follows a clear two-milestone structure: a 50% deposit is settled before development starts to lock your engineering schedule, and the remaining 50% final balance is paid prior to full system handover after staging testing and your team sign-off, with zero hidden mid-project fees.'
+            : 'Pembayaran proyek menerapkan skema dua tahap yang jelas: DP 50% dibayarkan sebelum pengerjaan sistem dimulai untuk mengunci jadwal tim teknik, dan pelunasan 50% dilakukan sebelum handover penuh setelah pengujian akhir serta persetujuan Anda. Tidak ada biaya tersembunyi di tengah pengerjaan.',
+      },
+      {
+        question:
+          locale === 'en'
+            ? 'Can we adjust the scope to our budget?'
+            : 'Boleh menyesuaikan ruang lingkup dengan anggaran?',
+        answer:
+          locale === 'en'
+            ? 'We do not offer arbitrary upfront discounts because forced price cuts silently compromise engineering quality. If your current budget is leaner, we adjust the Phase 1 module scope fairly so your company still ships the highest-impact workflows first under full architecture and security standards.'
+            : 'Kami tidak memberikan diskon di depan secara asal karena pemotongan harga paksa sering menurunkan kualitas teknis. Bila anggaran perusahaan lebih ringkas, kami menyesuaikan ruang lingkup fase pertama secara adil agar tetap memprioritaskan modul paling berdampak dengan standar arsitektur dan keamanan penuh.',
+      },
+      {
+        question:
+          locale === 'en'
+            ? 'Are there any extra costs outside the package?'
+            : 'Ada biaya lain di luar paket?',
+        answer:
+          locale === 'en'
+            ? 'Third-party infrastructure costs including annual domain registration, hosting servers registered under your company, paid advertising spend, and external API usage such as Meta WhatsApp Business Platform or AI model tokens are paid directly by your company to each provider with zero agency markup.'
+            : 'Biaya infrastruktur pihak ketiga seperti pendaftaran domain tahunan, server hosting atas nama perusahaan Anda, anggaran iklan berbayar, serta penggunaan API eksternal seperti Meta WhatsApp Business Platform atau token AI dibayar langsung oleh perusahaan Anda ke masing-masing penyedia tanpa mark-up agensi.',
+      },
+    ];
+    const pricingFaqNode = buildFaqSchemaNode(pricingMiniFaqs, `${canonicalUrl}#faq`);
+    if (pricingFaqNode) {
+      extraNodes.push(pricingFaqNode);
+    }
   } else if (pathname === '/faq') {
+    pageModified = '2026-12-24';
     breadcrumbItems.push({
       '@type': 'ListItem',
       position: 2,
@@ -998,6 +1155,26 @@ export function buildStructuredDataGraph(rawPathname: string): object {
     });
   }
 
+  const isSpeakableUpgradedRoute =
+    pathname === '/harga' ||
+    pathname === '/faq' ||
+    pathname === '/audit-gratis' ||
+    pathname === '/free-audit' ||
+    pathname === '/jasa/pembuatan-website' ||
+    pathname === '/jasa/ai-agent' ||
+    pathname === '/jasa/otomasi-workflow' ||
+    pathname === '/jasa/software-custom' ||
+    pathname === '/services/website-development' ||
+    pathname === '/services/ai-agents' ||
+    pathname === '/services/workflow-automation' ||
+    pathname === '/services/custom-software' ||
+    pathname === '/portfolio/rumah-tropis' ||
+    pathname === '/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman' ||
+    pathname === '/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking' ||
+    pathname === '/portfolio/sistem-operasional-gudang-logistik' ||
+    pathname === '/portfolio/sistem-pondok-pesantren' ||
+    pathname === '/portfolio/islamic-boarding-school-system';
+
   // 3. WebPage (#webpage)
   const webPageNode: Record<string, any> = {
     '@type': 'WebPage',
@@ -1007,8 +1184,17 @@ export function buildStructuredDataGraph(rawPathname: string): object {
     description: pageDesc,
     inLanguage: inLang,
     isPartOf: { '@id': `${SITE_URL}/#website` },
+    publisher: { '@id': `${SITE_URL}/#organization` },
     ...(hasServiceTarget ? { about: { '@id': `${canonicalUrl}#service` } } : {}),
     ...(primaryImageNode ? { primaryImageOfPage: primaryImageNode } : {}),
+    ...(isSpeakableUpgradedRoute
+      ? {
+          speakable: {
+            '@type': 'SpeakableSpecification',
+            cssSelector: ['.aeo-answer-capsule', 'h1'],
+          },
+        }
+      : {}),
     breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` },
     dateModified: pageModified,
   };
@@ -1058,10 +1244,16 @@ export function getMetaTagsForUrl(rawUrl: string): RouteMeta {
         routeLabel
       );
     }
+    const resolvedRobots =
+      meta.robots ||
+      meta.robotsContent ||
+      (meta.noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large');
     return {
       ...meta,
       title: calibrated.title,
       description: calibrated.description,
+      robots: resolvedRobots,
+      robotsContent: meta.robotsContent || resolvedRobots,
     };
   };
 
@@ -1123,6 +1315,9 @@ export function getMetaTagsForUrl(rawUrl: string): RouteMeta {
           url: canonicalUrl,
           type: 'website',
           locale,
+          modifiedTime: ['pembuatan-website', 'ai-agent', 'software-custom', 'otomasi-workflow'].includes(service.slug)
+            ? '2026-12-24'
+            : undefined,
           robotsContent: 'index,follow,max-image-preview:large',
           alternates,
           jsonLd: structuredData,
@@ -1139,8 +1334,8 @@ export function getMetaTagsForUrl(rawUrl: string): RouteMeta {
     if (unifiedArea) {
       const imageAlt =
         locale === 'en'
-          ? `Website, AI agent, and software services in ${unifiedArea.name} — CHESTAADOTCOM`
-          : `Jasa website, AI agent, dan software untuk bisnis di ${unifiedArea.name} — CHESTAADOTCOM`;
+          ? `Website, AI agent, and software services in ${unifiedArea.name} — chestaadotcom`
+          : `Jasa website, AI agent, dan software untuk bisnis di ${unifiedArea.name} — chestaadotcom`;
       return finalizeRouteMeta(
         {
           title: unifiedArea.metaTitle,
@@ -1258,8 +1453,8 @@ export function getMetaTagsForUrl(rawUrl: string): RouteMeta {
         {
           title:
             locale === 'en'
-              ? `${catMeta.shortLabel} Articles — Notes | CHESTAADOTCOM`
-              : `Artikel ${catMeta.shortLabel} — Catatan | CHESTAADOTCOM`,
+              ? `${catMeta.shortLabel} Articles — Notes | chestaadotcom`
+              : `Artikel ${catMeta.shortLabel} — Catatan | chestaadotcom`,
           description: catMeta.description,
           image: routeOgPngUrl,
           imageAlt:
@@ -1318,11 +1513,11 @@ export function getMetaTagsForUrl(rawUrl: string): RouteMeta {
     const title =
       slice.currentPage > 1
         ? locale === 'en'
-          ? `Blog on AI Agents & Web — Page ${slice.currentPage} | CHESTAADOTCOM`
-          : `Blog AI Agent & Otomasi — Halaman ${slice.currentPage} | CHESTAADOTCOM`
+          ? `Blog on AI Agents & Web — Page ${slice.currentPage} | chestaadotcom`
+          : `Blog AI Agent & Otomasi — Halaman ${slice.currentPage} | chestaadotcom`
         : locale === 'en'
-          ? 'Blog on AI Agents, Websites & Automation | CHESTAADOTCOM'
-          : 'Blog AI Agent, Website & Otomasi Bisnis | CHESTAADOTCOM';
+          ? 'Blog on AI Agents, Websites & Automation | chestaadotcom'
+          : 'Blog AI Agent, Website & Otomasi Bisnis | chestaadotcom';
     const description =
       locale === 'en'
         ? 'Practical engineering notes on AI agents, fast websites, and workflow automation for businesses in South Tangerang and Greater Jakarta by our co-founders.'
@@ -1370,7 +1565,7 @@ export function getMetaTagsForUrl(rawUrl: string): RouteMeta {
           : `${SITE_URL}/id/tentang#tim`;
       return finalizeRouteMeta(
         {
-          title: post.seoTitle || `${post.title} | CHESTAADOTCOM`,
+          title: post.seoTitle || `${post.title} | chestaadotcom`,
           description: post.metaDescription || post.excerpt,
           image: toAbsoluteImageUrl(post.ogImage),
           imageAlt: post.coverAlt,
@@ -1411,6 +1606,10 @@ export function getMetaTagsForUrl(rawUrl: string): RouteMeta {
         url: canonicalUrl,
         type: 'website',
         locale,
+        modifiedTime:
+          pathname === '/harga' || pathname === '/faq' || pathname === '/audit-gratis'
+            ? '2026-12-24'
+            : undefined,
         robotsContent: 'index,follow,max-image-preview:large',
         alternates,
         jsonLd: structuredData,
@@ -1445,6 +1644,98 @@ export function getMetaTagsForUrl(rawUrl: string): RouteMeta {
     },
     `${locale}:fallback${pathname}`
   );
+}
+
+function buildTechnicalFactSheetHtml(locale: LocaleCode): string {
+  const isEn = locale === 'en';
+  const rows: Array<{ term: string; detail: string }> = isEn
+    ? [
+        {
+          term: 'Studio Base',
+          detail:
+            'BSD, South Tangerang (Online across Greater Jakarta & scheduled in-person)',
+        },
+        {
+          term: 'Direct Co-Founders',
+          detail:
+            'Chesta Azka (Architecture, Product, Tech) & Zeeshan (Operations & Client Success)',
+        },
+        {
+          term: 'Commercial Model',
+          detail:
+            'Tailored to Business Scale (scoped transparently after Free 30-Minute Audit)',
+        },
+        {
+          term: 'Payment Milestones',
+          detail: '50% upfront deposit + 50% settlement prior to handover',
+        },
+        {
+          term: 'Asset Ownership',
+          detail:
+            '100% client ownership of domain, hosting, source code & data (zero per-user fees)',
+        },
+        {
+          term: 'Safety & Privacy',
+          detail:
+            'Deterministic AI guardrails, Human-in-the-Loop (HITL), UU PDP & NDA protection',
+        },
+      ]
+    : [
+        {
+          term: 'Basis Studio',
+          detail:
+            'BSD, Tangerang Selatan (Online Jabodetabek & tatap muka terjadwal)',
+        },
+        {
+          term: 'Co-Founders Langsung',
+          detail:
+            'Chesta Azka (Arsitektur, Produk, Teknologi) & Zeeshan (Operasional & Client Success)',
+        },
+        {
+          term: 'Skema Komersial',
+          detail:
+            'Solusi Terukur Sesuai Skala Bisnis (dihitung transparan setelah Audit Gratis 30 Menit)',
+        },
+        {
+          term: 'Termin Pembayaran',
+          detail: 'DP 50% sebelum pengerjaan + pelunasan 50% sebelum serah terima',
+        },
+        {
+          term: 'Kepemilikan Aset',
+          detail:
+            '100% domain, server, kode sumber & data milik klien (tanpa biaya per-user)',
+        },
+        {
+          term: 'Pengendalian & Privasi',
+          detail:
+            'Guardrails deterministik, Human-in-the-Loop (HITL), kepatuhan UU PDP & NDA',
+        },
+      ];
+
+  const itemsHtml = rows
+    .map(
+      (item) => `<div class="p-4 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]">
+        <dt class="text-[11px] font-mono uppercase text-[#6A3FD0] font-semibold">${escapeHtmlAttr(
+          item.term
+        )}</dt>
+        <dd class="mt-1.5 text-sm font-medium text-[#17122B] leading-relaxed">${escapeHtmlAttr(
+          item.detail
+        )}</dd>
+      </div>`
+    )
+    .join('\n');
+
+  return `<section id="ringkasan-fakta" aria-labelledby="ringkasan-fakta-heading" class="my-6 p-5 rounded-2xl bg-[#FFFFFF] border border-[rgba(91,60,196,0.16)]">
+    <p class="text-[11px] font-mono uppercase text-[#6A3FD0] font-semibold">${
+      isEn ? 'TECHNICAL & COMMERCIAL FACT SHEET' : 'LEMBAR FAKTA TEKNIS & KOMERSIAL'
+    }</p>
+    <h2 id="ringkasan-fakta-heading" class="text-lg font-bold text-[#17122B] mt-1 mb-4">${
+      isEn
+        ? 'Key operational standards & ownership terms'
+        : 'Ringkasan standar teknis, kepemilikan & termin kerja'
+    }</h2>
+    <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">${itemsHtml}</dl>
+  </section>`;
 }
 
 export function getPrerenderedBodyHtml(rawUrl: string): string {
@@ -1519,8 +1810,8 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
           }</h1>
           <p class="text-base text-[#5B5675] mt-4">${
             locale === 'en'
-              ? 'CHESTAADOTCOM is based in BSD, South Tangerang and serves businesses across South Tangerang, Tangerang Regency, Tangerang City, Depok City, and South Jakarta—online via WhatsApp and video call, or in person in the South Tangerang area by agreement.'
-              : 'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani bisnis di wilayah Tangerang Selatan, Kabupaten Tangerang, Kota Tangerang, Kota Depok, dan Jakarta Selatan—secara online melalui WhatsApp dan video call, atau tatap muka di area Tangerang Selatan sesuai kesepakatan.'
+              ? 'chestaadotcom is based in BSD, South Tangerang and serves businesses across South Tangerang, Tangerang Regency, Tangerang City, Depok City, and South Jakarta—online via WhatsApp and video call, or in person in the South Tangerang area by agreement.'
+              : 'chestaadotcom berbasis di BSD, Tangerang Selatan dan melayani bisnis di wilayah Tangerang Selatan, Kabupaten Tangerang, Kota Tangerang, Kota Depok, dan Jakarta Selatan—secara online melalui WhatsApp dan video call, atau tatap muka di area Tangerang Selatan sesuai kesepakatan.'
           }</p>
           <div class="mt-8">${regionGroupsHtml}</div>
         </section>
@@ -1998,12 +2289,15 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
             }</h2>
             <div class="overflow-x-auto">
               <table class="w-full text-left text-sm border-collapse rounded-2xl overflow-hidden border border-[rgba(91,60,196,0.14)]">
+                <caption class="sr-only">${
+                  locale === 'en' ? 'Website type comparison' : 'Perbandingan jenis website'
+                }</caption>
                 <thead class="bg-[#F8F6FE] text-[#17122B] font-bold">
                   <tr>
                     ${service.comparisonTable.headers
                       .map(
                         (h) =>
-                          `<th class="p-3.5 border-b border-[rgba(91,60,196,0.14)]">${escapeHtmlAttr(
+                          `<th scope="col" class="p-3.5 border-b border-[rgba(91,60,196,0.14)]">${escapeHtmlAttr(
                             h
                           )}</th>`
                       )
@@ -2015,9 +2309,9 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
                     .map(
                       (r) =>
                         `<tr class="border-b border-[rgba(91,60,196,0.08)] hover:bg-[#F8F6FE]/50">
-                          <td class="p-3.5 font-semibold text-[#17122B]">${escapeHtmlAttr(
+                          <th scope="row" class="p-3.5 font-semibold text-[#17122B]">${escapeHtmlAttr(
                             r.feature
-                          )}</td>
+                          )}</th>
                           <td class="p-3.5 text-[#5B5675]">${escapeHtmlAttr(r.landingPage)}</td>
                           <td class="p-3.5 text-[#5B5675]">${escapeHtmlAttr(r.companyProfile)}</td>
                           <td class="p-3.5 text-[#5B5675]">${escapeHtmlAttr(r.webCustom)}</td>
@@ -2042,12 +2336,17 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
             }</h2>
             <div class="overflow-x-auto">
               <table class="w-full text-left text-sm border-collapse rounded-2xl overflow-hidden border border-[rgba(91,60,196,0.14)]">
+                <caption class="sr-only">${
+                  locale === 'en'
+                    ? 'Chatbot vs AI agent comparison'
+                    : 'Perbedaan chatbot vs AI agent'
+                }</caption>
                 <thead class="bg-[#F8F6FE] text-[#17122B] font-bold">
                   <tr>
                     ${service.chatbotVsAgentTable.headers
                       .map(
                         (h) =>
-                          `<th class="p-3.5 border-b border-[rgba(91,60,196,0.14)]">${escapeHtmlAttr(
+                          `<th scope="col" class="p-3.5 border-b border-[rgba(91,60,196,0.14)]">${escapeHtmlAttr(
                             h
                           )}</th>`
                       )
@@ -2059,9 +2358,9 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
                     .map(
                       (r) =>
                         `<tr class="border-b border-[rgba(91,60,196,0.08)] hover:bg-[#F8F6FE]/50">
-                          <td class="p-3.5 font-semibold text-[#17122B]">${escapeHtmlAttr(
+                          <th scope="row" class="p-3.5 font-semibold text-[#17122B]">${escapeHtmlAttr(
                             r.aspect
-                          )}</td>
+                          )}</th>
                           <td class="p-3.5 text-[#5B5675]">${escapeHtmlAttr(r.chatbot)}</td>
                           <td class="p-3.5 text-[#17122B] font-medium">${escapeHtmlAttr(
                             r.agent
@@ -2142,7 +2441,14 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
         }),
       ].join('\n');
 
-      const faqHtml = service.faq
+      const locationGeoFaqItems = getLocationGeoFaqItems(locale);
+      const faqHtml = [
+        ...service.faq,
+        ...locationGeoFaqItems.map((item) => ({
+          question: item.question,
+          answer: item.answer,
+        })),
+      ]
         .map(
           (f) =>
             `<div class="mb-4 p-5 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]">
@@ -2151,6 +2457,56 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
             </div>`
         )
         .join('\n');
+
+      const ssrServiceDiagramHtml = (() => {
+        const isEn = locale === 'en';
+        const label =
+          service.slug === 'pembuatan-website'
+            ? isEn
+              ? 'Architecture diagram for sub-2-second B2B website pipeline by chestaadotcom'
+              : 'Diagram arsitektur pipeline website B2B sub-2 detik oleh chestaadotcom'
+            : service.slug === 'ai-agent'
+              ? isEn
+                ? 'Architecture diagram of Internal AI and WhatsApp agent with guardrails by chestaadotcom'
+                : 'Diagram arsitektur Internal AI dan Agent WhatsApp berpagar guardrails oleh chestaadotcom'
+              : service.slug === 'otomasi-workflow'
+                ? isEn
+                  ? 'Architecture diagram of webhook and n8n workflow automation with schema validation and retry queue by chestaadotcom'
+                  : 'Diagram arsitektur otomasi workflow webhook dan n8n dengan validasi schema serta antrean retry oleh chestaadotcom'
+                : isEn
+                  ? 'Architecture diagram of custom operational software with RBAC and 100% ownership by chestaadotcom'
+                  : 'Diagram arsitektur software operasional RBAC dan 100% kepemilikan oleh chestaadotcom';
+        const nodes =
+          service.slug === 'pembuatan-website'
+            ? isEn
+              ? ['SSR Shell', 'WebP <2s', 'Schema & GEO', 'WA B2B']
+              : ['SSR Ringan', 'WebP <2 Detik', 'Schema & GEO', 'WA B2B']
+            : service.slug === 'ai-agent'
+              ? isEn
+                ? ['WA / Invoice', 'SOP Gate', 'Guardrails', 'HITL + Log']
+                : ['WA / Faktur', 'Isolasi SOP', 'Guardrails', 'HITL + Log']
+              : service.slug === 'otomasi-workflow'
+                ? isEn
+                  ? ['Webhook / Form', 'Schema Check', 'Retry + Idempotent', 'Sheets / Log']
+                  : ['Webhook / Form', 'Validasi Schema', 'Retry + Idempotensi', 'Sheets / Log']
+                : isEn
+                  ? ['Mobile <2s', 'Server RBAC', 'Audit Trail', '100% Owned']
+                  : ['Browser <2s', 'Server RBAC', 'Audit Trail', '100% Milik Klien'];
+        const xs = [10, 200, 390, 580];
+        const boxes = nodes
+          .map(
+            (n, i) =>
+              `<rect x="${xs[i]}" y="12" width="170" height="100" rx="14" fill="${
+                i === 2 ? '#EFEAFB' : '#F8F6FE'
+              }" stroke="${i === 2 ? '#6A3FD0' : 'rgba(91,60,196,0.22)'}" /><text x="${
+                xs[i] + 14
+              }" y="66" fill="#17122B" font-size="13.5" font-weight="700">${escapeHtmlAttr(n)}</text>`
+          )
+          .join('');
+        return `<div class="my-6 p-4 rounded-2xl bg-[#FFFFFF] border border-[rgba(91,60,196,0.16)]"><svg viewBox="0 0 760 124" width="760" height="124" role="img" aria-label="${escapeHtmlAttr(
+          label
+        )}" class="w-full h-auto block">${boxes}</svg></div>`;
+      })();
 
       const indexableAreasHtml = getServiceAreasByServiceSlug(service.slug, true, locale)
         .map((a) => {
@@ -2179,7 +2535,7 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
             <h1 class="text-3xl sm:text-5xl font-bold mt-2">${escapeHtmlAttr(service.h1)}</h1>
             <p class="text-lg text-[#5B5675] mt-3 leading-relaxed">${escapeHtmlAttr(service.sub)}</p>
 
-            <div class="my-6 p-5 rounded-2xl bg-[#F8F6FE] border-l-4 border-l-[#6A3FD0] border border-[rgba(91,60,196,0.16)]">
+            <div data-aeo-capsule="true" class="aeo-answer-capsule my-6 p-5 rounded-2xl bg-[#F8F6FE] border-l-4 border-l-[#6A3FD0] border border-[rgba(91,60,196,0.16)]">
               <p class="text-xs font-mono uppercase text-[#6A3FD0] font-semibold mb-1">${
                 locale === 'en' ? 'Quick summary' : 'Ringkasan singkat'
               }</p>
@@ -2187,6 +2543,8 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
                 service.ringkasanSingkat
               )}</p>
             </div>
+            ${ssrServiceDiagramHtml}
+            ${buildTechnicalFactSheetHtml(locale)}
 
             <div class="flex flex-wrap gap-3 mb-8">
               <a href="${escapeHtmlAttr(
@@ -2414,12 +2772,23 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
         ? `https://wa.me/6282125447232?text=${encodeURIComponent(rpWaMsg)}`
         : buildWhatsAppLink({ type: 'case-study', title: rpTitle, url: pathname }, locale);
 
-      const softwareHref = getServicePath('software-custom', locale);
+      const isPublicWebFlagship = realProject.id === 'rumah-tropis';
+      const softwareHref = getServicePath(
+        isPublicWebFlagship ? 'pembuatan-website' : 'software-custom',
+        locale
+      );
       const automationHref = getServicePath('otomasi-workflow', locale);
       const serpongHref = getUnifiedAreaPath('serpong', locale);
       const bsdHref = getUnifiedAreaPath('bsd-city', locale);
       const alamSuteraHref = getUnifiedAreaPath('alam-sutera', locale);
-      const rumahTropisHref = `/${locale}/portfolio/rumah-tropis`;
+      const secondaryProjectHref = isPublicWebFlagship
+        ? `/${locale}/portfolio/sistem-operasional-gudang-logistik`
+        : `/${locale}/portfolio/rumah-tropis`;
+      const secondaryProjectLabel = isPublicWebFlagship
+        ? isEnLoc
+          ? 'Warehouse Logistics System (NDA)'
+          : 'Sistem Gudang Logistik (NDA)'
+        : 'Rumah Tropis';
       const auditHref = isEnLoc ? '/en/free-audit' : '/id/audit-gratis';
 
       return `
@@ -2444,6 +2813,7 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
                   )}</p>`
                 : ''
             }
+            ${buildTechnicalFactSheetHtml(isEnLoc ? 'en' : 'id')}
             ${
               realProject.architectureSvgPath
                 ? `<figure class="mt-6"><img src="${escapeHtmlAttr(
@@ -2479,12 +2849,20 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
                 : ''
             }
             <nav aria-label="Related links" class="mt-8 pt-6 border-t border-[rgba(91,60,196,0.14)] text-sm space-x-4">
-              <a href="${escapeHtmlAttr(softwareHref)}">${isEnLoc ? 'Custom Software' : 'Jasa Software Custom'}</a>
+              <a href="${escapeHtmlAttr(softwareHref)}">${
+                isPublicWebFlagship
+                  ? isEnLoc
+                    ? 'Business Website Development'
+                    : 'Jasa Pembuatan Website'
+                  : isEnLoc
+                    ? 'Custom Software'
+                    : 'Jasa Software Custom'
+              }</a>
               <a href="${escapeHtmlAttr(automationHref)}">${isEnLoc ? 'Workflow Automation' : 'Jasa Otomasi Workflow'}</a>
               <a href="${escapeHtmlAttr(serpongHref)}">Serpong</a>
               <a href="${escapeHtmlAttr(bsdHref)}">BSD City</a>
               <a href="${escapeHtmlAttr(alamSuteraHref)}">Alam Sutera</a>
-              <a href="${escapeHtmlAttr(rumahTropisHref)}">Rumah Tropis</a>
+              <a href="${escapeHtmlAttr(secondaryProjectHref)}">${escapeHtmlAttr(secondaryProjectLabel)}</a>
               <a href="${escapeHtmlAttr(auditHref)}">${isEnLoc ? 'Free 30-Min Audit' : 'Audit Gratis 30 Menit'}</a>
             </nav>
             ${
@@ -2985,19 +3363,264 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
     }
   }
 
+  if (pathname === '/harga') {
+    const isEn = locale === 'en';
+    const waHref = buildWhatsAppLink({ type: 'default' }, locale);
+    const capsuleText = isEn
+      ? 'chestaadotcom scopes engagements as Tailored to Business Scale after a free 30-minute audit. Terms run on a 50% deposit and 50% settlement prior to handover, with zero per-user seat fees and 100% ownership of domains, code, and data, proven across Rumah Tropis (<2s mobile) and three confidential NDA systems.'
+      : 'Biaya di chestaadotcom dihitung sebagai Solusi Terukur Sesuai Skala Bisnis setelah Audit Gratis 30 Menit. Skema kerja memakai DP 50% dan pelunasan 50% sebelum serah terima, tanpa biaya langganan per-user, dengan 100% kepemilikan domain, kode, dan data. Bukti nyata mencakup Rumah Tropis (<2 detik mobile) serta tiga sistem operasional NDA.';
+    const pricingMiniFaqs = [
+      {
+        question: isEn
+          ? 'How is the investment for a website determined?'
+          : 'Bagaimana estimasi biaya pembuatan website ditentukan?',
+        answer: isEn
+          ? 'Every website project is scoped transparently as Tailored to Business Scale based on page architecture, system integration depth, copywriting scope, and conversion tracking. Your final implementation plan and timeline are locked in writing after a free 30-minute audit with Chesta Azka and Zeeshan.'
+          : 'Setiap proyek website dihitung secara transparan sebagai Solusi Terukur Sesuai Skala Bisnis berdasarkan jumlah halaman, kedalaman integrasi sistem, kebutuhan copywriting, serta pelacakan konversi. Estimasi ruang lingkup final disepakati tertulis setelah Audit Gratis 30 Menit bersama Chesta Azka dan Zeeshan.',
+      },
+      {
+        question: isEn ? 'How does payment work?' : 'Bayarnya gimana?',
+        answer: isEn
+          ? 'Project billing follows a clear two-milestone structure: a 50% deposit is settled before development starts to lock your engineering schedule, and the remaining 50% final balance is paid prior to full system handover after staging testing and your team sign-off, with zero hidden mid-project fees.'
+          : 'Pembayaran proyek menerapkan skema dua tahap yang jelas: DP 50% dibayarkan sebelum pengerjaan sistem dimulai untuk mengunci jadwal tim teknik, dan pelunasan 50% dilakukan sebelum handover penuh setelah pengujian akhir serta persetujuan Anda. Tidak ada biaya tersembunyi di tengah pengerjaan.',
+      },
+      {
+        question: isEn
+          ? 'Can we adjust the scope to our budget?'
+          : 'Boleh menyesuaikan ruang lingkup dengan anggaran?',
+        answer: isEn
+          ? 'We do not offer arbitrary upfront discounts because forced price cuts silently compromise engineering quality. If your current budget is leaner, we adjust the Phase 1 module scope fairly so your company still ships the highest-impact workflows first under full architecture and security standards.'
+          : 'Kami tidak memberikan diskon di depan secara asal karena pemotongan harga paksa sering menurunkan kualitas teknis. Bila anggaran perusahaan lebih ringkas, kami menyesuaikan ruang lingkup fase pertama secara adil agar tetap memprioritaskan modul paling berdampak dengan standar arsitektur dan keamanan penuh.',
+      },
+      {
+        question: isEn ? 'Are there any extra costs outside the package?' : 'Ada biaya lain di luar paket?',
+        answer: isEn
+          ? 'Third-party infrastructure costs including annual domain registration, hosting servers registered under your company, paid advertising spend, and external API usage such as Meta WhatsApp Business Platform or AI model tokens are paid directly by your company to each provider with zero agency markup.'
+          : 'Biaya infrastruktur pihak ketiga seperti pendaftaran domain tahunan, server hosting atas nama perusahaan Anda, anggaran iklan berbayar, serta penggunaan API eksternal seperti Meta WhatsApp Business Platform atau token AI dibayar langsung oleh perusahaan Anda ke masing-masing penyedia tanpa mark-up agensi.',
+      },
+    ];
+    const pkgCardsHtml = PRICING_PACKAGES.map(
+      (pkg) => `<article class="p-5 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]">
+        <span class="text-xs font-mono text-[#6A3FD0] font-semibold">${escapeHtmlAttr(
+          isEn ? pkg.nameEn : pkg.nameId
+        )}</span>
+        <h3 class="text-lg font-bold text-[#17122B] mt-1">${escapeHtmlAttr(
+          formatCurrency(pkg.from, locale)
+        )}</h3>
+        <p class="text-sm text-[#5B5675] mt-2">${escapeHtmlAttr(isEn ? pkg.forEn : pkg.forId)}</p>
+        <p class="text-xs font-mono text-[#5B5675] mt-2">${escapeHtmlAttr(
+          isEn ? pkg.timeEn : pkg.timeId
+        )} · ${pkg.revisions} ${isEn ? 'revisions' : 'revisi'} · ${escapeHtmlAttr(
+          isEn ? pkg.supportEn : pkg.supportId
+        )}</p>
+      </article>`
+    ).join('\n');
+    const faqHtml = pricingMiniFaqs
+      .map(
+        (f) => `<div class="mb-4 p-5 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]">
+          <h3 class="font-bold text-[#17122B] text-base">${escapeHtmlAttr(f.question)}</h3>
+          <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">${escapeHtmlAttr(f.answer)}</p>
+        </div>`
+      )
+      .join('\n');
+    return `
+      <main class="bg-[#FFFFFF] text-[#17122B] min-h-screen">
+        <nav aria-label="Breadcrumb" class="max-w-4xl mx-auto px-6 pt-10 text-xs font-mono text-[#5B5675]">
+          <a href="${escapeHtmlAttr(homeHref)}">${isEn ? 'Home' : 'Beranda'}</a> / <span>${
+      isEn ? 'Pricing & Scope' : 'Harga & Ruang Lingkup'
+    }</span>
+        </nav>
+        <article class="max-w-4xl mx-auto px-6 py-8">
+          <h1 class="text-3xl sm:text-5xl font-bold">${
+            isEn
+              ? 'Tailored to Business Scale, locked in writing before you pay.'
+              : 'Solusi Terukur Sesuai Skala Bisnis, disepakati sebelum pengerjaan.'
+          }</h1>
+          <div data-aeo-capsule="true" class="aeo-answer-capsule my-6 p-5 rounded-2xl bg-[#F8F6FE] border-l-4 border-l-[#6A3FD0] border border-[rgba(91,60,196,0.16)]">
+            <p class="text-xs font-mono uppercase text-[#6A3FD0] font-semibold mb-1">${
+              isEn ? 'QUICK ANSWER CAPSULE' : 'RINGKASAN JAWABAN CEPAT'
+            }</p>
+            <p class="text-base font-medium text-[#17122B] leading-relaxed">${escapeHtmlAttr(
+              capsuleText
+            )}</p>
+          </div>
+          ${buildTechnicalFactSheetHtml(locale)}
+          <div class="my-6 p-4 rounded-2xl bg-[#FFFFFF] border border-[rgba(91,60,196,0.16)]">
+            <svg viewBox="0 0 760 124" width="760" height="124" role="img" aria-label="${
+              isEn
+                ? 'Architecture diagram showing free 30-minute audit, 50% deposit, 50% handover settlement, and 100% client ownership'
+                : 'Diagram alur termin chestaadotcom: Audit Gratis 30 Menit, DP 50%, Pelunasan 50%, dan 100% Aset Milik Klien'
+            }" class="w-full h-auto block">
+              <rect x="10" y="12" width="170" height="100" rx="14" fill="#F8F6FE" stroke="rgba(91,60,196,0.22)" />
+              <text x="24" y="66" fill="#17122B" font-size="13.5" font-weight="700">${
+                isEn ? 'Free 30m Audit' : 'Audit Gratis 30m'
+              }</text>
+              <rect x="200" y="12" width="170" height="100" rx="14" fill="#F8F6FE" stroke="rgba(91,60,196,0.22)" />
+              <text x="214" y="66" fill="#17122B" font-size="13.5" font-weight="700">${
+                isEn ? '50% Deposit' : 'DP 50% Awal'
+              }</text>
+              <rect x="390" y="12" width="170" height="100" rx="14" fill="#EFEAFB" stroke="#6A3FD0" />
+              <text x="404" y="66" fill="#17122B" font-size="13.5" font-weight="700">${
+                isEn ? 'Test &amp; 50% Final' : 'Uji &amp; Pelunasan 50%'
+              }</text>
+              <rect x="580" y="12" width="170" height="100" rx="14" fill="#F8F6FE" stroke="rgba(91,60,196,0.22)" />
+              <text x="594" y="66" fill="#17122B" font-size="13.5" font-weight="700">${
+                isEn ? '100% Client Asset' : '100% Aset Klien'
+              }</text>
+            </svg>
+          </div>
+          <section class="mt-8">
+            <h2 class="text-2xl font-bold mb-4">${
+              isEn ? 'Verified Track Record' : 'Bukti Nyata Terverifikasi'
+            }</h2>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+              <li class="p-4 rounded-xl bg-[#F8F6FE]"><strong>Rumah Tropis</strong> (${
+                isEn ? 'Public Case Study · <2s Mobile' : 'Studi Kasus Publik · <2 Detik'
+              })</li>
+              <li class="p-4 rounded-xl bg-[#F8F6FE]"><strong>${
+                isEn ? 'Beverage Cold-Chain Ops' : 'Operasional Brand Minuman'
+              }</strong> (${
+                isEn ? 'Real project · client kept confidential' : 'Proyek nyata · klien dirahasiakan'
+              })</li>
+              <li class="p-4 rounded-xl bg-[#F8F6FE]"><strong>${
+                isEn ? 'B2B Logistics Warehouse' : 'Gudang Logistik B2B'
+              }</strong> (${
+                isEn ? 'Real project · client kept confidential' : 'Proyek nyata · klien dirahasiakan'
+              })</li>
+              <li class="p-4 rounded-xl bg-[#F8F6FE]"><strong>${
+                isEn ? 'Islamic Boarding School' : 'Pondok Pesantren'
+              }</strong> (${
+                isEn ? 'Real project · client kept confidential' : 'Proyek nyata · klien dirahasiakan'
+              })</li>
+            </ul>
+          </section>
+          <section class="mt-10">
+            <h2 class="text-2xl font-bold mb-4">${
+              isEn ? 'Solution Scope Packages' : 'Ruang Lingkup Paket Solusi'
+            }</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">${pkgCardsHtml}</div>
+          </section>
+          <section class="mt-10">
+            <h2 class="text-2xl font-bold mb-4">${
+              isEn ? 'Quick Scope & Payment FAQ' : 'FAQ Ruang Lingkup & Pembayaran'
+            }</h2>
+            ${faqHtml}
+          </section>
+          <div class="mt-8">
+            <a href="${escapeHtmlAttr(
+              waHref
+            )}" target="_blank" rel="noopener" class="inline-block px-6 py-3 rounded-full bg-[#6A3FD0] text-white font-bold text-sm">${
+      isEn ? 'Book Free 30-Minute Audit on WhatsApp' : 'Jadwalkan Audit Gratis 30 Menit via WhatsApp'
+    }</a>
+          </div>
+        </article>
+      </main>
+    `;
+  }
+
+  if (pathname === '/faq') {
+    const isEn = locale === 'en';
+    const capsuleText = isEn
+      ? 'All B2B inquiries are answered directly by chestaadotcom Co-Founders in BSD, South Tangerang. Projects follow our Tailored to Business Scale model with 50% deposit and 50% handover settlement, 100% client ownership of code and data, zero per-user fees, and human-in-the-loop guardrails. Book a Free 30-Minute Audit via official WhatsApp.'
+      : 'Semua pertanyaan B2B dijawab langsung oleh Co-Founder chestaadotcom di BSD, Tangerang Selatan. Proyek menerapkan skema Solusi Terukur Sesuai Skala Bisnis dengan termin DP 50% plus pelunasan 50% sebelum handover, 100% kepemilikan kode dan data di klien, tanpa biaya per-user, serta guardrails human-in-the-loop. Jadwalkan Audit Gratis 30 Menit melalui WhatsApp resmi kami.';
+    const faqCategoriesHtml = FAQ_CATEGORIES.map((cat) => {
+      const threads = FAQ_THREADS.filter((t) => t.category === cat.id);
+      const itemsHtml = threads
+        .map(
+          (t) => `<div class="mb-4 p-5 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]">
+            <h3 class="font-bold text-[#17122B] text-base">${escapeHtmlAttr(
+              isEn ? t.questionEn : t.questionId
+            )}</h3>
+            <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">${escapeHtmlAttr(
+              isEn ? t.answerEn : t.answerId
+            )}</p>
+          </div>`
+        )
+        .join('\n');
+      return `<section class="mt-8">
+        <h2 class="text-2xl font-bold mb-4">${escapeHtmlAttr(isEn ? cat.nameEn : cat.nameId)}</h2>
+        ${itemsHtml}
+      </section>`;
+    }).join('\n');
+    return `
+      <main class="bg-[#FFFFFF] text-[#17122B] min-h-screen">
+        <nav aria-label="Breadcrumb" class="max-w-4xl mx-auto px-6 pt-10 text-xs font-mono text-[#5B5675]">
+          <a href="${escapeHtmlAttr(homeHref)}">${isEn ? 'Home' : 'Beranda'}</a> / <span>FAQ</span>
+        </nav>
+        <article class="max-w-4xl mx-auto px-6 py-8">
+          <h1 class="text-3xl sm:text-5xl font-bold">${
+            isEn ? 'Questions we receive most often' : 'Pertanyaan yang sering kami terima'
+          }</h1>
+          <div data-aeo-capsule="true" class="aeo-answer-capsule my-6 p-5 rounded-2xl bg-[#F8F6FE] border-l-4 border-l-[#6A3FD0] border border-[rgba(91,60,196,0.16)]">
+            <p class="text-xs font-mono uppercase text-[#6A3FD0] font-semibold mb-1">${
+              isEn ? 'QUICK ANSWER CAPSULE' : 'RINGKASAN JAWABAN CEPAT'
+            }</p>
+            <p class="text-base font-medium text-[#17122B] leading-relaxed">${escapeHtmlAttr(
+              capsuleText
+            )}</p>
+          </div>
+          <div class="my-6 p-4 rounded-2xl bg-[#FFFFFF] border border-[rgba(91,60,196,0.16)]">
+            <svg viewBox="0 0 760 124" width="760" height="124" role="img" aria-label="${
+              isEn
+                ? 'Governance matrix diagram covering 100% source code ownership, UU PDP privacy, AI guardrails, and 50%/50% milestone terms'
+                : 'Diagram matriks tata kelola B2B chestaadotcom: 100% kepemilikan kode, UU PDP, AI guardrails HITL, dan termin DP 50%/50%'
+            }" class="w-full h-auto block">
+              <rect x="10" y="12" width="170" height="100" rx="14" fill="#F8F6FE" stroke="rgba(91,60,196,0.22)" />
+              <text x="24" y="66" fill="#17122B" font-size="13.5" font-weight="700">${
+                isEn ? '100% Source Code' : '100% Kode &amp; Domain'
+              }</text>
+              <rect x="200" y="12" width="170" height="100" rx="14" fill="#F8F6FE" stroke="rgba(91,60,196,0.22)" />
+              <text x="214" y="66" fill="#17122B" font-size="13.5" font-weight="700">${
+                isEn ? 'UU PDP &amp; NDA' : 'Kepatuhan UU PDP'
+              }</text>
+              <rect x="390" y="12" width="170" height="100" rx="14" fill="#EFEAFB" stroke="#6A3FD0" />
+              <text x="404" y="66" fill="#17122B" font-size="13.5" font-weight="700">Guardrails + HITL</text>
+              <rect x="580" y="12" width="170" height="100" rx="14" fill="#F8F6FE" stroke="rgba(91,60,196,0.22)" />
+              <text x="594" y="66" fill="#17122B" font-size="13.5" font-weight="700">DP 50% / 50%</text>
+            </svg>
+          </div>
+          ${buildTechnicalFactSheetHtml(locale)}
+          ${faqCategoriesHtml}
+        </article>
+      </main>
+    `;
+  }
+
   if (pathname === '/audit-gratis') {
     const isEn = locale === 'en';
     const waHref = isEn
-      ? 'https://wa.me/6282125447232?text=Hello%20CHESTAADOTCOM%20team%2C%20our%20company%20would%20like%20to%20schedule%20a%20Free%2030-Minute%20Workflow%20Audit.'
-      : 'https://wa.me/6282125447232?text=Halo%20tim%20CHESTAADOTCOM%2C%20perusahaan%20kami%20ingin%20menjadwalkan%20Audit%20Gratis%2030%20Menit.';
+      ? 'https://wa.me/6282125447232?text=Hello%20chestaadotcom%20team%2C%20our%20company%20would%20like%20to%20schedule%20a%20Free%2030-Minute%20Workflow%20Audit.'
+      : 'https://wa.me/6282125447232?text=Halo%20tim%20chestaadotcom%2C%20perusahaan%20kami%20ingin%20menjadwalkan%20Audit%20Gratis%2030%20Menit.';
+    const capsuleText = isEn
+      ? 'During this 30-minute free audit, chestaadotcom co-founders Chesta Azka and Zeeshan review your team workflow, identify automation or sub-2s mobile web gaps, and scope a Tailored to Business Scale blueprint with zero obligation.'
+      : 'Dalam sesi audit gratis 30 menit ini, co-founder chestaadotcom Chesta Azka dan Zeeshan membedah hambatan alur kerja tim Anda, mengevaluasi kelayakan website <2 detik atau Internal AI, lalu menyusun peta Solusi Terukur Sesuai Skala Bisnis tanpa ikatan.';
+    const auditFaqHtml = AUDIT_FAQ_CAPSULES.map(
+      (item) => `<div class="mb-4 p-5 rounded-2xl bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]">
+        <h3 class="font-bold text-[#17122B] text-base">${escapeHtmlAttr(
+          isEn ? item.questionEn : item.questionId
+        )}</h3>
+        <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">${escapeHtmlAttr(
+          isEn ? item.answerEn : item.answerId
+        )}</p>
+      </div>`
+    ).join('\n');
     return `
       <main class="bg-[#FFFFFF] text-[#17122B] min-h-screen">
-        <section class="max-w-4xl mx-auto px-6 py-16">
+        <article class="max-w-4xl mx-auto px-6 py-16">
           <h1 class="text-3xl sm:text-5xl font-bold">${
             isEn
               ? 'Free 30-minute audit for your company workflow'
               : 'Audit gratis 30 menit untuk alur kerja perusahaan Anda'
           }</h1>
+          <div data-aeo-capsule="true" class="aeo-answer-capsule my-6 p-5 rounded-2xl bg-[#F8F6FE] border-l-4 border-l-[#6A3FD0] border border-[rgba(91,60,196,0.16)]">
+            <p class="text-xs font-mono uppercase text-[#6A3FD0] font-semibold mb-1">${
+              isEn ? 'QUICK ANSWER CAPSULE' : 'RINGKASAN JAWABAN CEPAT'
+            }</p>
+            <p class="text-base font-medium text-[#17122B] leading-relaxed">${escapeHtmlAttr(
+              capsuleText
+            )}</p>
+          </div>
+          ${buildTechnicalFactSheetHtml(locale)}
           <p class="text-base text-[#5B5675] mt-4">${
             isEn
               ? 'Discuss your team’s operational bottlenecks directly with our co-founders. Tailored to Business Scale — scoped after your free 30-minute audit.'
@@ -3006,7 +3629,13 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
           <p class="mt-6"><a href="${waHref}" target="_blank" rel="noopener">${
       isEn ? 'Consult Your Needs on WhatsApp' : 'Konsultasi Kebutuhan via WhatsApp'
     }</a></p>
-        </section>
+          <section class="mt-10">
+            <h2 class="text-2xl font-bold mb-4">${
+              isEn ? 'Frequently Asked Questions' : 'Pertanyaan yang Sering Diajukan'
+            }</h2>
+            ${auditFaqHtml}
+          </section>
+        </article>
       </main>
     `;
   }
@@ -3023,8 +3652,8 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
           }</h1>
           <p class="text-base text-[#5B5675] mt-4">${
             isEn
-              ? 'CHESTAADOTCOM was founded by Chesta Azka and Zeeshan in BSD, South Tangerang.'
-              : 'CHESTAADOTCOM didirikan oleh Chesta Azka dan Zeeshan di BSD, Tangerang Selatan.'
+              ? 'chestaadotcom was founded by Chesta Azka and Zeeshan in BSD, South Tangerang.'
+              : 'chestaadotcom didirikan oleh Chesta Azka dan Zeeshan di BSD, Tangerang Selatan.'
           }</p>
         </section>
       </main>
@@ -3041,8 +3670,8 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
           }</h1>
           <p class="text-base text-[#5B5675] mt-4">${
             isEn
-              ? 'Plain-language privacy policy of CHESTAADOTCOM aligned with Indonesian Data Protection Law (UU PDP No. 27/2022).'
-              : 'Kebijakan privasi CHESTAADOTCOM dalam bahasa lugas sesuai UU PDP No. 27 Tahun 2022.'
+              ? 'Plain-language privacy policy of chestaadotcom aligned with Indonesian Data Protection Law (UU PDP No. 27/2022).'
+              : 'Kebijakan privasi chestaadotcom dalam bahasa lugas sesuai UU PDP No. 27 Tahun 2022.'
           }</p>
         </section>
       </main>
@@ -3071,8 +3700,8 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
     ? [
         { label: 'Services', href: '/en#layanan' },
         { label: 'About Us', href: '/en/about' },
-        { label: 'How We Work', href: '/en/cara-kerja' },
-        { label: 'Pricing', href: '/en/harga' },
+        { label: 'How We Work', href: '/en/how-it-works' },
+        { label: 'Pricing', href: '/en/pricing' },
         { label: 'Case Studies', href: '/en/case-studies' },
         { label: 'FAQ', href: '/en/faq' },
         { label: 'Projects', href: '/en/portfolio' },
@@ -3140,10 +3769,10 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
     return `
       <main class="bg-[#FFFFFF] text-[#17122B] min-h-screen">
         <header class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap justify-between items-center gap-4 border-b border-[rgba(91,60,196,0.1)]">
-          <a href="/en" class="font-bold text-lg text-[#17122B]">CHESTAADOTCOM</a>
+          <a href="/en" class="font-bold text-lg text-[#17122B]">chestaadotcom</a>
           <nav aria-label="Main Navigation" class="flex flex-wrap gap-4 text-sm font-medium text-[#5B5675]">
             ${headerNavHtml}
-            <a href="${escapeHtmlAttr(langSwitchLinks.idUrl)}" hreflang="id" class="font-mono text-xs text-[#6A3FD0]">ID</a>
+            <a href="${escapeHtmlAttr(langSwitchLinks.idUrl)}" hreflang="id-ID" class="font-mono text-xs text-[#6A3FD0]">ID</a>
             <a href="${escapeHtmlAttr(langSwitchLinks.enUrl)}" hreflang="en" class="font-mono text-xs text-[#6A3FD0] font-bold">EN</a>
           </nav>
         </header>
@@ -3212,7 +3841,7 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
                 </ul>
               </div>
               <div class="p-6 rounded-2xl bg-[#FFFFFF] border-2 border-[#6A3FD0]">
-                <span class="text-xs font-mono text-[#6A3FD0] font-semibold">CHESTAADOTCOM AI AGENT</span>
+                <span class="text-xs font-mono text-[#6A3FD0] font-semibold">chestaadotcom AI AGENT</span>
                 <h3 class="text-xl font-bold text-[#17122B] mt-2">Executes Tasks to Completion</h3>
                 <ul class="mt-4 space-y-2 text-sm text-[#17122B] leading-relaxed">
                   <li>✓ Understands customer intent in everyday natural language.</li>
@@ -3312,7 +3941,7 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
               ${processPhasesHtml}
             </div>
-            <p class="mt-8 text-center"><a href="/en/cara-kerja" class="text-sm font-semibold text-[#6A3FD0] underline">View all 6 phases &rarr;</a></p>
+            <p class="mt-8 text-center"><a href="/en/how-it-works" class="text-sm font-semibold text-[#6A3FD0] underline">View all 6 phases &rarr;</a></p>
           </div>
         </section>
 
@@ -3333,7 +3962,7 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
         <section id="harga" class="py-16 bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)]">
           <div class="max-w-6xl mx-auto px-6">
             <span class="text-xs font-mono uppercase text-[#6A3FD0] font-semibold">SCOPE &amp; ESTIMATION</span>
-            <h2 class="text-3xl font-bold mt-2">Tailored solutions for your business scale</h2>
+            <h2 class="text-3xl font-bold mt-2">Clear pricing from day one</h2>
             <p class="text-base text-[#5B5675] mt-2 max-w-2xl">Every project is scoped transparently based on your operational workflow and conversion goals.</p>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
               <div class="p-6 rounded-2xl bg-[#FFFFFF] border border-[rgba(91,60,196,0.14)]">
@@ -3355,7 +3984,7 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
                 <p class="text-sm text-[#5B5675] mt-2 leading-relaxed">Operations dashboards, multi-role web apps, and connected business databases.</p>
               </div>
             </div>
-            <p class="mt-8 text-center"><a href="/en/harga" class="text-sm font-semibold text-[#6A3FD0] underline">View solution scopes &amp; packages &rarr;</a></p>
+            <p class="mt-8 text-center"><a href="/en/pricing" class="text-sm font-semibold text-[#6A3FD0] underline">View solution scopes &amp; packages &rarr;</a></p>
           </div>
         </section>
 
@@ -3364,7 +3993,7 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
           <div class="max-w-4xl mx-auto px-6 text-center">
             <span class="text-xs font-mono uppercase text-[#6A3FD0] font-semibold">ENGINEERING TEAM</span>
             <h2 class="text-3xl font-bold mt-2">Two engineers who build your system directly</h2>
-            <p class="text-base text-[#5B5675] mt-3 leading-relaxed">CHESTAADOTCOM was founded by Chesta Azka (architecture, product, technology) and Zeeshan (system engineering, execution) in BSD, South Tangerang. We never outsource your system to unknown junior freelancers.</p>
+            <p class="text-base text-[#5B5675] mt-3 leading-relaxed">chestaadotcom was founded by Chesta Azka (architecture, product, technology) and Zeeshan (system engineering, execution) in BSD, South Tangerang. We never outsource your system to unknown junior freelancers.</p>
           </div>
         </section>
 
@@ -3404,10 +4033,10 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
   return `
     <main class="bg-[#FFFFFF] text-[#17122B] min-h-screen">
       <header class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap justify-between items-center gap-4 border-b border-[rgba(91,60,196,0.1)]">
-        <a href="/id" class="font-bold text-lg text-[#17122B]">CHESTAADOTCOM</a>
+        <a href="/id" class="font-bold text-lg text-[#17122B]">chestaadotcom</a>
         <nav aria-label="Navigasi Utama" class="flex flex-wrap gap-4 text-sm font-medium text-[#5B5675]">
           ${headerNavHtml}
-          <a href="${escapeHtmlAttr(langSwitchLinks.idUrl)}" hreflang="id" class="font-mono text-xs text-[#6A3FD0] font-bold">ID</a>
+          <a href="${escapeHtmlAttr(langSwitchLinks.idUrl)}" hreflang="id-ID" class="font-mono text-xs text-[#6A3FD0] font-bold">ID</a>
           <a href="${escapeHtmlAttr(langSwitchLinks.enUrl)}" hreflang="en" class="font-mono text-xs text-[#6A3FD0]">EN</a>
         </nav>
       </header>
@@ -3476,7 +4105,7 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
               </ul>
             </div>
             <div class="p-6 rounded-2xl bg-[#FFFFFF] border-2 border-[#6A3FD0]">
-              <span class="text-xs font-mono text-[#6A3FD0] font-semibold">AI AGENT CHESTAADOTCOM</span>
+              <span class="text-xs font-mono text-[#6A3FD0] font-semibold">AI AGENT chestaadotcom</span>
               <h3 class="text-xl font-bold text-[#17122B] mt-2">Mengeksekusi Tugas Sampai Tuntas</h3>
               <ul class="mt-4 space-y-2 text-sm text-[#17122B] leading-relaxed">
                 <li>✓ Memahami maksud pesan pelanggan dengan bahasa sehari-hari.</li>
@@ -3597,7 +4226,7 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
       <section id="harga" class="py-16 bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)]">
         <div class="max-w-6xl mx-auto px-6">
           <span class="text-xs font-mono uppercase text-[#6A3FD0] font-semibold">RUANG LINGKUP &amp; ESTIMASI</span>
-          <h2 class="text-3xl font-bold mt-2">Solusi terukur sesuai skala bisnis</h2>
+          <h2 class="text-3xl font-bold mt-2">Harga yang jelas dari awal</h2>
           <p class="text-base text-[#5B5675] mt-2 max-w-2xl">Setiap sistem dirancang secara transparan mengikuti kebutuhan operasional dan target konversi perusahaan Anda.</p>
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
             <div class="p-6 rounded-2xl bg-[#FFFFFF] border border-[rgba(91,60,196,0.14)]">
@@ -3628,7 +4257,7 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
         <div class="max-w-4xl mx-auto px-6 text-center">
           <span class="text-xs font-mono uppercase text-[#6A3FD0] font-semibold">TIM REKAYASA</span>
           <h2 class="text-3xl font-bold mt-2">Dua engineer yang membangun sistemmu langsung</h2>
-          <p class="text-base text-[#5B5675] mt-3 leading-relaxed">CHESTAADOTCOM didirikan oleh Chesta Azka (arsitektur, produk, teknologi) dan Zeeshan (pengembangan sistem, eksekusi teknis) di BSD, Tangerang Selatan. Kami tidak melempar sistemmu ke freelancer lepas.</p>
+          <p class="text-base text-[#5B5675] mt-3 leading-relaxed">chestaadotcom didirikan oleh Chesta Azka (arsitektur, produk, teknologi) dan Zeeshan (pengembangan sistem, eksekusi teknis) di BSD, Tangerang Selatan. Kami tidak melempar sistemmu ke freelancer lepas.</p>
         </div>
       </section>
 
@@ -3672,7 +4301,7 @@ export function injectSocialMeta(html: string, url: string): string {
   const safeUrl = escapeHtmlAttr(meta.url);
   const safeImg = escapeHtmlAttr(meta.image);
   const safeImgAlt = escapeHtmlAttr(meta.imageAlt || meta.title);
-  const htmlLang = meta.locale === 'en' ? 'en' : 'id';
+  const htmlLang = meta.locale === 'en' ? 'en' : 'id-ID';
   const ogLocale = meta.locale === 'en' ? 'en_US' : 'id_ID';
   const ogLocaleAlt = meta.locale === 'en' ? 'id_ID' : 'en_US';
   const robotsValue =
@@ -3693,11 +4322,11 @@ export function injectSocialMeta(html: string, url: string): string {
     `<title>${safeTitle}</title>`
   );
 
-  // Replace <link rel="canonical"> and inject reciprocal hreflang links (id, en, x-default)
+  // Replace <link rel="canonical"> and inject reciprocal hreflang links (id-ID, en, x-default)
   const hreflangTags = meta.alternates
     ? [
         `<link rel="canonical" href="${safeUrl}" />`,
-        `<link rel="alternate" hreflang="id" href="${escapeHtmlAttr(meta.alternates.idUrl)}" />`,
+        `<link rel="alternate" hreflang="id-ID" href="${escapeHtmlAttr(meta.alternates.idUrl)}" />`,
         `<link rel="alternate" hreflang="en" href="${escapeHtmlAttr(meta.alternates.enUrl)}" />`,
         `<link rel="alternate" hreflang="x-default" href="${escapeHtmlAttr(meta.alternates.xDefaultUrl)}" />`,
       ].join('\n    ')

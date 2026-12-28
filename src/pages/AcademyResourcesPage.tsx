@@ -41,7 +41,7 @@ export default function AcademyResourcesPage() {
     <div className="min-h-screen bg-white font-sans text-slate-900 pt-24 md:pt-32 selection:bg-purple-100 selection:text-purple-900">
 
       <SEOMetadata 
-        title="Resource Library - Web Dev & AI | CHESTAADOTCOM BSD & Cisauk"
+        title="Resource Library - Web Dev & AI | chestaadotcom BSD & Cisauk"
         description="Kumpulan resource gratis, e-book, dan snippet kode dari pakar tech di BSD City & Cisauk untuk membantu perjalanan Anda menjadi top-tier developer."
         path="/academyresources"
         breadcrumbs={[{ name: 'Home', item: '/' }, { name: 'Academy', item: '/academy' }, { name: 'Resources', item: '/academy/resources' }]}
@@ -115,11 +115,11 @@ export default function AcademyResourcesPage() {
             transition={{ duration: 0.4 }}
             className="flex items-center gap-2 px-3.5 py-1.5 mb-8 bg-purple-50 border border-purple-100 rounded-full w-max text-xs"
           >
-            <Link to="/" className="text-slate-600 hover:text-purple-900 flex items-center gap-1 font-medium">
+            <Link to="/id" className="text-slate-600 hover:text-purple-900 flex items-center gap-1 font-medium">
               <Home className="w-3.5 h-3.5" /> Beranda
             </Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-300" />
-            <Link to="/academy" className="text-slate-600 hover:text-purple-900 font-medium">
+            <Link to="/id/academy" className="text-slate-600 hover:text-purple-900 font-medium">
               Academy
             </Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-300" />
@@ -309,7 +309,7 @@ export default function AcademyResourcesPage() {
           {/* Action Bottom */}
           <div className="mt-12 text-center">
             <Link 
-              to="/academy" 
+              to="/id/academy" 
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-slate-900 text-white font-semibold hover:bg-purple-900 transition-colors shadow-sm"
             >
               Kembali ke Halaman Academy <ArrowRight size={18} />

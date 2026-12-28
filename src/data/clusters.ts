@@ -40,8 +40,8 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
     titleEn: 'Agentic AI, Tool Use, and Business WhatsApp Assistants',
     shortLabelId: 'Agentic AI & WhatsApp',
     shortLabelEn: 'Agentic AI & WhatsApp',
-    seoTitleId: 'Panduan Agentic AI & Otomasi WhatsApp | CHESTAADOTCOM',
-    seoTitleEn: 'Agentic AI & WhatsApp Automation Guide | CHESTAADOTCOM',
+    seoTitleId: 'Panduan Agentic AI & Otomasi WhatsApp | chestaadotcom',
+    seoTitleEn: 'Agentic AI & WhatsApp Automation Guide | chestaadotcom',
     metaDescriptionId:
       'Kumpulan panduan teknis Agentic AI untuk bisnis di BSD & Tangerang Selatan: siklus ReAct, function calling, memori, evaluasi, keamanan, dan kepatuhan UU PDP.',
     metaDescriptionEn:
@@ -64,8 +64,8 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
     titleEn: 'Business Websites, Core Web Vitals, and Ad Conversion',
     shortLabelId: 'Website & Performa',
     shortLabelEn: 'Websites & Performance',
-    seoTitleId: 'Performa Website & Konversi Landing Page | CHESTAADOTCOM',
-    seoTitleEn: 'Website Speed & Landing Page Conversion | CHESTAADOTCOM',
+    seoTitleId: 'Performa Website & Konversi Landing Page | chestaadotcom',
+    seoTitleEn: 'Website Speed & Landing Page Conversion | chestaadotcom',
     metaDescriptionId:
       'Panduan kecepatan website, Core Web Vitals (LCP, INP, CLS), landing page iklan Meta & Google Ads, serta keamanan web untuk bisnis di BSD & Tangerang Selatan.',
     metaDescriptionEn:
@@ -76,7 +76,7 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
       'This Website and Performance topic cluster examines how web page architecture directly impacts digital advertising efficiency and prospect conversion rates for your business. Many business owners in BSD City, South Tangerang, and South Jakarta spend millions of rupiah each week on Meta Ads or Google Ads, yet lose half their mobile visitors within the first three seconds due to sluggish page load times. Through the articles in this hub, you will learn how to diagnose and fix the three Core Web Vitals metrics (Largest Contentful Paint, Interaction to Next Paint, and Cumulative Layout Shift), structure high-converting landing pages that match your ad message, objectively compare Next.js against WordPress for local operations, and implement twelve essential security controls to protect your business website from tampering.',
     pillarSlugId: 'kenapa-landing-page-lambat-bikin-iklan-boncos',
     pillarSlugEn: 'why-slow-landing-pages-waste-ad-spend',
-    pillarTitleId: 'Kenapa Landing Page Lambat Bisa Bikin Iklan Boncos (dan Cara Memperbaikinya)',
+    pillarTitleId: 'Kenapa Landing Page Lambat Menguras Anggaran Iklan (dan Cara Memperbaikinya)',
     pillarTitleEn: 'Why Slow Landing Pages Waste Your Ad Spend (and How to Fix It)',
     relatedServiceSlugs: ['pembuatan-website', 'software-custom'],
     relatedAreaSlugs: ['bsd-city', 'tangerang-selatan', 'pamulang'],
@@ -88,8 +88,8 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
     titleEn: 'Local SEO, Schema Markup, and GEO & AEO Visibility',
     shortLabelId: 'SEO Lokal & GEO',
     shortLabelEn: 'Local SEO & GEO',
-    seoTitleId: 'Panduan SEO Lokal, Schema, GEO & AEO | CHESTAADOTCOM',
-    seoTitleEn: 'Local SEO, Schema, GEO & AEO Guide | CHESTAADOTCOM',
+    seoTitleId: 'Panduan SEO Lokal, Schema, GEO & AEO | chestaadotcom',
+    seoTitleEn: 'Local SEO, Schema, GEO & AEO Guide | chestaadotcom',
     metaDescriptionId:
       'Strategi praktis SEO lokal di BSD & Tangerang Selatan, penerapan JSON-LD Schema Markup, serta optimasi GEO dan AEO agar bisnis dikutip mesin pencari AI.',
     metaDescriptionEn:
@@ -112,8 +112,8 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
     titleEn: 'Workflow Automation, API Integration, and Custom Software',
     shortLabelId: 'Otomasi & Software',
     shortLabelEn: 'Automation & Software',
-    seoTitleId: 'Otomasi Workflow, Webhook API & Software | CHESTAADOTCOM',
-    seoTitleEn: 'Workflow Automation, Webhooks & Software | CHESTAADOTCOM',
+    seoTitleId: 'Otomasi Workflow, Webhook API & Software | chestaadotcom',
+    seoTitleEn: 'Workflow Automation, Webhooks & Software | chestaadotcom',
     metaDescriptionId:
       'Panduan otomasi workflow bisnis di Tangerang Selatan: integrasi webhook & API, pemilihan platform visual vs kode custom, dashboard operasional, dan penagihan.',
     metaDescriptionEn:
@@ -136,8 +136,8 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
     titleEn: 'Development Costs, System Maintenance, and Choosing a Vendor',
     shortLabelId: 'Biaya & Memilih Vendor',
     shortLabelEn: 'Costs & Vendor Guide',
-    seoTitleId: 'Panduan Biaya Website, AI & Pilih Vendor | CHESTAADOTCOM',
-    seoTitleEn: 'Website Cost, AI Pricing & Vendor Guide | CHESTAADOTCOM',
+    seoTitleId: 'Panduan Biaya Website, AI & Pilih Vendor | chestaadotcom',
+    seoTitleEn: 'Website Cost, AI Pricing & Vendor Guide | chestaadotcom',
     metaDescriptionId:
       'Transparansi biaya pembuatan website, biaya bulanan AI agent, biaya rawat server, risiko vibe coding, dan panduan memilih vendor IT di Tangerang Selatan.',
     metaDescriptionEn:
@@ -233,6 +233,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
 
   'bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan': 'agentic-ai',
   'shadow-ai-data-privacy-compliance-private-internal-ai-b2b': 'agentic-ai',
+
+  'agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b': 'agentic-ai',
+  'agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation': 'agentic-ai',
 
   // ============================================================================
   // CLUSTER 2: website-dan-performa

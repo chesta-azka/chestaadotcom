@@ -17,7 +17,7 @@ export const BLOG_POSTS_72_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Kebocoran margin pada brand minuman, central kitchen, dan gudang dingin sering berasal dari catatan suhu kertas yang dirapel di akhir shift serta foto barang gagal yang tenggelam di grup WhatsApp tanpa stempel waktu server.',
       'Sistem pencatatan stok suhu dan barang gagal berbasis web mobile-first (<2 detik) dengan pembatasan peran RBAC memberi jejak audit yang tegas tanpa biaya langganan bulanan per pengguna saat staf lapangan bertambah.',
-      'Setiap pembangunan sistem operasional custom di CHESTAADOTCOM dimulai dari audit alur kerja gratis 30 menit, menggunakan pendekatan Solusi Terukur Sesuai Skala Bisnis, terjaga perjanjian kerahasiaan (NDA), serta 100% kepemilikan aset di tangan perusahaan Anda.',
+      'Setiap pembangunan sistem operasional custom di chestaadotcom dimulai dari audit alur kerja gratis 30 menit, menggunakan pendekatan Solusi Terukur Sesuai Skala Bisnis, terjaga perjanjian kerahasiaan (NDA), serta 100% kepemilikan aset di tangan perusahaan Anda.',
     ],
     sources: [
       {
@@ -79,7 +79,7 @@ export const BLOG_POSTS_72_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram sistem pencatatan suhu ruang pendingin, mutasi stok, dan dokumentasi barang gagal berbasis web mobile untuk bisnis F&B dan distribusi',
     beforeIntroSnapshot:
-      'Pada banyak dapur produksi F&B, brand minuman, dan gudang distribusi di kawasan Serpong, BSD City, serta Alam Sutera, selisih stok dan kerusakan produk baru ketahuan saat perhitungan akhir bulan karena catatan suhu chiller masih ditulis di kertas tempel dan laporan barang gagal tenggelam di antara ratusan pesan grup WhatsApp. Untuk menutup kebocoran operasional yang berulang tersebut, perusahaan Anda memerlukan **sistem pencatatan stok suhu dan barang gagal** yang dirancang mengikuti ritme shift lapangan melalui [layanan software custom operasional CHESTAADOTCOM](/id/jasa/software-custom).',
+      'Pada banyak dapur produksi F&B, brand minuman, dan gudang distribusi di kawasan Serpong, BSD City, serta Alam Sutera, selisih stok dan kerusakan produk baru ketahuan saat perhitungan akhir bulan karena catatan suhu chiller masih ditulis di kertas tempel dan laporan barang gagal tenggelam di antara ratusan pesan grup WhatsApp. Untuk menutup kebocoran operasional yang berulang tersebut, perusahaan Anda memerlukan **sistem pencatatan stok suhu dan barang gagal** yang dirancang mengikuti ritme shift lapangan melalui [layanan software custom operasional chestaadotcom](/id/jasa/software-custom).',
     content: [
       {
         type: 'ul',
@@ -87,7 +87,7 @@ export const BLOG_POSTS_72_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Kebocoran margin pada bisnis minuman, central kitchen, dan distribusi rantai dingin sering dipicu oleh log suhu kertas yang mudah dirapel di akhir shift serta laporan barang rusak di grup WhatsApp tanpa pengelompokan penyebab.',
           'Sistem web mobile-first berkecepatan muat di bawah 2 detik dengan stempel waktu server dan pembatasan peran (RBAC) mencegah manipulasi jam pencatatan sekaligus menghilangkan beban biaya langganan per pengguna.',
-          'Di CHESTAADOTCOM, pengembangan sistem operasional selalu diawali audit gratis 30 menit dengan model Solusi Terukur Sesuai Skala Bisnis, perlindungan NDA, serta kepemilikan penuh 100% atas domain, server, kode sumber, dan data perusahaan Anda.',
+          'Di chestaadotcom, pengembangan sistem operasional selalu diawali audit gratis 30 menit dengan model Solusi Terukur Sesuai Skala Bisnis, perlindungan NDA, serta kepemilikan penuh 100% atas domain, server, kode sumber, dan data perusahaan Anda.',
         ],
       },
       {
@@ -143,11 +143,11 @@ export const BLOG_POSTS_72_ID_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'perbandingan-pencatatan-manual-saas-per-user-dan-sistem-custom-chestaadotcom',
-        text: 'Perbandingan pencatatan manual, software SaaS berlangganan per-user, dan sistem operasional custom CHESTAADOTCOM',
+        text: 'Perbandingan pencatatan manual, software SaaS berlangganan per-user, dan sistem operasional custom chestaadotcom',
       },
       {
         type: 'paragraph',
-        text: 'Membandingkan pencatatan kertas dan WhatsApp, software SaaS berlangganan per pengguna, serta sistem operasional custom CHESTAADOTCOM membantu manajemen melihat keseimbangan antara kecepatan input staf lapangan, kekuatan jejak audit, dan stabilitas struktur biaya jangka panjang. Keputusan arsitektur yang tepat mencegah pemborosan lisensi maupun penolakan penggunaan oleh operator gudang.',
+        text: 'Membandingkan pencatatan kertas dan WhatsApp, software SaaS berlangganan per pengguna, serta sistem operasional custom chestaadotcom membantu manajemen melihat keseimbangan antara kecepatan input staf lapangan, kekuatan jejak audit, dan stabilitas struktur biaya jangka panjang. Keputusan arsitektur yang tepat mencegah pemborosan lisensi maupun penolakan penggunaan oleh operator gudang.',
       },
       {
         type: 'paragraph',
@@ -161,7 +161,7 @@ export const BLOG_POSTS_72_ID_RAW: RawBlogPostInput[] = [
           'Aspek Operasional Lapangan',
           'Buku Log Kertas & Grup WhatsApp',
           'Software SaaS Berlangganan (Per-User)',
-          'Sistem Operasional Custom CHESTAADOTCOM',
+          'Sistem Operasional Custom chestaadotcom',
         ],
         rows: [
           [
@@ -207,7 +207,7 @@ export const BLOG_POSTS_72_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Pada proyek nyata klien dirahasiakan untuk operasional sebuah brand minuman, CHESTAADOTCOM membangun sistem web mobile-first yang menyatukan pencatatan suhu ruang pendingin, mutasi stok harian, dan dokumentasi barang gagal dalam satu jalur kerja. Seluruh data dilindungi stempel waktu server dan pembatasan peran RBAC tanpa biaya langganan per pengguna.',
+        text: 'Pada proyek nyata klien dirahasiakan untuk operasional sebuah brand minuman, chestaadotcom membangun sistem web mobile-first yang menyatukan pencatatan suhu ruang pendingin, mutasi stok harian, dan dokumentasi barang gagal dalam satu jalur kerja. Seluruh data dilindungi stempel waktu server dan pembatasan peran RBAC tanpa biaya langganan per pengguna.',
       },
       {
         type: 'paragraph',
@@ -324,7 +324,7 @@ export const BLOG_POSTS_72_ID_RAW: RawBlogPostInput[] = [
           '**Petakan seluruh titik pengecekan wajib per shift:** Catat jumlah unit chiller, freezer, atau ruang penyimpanan, tentukan rentang suhu aman minimum hingga maksimum untuk masing-masing unit, serta tetapkan jam pengecekan wajib per shift agar aturan validasi di sistem sesuai realitas lapangan.',
           '**Standarisasi daftar kode barang (SKU) dan kategori baku alasan barang gagal:** Pastikan seluruh staf menggunakan satu kode SKU yang seragam serta daftar penyebab kerusakan yang terstruktur—misalnya kemasan bocor, suhu ruang naik, kedaluwarsa, atau cacat produksi—agar laporan akhir bulan dapat dianalisis secara akurat.',
           '**Tentukan pembagian hak akses peran (RBAC) lintas jabatan:** Pisahkan wewenang secara tegas antara staf input lapangan (hanya tambah data shift aktif), kepala shift atau kepala gudang (verifikasi dan persetujuan koreksi), admin administrasi (ekspor laporan), serta direktur operasional (pantauan menyeluruh lintas lokasi).',
-          '**Identifikasi alur notifikasi darurat dan eskalasi otomatis:** Tentukan kondisi ambang batas yang wajib memicu peringatan langsung ke supervisor—seperti suhu melewati batas normal atau rasio barang gagal satu batch melonjak—yang dapat dihubungkan lewat [layanan otomasi workflow CHESTAADOTCOM](/id/jasa/otomasi-workflow).',
+          '**Identifikasi alur notifikasi darurat dan eskalasi otomatis:** Tentukan kondisi ambang batas yang wajib memicu peringatan langsung ke supervisor—seperti suhu melewati batas normal atau rasio barang gagal satu batch melonjak—yang dapat dihubungkan lewat [layanan otomasi workflow chestaadotcom](/id/jasa/otomasi-workflow).',
           '**Ringkas formulir layar ponsel hanya pada kolom esensial:** Hindari memindahkan seluruh kolom laporan akuntansi ke layar operator gudang. Pastikan staf lapangan dapat menuntaskan satu catatan suhu, mutasi stok, atau laporan barang gagal dalam hitungan detik agar disiplin pengisian terjaga setiap shift.',
           '**Siapkan kepemilikan infrastruktur dan perjanjian kerahasiaan (NDA) sejak hari pertama:** Pastikan domain, server produksi, serta basis data didaftarkan atas nama perusahaan Anda sendiri lengkap dengan kesepakatan NDA agar seluruh riwayat operasional tetap berada di bawah kendali penuh manajemen.',
         ],
@@ -332,11 +332,11 @@ export const BLOG_POSTS_72_ID_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'merancang-sistem-operasional-custom-terukur-dan-terjaga-nda-bersama-chestaadotcom',
-        text: 'Bagaimana merancang sistem operasional custom terukur dan terjaga NDA bersama CHESTAADOTCOM?',
+        text: 'Bagaimana merancang sistem operasional custom terukur dan terjaga NDA bersama chestaadotcom?',
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, perancangan sistem operasional custom dimulai dari audit alur kerja gratis 30 menit langsung bersama Co-Founders Chesta Azka dan Zeeshan di BSD, Tangerang Selatan. Kami menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis dengan ruang lingkup tertulis, termin 50% DP dan 50% sebelum serah terima, perlindungan NDA, serta 100% kepemilikan aset klien.',
+        text: 'Di chestaadotcom, perancangan sistem operasional custom dimulai dari audit alur kerja gratis 30 menit langsung bersama Co-Founders Chesta Azka dan Zeeshan di BSD, Tangerang Selatan. Kami menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis dengan ruang lingkup tertulis, termin 50% DP dan 50% sebelum serah terima, perlindungan NDA, serta 100% kepemilikan aset klien.',
       },
       {
         type: 'paragraph',
@@ -356,11 +356,11 @@ export const BLOG_POSTS_72_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika perusahaan Anda ingin menutup kebocoran stok, memastikan kedisiplinan pencatatan suhu ruang pendingin, dan menertibkan laporan barang gagal di bawah perlindungan NDA, jadwalkan audit alur kerja gratis 30 menit melalui [WhatsApp resmi CHESTAADOTCOM (+62 821-2544-7232)](https://wa.me/6282125447232) atau email `chestacode@gmail.com`. Anda juga dapat mengikuti catatan rekayasa dan pembaruan implementasi kami melalui akun Instagram resmi tunggal [@chestaadotcom](https://instagram.com/chestaadotcom).',
+        text: 'Jika perusahaan Anda ingin menutup kebocoran stok, memastikan kedisiplinan pencatatan suhu ruang pendingin, dan menertibkan laporan barang gagal di bawah perlindungan NDA, jadwalkan audit alur kerja gratis 30 menit melalui [WhatsApp resmi chestaadotcom (+62 821-2544-7232)](https://wa.me/6282125447232) atau email `chestacode@gmail.com`. Anda juga dapat mengikuti catatan rekayasa dan pembaruan implementasi kami melalui akun Instagram resmi tunggal [@chestaadotcom](https://instagram.com/chestaadotcom).',
       },
     ],
     conclusion: [
-      'Membiarkan pencatatan suhu chiller, arus keluar-masuk stok, dan laporan barang gagal bergantung pada kertas tempel serta grup WhatsApp membuat margin bisnis F&B dan distribusi terkikis perlahan tanpa angka audit yang jelas. Dengan beralih ke sistem pencatatan operasional web mobile-first (<2 detik) yang dilengkapi stempel waktu server, foto barang gagal terkategori, dan kontrol akses RBAC tanpa biaya sewa per pengguna, manajemen perusahaan Anda memperoleh kendali lapangan yang tegas dan 100% kepemilikan aset. Jadwalkan audit alur kerja gratis 30 menit bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM melalui WhatsApp +62 821-2544-7232 untuk memetakan solusi yang terukur sesuai skala bisnis perusahaan Anda.',
+      'Membiarkan pencatatan suhu chiller, arus keluar-masuk stok, dan laporan barang gagal bergantung pada kertas tempel serta grup WhatsApp membuat margin bisnis F&B dan distribusi terkikis perlahan tanpa angka audit yang jelas. Dengan beralih ke sistem pencatatan operasional web mobile-first (<2 detik) yang dilengkapi stempel waktu server, foto barang gagal terkategori, dan kontrol akses RBAC tanpa biaya sewa per pengguna, manajemen perusahaan Anda memperoleh kendali lapangan yang tegas dan 100% kepemilikan aset. Jadwalkan audit alur kerja gratis 30 menit bersama Chesta Azka dan Zeeshan di chestaadotcom melalui WhatsApp +62 821-2544-7232 untuk memetakan solusi yang terukur sesuai skala bisnis perusahaan Anda.',
     ],
     serviceLink: {
       slug: 'software-custom',
@@ -381,17 +381,17 @@ export const BLOG_POSTS_72_ID_RAW: RawBlogPostInput[] = [
         question:
           'Apakah perusahaan kami harus membayar biaya langganan bulanan per pengguna saat jumlah staf gudang atau cabang bertambah?',
         answer:
-          'Tidak. Sistem operasional custom yang dibangun CHESTAADOTCOM tidak mengenakan biaya lisensi bulanan per akun pengguna maupun per cabang tambahan. Perusahaan Anda cukup menanggung biaya infrastruktur server sendiri sesuai skala trafik aktual, sehingga penambahan operator shift, kepala gudang, atau outlet baru tidak memicu pembengkakan biaya sewa software.',
+          'Tidak. Sistem operasional custom yang dibangun chestaadotcom tidak mengenakan biaya lisensi bulanan per akun pengguna maupun per cabang tambahan. Perusahaan Anda cukup menanggung biaya infrastruktur server sendiri sesuai skala trafik aktual, sehingga penambahan operator shift, kepala gudang, atau outlet baru tidak memicu pembengkakan biaya sewa software.',
       },
       {
         question:
-          'Apakah CHESTAADOTCOM bersedia menjaga kerahasiaan merek dan data operasional perusahaan kami melalui NDA?',
+          'Apakah chestaadotcom bersedia menjaga kerahasiaan merek dan data operasional perusahaan kami melalui NDA?',
         answer:
           'Ya, kami siap menandatangani perjanjian kerahasiaan (NDA) sebelum audit data maupun pengerjaan dimulai. Seperti pada pengalaman proyek nyata klien dirahasiakan milik kami untuk brand minuman, pondok pesantren, dan gudang logistik, nama merek, resep batch, data stok, serta tangkapan layar asli perusahaan Anda tidak pernah dipublikasikan tanpa izin tertulis.',
       },
       {
         question:
-          'Bagaimana cara menentukan estimasi ruang lingkup dan waktu pengerjaan sistem operasional custom di CHESTAADOTCOM?',
+          'Bagaimana cara menentukan estimasi ruang lingkup dan waktu pengerjaan sistem operasional custom di chestaadotcom?',
         answer:
           'Setiap proyek menggunakan pendekatan Solusi Terukur Sesuai Skala Bisnis dan dihitung sesuai ruang lingkup setelah audit alur kerja gratis 30 menit bersama Chesta Azka dan Zeeshan. Estimasi serta jadwal pengerjaan dikunci tertulis berdasarkan jumlah modul prioritas, aturan peran RBAC, dan integrasi notifikasi, dengan termin DP 50% dan pelunasan 50% sebelum handover.',
       },

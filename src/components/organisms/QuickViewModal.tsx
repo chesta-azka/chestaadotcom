@@ -52,6 +52,10 @@ export default function QuickViewModal({ isOpen, onClose, data }: QuickViewModal
                 <img 
                   src={data.image} 
                   alt={data.title} 
+                  width={800}
+                  height={450}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-white to-transparent" />

@@ -43,7 +43,7 @@ export const BLOG_POSTS_34_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Calon pelanggan kini mencari dengan kalimat panjang yang menuntut kepastian lokasi, jam buka akhir pekan, dan kisaran biaya awal yang hanya bisa dibaca mesin pencari dari teks HTML di halaman website resmi.',
           'Menumpuk daftar nama kecamatan atau kelurahan di bagian bawah website tanpa penjelasan operasional yang nyata hanya akan dianggap spam oleh mesin pencari dan merusak kepercayaan pengunjung.',
-          'Halaman website mulai dari Rp1.200.000 yang cepat dibuka di HP, memuat patokan harga jujur, memiliki bagian FAQ faktual, serta dilengkapi penanda Schema LocalBusiness dan FAQPage jauh lebih efektif dibandingkan website mahal yang penuh animasi berat.',
+          'Halaman website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) yang cepat dibuka di HP, memuat patokan harga jujur, memiliki bagian FAQ faktual, serta dilengkapi penanda Schema LocalBusiness dan FAQPage jauh lebih efektif dibandingkan website mahal yang penuh animasi berat.',
         ],
       },
       {
@@ -144,7 +144,7 @@ export const BLOG_POSTS_34_ID_RAW: RawBlogPostInput[] = [
           [
             'Patokan Harga Mulai Dari',
             'Menyembunyikan seluruh angka biaya dan hanya menulis "Hubungi admin kami untuk penawaran harga."',
-            'Mencantumkan patokan awal yang jujur: "Pembuatan website mulai dari Rp1.200.000; biaya final ditentukan setelah audit ruang lingkup 30 menit."',
+            'Mencantumkan patokan awal yang jujur: "Pembuatan website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis); biaya final ditentukan setelah audit ruang lingkup 30 menit."',
           ],
           [
             'Alur Pemesanan & Survei',
@@ -229,7 +229,7 @@ export const BLOG_POSTS_34_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Dalam skenario pengandaian tersebut, pemilik studio merapikan websitenya menjadi halaman layanan berbasis teks yang jelas, dilengkapi penjelasan cakupan wilayah dari Bintaro dan Jurang Mangu hingga Lebak Bulus. Mereka menuliskan aturan nyata yang selalu dihadapi di lapangan—seperti penyesuaian jam kerja tukang dengan aturan lingkungan klaster perumahan di Bintaro, jadwal survei pengukuran lokasi di hari Sabtu, kisaran biaya awal (misalnya mulai dari Rp3.500.000 per meter lari kabinet sebagai angka ilustrasi), serta bagian FAQ jujur mengenai prosedur survei lokasi dan masa garansi pekerjaan. Setelah informasi itu tertulis sebagai teks HTML yang rapi, calon klien yang mencari lewat Google maupun asisten AI bisa langsung menilai kecocokan layanan dan anggaran sebelum menghubungi admin via WhatsApp.',
+        text: 'Dalam skenario pengandaian tersebut, pemilik studio merapikan websitenya menjadi halaman layanan berbasis teks yang jelas, dilengkapi penjelasan cakupan wilayah dari Bintaro dan Jurang Mangu hingga Lebak Bulus. Mereka menuliskan aturan nyata yang selalu dihadapi di lapangan—seperti penyesuaian jam kerja tukang dengan aturan lingkungan klaster perumahan di Bintaro, jadwal survei pengukuran lokasi di hari Sabtu, kisaran biaya awal (misalnya mulai dari nilai terukur per meter lari kabinet sebagai angka ilustrasi), serta bagian FAQ jujur mengenai prosedur survei lokasi dan masa garansi pekerjaan. Setelah informasi itu tertulis sebagai teks HTML yang rapi, calon klien yang mencari lewat Google maupun asisten AI bisa langsung menilai kecocokan layanan dan anggaran sebelum menghubungi admin via WhatsApp.',
       },
       {
         type: 'h2',
@@ -259,7 +259,7 @@ export const BLOG_POSTS_34_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Memulai halaman website yang ramah mesin pencari dengan anggaran terukur dilakukan dengan memfokuskan pengerjaan pada satu halaman layanan inti yang cepat di HP, berstruktur HTML rapi, dan memuat informasi harga serta FAQ yang jelas. Di chestaadotcom, pembuatan website dimulai dari Rp1.200.000 dengan domain dan hosting atas nama kamu sendiri.',
+        text: 'Memulai halaman website yang ramah mesin pencari dengan anggaran terukur dilakukan dengan memfokuskan pengerjaan pada satu halaman layanan inti yang cepat di HP, berstruktur HTML rapi, dan memuat informasi harga serta FAQ yang jelas. Di chestaadotcom, pembuatan website disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) dengan domain dan hosting atas nama kamu sendiri.',
       },
       {
         type: 'paragraph',
@@ -293,8 +293,8 @@ export const BLOG_POSTS_34_ID_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Jasa Pembuatan Website & Landing Page Bisnis',
       description:
-        'Bangun website bisnis lokal mulai Rp1.200.000 yang cepat di HP, berstruktur teks HTML & Schema LocalBusiness rapi, dan 100% terdaftar atas namamu sendiri.',
-      href: '/layanan/pembuatan-website',
+        'Bangun website bisnis lokal sesuai skala bisnis yang cepat di HP, berstruktur teks HTML & Schema LocalBusiness rapi, dan 100% terdaftar atas namamu sendiri.',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website',
     },
     faq: [
@@ -316,7 +316,7 @@ export const BLOG_POSTS_34_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya membuat website bisnis yang sudah rapi untuk pencarian lokal di chestaadotcom?',
         answer:
-          'Pembuatan website di chestaadotcom dimulai dari Rp1.200.000, sedangkan harga final ditentukan setelah sesi audit gratis 30 menit sesuai ruang lingkup halaman yang dibutuhkan. Pembayaran dilakukan dengan skema DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum handover, tanpa diskon di depan melainkan penyesuaian ruang lingkup jika anggaran terbatas.',
+          'Pembuatan website di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan harga final ditentukan setelah sesi audit gratis 30 menit sesuai ruang lingkup halaman yang dibutuhkan. Pembayaran dilakukan dengan skema DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum handover, tanpa diskon di depan melainkan penyesuaian ruang lingkup jika anggaran terbatas.',
       },
       {
         question: 'Siapa yang memegang kepemilikan domain, hosting, dan data jika website dibuatkan oleh chestaadotcom?',

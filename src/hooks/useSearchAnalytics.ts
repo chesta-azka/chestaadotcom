@@ -111,7 +111,7 @@ export function resolvePageMetadata(pathname: string): {
   if (cleanPath === '/' || cleanPath === '') {
     return {
       id: 'page_home',
-      title: 'Beranda CHESTAADOTCOM',
+      title: 'Beranda chestaadotcom',
       subtitle: 'Studio Rekayasa Web, Next.js, & AI BSD City Cisauk',
       categoryKey: 'pages',
       category: 'Halaman',
@@ -179,7 +179,7 @@ export function resolvePageMetadata(pathname: string): {
   if (cleanPath === '/academy') {
     return {
       id: 'page_academy',
-      title: 'CHESTAADOTCOM Academy',
+      title: 'chestaadotcom Academy',
       subtitle: 'Masterclass arsitektur web, engineering docs, & simulasi',
       categoryKey: 'articles',
       category: 'Academy & Docs',

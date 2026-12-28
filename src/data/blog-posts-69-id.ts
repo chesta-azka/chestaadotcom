@@ -78,7 +78,7 @@ export const BLOG_POSTS_69_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Perbandingan arsitektur website katalog visual B2B sub-2 detik dengan optimasi aset dinamis dan alur konversi WhatsApp',
     beforeIntroSnapshot:
-      'Perusahaan pengembang properti, studio arsitektur, kontraktor interior, dan pemasok material B2B di Tangerang Selatan hingga Jakarta Selatan kerap berinvestasi besar pada fotografi proyek profesional dan kampanye iklan digital, namun kehilangan calon klien bernilai tinggi saat tautan katalog dibuka dari ponsel dan layar membeku lebih dari lima detik. Padahal, menjaga ketajaman detail visual tidak pernah mengharuskan website menjadi berat apabila perusahaan Anda membangun [infrastruktur pembuatan website B2B berkecepatan sub-2 detik](/id/layanan/pembuatan-website) yang memadukan optimasi gambar dinamis dengan jalur konsultasi WhatsApp terstruktur.',
+      'Perusahaan pengembang properti, studio arsitektur, kontraktor interior, dan pemasok material B2B di Tangerang Selatan hingga Jakarta Selatan kerap berinvestasi besar pada fotografi proyek profesional dan kampanye iklan digital, namun kehilangan calon klien bernilai tinggi saat tautan katalog dibuka dari ponsel dan layar membeku lebih dari lima detik. Padahal, menjaga ketajaman detail visual tidak pernah mengharuskan website menjadi berat apabila perusahaan Anda membangun [infrastruktur pembuatan website B2B berkecepatan sub-2 detik](/id/jasa/pembuatan-website) yang memadukan optimasi gambar dinamis dengan jalur konsultasi WhatsApp terstruktur.',
     content: [
       {
         type: 'ul',
@@ -359,7 +359,7 @@ export const BLOG_POSTS_69_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Anda dapat mempelajari ruang lingkup arsitektur web yang kami tangani pada halaman [layanan pembuatan website B2B chestaadotcom](/id/layanan/pembuatan-website), atau langsung memulai **Konsultasi & Estimasi via WhatsApp** di [WhatsApp resmi chestaadotcom (+62 821-2544-7232)](https://wa.me/6282125447232?text=Halo%20tim%20chestaadotcom%2C%20saya%20ingin%20menjadwalkan%20audit%20gratis%2030%20menit%20untuk%20website%20katalog%20visual%20cepat%20bisnis%20B2B%20kami.) untuk menjadwalkan audit gratis 30 menit atas performa website perusahaan Anda.',
+        text: 'Anda dapat mempelajari ruang lingkup arsitektur web yang kami tangani pada halaman [layanan pembuatan website B2B chestaadotcom](/id/jasa/pembuatan-website), atau langsung memulai **Konsultasi & Estimasi via WhatsApp** di [WhatsApp resmi chestaadotcom (+62 821-2544-7232)](https://wa.me/6282125447232?text=Halo%20tim%20chestaadotcom%2C%20saya%20ingin%20menjadwalkan%20audit%20gratis%2030%20menit%20untuk%20website%20katalog%20visual%20cepat%20bisnis%20B2B%20kami.) untuk menjadwalkan audit gratis 30 menit atas performa website perusahaan Anda.',
       },
     ],
     conclusion: [
@@ -370,7 +370,7 @@ export const BLOG_POSTS_69_ID_RAW: RawBlogPostInput[] = [
       title: 'Pembuatan Website Katalog Visual Cepat <2 Detik untuk Bisnis B2B',
       description:
         'Solusi Terukur Sesuai Skala Bisnis: arsitektur web modern berkecepatan sub-2 detik, optimasi gambar dinamis untuk foto proyek resolusi tinggi, struktur SEO/GEO/AEO, dan alur konversi WhatsApp terstruktur dengan 100% kepemilikan aset klien.',
-      href: '/id/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website B2B',
     },
     faq: [

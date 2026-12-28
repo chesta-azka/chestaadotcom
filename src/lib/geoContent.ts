@@ -12,7 +12,7 @@ export const getGeoContent = (pathOrArea: string) => {
   return {
     areaName: area,
     title: `Software House Premium di ${area} | Jasa Pembuatan Website`,
-    description: `CHESTAADOTCOM melayani jasa pembuatan website premium dan automasi AI untuk bisnis di kawasan ${area}. Tingkatkan konversi penjualan Anda dengan arsitektur web modern.`,
+    description: `chestaadotcom melayani jasa pembuatan website premium dan automasi AI untuk bisnis di kawasan ${area}. Tingkatkan konversi penjualan Anda dengan arsitektur web modern.`,
     headerTitle: `Mitra Transformasi Digital Anda di ${area}`,
     headerSub: `Meningkatkan skala bisnis Enterprise dan UMKM di kawasan ${area} dengan High-Performance Web Development dan otomasi AI.`,
     keywords: `jasa pembuatan website ${area}, software house ${area}, web developer ${area}, ai automation ${area}`

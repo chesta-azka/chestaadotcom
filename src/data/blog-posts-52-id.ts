@@ -8,7 +8,7 @@ export const BLOG_POSTS_52_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'website-dan-performa',
     title: 'Cara Bikin Form Estimasi Harga di Web agar Chat WA Serius',
-    seoTitle: 'Cara Bikin Form Estimasi Harga di Website | CHESTAADOTCOM',
+    seoTitle: 'Cara Bikin Form Estimasi Harga di Website | chestaadotcom',
     primaryKeyword: 'form estimasi harga di website bisnis',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
@@ -17,7 +17,7 @@ export const BLOG_POSTS_52_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Banyak calon pelanggan yang menghilang setelah bertanya harga di WhatsApp bukan karena sekadar iseng, melainkan karena kaget tidak menemukan patokan kisaran biaya di halaman website sebelum menekan tombol chat.',
       'Kamu tidak perlu membuka rumus harga modal secara rinci; cukup pasang form estimasi 3 hingga 5 pilihan di website yang menampilkan rentang biaya wajar lalu menyalin pilihan tersebut otomatis ke pesan WhatsApp admin.',
-      'Di CHESTAADOTCOM, kamu bisa memulai dari satu halaman website ringan (mulai Rp1.200.000) atau modul form estimasi dan otomasi workflow yang dikunci ruang lingkupnya lewat audit gratis 30 menit dengan kepemilikan domain serta data 100% di tangan klien.',
+      'Di chestaadotcom, kamu bisa memulai dari satu halaman website ringan (sesuai skala bisnis) atau modul form estimasi dan otomasi workflow yang dikunci ruang lingkupnya lewat audit gratis 30 menit dengan kepemilikan domain serta data 100% di tangan klien.',
     ],
     sources: [
       {
@@ -71,7 +71,7 @@ export const BLOG_POSTS_52_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Adminmu baru saja menghabiskan dua puluh menit di WhatsApp untuk menanyakan ukuran ruangan, pilihan bahan, dan alamat pengiriman calon pelanggan satu per satu, tetapi begitu rincian harga dikirim, pesan tersebut hanya berakhir dengan dua centang biru tanpa balasan. Masalah ini terus berulang bukan karena semua calon pembeli di internet pelit, melainkan karena tidak ada alat bantu hitung estimasi di halaman website sebelum mereka mengeklik tombol chat. Memasang **form estimasi harga di website bisnis** melalui [layanan pembuatan website](/layanan/pembuatan-website) membantu pemilik usaha jasa di kawasan seperti [Bintaro](/area/bintaro), BSD, Alam Sutera, Pamulang, dan Jurang Mangu menyaring kesiapan anggaran pengunjung sejak awal.',
+        text: 'Adminmu baru saja menghabiskan dua puluh menit di WhatsApp untuk menanyakan ukuran ruangan, pilihan bahan, dan alamat pengiriman calon pelanggan satu per satu, tetapi begitu rincian harga dikirim, pesan tersebut hanya berakhir dengan dua centang biru tanpa balasan. Masalah ini terus berulang bukan karena semua calon pembeli di internet pelit, melainkan karena tidak ada alat bantu hitung estimasi di halaman website sebelum mereka mengeklik tombol chat. Memasang **form estimasi harga di website bisnis** melalui [layanan pembuatan website](/id/jasa/pembuatan-website) membantu pemilik usaha jasa di kawasan seperti [Bintaro](/id/area/bintaro), BSD, Alam Sutera, Pamulang, dan Jurang Mangu menyaring kesiapan anggaran pengunjung sejak awal.',
       },
       {
         type: 'ul',
@@ -79,7 +79,7 @@ export const BLOG_POSTS_52_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Banyak calon pelanggan yang menghilang setelah bertanya harga di WhatsApp bukan karena sekadar iseng, melainkan karena kaget tidak menemukan patokan kisaran biaya di halaman website sebelum menekan tombol chat.',
           'Kamu tidak perlu membuka rumus harga modal secara rinci; cukup pasang form estimasi 3 hingga 5 pilihan di website yang menampilkan rentang biaya wajar lalu menyalin pilihan tersebut otomatis ke pesan WhatsApp admin.',
-          'Di CHESTAADOTCOM, kamu bisa memulai dari satu halaman website ringan (mulai Rp1.200.000) atau modul form estimasi dan otomasi workflow yang dikunci ruang lingkupnya lewat audit gratis 30 menit dengan kepemilikan domain serta data 100% di tangan klien.',
+          'Di chestaadotcom, kamu bisa memulai dari satu halaman website ringan (sesuai skala bisnis) atau modul form estimasi dan otomasi workflow yang dikunci ruang lingkupnya lewat audit gratis 30 menit dengan kepemilikan domain serta data 100% di tangan klien.',
         ],
       },
       {
@@ -101,7 +101,7 @@ export const BLOG_POSTS_52_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Fenomena dua centang biru ini menguras energi tim admin karena waktu mereka habis untuk melayani prospek yang sejak awal belum siap secara anggaran. Sebagaimana kami bahas pada panduan [landing page untuk iklan bisnis](/blog/landing-page-untuk-iklan-bisnis), halaman web yang sehat seharusnya bekerja sebagai penyaring ekspektasi awal sebelum percakapan masuk ke ponsel admin.',
+        text: 'Fenomena dua centang biru ini menguras energi tim admin karena waktu mereka habis untuk melayani prospek yang sejak awal belum siap secara anggaran. Sebagaimana kami bahas pada panduan [landing page untuk iklan bisnis](/id/blog/landing-page-untuk-iklan-bisnis), halaman web yang sehat seharusnya bekerja sebagai penyaring ekspektasi awal sebelum percakapan masuk ke ponsel admin.',
       },
       {
         type: 'h2',
@@ -199,7 +199,7 @@ export const BLOG_POSTS_52_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Begitu pula untuk pemilik kos-kosan eksklusif atau apartemen sewa yang memiliki variasi harga berdasarkan tipe kamar, durasi sewa bulanan atau tahunan, serta tambahan fasilitas parkir mobil. Setelah calon penghuni menyaring pilihan kamar lewat form estimasi di website, pengelolaan bulanannya dapat disambungkan dengan [sistem tagihan dan pengingat sewa kos otomatis](/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis) agar operasional hulu ke hilir berjalan rapi.',
+        text: 'Begitu pula untuk pemilik kos-kosan eksklusif atau apartemen sewa yang memiliki variasi harga berdasarkan tipe kamar, durasi sewa bulanan atau tahunan, serta tambahan fasilitas parkir mobil. Setelah calon penghuni menyaring pilihan kamar lewat form estimasi di website, pengelolaan bulanannya dapat disambungkan dengan [sistem tagihan dan pengingat sewa kos otomatis](/id/blog/sistem-tagihan-dan-pengingat-sewa-kos-otomatis) agar operasional hulu ke hilir berjalan rapi.',
       },
       {
         type: 'h2',
@@ -260,15 +260,15 @@ export const BLOG_POSTS_52_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario:** Bayangkan sebuah usaha pembuatan kabinet dapur dan renovasi interior di Bintaro dan Lebak Bulus yang setiap hari menerima puluhan pesan WhatsApp menanyakan "bikin kitchen set berapa?". Admin mereka harus menanyakan ulang panjang ruangan, pilihan bahan, dan lokasi rumah satu per satu, lalu banyak calon klien yang berhenti membalas begitu tahu estimasi biayanya. Setelah mereka memasang form estimasi sederhana di halaman website (memilih jenis ruangan, perkiraan panjang dalam meter, dan pilihan kelas bahan) yang langsung memunculkan rentang biaya ilustrasi (misalnya Rp12.000.000 hingga Rp16.000.000 sebagai angka ilustrasi) beserta tombol WhatsApp yang otomatis membawa data pilihan tadi, admin hanya meladeni calon klien yang sudah sepakat dengan kisaran anggaran tersebut.',
+        text: '**Contoh skenario:** Bayangkan sebuah usaha pembuatan kabinet dapur dan renovasi interior di Bintaro dan Lebak Bulus yang setiap hari menerima puluhan pesan WhatsApp menanyakan "bikin kitchen set berapa?". Admin mereka harus menanyakan ulang panjang ruangan, pilihan bahan, dan lokasi rumah satu per satu, lalu banyak calon klien yang berhenti membalas begitu tahu estimasi biayanya. Setelah mereka memasang form estimasi sederhana di halaman website (memilih jenis ruangan, perkiraan panjang dalam meter, dan pilihan kelas bahan) yang langsung memunculkan rentang biaya ilustrasi (misalnya nilai terukur hingga nilai terukur sebagai angka ilustrasi) beserta tombol WhatsApp yang otomatis membawa data pilihan tadi, admin hanya meladeni calon klien yang sudah sepakat dengan kisaran anggaran tersebut.',
       },
       {
         type: 'paragraph',
-        text: 'Perhatikan bagaimana skenario di atas sama sekali tidak menghilangkan peran manusia pada tahap negosiasi akhir. Survei pengukuran ke rumah klien di Bintaro atau Lebak Bulus tetap dilakukan oleh tim teknis, tetapi waktu survei hanya diberikan kepada prospek yang sudah memahami bahwa pembuatan kabinet dengan spesifikasi tersebut berada di kisaran belasan juta rupiah.',
+        text: 'Perhatikan bagaimana skenario di atas sama sekali tidak menghilangkan peran manusia pada tahap negosiasi akhir. Survei pengukuran ke rumah klien di Bintaro atau Lebak Bulus tetap dilakukan oleh tim teknis, tetapi waktu survei hanya diberikan kepada prospek yang sudah memahami bahwa pembuatan kabinet dengan spesifikasi tersebut berada di kisaran skala investasi menengah-besar.',
       },
       {
         type: 'paragraph',
-        text: 'Prinsip merancang input layar HP yang ringkas dan bebas salah ketik ini juga kami terapkan secara disiplin di CHESTAADOTCOM pada berbagai proyek nyata kami (nama klien dirahasiakan sesuai kesepakatan): mulai dari sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, hingga sistem operasional untuk sebuah gudang logistik. Baik untuk staf gudang maupun calon pelanggan di website, semakin sedikit kolom yang harus diketik manual di ponsel, semakin tinggi tingkat penyelesaiannya.',
+        text: 'Prinsip merancang input layar HP yang ringkas dan bebas salah ketik ini juga kami terapkan secara disiplin di chestaadotcom pada berbagai proyek nyata kami (nama klien dirahasiakan sesuai kesepakatan): mulai dari sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, hingga sistem operasional untuk sebuah gudang logistik. Baik untuk staf gudang maupun calon pelanggan di website, semakin sedikit kolom yang harus diketik manual di ponsel, semakin tinggi tingkat penyelesaiannya.',
       },
       {
         type: 'h2',
@@ -302,15 +302,15 @@ export const BLOG_POSTS_52_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, biaya pembuatan website bisnis dimulai dari Rp1.200.000, sedangkan penambahan logika form estimasi khusus, otomasi workflow, atau software custom memiliki harga mulai dari di halaman Harga dengan angka final yang ditetapkan secara transparan setelah sesi audit gratis 30 menit.',
+        text: 'Di chestaadotcom, biaya pembuatan website bisnis disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan penambahan logika form estimasi khusus, otomasi workflow, atau software custom memiliki harga mulai dari di halaman Harga dengan angka final yang ditetapkan secara transparan setelah sesi audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
-        text: 'Setiap proyek di CHESTAADOTCOM ditangani langsung oleh dua co-founder yang setara: Chesta Azka yang memimpin arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success. Berbasis di BSD, Tangerang Selatan, kami melayani pemilik bisnis di seluruh Tangerang Selatan serta Jabodetabek melalui WhatsApp, video call, maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Setiap proyek di chestaadotcom ditangani langsung oleh dua co-founder yang setara: Chesta Azka yang memimpin arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success. Berbasis di BSD, Tangerang Selatan, kami melayani pemilik bisnis di seluruh Tangerang Selatan serta Jabodetabek melalui WhatsApp, video call, maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
-        text: 'Dalam sesi audit gratis 30 menit, kami akan membedah bagaimana adminmu menghitung penawaran saat ini dan menentukan apakah bisnismu cukup memakai halaman website mulai dari Rp1.200.000 dengan kalkulator estimasi ringan ke WhatsApp, atau membutuhkan integrasi otomasi workflow dan database khusus. Seluruh kategori layanan memiliki patokan harga mulai dari yang jujur di halaman Harga agar kamu sendiri tidak perlu menebak-nebak biaya di awal.',
+        text: 'Dalam sesi audit gratis 30 menit, kami akan membedah bagaimana adminmu menghitung penawaran saat ini dan menentukan apakah bisnismu cukup memakai halaman website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) dengan kalkulator estimasi ringan ke WhatsApp, atau membutuhkan integrasi otomasi workflow dan database khusus. Seluruh kategori layanan memiliki patokan harga mulai dari yang jujur di halaman Harga agar kamu sendiri tidak perlu menebak-nebak biaya di awal.',
       },
       {
         type: 'paragraph',
@@ -319,7 +319,7 @@ export const BLOG_POSTS_52_ID_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Menghentikan kebiasaan calon pelanggan yang menghilang setelah bertanya harga di WhatsApp tidak mengharuskan kamu membongkar rahasia margin modal atau memaksa pengunjung mengisi formulir pendaftaran yang panjang. Dengan memasang form estimasi harga sederhana berisi tiga hingga lima pilihan di halaman website yang langsung menyusun draf pesan WhatsApp terstruktur, adminmu hanya perlu melayani calon pembeli yang sudah cocok dengan kisaran anggaran layananmu.',
-      'Jika kamu ingin menyaring prospek WhatsApp yang lebih serius untuk usaha jasa di Bintaro, BSD, Tangerang Selatan, atau Jabodetabek, jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM untuk memetakan halaman website dan logika form estimasi yang paling tepat bagi bisnismu.',
+      'Jika kamu ingin menyaring prospek WhatsApp yang lebih serius untuk usaha jasa di Bintaro, BSD, Tangerang Selatan, atau Jabodetabek, jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di chestaadotcom untuk memetakan halaman website dan logika form estimasi yang paling tepat bagi bisnismu.',
     ],
     faq: [
       {
@@ -340,7 +340,7 @@ export const BLOG_POSTS_52_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya membuat website yang dilengkapi form estimasi harga di chestaadotcom?',
         answer:
-          'Pembuatan website bisnis di CHESTAADOTCOM dimulai dari Rp1.200.000, sedangkan penambahan modul otomasi workflow, software custom, atau AI agent memiliki harga mulai dari di halaman Harga dengan biaya final yang dikunci setelah audit gratis 30 menit. Pembayaran menggunakan skema DP 50% di awal dan pelunasan 50% sebelum handover.',
+          'Pembuatan website bisnis di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan penambahan modul otomasi workflow, software custom, atau AI agent memiliki harga mulai dari di halaman Harga dengan biaya final yang dikunci setelah audit gratis 30 menit. Pembayaran menggunakan skema DP 50% di awal dan pelunasan 50% sebelum handover.',
       },
       {
         question: 'Siapa yang memegang akses domain, hosting, dan data jika website dibuatkan oleh chestaadotcom?',
@@ -352,9 +352,9 @@ export const BLOG_POSTS_52_ID_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Layanan Pembuatan Website Bisnis & Form Estimasi',
       description:
-        'Bangun halaman website cepat mulai Rp1.200.000 lengkap dengan alur estimasi harga ke WhatsApp agar tim admin menerima prospek yang siap secara anggaran.',
+        'Bangun halaman website cepat sesuai skala bisnis lengkap dengan alur estimasi harga ke WhatsApp agar tim admin menerima prospek yang siap secara anggaran.',
       label: 'Pelajari Layanan Pembuatan Website Bisnis',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
     },
     relatedSlugs: [
       'landing-page-untuk-iklan-bisnis',

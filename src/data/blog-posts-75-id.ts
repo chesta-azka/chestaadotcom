@@ -79,7 +79,7 @@ export const BLOG_POSTS_75_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram arsitektur Internal AI privat perusahaan dengan RBAC, isolasi data sensitif, dan human-in-the-loop UU PDP',
     beforeIntroSnapshot:
-      'Di banyak kantor perusahaan UMKM menengah, klinik, firma konsultan, dan distributor B2B di BSD City, Alam Sutera, Bintaro, hingga Jakarta Selatan, staf administrasi dan keuangan diam-diam menempelkan isi kontrak klien, tabel daftar harga modal, serta data pribadi pelanggan ke layanan AI publik gratisan menggunakan akun pribadi mereka agar pekerjaan rekap cepat selesai. Praktik tanpa pengawasan yang dikenal sebagai *Shadow AI* ini menempatkan perusahaan pada risiko kebocoran rahasia dagang sekaligus pelanggaran kepatuhan Undang-Undang Pelindungan Data Pribadi (UU PDP). Panduan ini membedah **bahaya shadow ai dan solusi internal ai perusahaan** melalui [layanan AI Agent dan otomasi workflow CHESTAADOTCOM](/id/jasa/ai-agent) agar tim Anda tetap bekerja cepat di dalam infrastruktur privat yang sepenuhnya dikendalikan perusahaan.',
+      'Di banyak kantor perusahaan UMKM menengah, klinik, firma konsultan, dan distributor B2B di BSD City, Alam Sutera, Bintaro, hingga Jakarta Selatan, staf administrasi dan keuangan diam-diam menempelkan isi kontrak klien, tabel daftar harga modal, serta data pribadi pelanggan ke layanan AI publik gratisan menggunakan akun pribadi mereka agar pekerjaan rekap cepat selesai. Praktik tanpa pengawasan yang dikenal sebagai *Shadow AI* ini menempatkan perusahaan pada risiko kebocoran rahasia dagang sekaligus pelanggaran kepatuhan Undang-Undang Pelindungan Data Pribadi (UU PDP). Panduan ini membedah **bahaya shadow ai dan solusi internal ai perusahaan** melalui [layanan AI Agent dan otomasi workflow chestaadotcom](/id/jasa/ai-agent) agar tim Anda tetap bekerja cepat di dalam infrastruktur privat yang sepenuhnya dikendalikan perusahaan.',
     content: [
       {
         type: 'ul',
@@ -172,7 +172,7 @@ export const BLOG_POSTS_75_ID_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'perbandingan-ai-publik-saas-dan-internal-ai-privat',
-        text: 'Perbandingan AI publik gratisan, paket AI berlangganan umum, dan Internal AI privat CHESTAADOTCOM',
+        text: 'Perbandingan AI publik gratisan, paket AI berlangganan umum, dan Internal AI privat chestaadotcom',
       },
       {
         type: 'paragraph',
@@ -188,7 +188,7 @@ export const BLOG_POSTS_75_ID_RAW: RawBlogPostInput[] = [
           'Aspek Keamanan & Operasional',
           'AI Publik Gratisan (Shadow AI)',
           'Langganan AI Team Umum (Per-User)',
-          'Internal AI Privat CHESTAADOTCOM',
+          'Internal AI Privat chestaadotcom',
         ],
         rows: [
           [
@@ -289,7 +289,7 @@ export const BLOG_POSTS_75_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Kredibilitas vendor teknologi dalam melindungi data perusahaan tidak cukup dinilai dari brosur promosi, melainkan dari rekam jejaknya membangun sistem berpagar hak akses dan menjaga kerahasiaan klien. Di CHESTAADOTCOM, disiplin privasi data dan kerahasiaan NDA diterapkan konsisten di seluruh sistem operasional yang kami kerjakan.',
+        text: 'Kredibilitas vendor teknologi dalam melindungi data perusahaan tidak cukup dinilai dari brosur promosi, melainkan dari rekam jejaknya membangun sistem berpagar hak akses dan menjaga kerahasiaan klien. Di chestaadotcom, disiplin privasi data dan kerahasiaan NDA diterapkan konsisten di seluruh sistem operasional yang kami kerjakan.',
       },
       {
         type: 'paragraph',
@@ -346,11 +346,11 @@ export const BLOG_POSTS_75_ID_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'merancang-internal-ai-privat-aman-uupdp-chestaadotcom',
-        text: 'Bagaimana merancang Internal AI privat yang aman UU PDP dan NDA bersama CHESTAADOTCOM?',
+        text: 'Bagaimana merancang Internal AI privat yang aman UU PDP dan NDA bersama chestaadotcom?',
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM (`https://www.chestaa.com`), pembangunan Internal AI privat dan otomasi workflow selalu dimulai dari audit alur kerja gratis 30 menit bersama Co-Founders Chesta Azka dan Zeeshan di BSD, Tangerang Selatan. Kami merancang sistem berpagar RBAC dan *human-in-the-loop* tanpa biaya langganan per pengguna, dengan kepemilikan penuh 100% atas kode, server, dan data di tangan perusahaan Anda.',
+        text: 'Di chestaadotcom (`https://www.chestaa.com`), pembangunan Internal AI privat dan otomasi workflow selalu dimulai dari audit alur kerja gratis 30 menit bersama Co-Founders Chesta Azka dan Zeeshan di BSD, Tangerang Selatan. Kami merancang sistem berpagar RBAC dan *human-in-the-loop* tanpa biaya langganan per pengguna, dengan kepemilikan penuh 100% atas kode, server, dan data di tangan perusahaan Anda.',
       },
       {
         type: 'paragraph',
@@ -367,7 +367,7 @@ export const BLOG_POSTS_75_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika perusahaan Anda di Tangerang Selatan, BSD City, Alam Sutera, Bintaro, Serpong, Lebak Bulus, atau Jabodetabek ingin menertibkan risiko *Shadow AI* dan membangun Internal AI privat yang aman bagi data pelanggan maupun rahasia dagang, silakan jadwalkan sesi audit gratis 30 menit melalui [WhatsApp resmi CHESTAADOTCOM (+62 821-2544-7232)](https://wa.me/6282125447232) atau pantau pembaruan arsitektur kami di Instagram [@chestaadotcom](https://instagram.com/chestaadotcom).',
+        text: 'Jika perusahaan Anda di Tangerang Selatan, BSD City, Alam Sutera, Bintaro, Serpong, Lebak Bulus, atau Jabodetabek ingin menertibkan risiko *Shadow AI* dan membangun Internal AI privat yang aman bagi data pelanggan maupun rahasia dagang, silakan jadwalkan sesi audit gratis 30 menit melalui [WhatsApp resmi chestaadotcom (+62 821-2544-7232)](https://wa.me/6282125447232) atau pantau pembaruan arsitektur kami di Instagram [@chestaadotcom](https://instagram.com/chestaadotcom).',
       },
     ],
     conclusion: [
@@ -398,13 +398,13 @@ export const BLOG_POSTS_75_ID_RAW: RawBlogPostInput[] = [
         question:
           'Apakah perusahaan kami harus menandatangani NDA sebelum membedah sampel dokumen saat audit?',
         answer:
-          'Ya. CHESTAADOTCOM sangat menghormati privasi data klien dan siap menandatangani perjanjian kerahasiaan (NDA) sebelum membedah dokumen sampel, alur SOP, atau data operasional perusahaan Anda. Anda juga tetap dapat membawa sampel dokumen yang telah disamarkan (redacted) pada sesi audit gratis 30 menit pertama.',
+          'Ya. chestaadotcom sangat menghormati privasi data klien dan siap menandatangani perjanjian kerahasiaan (NDA) sebelum membedah dokumen sampel, alur SOP, atau data operasional perusahaan Anda. Anda juga tetap dapat membawa sampel dokumen yang telah disamarkan (redacted) pada sesi audit gratis 30 menit pertama.',
       },
       {
         question:
           'Apakah biaya Internal AI akan terus meningkat setiap kali perusahaan menambah karyawan baru?',
         answer:
-          'Tidak. Sistem Internal AI dan perangkat lunak operasional custom yang dibangun CHESTAADOTCOM tidak menerapkan biaya langganan per pengguna (zero per-user SaaS fee). Ruang lingkup dan investasi dihitung secara transparan sebagai solusi terukur sesuai skala bisnis setelah sesi audit gratis 30 menit.',
+          'Tidak. Sistem Internal AI dan perangkat lunak operasional custom yang dibangun chestaadotcom tidak menerapkan biaya langganan per pengguna (zero per-user SaaS fee). Ruang lingkup dan investasi dihitung secara transparan sebagai solusi terukur sesuai skala bisnis setelah sesi audit gratis 30 menit.',
       },
       {
         question:

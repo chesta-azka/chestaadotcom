@@ -2,10 +2,18 @@
 
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { 
-  CreditCard, Copy, Check, QrCode, ShieldCheck, 
-  X, Send, RefreshCw, CheckCircle2,
-  Building, Smartphone
+import {
+  CreditCard,
+  Copy,
+  Check,
+  QrCode,
+  ShieldCheck,
+  X,
+  Send,
+  RefreshCw,
+  CheckCircle2,
+  Building,
+  Smartphone,
 } from 'lucide-react';
 import toast from 'react-hot-toast';
 import { collection, addDoc, serverTimestamp } from 'firebase/firestore';
@@ -22,11 +30,11 @@ export interface DirectTransferModalProps {
   clientName?: string;
 }
 
-const PAYMENT_PRESETS = [
-  { id: 'landing', name: 'Paket Basic / Landing Page', price: 2500000, popular: false },
-  { id: 'starter', name: 'Paket UMKM Starter & SEO', price: 5000000, popular: true },
-  { id: 'ecommerce', name: 'E-Commerce Full-Stack', price: 10000000, popular: false },
-  { id: 'enterprise', name: 'Custom Enterprise & Agentic AI', price: 15000000, popular: false },
+const SCOPE_OPTIONS = [
+  { id: 'website', name: 'Pembuatan Website & Landing Page (<2 Detik)', popular: false },
+  { id: 'ai-agent', name: 'AI Agent WhatsApp & Internal AI (HITL)', popular: true },
+  { id: 'otomasi', name: 'Otomasi Workflow Bisnis B2B', popular: false },
+  { id: 'software', name: 'Software Operasional Custom (Bebas Per-User)', popular: false },
 ];
 
 export default function DirectTransferModal({
@@ -34,18 +42,15 @@ export default function DirectTransferModal({
   onClose,
   initialPackage,
   initialService,
-  initialAmount,
-  initialNominal,
   clientName: initialClientName = '',
 }: DirectTransferModalProps) {
   const [selectedMethod, setSelectedMethod] = useState<'bca' | 'mandiri' | 'ewallet' | 'qris'>('bca');
   const [paymentType, setPaymentType] = useState<'dp' | 'full' | 'custom'>('dp');
-  const effectivePackage = initialPackage || initialService || 'starter';
-  const effectiveAmount = initialAmount || initialNominal || 5000000;
+  const effectivePackage = initialPackage || initialService || 'website';
   const [selectedPackage, setSelectedPackage] = useState<string>(effectivePackage);
-  const [customAmount, setCustomAmount] = useState<number>(effectiveAmount);
+  const [invoiceRef, setInvoiceRef] = useState<string>('');
   const [uniqueCode] = useState<number>(() => Math.floor(Math.random() * 890) + 110);
-  
+
   // Client confirmation state
   const [clientName, setClientName] = useState<string>(initialClientName);
   const [clientPhone, setClientPhone] = useState<string>('');
@@ -55,27 +60,20 @@ export default function DirectTransferModal({
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
   useEffect(() => {
-    if (initialAmount || initialNominal) {
-      setCustomAmount(initialAmount || initialNominal || 5000000);
-    }
     if (initialPackage || initialService) {
-      setSelectedPackage(initialPackage || initialService || 'starter');
+      setSelectedPackage(initialPackage || initialService || 'website');
     }
-  }, [initialAmount, initialNominal, initialPackage, initialService]);
+  }, [initialPackage, initialService]);
 
-  const basePrice = paymentType === 'custom' 
-    ? customAmount 
-    : (PAYMENT_PRESETS.find(p => p.id === selectedPackage)?.price || 5000000);
+  const selectedScopeName =
+    SCOPE_OPTIONS.find((p) => p.id === selectedPackage)?.name || 'Solusi Terukur Sesuai Skala Bisnis';
 
-  const finalPrice = paymentType === 'dp' 
-    ? Math.round(basePrice * 0.5) + uniqueCode 
-    : basePrice + uniqueCode;
-
-  const formattedFinalPrice = new Intl.NumberFormat('id-ID', {
-    style: 'currency',
-    currency: 'IDR',
-    maximumFractionDigits: 0,
-  }).format(finalPrice);
+  const schemeLabel =
+    paymentType === 'dp'
+      ? 'DP 50% (Awal Pengerjaan)'
+      : paymentType === 'full'
+        ? 'Pelunasan 50% Sebelum Handover'
+        : 'Sesuai Termin Proposal';
 
   const handleCopy = (text: string, label: string, key: string) => {
     navigator.clipboard.writeText(text);
@@ -85,25 +83,24 @@ export default function DirectTransferModal({
   };
 
   const handleWhatsAppConfirm = () => {
-    const selectedPkgName = PAYMENT_PRESETS.find(p => p.id === selectedPackage)?.name || 'Solusi Kustom';
     const methodNames = {
       bca: 'Bank Central Asia (BCA) - 8735-0921-44',
       mandiri: 'Bank Mandiri - 137-00-2819-3821',
       ewallet: 'GoPay / DANA - 0821-2544-7232',
-      qris: 'QRIS Satset Instant',
+      qris: 'QRIS Resmi chestaadotcom',
     };
 
     const text = encodeURIComponent(
-      `Halo Tim CHESTADOTCOM,\n\n` +
-      `Saya ingin konfirmasi Direct Transfer:\n` +
-      `• Nama Klien: ${clientName || 'Klien'}\n` +
-      `• No. WhatsApp: ${clientPhone || '-'}\n` +
-      `• Layanan / Paket: ${selectedPkgName}\n` +
-      `• Skema Pembayaran: ${paymentType === 'dp' ? 'Down Payment (DP 50%)' : paymentType === 'full' ? 'Pelunasan Penuh 100%' : 'Nominal Kustom'}\n` +
-      `• Total Ditransfer: ${formattedFinalPrice} (Termasuk Kode Unik #${uniqueCode})\n` +
-      `• Metode Pembayaran: ${methodNames[selectedMethod]}\n` +
-      `• Catatan Tambahan: ${transferNotes || 'Mohon verifikasi dan konfirmasi penerimaan.'}\n\n` +
-      `Terima kasih!`
+      `Halo tim chestaadotcom,\n\n` +
+        `Saya ingin konfirmasi Direct Transfer:\n` +
+        `• Nama Klien: ${clientName || 'Klien'}\n` +
+        `• No. WhatsApp: ${clientPhone || '-'}\n` +
+        `• Ruang Lingkup Solusi: ${selectedScopeName}\n` +
+        `• Referensi Proposal / Invoice: ${invoiceRef || 'Sesuai Proposal 1 Halaman'}\n` +
+        `• Termin Pembayaran: ${schemeLabel} (Kode Verifikasi #${uniqueCode})\n` +
+        `• Metode Pembayaran: ${methodNames[selectedMethod]}\n` +
+        `• Catatan Tambahan: ${transferNotes || 'Mohon verifikasi dan konfirmasi penerimaan.'}\n\n` +
+        `Terima kasih.`
     );
 
     window.open(`https://wa.me/6282125447232?text=${text}`, '_blank');
@@ -118,15 +115,13 @@ export default function DirectTransferModal({
 
     setIsSubmitting(true);
     try {
-      const selectedPkgName = PAYMENT_PRESETS.find(p => p.id === selectedPackage)?.name || 'Solusi Kustom';
-      
       await addDoc(collection(db, 'ai_leads'), {
         name: clientName.trim(),
         phone: clientPhone.trim(),
-        email: `${clientName.toLowerCase().replace(/\s+/g, '')}@client.chesta.id`,
-        package: selectedPkgName,
+        email: `${clientName.toLowerCase().replace(/\s+/g, '')}@client.chestaa.com`,
+        package: selectedScopeName,
         paymentScheme: paymentType,
-        nominal: finalPrice,
+        invoiceReference: invoiceRef.trim() || 'Proposal Termin 50/50',
         uniqueCode,
         paymentMethod: selectedMethod,
         notes: transferNotes.trim(),
@@ -138,7 +133,7 @@ export default function DirectTransferModal({
       confetti({
         particleCount: 50,
         spread: 60,
-        origin: { y: 0.6 }
+        origin: { y: 0.6 },
       });
 
       setIsSuccessSubmitted(true);
@@ -172,14 +167,14 @@ export default function DirectTransferModal({
               <div>
                 <div className="flex items-center gap-2">
                   <h2 className="text-lg font-display font-semibold text-slate-900 tracking-tight">
-                    Direct Transfer & E-Wallet
+                    Direct Transfer Resmi
                   </h2>
                   <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-purple-100 text-purple-900">
-                    Satset &bull; 0% Fee
+                    Termin 50% / 50% &bull; 0% Fee
                   </span>
                 </div>
                 <p className="text-xs text-slate-600">
-                  Pembayaran transfer langsung tanpa ribet &bull; Konfirmasi instan via WhatsApp
+                  Pembayaran langsung sesuai Proposal 1 Halaman &bull; Konfirmasi resmi via WhatsApp
                 </p>
               </div>
             </div>
@@ -194,20 +189,22 @@ export default function DirectTransferModal({
 
           {/* Scrollable Body */}
           <div className="flex-1 overflow-y-auto p-6 space-y-6">
-            {/* Step 1: Pilih Paket & Skema Pembayaran */}
+            {/* Step 1: Pilih Ruang Lingkup & Termin Pembayaran */}
             <div className="space-y-3">
               <div className="flex items-center justify-between">
                 <label className="text-xs font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
-                  <span className="w-5 h-5 rounded-full bg-purple-100 text-purple-900 flex items-center justify-center text-[10px] font-medium">1</span>
-                  Pilih Layanan / Paket Proyek
+                  <span className="w-5 h-5 rounded-full bg-purple-100 text-purple-900 flex items-center justify-center text-[10px] font-medium">
+                    1
+                  </span>
+                  Pilih Layanan &amp; Termin Sesuai Proposal
                 </label>
                 <span className="text-[11px] text-purple-900 font-semibold">
-                  Mulai Rp 2.500.000
+                  Solusi Terukur Sesuai Skala Bisnis
                 </span>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                {PAYMENT_PRESETS.map((pkg) => (
+                {SCOPE_OPTIONS.map((pkg) => (
                   <button
                     key={pkg.id}
                     type="button"
@@ -223,13 +220,13 @@ export default function DirectTransferModal({
                   >
                     {pkg.popular && (
                       <span className="absolute -top-2 right-3 text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-purple-900 text-white">
-                        Populer
+                        Prioritas B2B
                       </span>
                     )}
                     <div>
                       <span className="font-bold text-xs block">{pkg.name}</span>
                       <span className="text-xs text-slate-600">
-                        {new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(pkg.price)}
+                        Dihitung sesuai ruang lingkup pasca Audit Gratis 30 Menit
                       </span>
                     </div>
                   </button>
@@ -239,7 +236,7 @@ export default function DirectTransferModal({
               {/* Payment Scheme Radio Toggle */}
               <div className="pt-2">
                 <label className="text-xs font-semibold text-slate-600 block mb-2">
-                  Skema Pembayaran:
+                  Termin Pembayaran:
                 </label>
                 <div className="grid grid-cols-3 gap-2">
                   <button
@@ -264,8 +261,8 @@ export default function DirectTransferModal({
                         : 'bg-white text-slate-600 border-purple-100'
                     }`}
                   >
-                    <span>Full 100%</span>
-                    <span className="text-[10px] font-normal opacity-80">Pelunasan Penuh</span>
+                    <span>Pelunasan 50%</span>
+                    <span className="text-[10px] font-normal opacity-80">Sebelum Handover</span>
                   </button>
 
                   <button
@@ -277,60 +274,63 @@ export default function DirectTransferModal({
                         : 'bg-white text-slate-600 border-purple-100'
                     }`}
                   >
-                    <span>Nominal Kustom</span>
+                    <span>Termin Invoice</span>
                     <span className="text-[10px] font-normal opacity-80">Sesuai Tagihan</span>
                   </button>
                 </div>
 
-                {paymentType === 'custom' && (
-                  <div className="mt-2.5">
-                    <label className="text-xs text-slate-600 block mb-1">
-                      Masukkan Nominal Transfer (Rp):
-                    </label>
-                    <input
-                      type="number"
-                      value={customAmount}
-                      onChange={(e) => setCustomAmount(Number(e.target.value) || 0)}
-                      step={100000}
-                      min={500000}
-                      className="w-full px-3.5 py-2 rounded-xl bg-purple-50/30 border border-purple-100 text-xs font-mono font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-purple-200"
-                    />
-                  </div>
-                )}
+                <div className="mt-2.5">
+                  <label className="text-xs text-slate-600 block mb-1">
+                    Nomor Invoice / Referensi Proposal 1 Halaman:
+                  </label>
+                  <input
+                    type="text"
+                    value={invoiceRef}
+                    onChange={(e) => setInvoiceRef(e.target.value)}
+                    placeholder="Contoh: INV-2026-01 atau sesuai kesepakatan audit"
+                    className="w-full px-3.5 py-2 rounded-xl bg-purple-50/30 border border-purple-100 text-xs font-mono font-bold text-slate-900 focus:outline-none focus:ring-2 focus:ring-purple-200"
+                  />
+                </div>
               </div>
             </div>
 
-            {/* Step 2: Total Transfer & Unique Code Box */}
+            {/* Step 2: Active Term & Verification Code */}
             <div className="p-4 rounded-2xl bg-purple-900 text-white shadow-xs space-y-2">
               <div className="flex items-center justify-between text-xs text-purple-200">
-                <span>Total Nominal Transfer Termasuk Kode Unik:</span>
+                <span>Termin Pembayaran Aktif:</span>
                 <span className="font-mono bg-purple-800 px-2 py-0.5 rounded-md text-[11px] font-bold">
-                  Kode Unik: +{uniqueCode}
+                  Kode Verifikasi: #{uniqueCode}
                 </span>
               </div>
-              <div className="flex items-baseline justify-between">
-                <span className="text-2xl sm:text-3xl font-semibold font-mono tracking-tight text-white">
-                  {formattedFinalPrice}
+              <div className="flex items-baseline justify-between gap-2">
+                <span className="text-lg sm:text-xl font-semibold font-mono tracking-tight text-white">
+                  {schemeLabel}
                 </span>
                 <button
                   type="button"
-                  onClick={() => handleCopy(String(finalPrice), 'Nominal Transfer', 'final_price')}
-                  className="px-3 py-1.5 bg-white/20 hover:bg-white/30 text-white text-xs font-semibold rounded-xl transition-all flex items-center gap-1.5 cursor-pointer"
+                  onClick={() => handleCopy(String(uniqueCode), 'Kode Verifikasi', 'verify_code')}
+                  className="px-3 py-1.5 bg-white/20 hover:bg-white/30 text-white text-xs font-semibold rounded-xl transition-all flex items-center gap-1.5 cursor-pointer shrink-0"
                 >
-                  {copiedKey === 'final_price' ? <Check size={14} className="text-emerald-300" /> : <Copy size={14} />}
-                  <span>{copiedKey === 'final_price' ? 'Tersalin' : 'Salin Nominal'}</span>
+                  {copiedKey === 'verify_code' ? (
+                    <Check size={14} className="text-emerald-300" />
+                  ) : (
+                    <Copy size={14} />
+                  )}
+                  <span>{copiedKey === 'verify_code' ? 'Tersalin' : 'Salin Kode'}</span>
                 </button>
               </div>
               <p className="text-[11px] text-purple-200 leading-relaxed">
-                Penting: Transfer tepat sampai digit terakhir ({uniqueCode}) agar verifikasi otomatis berjalan cepat.
+                Cantumkan kode verifikasi (#{uniqueCode}) pada berita transfer agar tim chestaadotcom dapat memverifikasi bukti pembayaran dan menerbitkan kwitansi resmi serta akses 100% aset klien.
               </p>
             </div>
 
             {/* Step 3: Pilih Metode Rekening */}
             <div className="space-y-3">
               <label className="text-xs font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
-                <span className="w-5 h-5 rounded-full bg-purple-100 text-purple-900 flex items-center justify-center text-[10px] font-medium">2</span>
-                Pilih Rekening Tujuan / E-Wallet
+                <span className="w-5 h-5 rounded-full bg-purple-100 text-purple-900 flex items-center justify-center text-[10px] font-medium">
+                  2
+                </span>
+                Pilih Rekening Tujuan Resmi
               </label>
 
               <div className="grid grid-cols-4 gap-1.5 p-1 bg-purple-50 rounded-2xl">
@@ -346,7 +346,7 @@ export default function DirectTransferModal({
                     <button
                       key={tab.id}
                       type="button"
-                      onClick={() => setSelectedMethod(tab.id as any)}
+                      onClick={() => setSelectedMethod(tab.id as 'bca' | 'mandiri' | 'ewallet' | 'qris')}
                       className={`py-2 px-1 text-center rounded-xl text-xs font-bold transition-all cursor-pointer flex flex-col items-center gap-1 ${
                         isActive
                           ? 'bg-white text-purple-900 shadow-xs'
@@ -378,7 +378,9 @@ export default function DirectTransferModal({
 
                     <div className="p-3 bg-white rounded-xl border border-purple-100 flex items-center justify-between">
                       <div>
-                        <span className="text-[10px] text-slate-400 block uppercase font-medium">Nomor Rekening BCA:</span>
+                        <span className="text-[10px] text-slate-400 block uppercase font-medium">
+                          Nomor Rekening BCA:
+                        </span>
                         <span className="font-mono text-base sm:text-lg font-bold text-slate-900 tracking-wider">
                           8735-0921-44
                         </span>
@@ -394,9 +396,11 @@ export default function DirectTransferModal({
                     </div>
 
                     <div className="text-xs text-slate-600 flex items-center justify-between">
-                      <span>Atas Nama: <strong className="text-slate-900">CHESTADOTCOM CIPTA KARYA</strong></span>
+                      <span>
+                        Atas Nama: <strong className="text-slate-900">chestaadotcom</strong>
+                      </span>
                       <span className="text-emerald-700 font-semibold flex items-center gap-1">
-                        <CheckCircle2 size={12} /> Auto-Verification Active
+                        <CheckCircle2 size={12} /> Verifikasi Resmi Aktif
                       </span>
                     </div>
                   </div>
@@ -406,11 +410,9 @@ export default function DirectTransferModal({
                   <div className="space-y-3">
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-2">
-                        <span className="font-bold text-sm text-purple-900">
-                          Bank Mandiri
-                        </span>
+                        <span className="font-bold text-sm text-purple-900">Bank Mandiri</span>
                         <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-purple-100 text-purple-900">
-                          Instant
+                          Langsung
                         </span>
                       </div>
                       <span className="text-xs text-slate-400">Kode Bank: 008</span>
@@ -418,7 +420,9 @@ export default function DirectTransferModal({
 
                     <div className="p-3 bg-white rounded-xl border border-purple-100 flex items-center justify-between">
                       <div>
-                        <span className="text-[10px] text-slate-400 block uppercase font-medium">Nomor Rekening Mandiri:</span>
+                        <span className="text-[10px] text-slate-400 block uppercase font-medium">
+                          Nomor Rekening Mandiri:
+                        </span>
                         <span className="font-mono text-base sm:text-lg font-bold text-slate-900 tracking-wider">
                           137-00-2819-3821
                         </span>
@@ -434,9 +438,11 @@ export default function DirectTransferModal({
                     </div>
 
                     <div className="text-xs text-slate-600 flex items-center justify-between">
-                      <span>Atas Nama: <strong className="text-slate-900">CHESTA ADITYA</strong></span>
+                      <span>
+                        Atas Nama: <strong className="text-slate-900">Chesta Azka (chestaadotcom)</strong>
+                      </span>
                       <span className="text-emerald-700 font-semibold flex items-center gap-1">
-                        <CheckCircle2 size={12} /> Direct Verification
+                        <CheckCircle2 size={12} /> Verifikasi Langsung
                       </span>
                     </div>
                   </div>
@@ -446,9 +452,7 @@ export default function DirectTransferModal({
                   <div className="space-y-3">
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-2">
-                        <span className="font-bold text-sm text-purple-900">
-                          GoPay / DANA / OVO
-                        </span>
+                        <span className="font-bold text-sm text-purple-900">GoPay / DANA / OVO</span>
                         <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-purple-100 text-purple-900">
                           0% Biaya Admin
                         </span>
@@ -458,7 +462,9 @@ export default function DirectTransferModal({
 
                     <div className="p-3 bg-white rounded-xl border border-purple-100 flex items-center justify-between">
                       <div>
-                        <span className="text-[10px] text-slate-400 block uppercase font-medium">Nomor HP E-Wallet:</span>
+                        <span className="text-[10px] text-slate-400 block uppercase font-medium">
+                          Nomor HP Resmi:
+                        </span>
                         <span className="font-mono text-base sm:text-lg font-bold text-slate-900 tracking-wider">
                           0821-2544-7232
                         </span>
@@ -474,9 +480,11 @@ export default function DirectTransferModal({
                     </div>
 
                     <div className="text-xs text-slate-600 flex items-center justify-between">
-                      <span>Atas Nama: <strong className="text-slate-900">CHESTA ADITYA</strong></span>
+                      <span>
+                        Atas Nama: <strong className="text-slate-900">Chesta Azka (chestaadotcom)</strong>
+                      </span>
                       <span className="text-purple-900 font-semibold">
-                        Sertakan kode unik pada berita transfer
+                        Sertakan kode #{uniqueCode} pada berita transfer
                       </span>
                     </div>
                   </div>
@@ -486,11 +494,9 @@ export default function DirectTransferModal({
                   <div className="space-y-4 text-center">
                     <div className="flex items-center justify-between text-left">
                       <div className="flex items-center gap-2">
-                        <span className="font-bold text-sm text-purple-900">
-                          QRIS Universal
-                        </span>
+                        <span className="font-bold text-sm text-purple-900">QRIS Universal</span>
                         <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-purple-100 text-purple-900">
-                          Semua Bank & E-Wallet
+                          Semua Bank &amp; E-Wallet
                         </span>
                       </div>
                       <span className="text-xs text-purple-900 font-bold">NMID: ID102026190281</span>
@@ -498,11 +504,13 @@ export default function DirectTransferModal({
 
                     <div className="w-48 h-48 mx-auto bg-white p-3 rounded-2xl border border-purple-200 shadow-xs flex flex-col items-center justify-center relative">
                       <QrCode size={130} className="text-slate-900" />
-                      <div className="text-[10px] font-bold text-slate-800 font-mono mt-1">CHESTADOTCOM CIPTA KARYA</div>
+                      <div className="text-[10px] font-bold text-slate-800 font-mono mt-1">
+                        chestaadotcom
+                      </div>
                     </div>
 
                     <p className="text-xs text-slate-600">
-                      Buka aplikasi BCA Mobile, Livin Mandiri, GoPay, OVO, atau ShopeePay lalu scan QRIS di atas.
+                      Buka aplikasi perbankan atau e-wallet Anda lalu pindai kode QRIS di atas sesuai nominal pada invoice resmi.
                     </p>
                   </div>
                 )}
@@ -512,19 +520,21 @@ export default function DirectTransferModal({
             {/* Step 4: Konfirmasi Pembayaran */}
             <div className="space-y-4 pt-2">
               <label className="text-xs font-bold text-slate-800 uppercase tracking-wider flex items-center gap-1.5">
-                <span className="w-5 h-5 rounded-full bg-purple-100 text-purple-900 flex items-center justify-center text-[10px] font-medium">3</span>
+                <span className="w-5 h-5 rounded-full bg-purple-100 text-purple-900 flex items-center justify-center text-[10px] font-medium">
+                  3
+                </span>
                 Konfirmasi Pembayaran Anda
               </label>
 
               {isSuccessSubmitted ? (
-                <div className="p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-3">
+                <div className="p-5 rounded-xl bg-emerald-50 border border-emerald-200 text-center space-y-3">
                   <div className="w-12 h-12 rounded-full bg-emerald-600 text-white flex items-center justify-center mx-auto shadow-xs">
                     <CheckCircle2 size={24} />
                   </div>
                   <div>
                     <h4 className="font-bold text-slate-900 text-sm">Konfirmasi Anda Telah Diterima!</h4>
                     <p className="text-xs text-slate-600 mt-1">
-                      Tim kami sedang memverifikasi transfer <strong>{formattedFinalPrice}</strong>. Kami akan segera menghubungi Anda.
+                      Tim kami sedang memverifikasi termin <strong>{schemeLabel}</strong> dan akan segera menghubungi Anda.
                     </p>
                   </div>
                   <button
@@ -548,7 +558,7 @@ export default function DirectTransferModal({
                         required
                         value={clientName}
                         onChange={(e) => setClientName(e.target.value)}
-                        placeholder="Contoh: PT Surya Digital / Bpk. Budi"
+                        placeholder="Contoh: PT Maju Bersama"
                         className="w-full px-3.5 py-2 rounded-xl bg-purple-50/30 border border-purple-100 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-purple-200"
                       />
                     </div>
@@ -575,7 +585,7 @@ export default function DirectTransferModal({
                       type="text"
                       value={transferNotes}
                       onChange={(e) => setTransferNotes(e.target.value)}
-                      placeholder="Contoh: Transfer via m-BCA a.n Budi"
+                      placeholder="Contoh: Transfer via m-BCA sesuai Proposal 1 Halaman"
                       className="w-full px-3.5 py-2 rounded-xl bg-purple-50/30 border border-purple-100 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-purple-200"
                     />
                   </div>
@@ -617,9 +627,9 @@ export default function DirectTransferModal({
           <div className="px-6 py-3 border-t border-slate-100 bg-purple-50/40 flex items-center justify-between text-[11px] text-slate-600 shrink-0">
             <div className="flex items-center gap-1.5 text-purple-900 font-semibold">
               <ShieldCheck size={14} />
-              <span>SSL 256-Bit Guaranteed Settlement</span>
+              <span>SSL 256-Bit · Termin DP 50% + Pelunasan 50%</span>
             </div>
-            <span>CHESTADOTCOM CIPTA KARYA</span>
+            <span>chestaadotcom</span>
           </div>
         </motion.div>
       </div>

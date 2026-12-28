@@ -41,7 +41,7 @@ export const BLOG_POSTS_37_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Pukul empat sore di dapur produksi atau gudang distribusi kamu di [Pamulang](/area/pamulang), staf shift pagi mengirim foto kertas catatan stok ke grup WhatsApp operasional, lalu lima menit kemudian foto tersebut langsung tertimbun oleh dua puluh pesan koordinasi kurir. Ketika admin baru menyalin angka tersebut ke spreadsheet di akhir pekan, rumus tabelnya tidak sengaja tergeser saat dibuka lewat HP sehingga selisih barang rusak baru ketahuan di akhir bulan. Membangun [software custom untuk operasional bisnis](/layanan/software-custom) secara bertahap dari modul yang paling mendesak akan mengunci validasi data langsung dari tangan staf lapangan tanpa mengganggu ritme kerja harian mereka.',
+        text: 'Pukul empat sore di dapur produksi atau gudang distribusi kamu di [Pamulang](/id/area/pamulang), staf shift pagi mengirim foto kertas catatan stok ke grup WhatsApp operasional, lalu lima menit kemudian foto tersebut langsung tertimbun oleh dua puluh pesan koordinasi kurir. Ketika admin baru menyalin angka tersebut ke spreadsheet di akhir pekan, rumus tabelnya tidak sengaja tergeser saat dibuka lewat HP sehingga selisih barang rusak baru ketahuan di akhir bulan. Membangun [software custom untuk operasional bisnis](/id/jasa/software-custom) secara bertahap dari modul yang paling mendesak akan mengunci validasi data langsung dari tangan staf lapangan tanpa mengganggu ritme kerja harian mereka.',
       },
       {
         type: 'ul',
@@ -204,7 +204,7 @@ export const BLOG_POSTS_37_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Saat batas tersebut terlewati, otomasi workflow langsung mengirimkan pesan peringatan ke WhatsApp manajer operasional detik itu juga, bukan menunggu rekap hari Jumat. Adapun jika kamu juga ingin merapikan antrean pesan yang datang dari arah pembeli di luar jam kerja, kamu bisa memadukannya dengan panduan kami tentang [cara balas chat WhatsApp pelanggan otomatis tanpa terasa kaku](/blog/cara-balas-chat-whatsapp-pelanggan-otomatis) agar komunikasi ke luar dan pencatatan di dalam bisnis sama-sama tertata.',
+        text: 'Saat batas tersebut terlewati, otomasi workflow langsung mengirimkan pesan peringatan ke WhatsApp manajer operasional detik itu juga, bukan menunggu rekap hari Jumat. Adapun jika kamu juga ingin merapikan antrean pesan yang datang dari arah pembeli di luar jam kerja, kamu bisa memadukannya dengan panduan kami tentang [cara balas chat WhatsApp pelanggan otomatis tanpa terasa kaku](/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis) agar komunikasi ke luar dan pencatatan di dalam bisnis sama-sama tertata.',
       },
       {
         type: 'h2',
@@ -242,11 +242,11 @@ export const BLOG_POSTS_37_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Prinsip pengelolaan anggaran perangkat lunak sebenarnya mirip dengan cara mengatur cakupan halaman web seperti yang pernah kami bahas pada artikel [rincian biaya pembuatan website bisnis dan cara mengatur ruang lingkupnya](/blog/biaya-pembuatan-website-bisnis-tangerang-selatan). Yang membuat biaya pembuatan sistem membengkak sering kali bukanlah fungsi pencatatan intinya, melainkan permintaan fitur tambahan yang belum tentu mendesak di bulan pertama.',
+        text: 'Prinsip pengelolaan anggaran perangkat lunak sebenarnya mirip dengan cara mengatur cakupan halaman web seperti yang pernah kami bahas pada artikel [rincian biaya pembuatan website bisnis dan cara mengatur ruang lingkupnya](/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan). Yang membuat biaya pembuatan sistem membengkak sering kali bukanlah fungsi pencatatan intinya, melainkan permintaan fitur tambahan yang belum tentu mendesak di bulan pertama.',
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, pembuatan website dimulai dari Rp1.200.000, sedangkan layanan software custom, otomasi workflow, dan AI agent memiliki harga "mulai dari" yang tertera secara terbuka di halaman Harga kami. Angka final untuk software custom selalu ditentukan setelah sesi audit gratis 30 menit bersama Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) dan Zeeshan (yang menangani operasional dan client success), baik lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Di chestaadotcom, pembuatan website disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan software custom, otomasi workflow, dan AI agent memiliki harga "mulai dari" yang tertera secara terbuka di halaman Harga kami. Angka final untuk software custom selalu ditentukan setelah sesi audit gratis 30 menit bersama Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) dan Zeeshan (yang menangani operasional dan client success), baik lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
@@ -318,7 +318,7 @@ export const BLOG_POSTS_37_ID_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'software-custom',
       title: 'Jasa Pembuatan Software Custom & Sistem Operasional Bisnis',
-      href: '/layanan/software-custom',
+      href: '/id/jasa/software-custom',
       label: 'Lihat Layanan Software Custom',
       description:
         'Bangun sistem pencatatan stok, produksi, dan operasional bisnis berbasis web yang ringan dibuka dari HP staf lapangan dengan kepemilikan data 100% di tanganmu.',

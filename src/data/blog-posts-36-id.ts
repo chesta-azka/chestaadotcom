@@ -41,7 +41,7 @@ export const BLOG_POSTS_36_ID_RAW: RawBlogPostInput[] = [
         type: 'ul',
         title: 'Poin utama',
         items: [
-          'Separuh dari masalah admin kewalahan membalas chat mentah sebenarnya bisa diselesaikan lebih dulu dengan halaman website atau landing page (mulai Rp1.200.000) yang menjelaskan layanan dan kisaran harga sebelum orang menekan tombol WhatsApp.',
+          'Separuh dari masalah admin kewalahan membalas chat mentah sebenarnya bisa diselesaikan lebih dulu dengan halaman website atau landing page (sesuai skala bisnis) yang menjelaskan layanan dan kisaran harga sebelum orang menekan tombol WhatsApp.',
           'Jangan pernah memasang AI agent jika daftar harga, jadwal layanan, dan aturan operasional di perusahaan kamu masih berantakan atau hanya ada di kepala pemilik karena AI hanya seakurat dokumen tertulis yang menjadi pegangannya.',
           'AI agent tidak boleh menggantikan manusia untuk menangani komplain, kasus sensitif, atau negosiasi akhir; wajib ada aturan operan (handover) yang tegas untuk langsung meneruskan rangkuman chat ke admin manusia.',
         ],
@@ -65,7 +65,7 @@ export const BLOG_POSTS_36_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Namun, perlu dicatat bahwa separuh dari masalah admin kewalahan membalas chat mentah sebenarnya bisa diselesaikan lebih dulu dengan halaman website atau landing page sederhana (di chestaadotcom mulai dari Rp1.200.000). Halaman yang cepat dimuat di HP sesuai prinsip [dokumentasi resmi web.dev tentang metrik Core Web Vitals dan pengalaman pengguna di perangkat nyata](https://web.dev/articles/vitals) berfungsi menjelaskan cakupan layanan dan kisaran harga di awal, sehingga orang yang lanjut menekan tombol WhatsApp di malam hari adalah calon pembeli yang sudah tersaring dan tinggal dilayani oleh AI agent.',
+        text: 'Namun, perlu dicatat bahwa separuh dari masalah admin kewalahan membalas chat mentah sebenarnya bisa diselesaikan lebih dulu dengan halaman website atau landing page sederhana (di chestaadotcom sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis)). Halaman yang cepat dimuat di HP sesuai prinsip [dokumentasi resmi web.dev tentang metrik Core Web Vitals dan pengalaman pengguna di perangkat nyata](https://web.dev/articles/vitals) berfungsi menjelaskan cakupan layanan dan kisaran harga di awal, sehingga orang yang lanjut menekan tombol WhatsApp di malam hari adalah calon pembeli yang sudah tersaring dan tinggal dilayani oleh AI agent.',
       },
       {
         type: 'h2',
@@ -176,7 +176,7 @@ export const BLOG_POSTS_36_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Dalam skenario pengandaian tersebut, klinik memasang AI agent yang terhubung langsung ke dokumen SOP resmi klinik. Begitu pesan masuk pukul sembilan malam, AI agent membalas dalam hitungan detik dengan bahasa yang sopan: menjelaskan kisaran biaya tindakan mulai dari (misalnya mulai Rp300.000 sebagai angka ilustrasi), menginformasikan jam praktik dokter hari Sabtu di cabang BSD, serta menyebutkan aturan persiapan sebelum tindakan. Selanjutnya, AI agent menanyakan nama pasien, keluhan singkat, dan rencana jam kedatangan, lalu menyusun rangkuman rapi sehingga keesokan paginya admin klinik tinggal melakukan konfirmasi jadwal akhir tanpa perlu mengetik ulang penjelasan dasar.',
+        text: 'Dalam skenario pengandaian tersebut, klinik memasang AI agent yang terhubung langsung ke dokumen SOP resmi klinik. Begitu pesan masuk pukul sembilan malam, AI agent membalas dalam hitungan detik dengan bahasa yang sopan: menjelaskan kisaran biaya tindakan mulai dari (misalnya mulai nilai terukur sebagai angka ilustrasi), menginformasikan jam praktik dokter hari Sabtu di cabang BSD, serta menyebutkan aturan persiapan sebelum tindakan. Selanjutnya, AI agent menanyakan nama pasien, keluhan singkat, dan rencana jam kedatangan, lalu menyusun rangkuman rapi sehingga keesokan paginya admin klinik tinggal melakukan konfirmasi jadwal akhir tanpa perlu mengetik ulang penjelasan dasar.',
       },
       {
         type: 'h2',
@@ -250,7 +250,7 @@ export const BLOG_POSTS_36_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Menghitung ruang lingkup dan biaya implementasi yang masuk akal dilakukan dengan mengukur volume chat harian di luar jam kerja serta memprioritaskan fitur yang paling cepat mengurangi beban admin. Jika sumber masalahnya adalah ketiadaan informasi awal, mulailah dari website mulai Rp1.200.000 sebelum melangkah ke pembuatan AI agent.',
+        text: 'Menghitung ruang lingkup dan biaya implementasi yang masuk akal dilakukan dengan mengukur volume chat harian di luar jam kerja serta memprioritaskan fitur yang paling cepat mengurangi beban admin. Jika sumber masalahnya adalah ketiadaan informasi awal, mulailah dari website sesuai skala bisnis sebelum melangkah ke pembuatan AI agent.',
       },
       {
         type: 'paragraph',
@@ -258,7 +258,7 @@ export const BLOG_POSTS_36_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Untuk komponen biayanya, pembuatan website dan landing page di tempat kami dimulai dari Rp1.200.000, sedangkan layanan AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" yang tertera di halaman Harga kami. Angka finalnya selalu ditentukan setelah sesi audit gratis 30 menit bersama Chesta Azka (yang menulis kode sejak 2021 dan menangani arsitektur, produk, serta teknologi) dan Zeeshan (yang menangani operasional dan client success), baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Untuk komponen biayanya, pembuatan website dan landing page di tempat kami disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" yang tertera di halaman Harga kami. Angka finalnya selalu ditentukan setelah sesi audit gratis 30 menit bersama Chesta Azka (yang menulis kode sejak 2021 dan menangani arsitektur, produk, serta teknologi) dan Zeeshan (yang menangani operasional dan client success), baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
@@ -284,7 +284,7 @@ export const BLOG_POSTS_36_ID_RAW: RawBlogPostInput[] = [
       title: 'Jasa Pembuatan AI Agent WhatsApp & Otomasi Bisnis',
       description:
         'Bangun AI agent WhatsApp berbasis dokumen SOP resmi perusahaan dengan aturan handover tegas ke admin manusia dan kepemilikan data 100% di tanganmu.',
-      href: '/layanan/ai-agent',
+      href: '/id/jasa/ai-agent',
       label: 'Lihat Layanan AI Agent',
     },
     faq: [
@@ -296,7 +296,7 @@ export const BLOG_POSTS_36_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Mana yang harus saya buat lebih dulu: halaman website atau AI agent WhatsApp?',
         answer:
-          'Jika bisnis kamu belum memiliki halaman informasi tertulis yang menjelaskan rincian layanan dan kisaran harga awal, buatlah website atau landing page (mulai Rp1.200.000) terlebih dahulu untuk menyaring penanya mentah. Namun jika halaman web sudah jelas tetapi tim admin kewalahan menangani puluhan chat malam hari dan jam sibuk, barulah pasang AI agent.',
+          'Jika bisnis kamu belum memiliki halaman informasi tertulis yang menjelaskan rincian layanan dan kisaran harga awal, buatlah website atau landing page (sesuai skala bisnis) terlebih dahulu untuk menyaring penanya mentah. Namun jika halaman web sudah jelas tetapi tim admin kewalahan menangani puluhan chat malam hari dan jam sibuk, barulah pasang AI agent.',
       },
       {
         question: 'Bagaimana jika daftar harga atau jadwal layanan di bisnis saya berubah setiap bulan?',

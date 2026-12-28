@@ -71,7 +71,7 @@ function getCategoryLabelForRoute(routePath: string, locale: 'id' | 'en'): strin
   if (barePath.startsWith('/blog')) {
     return locale === 'en' ? 'ENGINEERING NOTES' : 'CATATAN REKAYASA';
   }
-  return 'CHESTAADOTCOM';
+  return 'chestaadotcom';
 }
 
 export async function generateAllCoversAndOgCards(): Promise<{

@@ -63,7 +63,7 @@ const QUICK_AI_SUGGESTIONS = [
   },
   {
     label: '📋 Alur Pemesanan',
-    prompt: 'Bagaimana langkah mudah memesan website di CHESTADOTCOM?',
+    prompt: 'Bagaimana langkah mudah memesan website di chestaadotcom?',
   },
   {
     label: '⚡ Keunggulan Web Modern',
@@ -75,7 +75,7 @@ const QUICK_AI_SUGGESTIONS = [
   },
   {
     label: '💬 Chat WA Mas Chesta',
-    whatsapp: 'Halo Mas Chesta! Saya ingin konsultasi seputar pembuatan website di CHESTADOTCOM.',
+    whatsapp: 'Halo Mas Chesta! Saya ingin konsultasi seputar pembuatan website di chestaadotcom.',
   },
 ];
 
@@ -115,7 +115,7 @@ Seluruh sistem berstatus **100% hak milik penuh** tanpa sistem sewa terkunci.`,
         {
           label: '📋 Bagaimana cara pesannya?',
           actionType: 'prompt',
-          value: 'Bagaimana langkah mudah memulai proyek di CHESTAADOTCOM?',
+          value: 'Bagaimana langkah mudah memulai proyek di chestaadotcom?',
           variant: 'secondary',
         },
       ],
@@ -127,21 +127,21 @@ Seluruh sistem berstatus **100% hak milik penuh** tanpa sistem sewa terkunci.`,
     return {
       content: `### Estimasi Waktu Pengerjaan
 
-• **Paket Standar & Promo**: Selesai dalam **1 hingga 3 hari kerja**.
-• **Paket Kustom**: Estimasi **3 hingga 7 hari kerja** tergantung kompleksitas fitur.
+• **Landing Page Fokus Konversi**: Selesai dalam **2 hingga 4 hari kerja**.
+• **Website Multi-Halaman & Sistem Custom**: Estimasi **2 hingga 4 minggu** tergantung kompleksitas ruang lingkup.
 
-Pengerjaan langsung dimulai setelah materi dasar (nama bisnis, deskripsi, & kontak) kami terima. Kami akan mengirimkan **link live preview** sebelum website resmi diluncurkan.`,
+Pengerjaan langsung dimulai setelah audit gratis 30 menit, penyusunan proposal ruang lingkup, dan materi dasar kami terima. Kami akan mengirimkan **tautan preview** untuk Anda tinjau sebelum peluncuran resmi.`,
       actions: [
         {
           label: '💬 Konsultasi Jadwal di WhatsApp',
           actionType: 'whatsapp',
-          value: 'Halo Mas Chesta, saya ingin konsultasi estimasi jadwal pembuatan website untuk bisnis saya.',
+          value: 'Halo tim chestaadotcom, saya ingin konsultasi estimasi jadwal pembuatan website untuk bisnis kami.',
           variant: 'whatsapp',
         },
         {
-          label: '💰 Berapa rincian biayanya?',
+          label: '💼 Bagaimana skema investasinya?',
           actionType: 'prompt',
-          value: 'Berapa biaya paket promo website dan apa saja fasilitas yang didapat?',
+          value: 'Bagaimana model estimasi solusi pembuatan website dan apa saja fasilitas yang didapat?',
           variant: 'secondary',
         },
         {
@@ -208,13 +208,13 @@ Apakah Anda tertarik membangun sistem serupa untuk bisnis Anda?`,
         {
           label: '💬 Konsultasi Proyek via WA',
           actionType: 'whatsapp',
-          value: 'Halo Mas Chesta, saya tertarik membahas pembuatan proyek/sistem serupa dengan portofolio CHESTADOTCOM.',
+          value: 'Halo Mas Chesta, saya tertarik membahas pembuatan proyek/sistem serupa dengan portofolio chestaadotcom.',
           variant: 'whatsapp',
         },
         {
           label: '📋 Alur Pemesanan',
           actionType: 'prompt',
-          value: 'Bagaimana langkah mudah memesan website di CHESTADOTCOM?',
+          value: 'Bagaimana langkah mudah memesan website di chestaadotcom?',
           variant: 'secondary',
         },
       ],
@@ -270,9 +270,9 @@ Untuk menerapkan strategi dari artikel ini ke dalam operasional perusahaan Anda,
           variant: 'whatsapp',
         },
         {
-          label: '💰 Berapa Biaya Pembuatannya?',
+          label: '💼 Bagaimana Estimasi Solusinya?',
           actionType: 'prompt',
-          value: 'Berapa biaya paket promo website dan apa saja fasilitas yang didapat?',
+          value: 'Bagaimana model estimasi solusi pembuatan website dan apa saja fasilitas yang didapat?',
           variant: 'secondary',
         },
         {
@@ -304,7 +304,7 @@ Untuk menerapkan strategi dari artikel ini ke dalam operasional perusahaan Anda,
         {
           label: '📋 Langkah Pemesanan',
           actionType: 'prompt',
-          value: 'Bagaimana langkah mudah memesan website di CHESTADOTCOM?',
+          value: 'Bagaimana langkah mudah memesan website di chestaadotcom?',
           variant: 'secondary',
         },
       ],
@@ -339,7 +339,7 @@ Silakan pilih waktu luang yang tersedia di bawah ini untuk mengonfirmasi sesi ko
   // WhatsApp / Kontak Langsung
   if (/(whatsapp|wa|kontak|hubungi|chat|nomor|telepon|admin|mas chesta|chesta)/.test(q)) {
     return {
-      content: `### Kontak Langsung Tim CHESTADOTCOM
+      content: `### Kontak Langsung Tim chestaadotcom
 
 Anda dapat berdiskusi atau mengirim referensi langsung melalui:
 
@@ -386,9 +386,9 @@ Anda juga dapat melihat contoh hasil pengerjaan pada halaman Portofolio.`,
           variant: 'whatsapp',
         },
         {
-          label: '💰 Rincian Harga Paket',
+          label: '💼 Rincian Ruang Lingkup Solusi',
           actionType: 'prompt',
-          value: 'Berapa biaya paket promo website dan apa saja fasilitas yang didapat?',
+          value: 'Bagaimana model estimasi solusi pembuatan website dan apa saja fasilitas yang didapat?',
           variant: 'secondary',
         },
         {
@@ -417,7 +417,7 @@ Jadwalkan sesi konsultasi teknis pertama (gratis) untuk mendiskusikan bottleneck
         {
           label: '💬 Konsultasi IT via WhatsApp',
           actionType: 'whatsapp',
-          value: 'Halo Tim CHESTA, saya ingin menjadwalkan konsultasi terkait Audit Arsitektur IT dan Strategi Digital perusahaan saya.',
+          value: 'Halo tim chestaadotcom, saya ingin menjadwalkan Audit Gratis 30 Menit terkait Arsitektur Web dan Strategi Digital perusahaan kami.',
           variant: 'whatsapp',
         },
         {
@@ -432,13 +432,13 @@ Jadwalkan sesi konsultasi teknis pertama (gratis) untuk mendiskusikan bottleneck
 
   // Default Fallback
   return {
-    content: `### Asisten Layanan CHESTADOTCOM
+    content: `### Asisten Layanan chestaadotcom
 
-Terima kasih atas pertanyaan Anda. CHESTADOTCOM menyediakan layanan pembuatan website modern dengan arsitektur **berperforma tinggi** dan kecepatan ekstrem.
+Terima kasih atas pertanyaan Anda. chestaadotcom menyediakan layanan pembuatan website modern dengan arsitektur **berperforma tinggi (<2 detik)** dan sistem AI operasional.
 
 • **Solusi Terukur Sesuai Skala Bisnis**: Infrastruktur domain .com + Cloud Server + Desain Responsif atas nama perusahaan Anda.
-• **Pengerjaan Terstruktur**: 3–7 hari kerja dengan 100% kepemilikan penuh.
-• **Garansi Teknis**: Sistem bebas error dan didampingi langsung oleh co-founder.
+• **Pengerjaan Terstruktur**: 2–4 hari kerja untuk landing page hingga beberapa minggu untuk sistem custom dengan 100% kepemilikan penuh.
+• **Garansi Teknis**: Didampingi langsung oleh co-founder Chesta Azka dan Zeeshan.
 
 Silakan pilih opsi tombol di bawah agar tidak perlu repot mengetik:`,
     actions: [
@@ -455,7 +455,7 @@ Silakan pilih opsi tombol di bawah agar tidak perlu repot mengetik:`,
         variant: 'secondary',
       },
       {
-        label: '⏱️ Waktu Pengerjaan (1-3 Hari)',
+        label: '⏱️ Estimasi Waktu Pengerjaan',
         actionType: 'prompt',
         value: 'Berapa lama waktu pengerjaan website sampai siap online?',
         variant: 'secondary',
@@ -463,7 +463,7 @@ Silakan pilih opsi tombol di bawah agar tidak perlu repot mengetik:`,
       {
         label: '📋 Langkah Pemesanan',
         actionType: 'prompt',
-        value: 'Bagaimana langkah mudah memesan website di CHESTADOTCOM?',
+        value: 'Bagaimana langkah mudah memesan website di chestaadotcom?',
         variant: 'secondary',
       },
     ],
@@ -610,7 +610,7 @@ export default function FloatingAIAssistant({ isLoaded = true }: { isLoaded?: bo
   const defaultMessages: FloatingChatMessage[] = [
     {
       role: 'system',
-      content: 'Halo! Selamat datang di **CHESTADOTCOM**. Ada yang bisa kami bantu seputar pembuatan website profesional atau integrasi AI? Pilih opsi instan di bawah atau ketik langsung kebutuhan Anda:',
+      content: 'Halo! Selamat datang di **chestaadotcom**. Ada yang bisa kami bantu seputar pembuatan website profesional atau integrasi AI? Pilih opsi instan di bawah atau ketik langsung kebutuhan Anda:',
       timestamp: new Date().toISOString(),
       actions: [
         {
@@ -626,7 +626,7 @@ export default function FloatingAIAssistant({ isLoaded = true }: { isLoaded?: bo
           variant: 'secondary',
         },
         {
-          label: '⏱️ Waktu Pengerjaan (1-3 Hari)',
+          label: '⏱️ Estimasi Waktu Pengerjaan',
           actionType: 'prompt',
           value: 'Berapa lama waktu pengerjaan website sampai siap online?',
           variant: 'secondary',
@@ -634,7 +634,7 @@ export default function FloatingAIAssistant({ isLoaded = true }: { isLoaded?: bo
         {
           label: '📋 Langkah Pemesanan',
           actionType: 'prompt',
-          value: 'Bagaimana langkah mudah memesan website di CHESTADOTCOM?',
+          value: 'Bagaimana langkah mudah memesan website di chestaadotcom?',
           variant: 'secondary',
         },
       ],
@@ -706,7 +706,7 @@ export default function FloatingAIAssistant({ isLoaded = true }: { isLoaded?: bo
     }
     // Default Home/Others
     return [
-      { label: 'Explore Services', icon: Zap, prompt: 'Apa saja layanan utama yang ditawarkan CHESTAADOTCOM?' },
+      { label: 'Explore Services', icon: Zap, prompt: 'Apa saja layanan utama yang ditawarkan chestaadotcom?' },
       { label: 'View Tech Stack', icon: Code, prompt: 'Teknologi apa yang paling sering digunakan?' },
       { label: 'Pricing Info', icon: Calculator, prompt: 'Bagaimana skema harga untuk pembuatan website/sistem?' },
       { label: 'Consultation', icon: MessageCircle, isWa: true, value: 'Halo Mas Chesta, saya butuh konsultasi IT untuk bisnis.' },
@@ -897,14 +897,14 @@ export default function FloatingAIAssistant({ isLoaded = true }: { isLoaded?: bo
   };
 
   const openWhatsAppUrl = (customText?: string) => {
-    const defaultMsg = 'Halo Mas Chesta! Saya ingin konsultasi seputar pembuatan website dan solusi AI di CHESTADOTCOM.';
+    const defaultMsg = 'Halo Mas Chesta! Saya ingin konsultasi seputar pembuatan website dan solusi AI di chestaadotcom.';
     const encoded = encodeURIComponent(customText || defaultMsg);
     window.open(`https://wa.me/6282125447232?text=${encoded}`, '_blank', 'noopener,noreferrer');
     logAnalyticsEvent('click_whatsapp_from_ai', { context: customText || 'general' });
   };
 
   const directWhatsAppLink = `https://wa.me/6282125447232?text=${encodeURIComponent(
-    'Halo Mas Chesta! Saya ingin konsultasi seputar pembuatan website dan solusi AI di CHESTADOTCOM.'
+    'Halo Mas Chesta! Saya ingin konsultasi seputar pembuatan website dan solusi AI di chestaadotcom.'
   )}`;
 
   return (
@@ -929,7 +929,7 @@ export default function FloatingAIAssistant({ isLoaded = true }: { isLoaded?: bo
                 <div>
                   <div className="flex items-center gap-1.5">
                     <h3 className="font-display font-semibold text-sm text-slate-950 leading-tight">
-                      CHESTADOTCOM AI
+                      chestaadotcom AI
                     </h3>
                     <span className="px-1.5 py-0.2 rounded bg-purple-50 border border-purple-200 text-[10px] font-semibold text-purple-700">
                       Online

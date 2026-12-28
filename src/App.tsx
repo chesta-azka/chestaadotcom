@@ -49,14 +49,11 @@ const CaseStudyDetailPage = React.lazy(() => import('./pages/CaseStudyDetailPage
 const FreeAuditPage = React.lazy(() => import('./pages/FreeAuditPage.tsx'));
 const PrivacyPage = React.lazy(() => import('./pages/PrivacyPage.tsx'));
 const NotFoundPage = React.lazy(() => import('./pages/NotFoundPage.tsx'));
-const TrustCenterPage = React.lazy(() => import('./app/trust/page.tsx'));
 const AcademyPage = React.lazy(() => import('./pages/AcademyPage.tsx'));
 const AcademyMasterclassPage = React.lazy(() => import('./pages/AcademyMasterclassPage.tsx'));
 const AcademyResourcesPage = React.lazy(() => import('./pages/AcademyResourcesPage.tsx'));
 const QuizIndexPage = React.lazy(() => import('./pages/QuizIndexPage.tsx'));
 const AcademyQuizPage = React.lazy(() => import('./pages/AcademyQuizPage.tsx'));
-const OmniAdminDashboard = React.lazy(() => import('./app/admin/page.tsx'));
-const AiAuditAdminPage = React.lazy(() => import('./app/admin/ai-audit/page.tsx'));
 const BotAdminDashboard = React.lazy(() => import('./components/BotAdminDashboard.tsx'));
 const ClientPortalPage = React.lazy(() => import('./pages/ClientPortalPage.tsx'));
 const DevCoversPage = React.lazy(() => import('./pages/DevCoversPage.tsx'));
@@ -231,7 +228,7 @@ function AppContent() {
                 <Route path={`${prefix}/case-studies/:slug`} element={<PageWrapper><CaseStudyDetailPage /></PageWrapper>} />
                 <Route path={`${prefix}/studi-kasus`} element={<PageWrapper><CaseStudiesPage /></PageWrapper>} />
                 <Route path={`${prefix}/studi-kasus/:slug`} element={<PageWrapper><CaseStudyDetailPage /></PageWrapper>} />
-                <Route path={`${prefix}/trust`} element={<PageWrapper><TrustCenterPage /></PageWrapper>} />
+                <Route path={`${prefix}/trust`} element={<PageWrapper><PrivacyPage /></PageWrapper>} />
                 <Route path={`${prefix}/services`} element={<Navigate to={`${prefix || '/id'}/#layanan`} replace />} />
                 <Route path={`${prefix}/layanan`} element={<Navigate to={`${prefix || '/id'}/#layanan`} replace />} />
                 <Route path={`${prefix}/jasa`} element={<Navigate to={`${prefix || '/id'}/#layanan`} replace />} />
@@ -251,8 +248,8 @@ function AppContent() {
             <Route path="/admin" element={<PageWrapper><BotAdminDashboard /></PageWrapper>} />
             <Route path="/id/admin" element={<PageWrapper><BotAdminDashboard /></PageWrapper>} />
             <Route path="/en/admin" element={<PageWrapper><BotAdminDashboard /></PageWrapper>} />
-            <Route path="/admin/omni" element={<PageWrapper><OmniAdminDashboard /></PageWrapper>} />
-            <Route path="/admin/ai-audit" element={<PageWrapper><AiAuditAdminPage /></PageWrapper>} />
+            <Route path="/admin/omni" element={<PageWrapper><BotAdminDashboard /></PageWrapper>} />
+            <Route path="/admin/ai-audit" element={<PageWrapper><BotAdminDashboard /></PageWrapper>} />
             <Route path="/portal" element={<PageWrapper><ClientPortalPage /></PageWrapper>} />
             <Route path="/workspace/:slug" element={<PageWrapper><ClientPortalPage /></PageWrapper>} />
             <Route path="/client/:slug" element={<PageWrapper><ClientPortalPage /></PageWrapper>} />

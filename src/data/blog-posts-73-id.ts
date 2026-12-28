@@ -17,7 +17,7 @@ export const BLOG_POSTS_73_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Selisih stok menahun pada gudang logistik dan distributor B2B jarang disebabkan kurangnya jumlah admin, melainkan jeda waktu antara bongkar muat fisik dengan penyalinan surat jalan kertas atau foto WhatsApp ke spreadsheet di akhir shift.',
       'Sistem manajemen operasional gudang logistik B2B berbasis web mobile-first (<2 detik) dengan validasi surat jalan, stempel waktu server, dan kontrol akses RBAC menghilangkan biaya langganan per pengguna saat staf lapangan bertambah.',
-      'Di CHESTAADOTCOM, pembangunan sistem gudang custom diawali audit gratis 30 menit dengan skema Solusi Terukur Sesuai Skala Bisnis, perlindungan NDA, serta kepemilikan penuh 100% atas domain, server, kode sumber, dan data klien.',
+      'Di chestaadotcom, pembangunan sistem gudang custom diawali audit gratis 30 menit dengan skema Solusi Terukur Sesuai Skala Bisnis, perlindungan NDA, serta kepemilikan penuh 100% atas domain, server, kode sumber, dan data klien.',
     ],
     sources: [
       {
@@ -79,7 +79,7 @@ export const BLOG_POSTS_73_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram arsitektur sistem manajemen operasional gudang logistik B2B berbasis web mobile untuk inbound, outbound, validasi surat jalan, dan stok real-time',
     beforeIntroSnapshot:
-      'Pada banyak gudang logistik dan perusahaan distribusi di Serpong, Alam Sutera, BSD City, hingga Lebak Bulus, tim penjualan sering sudah menjanjikan pengiriman ke klien B2B padahal barang fisik di rak ternyata sudah habis—semata karena mutasi keluar-masuk barang dan lembar surat jalan masih menumpuk di meja admin menunggu disalin manual ke spreadsheet di akhir shift. Untuk menghentikan kebocoran saldo stok yang berulang tersebut, perusahaan Anda membutuhkan **sistem manajemen operasional gudang logistik b2b** yang ringan di perangkat seluler melalui [layanan software custom operasional CHESTAADOTCOM](/id/jasa/software-custom).',
+      'Pada banyak gudang logistik dan perusahaan distribusi di Serpong, Alam Sutera, BSD City, hingga Lebak Bulus, tim penjualan sering sudah menjanjikan pengiriman ke klien B2B padahal barang fisik di rak ternyata sudah habis—semata karena mutasi keluar-masuk barang dan lembar surat jalan masih menumpuk di meja admin menunggu disalin manual ke spreadsheet di akhir shift. Untuk menghentikan kebocoran saldo stok yang berulang tersebut, perusahaan Anda membutuhkan **sistem manajemen operasional gudang logistik b2b** yang ringan di perangkat seluler melalui [layanan software custom operasional chestaadotcom](/id/jasa/software-custom).',
     content: [
       {
         type: 'ul',
@@ -87,7 +87,7 @@ export const BLOG_POSTS_73_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Selisih stok berulang di gudang distribusi dan logistik umumnya dipicu jeda waktu pencatatan antara bongkar muat fisik dengan penyalinan manual surat jalan kertas serta foto WhatsApp ke Excel di akhir hari.',
           'Sistem manajemen operasional gudang logistik B2B berbasis web mobile-first (<2 detik) dengan validasi nomor Delivery Order (DO), stempel waktu server, dan pembatasan peran RBAC langsung dipakai staf checker tanpa biaya langganan per pengguna.',
-          'CHESTAADOTCOM membangun sistem gudang custom lewat audit gratis 30 menit dengan model Solusi Terukur Sesuai Skala Bisnis, perlindungan NDA penuh, serta kepemilikan 100% atas domain, server, kode sumber, dan basis data perusahaan Anda.',
+          'chestaadotcom membangun sistem gudang custom lewat audit gratis 30 menit dengan model Solusi Terukur Sesuai Skala Bisnis, perlindungan NDA penuh, serta kepemilikan 100% atas domain, server, kode sumber, dan basis data perusahaan Anda.',
         ],
       },
       {
@@ -126,7 +126,7 @@ export const BLOG_POSTS_73_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Sebagai mitra rekayasa B2B di BSD, Tangerang Selatan, CHESTAADOTCOM selalu menyampaikan batas keputusan teknologi secara objektif sebelum menawarkan pengembangan perangkat lunak. Jika perusahaan Anda baru mengelola satu ruko penyimpanan kecil dengan pergerakan beberapa pengiriman per hari, merapikan templat spreadsheet dan disiplin penomoran surat jalan jauh lebih hemat daripada terburu-buru membangun aplikasi.',
+        text: 'Sebagai mitra rekayasa B2B di BSD, Tangerang Selatan, chestaadotcom selalu menyampaikan batas keputusan teknologi secara objektif sebelum menawarkan pengembangan perangkat lunak. Jika perusahaan Anda baru mengelola satu ruko penyimpanan kecil dengan pergerakan beberapa pengiriman per hari, merapikan templat spreadsheet dan disiplin penomoran surat jalan jauh lebih hemat daripada terburu-buru membangun aplikasi.',
       },
       {
         type: 'paragraph',
@@ -143,11 +143,11 @@ export const BLOG_POSTS_73_ID_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'perbandingan-manual-wms-saas-dan-sistem-custom',
-        text: 'Perbandingan pencatatan manual, software WMS SaaS per-user, dan sistem gudang custom CHESTAADOTCOM',
+        text: 'Perbandingan pencatatan manual, software WMS SaaS per-user, dan sistem gudang custom chestaadotcom',
       },
       {
         type: 'paragraph',
-        text: 'Membandingkan surat jalan kertas dan Excel, software WMS SaaS berbayar per pengguna, serta sistem gudang custom CHESTAADOTCOM membantu pimpinan menilai kecepatan kerja staf lapangan, akurasi pencocokan DO, keamanan akses, dan kepastian biaya jangka panjang. Struktur perbandingan berikut memetakan perbedaan nyata dari sudut pandang operasional gudang B2B harian.',
+        text: 'Membandingkan surat jalan kertas dan Excel, software WMS SaaS berbayar per pengguna, serta sistem gudang custom chestaadotcom membantu pimpinan menilai kecepatan kerja staf lapangan, akurasi pencocokan DO, keamanan akses, dan kepastian biaya jangka panjang. Struktur perbandingan berikut memetakan perbedaan nyata dari sudut pandang operasional gudang B2B harian.',
       },
       {
         type: 'table',
@@ -155,7 +155,7 @@ export const BLOG_POSTS_73_ID_RAW: RawBlogPostInput[] = [
           'Aspek Operasional Gudang',
           'Kertas Surat Jalan & Excel',
           'Software WMS SaaS (Per-User)',
-          'Sistem Gudang Custom CHESTAADOTCOM',
+          'Sistem Gudang Custom chestaadotcom',
         ],
         rows: [
           [
@@ -201,11 +201,11 @@ export const BLOG_POSTS_73_ID_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'bedah-proyek-nyata-nda-sistem-gudang-logistik',
-        text: 'Bedah proyek nyata (klien dirahasiakan): 4 masalah gudang logistik yang diselesaikan CHESTAADOTCOM',
+        text: 'Bedah proyek nyata (klien dirahasiakan): 4 masalah gudang logistik yang diselesaikan chestaadotcom',
       },
       {
         type: 'paragraph',
-        text: 'Pada proyek nyata klien dirahasiakan untuk sistem manajemen operasional gudang logistik, CHESTAADOTCOM menyelesaikan empat masalah inti: pencatatan inbound dan outbound di bawah 2 detik dari HP checker, validasi surat jalan anti-selisih berstempel waktu server, visibilitas saldo stok real-time plus batas minimum, serta kontrol akses RBAC tanpa biaya per pengguna.',
+        text: 'Pada proyek nyata klien dirahasiakan untuk sistem manajemen operasional gudang logistik, chestaadotcom menyelesaikan empat masalah inti: pencatatan inbound dan outbound di bawah 2 detik dari HP checker, validasi surat jalan anti-selisih berstempel waktu server, visibilitas saldo stok real-time plus batas minimum, serta kontrol akses RBAC tanpa biaya per pengguna.',
       },
       {
         type: 'paragraph',
@@ -226,7 +226,7 @@ export const BLOG_POSTS_73_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Pendekatan disiplin operasional yang sama sebelumnya juga kami terapkan pada pengalaman **"Proyek nyata · klien dirahasiakan"** lainnya, yaitu [sistem pencatatan suhu, stok, dan barang gagal untuk brand minuman](/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman) yang kami kupas mendalam dalam [artikel bedah pencatatan suhu dan barang gagal F&B](/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi), serta sistem administrasi operasional privat untuk sebuah pondok pesantren (**"Proyek nyata · klien dirahasiakan"**). Sementara untuk melihat bukti publik standar performa web di bawah 2 detik milik CHESTAADOTCOM, Anda dapat memeriksa studi kasus publik unggulan [Rumah Tropis](/id/portfolio/rumah-tropis).',
+        text: 'Pendekatan disiplin operasional yang sama sebelumnya juga kami terapkan pada pengalaman **"Proyek nyata · klien dirahasiakan"** lainnya, yaitu [sistem pencatatan suhu, stok, dan barang gagal untuk brand minuman](/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman) yang kami kupas mendalam dalam [artikel bedah pencatatan suhu dan barang gagal F&B](/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi), serta sistem administrasi operasional privat untuk sebuah pondok pesantren (**"Proyek nyata · klien dirahasiakan"**). Sementara untuk melihat bukti publik standar performa web di bawah 2 detik milik chestaadotcom, Anda dapat memeriksa studi kasus publik unggulan [Rumah Tropis](/id/portfolio/rumah-tropis).',
       },
       {
         type: 'h2',
@@ -325,22 +325,22 @@ export const BLOG_POSTS_73_ID_RAW: RawBlogPostInput[] = [
           '**Petakan alur dokumen nyata dari barang masuk hingga barang keluar**: Dokumentasikan urutan perpindahan dokumen harian perusahaan Anda mulai dari Purchase Order (PO) dan surat jalan pemasok saat *inbound*, hingga penerbitan Delivery Order (DO), penugasan armada, serta pengembalian bukti serah terima saat *outbound*.',
           '**Tetapkan matriks hak akses berbasis peran (RBAC) yang tegas**: Pisahkan kewenangan akun antara staf *checker* bongkar muat, kepala gudang, admin penagihan/keuangan, dan direksi. Tentukan dengan jelas siapa yang boleh mencatat mutasi, siapa yang hanya melihat stok, dan siapa yang berwenang menyetujui koreksi.',
           '**Identifikasi titik persetujuan wajib (approval checkpoint)**: Tandai setiap pengecualian lapangan yang tidak boleh lewat otomatis—misalnya penerimaan barang pemasok yang kurang dari PO, retur barang rusak dari klien, atau penyesuaian stok manual (*stock adjustment*) hasil *stock opname*.',
-          '**Tentukan integrasi alur lanjutan yang paling mendesak**: Prioritaskan koneksi yang paling menghemat jam kerja tim administrasi, seperti rekap otomatis DO terverifikasi ke draf faktur penagihan atau pengingat stok kritis melalui [layanan otomasi workflow CHESTAADOTCOM](/id/jasa/otomasi-workflow).',
+          '**Tentukan integrasi alur lanjutan yang paling mendesak**: Prioritaskan koneksi yang paling menghemat jam kerja tim administrasi, seperti rekap otomatis DO terverifikasi ke draf faktur penagihan atau pengingat stok kritis melalui [layanan otomasi workflow chestaadotcom](/id/jasa/otomasi-workflow).',
           '**Kunci kepemilikan infrastruktur dan kerahasiaan NDA sejak awal**: Pastikan akun server, nama domain, repositori kode sumber, dan basis data terdaftar langsung atas nama perusahaan Anda sendiri serta seluruh pertukaran sampel dokumen dilindungi perjanjian kerahasiaan (NDA) sebelum tahap perancangan dimulai.',
         ],
       },
       {
         type: 'h2',
         id: 'merancang-sistem-gudang-aman-nda-bersama-chestaadotcom',
-        text: 'Bagaimana merancang sistem gudang logistik custom yang aman NDA bersama CHESTAADOTCOM?',
+        text: 'Bagaimana merancang sistem gudang logistik custom yang aman NDA bersama chestaadotcom?',
       },
       {
         type: 'paragraph',
-        text: 'Merancang sistem gudang logistik custom bersama CHESTAADOTCOM dimulai dari audit alur kerja gratis 30 menit bersama Chesta Azka dan Zeeshan untuk membedah surat jalan serta titik selisih stok Anda. Estimasi dihitung sesuai ruang lingkup tanpa biaya per pengguna, dengan proteksi NDA dan kepemilikan penuh 100% di tangan klien.',
+        text: 'Merancang sistem gudang logistik custom bersama chestaadotcom dimulai dari audit alur kerja gratis 30 menit bersama Chesta Azka dan Zeeshan untuk membedah surat jalan serta titik selisih stok Anda. Estimasi dihitung sesuai ruang lingkup tanpa biaya per pengguna, dengan proteksi NDA dan kepemilikan penuh 100% di tangan klien.',
       },
       {
         type: 'paragraph',
-        text: 'Di **CHESTAADOTCOM** (`https://www.chestaa.com`), perusahaan Anda berdiskusi langsung dengan kedua Co-Founders yang memegang kendali proyek sejak awal hingga sistem dipakai tim lapangan: **Chesta Azka** di bidang Arsitektur, Produk, dan Teknologi (menulis kode sejak 2021) serta **Zeeshan** di bidang Operasional dan Client Success. Berbasis di BSD, Tangerang Selatan, Banten, kami melayani perusahaan di BSD City, Bintaro, Alam Sutera, Pamulang, Jurang Mangu, Serpong, Ciputat, Pondok Aren, Gading Serpong, Lebak Bulus, Jakarta Selatan, dan seluruh Jabodetabek melalui kolaborasi online harian serta opsi pertemuan tatap muka terjadwal di area Tangerang Selatan.',
+        text: 'Di **chestaadotcom** (`https://www.chestaa.com`), perusahaan Anda berdiskusi langsung dengan kedua Co-Founders yang memegang kendali proyek sejak awal hingga sistem dipakai tim lapangan: **Chesta Azka** di bidang Arsitektur, Produk, dan Teknologi (menulis kode sejak 2021) serta **Zeeshan** di bidang Operasional dan Client Success. Berbasis di BSD, Tangerang Selatan, Banten, kami melayani perusahaan di BSD City, Bintaro, Alam Sutera, Pamulang, Jurang Mangu, Serpong, Ciputat, Pondok Aren, Gading Serpong, Lebak Bulus, Jakarta Selatan, dan seluruh Jabodetabek melalui kolaborasi online harian serta opsi pertemuan tatap muka terjadwal di area Tangerang Selatan.',
       },
       {
         type: 'paragraph',
@@ -356,12 +356,12 @@ export const BLOG_POSTS_73_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jadwalkan audit alur kerja gudang gratis 30 menit bersama tim CHESTAADOTCOM melalui [WhatsApp resmi CHESTAADOTCOM (+62 821-2544-7232)](https://wa.me/6282125447232) atau email resmi `chestacode@gmail.com`, dan ikuti pembaruan wawasan arsitektur sistem operasional B2B kami di Instagram resmi [@chestaadotcom](https://instagram.com/chestaadotcom).',
+        text: 'Jadwalkan audit alur kerja gudang gratis 30 menit bersama tim chestaadotcom melalui [WhatsApp resmi chestaadotcom (+62 821-2544-7232)](https://wa.me/6282125447232) atau email resmi `chestacode@gmail.com`, dan ikuti pembaruan wawasan arsitektur sistem operasional B2B kami di Instagram resmi [@chestaadotcom](https://instagram.com/chestaadotcom).',
       },
     ],
     conclusion: [
       'Selisih stok yang terus berulang di gudang logistik dan perusahaan distribusi B2B jarang selesai hanya dengan menambah lembur admin atau mengetatkan teguran lisan di grup WhatsApp. Selama perpindahan barang fisik di area bongkar muat masih terpisah berjam-jam dari pencatatan surat jalan dan saldo stok di spreadsheet, angka inventaris Anda akan selalu tertinggal dari kenyataan lapangan.',
-      'Melalui sistem manajemen operasional gudang logistik B2B berbasis web mobile-first (<2 detik) dengan validasi DO anti-selisih, stempel waktu server, kontrol akses RBAC, dan struktur tanpa biaya langganan per pengguna, tim checker hingga direksi akhirnya bekerja di atas satu kebenaran data yang sama. Mulailah dari audit alur kerja gratis 30 menit bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM untuk memetakan ruang lingkup sistem yang paling pas dengan skala gudang Anda.',
+      'Melalui sistem manajemen operasional gudang logistik B2B berbasis web mobile-first (<2 detik) dengan validasi DO anti-selisih, stempel waktu server, kontrol akses RBAC, dan struktur tanpa biaya langganan per pengguna, tim checker hingga direksi akhirnya bekerja di atas satu kebenaran data yang sama. Mulailah dari audit alur kerja gratis 30 menit bersama Chesta Azka dan Zeeshan di chestaadotcom untuk memetakan ruang lingkup sistem yang paling pas dengan skala gudang Anda.',
     ],
     serviceLink: {
       slug: 'software-custom',
@@ -388,17 +388,17 @@ export const BLOG_POSTS_73_ID_RAW: RawBlogPostInput[] = [
         question:
           'Apakah biaya sistem akan terus bertambah setiap kali perusahaan menambah akun staf gudang atau membuka gudang cabang baru?',
         answer:
-          'Tidak. Sistem gudang custom dari CHESTAADOTCOM tidak mengenakan biaya langganan bulanan per pengguna maupun per cabang tambahan. Perusahaan Anda cukup menanggung biaya infrastruktur server sendiri sesuai skala operasional aktual, sehingga penambahan akun staf checker, sopir, admin, atau lokasi gudang baru tidak memicu pembengkakan biaya sewa perangkat lunak.',
+          'Tidak. Sistem gudang custom dari chestaadotcom tidak mengenakan biaya langganan bulanan per pengguna maupun per cabang tambahan. Perusahaan Anda cukup menanggung biaya infrastruktur server sendiri sesuai skala operasional aktual, sehingga penambahan akun staf checker, sopir, admin, atau lokasi gudang baru tidak memicu pembengkakan biaya sewa perangkat lunak.',
       },
       {
         question:
-          'Apakah CHESTAADOTCOM menjamin kerahasiaan data klien, daftar pemasok, dan alur gudang kami melalui NDA?',
+          'Apakah chestaadotcom menjamin kerahasiaan data klien, daftar pemasok, dan alur gudang kami melalui NDA?',
         answer:
-          'Ya, CHESTAADOTCOM siap menandatangani perjanjian kerahasiaan (NDA) sebelum audit sampel surat jalan maupun pengembangan dimulai. Seperti pada seluruh proyek nyata klien dirahasiakan milik kami—termasuk sistem gudang logistik, brand minuman, dan pondok pesantren—nama perusahaan, daftar pemasok, alamat gudang, dan data transaksi Anda tidak pernah dipublikasikan tanpa izin tertulis.',
+          'Ya, chestaadotcom siap menandatangani perjanjian kerahasiaan (NDA) sebelum audit sampel surat jalan maupun pengembangan dimulai. Seperti pada seluruh proyek nyata klien dirahasiakan milik kami—termasuk sistem gudang logistik, brand minuman, dan pondok pesantren—nama perusahaan, daftar pemasok, alamat gudang, dan data transaksi Anda tidak pernah dipublikasikan tanpa izin tertulis.',
       },
       {
         question:
-          'Bagaimana cara menentukan estimasi investasi dan kepemilikan kode sumber sistem gudang custom di CHESTAADOTCOM?',
+          'Bagaimana cara menentukan estimasi investasi dan kepemilikan kode sumber sistem gudang custom di chestaadotcom?',
         answer:
           'Estimasi investasi menggunakan pendekatan Solusi Terukur Sesuai Skala Bisnis dan dihitung sesuai ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan. Pembayaran memakai skema DP 50% di awal dan pelunasan 50% sebelum handover, dengan 100% kepemilikan domain, server, kode sumber, serta basis data atas nama perusahaan Anda.',
       },

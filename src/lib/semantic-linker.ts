@@ -37,7 +37,7 @@ export function injectSemanticLinks(rawHtml: string): string {
       if (linkedPhrases.has(targetPhrase)) continue;
 
       const pSEOslug = `${serviceSlug}-${geo}`;
-      const anchorHtml = `<a href="/area/${pSEOslug}" class="text-purple-600 font-semibold underline decoration-purple-500/30 hover:decoration-purple-600 transition-all">${keyword} di ${geoName}</a>`;
+      const anchorHtml = `<a href="/id/area/${pSEOslug}" class="text-purple-600 font-semibold underline decoration-purple-500/30 hover:decoration-purple-600 transition-all">${keyword} di ${geoName}</a>`;
 
       // Regex pattern to match only text outside HTML tags and existing <a> tags
       const escapedPhrase = targetPhrase.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');

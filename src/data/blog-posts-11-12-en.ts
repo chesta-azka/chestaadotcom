@@ -13,7 +13,7 @@ export const BLOG_POSTS_11_12_EN_RAW: RawBlogPostInput[] = [
     title:
       'How to Choose a Web Development Service in South Tangerang: 12 Questions You Need to Ask',
     seoTitle:
-      'How to Choose a Web Development Service in South Tangerang | CHESTAADOTCOM',
+      'How to Choose a Web Development Service in South Tangerang | chestaadotcom',
     excerpt:
       'A practical guide to selecting a website vendor for businesses in South Tangerang through 12 essential questions covering domain ownership, mobile speed, local SEO, and transparent pricing.',
     metaDescription:
@@ -356,7 +356,7 @@ export const BLOG_POSTS_11_12_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, we answer all twelve questions openly: our website development service starts from IDR 1,200,000, begins with a free 30-minute audit session, and registers all domain and hosting accounts directly under the client name.',
+        text: 'At chestaadotcom, we answer all twelve questions openly: our website development service is scoped transparently as Tailored to Business Scale, begins with a free 30-minute audit session, and registers all domain and hosting accounts directly under the client name.',
       },
       {
         type: 'paragraph',
@@ -368,7 +368,7 @@ export const BLOG_POSTS_11_12_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'For questions nine through twelve regarding pricing and workflow, website development starts from IDR 1,200,000 with page scope and revision rounds agreed upon in writing upfront. Before you spend anything, we provide a free 30-minute audit session to map out your real business requirements.',
+        text: 'For questions nine through twelve regarding pricing and workflow, website development is scoped transparently as Tailored to Business Scale with page scope and revision rounds agreed upon in writing upfront. Before you spend anything, we provide a free 30-minute audit session to map out your real business requirements.',
       },
       {
         type: 'h2',
@@ -396,8 +396,8 @@ export const BLOG_POSTS_11_12_EN_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Start with a Free 30-Minute Audit for Your Business Website',
       description:
-        'Discuss your page goals, offer structure, and business website needs with our team. Website development starts from IDR 1,200,000 with domain and hosting registered in your name.',
-      href: '/jasa/pembuatan-website',
+        'Discuss your page goals, offer structure, and business website needs with our team. Website development is scoped transparently as Tailored to Business Scale with domain and hosting registered in your name.',
+      href: '/en/services/website-development',
       label: 'View Website Development Service',
     },
     faq: [
@@ -433,9 +433,9 @@ export const BLOG_POSTS_11_12_EN_RAW: RawBlogPostInput[] = [
       },
       {
         question:
-          'How do I start a website development consultation at CHESTAADOTCOM?',
+          'How do I start a website development consultation at chestaadotcom?',
         answer:
-          'You can message us directly on WhatsApp to schedule a free 30-minute audit session. During that short session, we review your page goals and outline a clear scope of work starting from IDR 1,200,000.',
+          'You can message us directly on WhatsApp to schedule a free 30-minute audit session. During that short session, we review your page goals and outline a clear scope of work tailored to business scale.',
       },
     ],
     relatedSlugs: [
@@ -456,7 +456,7 @@ export const BLOG_POSTS_11_12_EN_RAW: RawBlogPostInput[] = [
     title:
       'Human Handoff for AI Agents: When Your Agent Must Stop and Hand Over to a Human',
     seoTitle:
-      'Human Handoff for AI Agents: When to Escalate to Humans | CHESTAADOTCOM',
+      'Human Handoff for AI Agents: When to Escalate to Humans | chestaadotcom',
     excerpt:
       'A practical guide to designing human handoff rules for business AI agents: five mandatory escalation triggers, context summary cards for staff, and muting automated replies when a human steps in.',
     metaDescription:
@@ -797,7 +797,7 @@ export const BLOG_POSTS_11_12_EN_RAW: RawBlogPostInput[] = [
       title: 'Design an AI Agent with Safe Human Handoff Rules',
       description:
         'We build WhatsApp and web AI agents that follow your business SOPs, complete with context handoff summaries for your human staff. Start with a free 30-minute audit.',
-      href: '/jasa/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'View AI Agent Service',
     },
     faq: [

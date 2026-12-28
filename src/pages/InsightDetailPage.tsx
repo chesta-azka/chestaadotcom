@@ -46,6 +46,7 @@ export default function InsightDetailPage() {
         currentRoute={`/insights/${article.slug}`}
         type="article"
         schema={generateInsightArticleSchema(article)}
+        noindex
       />
 
       {/* ARTICLE HERO & TYPOGRAPHY LAYOUT */}
@@ -100,43 +101,39 @@ export default function InsightDetailPage() {
           <aside className="lg:sticky lg:top-28 p-8 rounded-3xl bg-gradient-to-br from-indigo-950/60 to-purple-950/50 border border-indigo-500/40 backdrop-blur-2xl space-y-6 shadow-2xl">
             <span className="text-indigo-400 text-xs font-mono uppercase tracking-widest">[ Konsultasi Eksekutif ]</span>
             <h3 className="text-xl font-bold text-white leading-snug">
-              Sistem Lo Masih Berantakan? Mari Bedah Arsitektur Lo Bersama Principal Kami.
+              Butuh Audit Arsitektur Sistem &amp; Otomasi B2B?
             </h3>
             <p className="text-sm text-slate-300 leading-relaxed">
-              Hentikan pembakaran anggaran operasional. Jadwalkan sesi audit kode dan arsitektur otonom langsung bersama Chesta Azka.
+              Jadwalkan Audit Gratis 30 Menit langsung bersama Co-Founder chestaadotcom untuk membedah alur kerja, website &lt;2 detik, dan Internal AI.
             </p>
             <Link
-              to="/"
-              onClick={() => {
-                const chatLauncher = document.querySelector('[aria-label="Konsultasi Arsitektur"]') as HTMLButtonElement;
-                if (chatLauncher) chatLauncher.click();
-              }}
+              to="/id/audit-gratis"
               className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition-all shadow-lg text-center cursor-pointer"
             >
-              <span>Jadwalkan Audit Arsitektur</span>
+              <span>Jadwalkan Audit Gratis 30 Menit</span>
             </Link>
 
             <div className="pt-4 border-t border-white/10 space-y-3">
               <span className="text-xs font-mono uppercase text-slate-400">Layanan Relevan:</span>
               <ul className="text-xs space-y-2 text-indigo-300 font-mono">
                 <li>
-                  <Link to="/services/karyawan-digital-ai" className="hover:underline flex items-center gap-1.5">
-                    <ArrowRight size={12} /> Karyawan Digital AI 24/7
+                  <Link to="/id/jasa/ai-agent" className="hover:underline flex items-center gap-1.5">
+                    <ArrowRight size={12} /> Jasa AI Agent &amp; Internal AI
                   </Link>
                 </li>
                 <li>
-                  <Link to="/services/website-mesin-konversi" className="hover:underline flex items-center gap-1.5">
-                    <ArrowRight size={12} /> Website Mesin Konversi Next.js
+                  <Link to="/id/jasa/pembuatan-website" className="hover:underline flex items-center gap-1.5">
+                    <ArrowRight size={12} /> Jasa Pembuatan Website &lt;2 Detik
                   </Link>
                 </li>
                 <li>
-                  <Link to="/services/dominasi-pencarian-seo-aeo" className="hover:underline flex items-center gap-1.5">
-                    <ArrowRight size={12} /> Dominasi Pencarian SEO & AEO
+                  <Link to="/id/jasa/software-custom" className="hover:underline flex items-center gap-1.5">
+                    <ArrowRight size={12} /> Software Custom &amp; Dashboard RBAC
                   </Link>
                 </li>
                 <li>
-                  <Link to="/services/jasa-pembuatan-website-bsd-cisauk" className="hover:underline flex items-center gap-1.5">
-                    <ArrowRight size={12} /> Jasa Website BSD City & Cisauk
+                  <Link to="/id/area/bsd-city" className="hover:underline flex items-center gap-1.5">
+                    <ArrowRight size={12} /> Jasa Website &amp; AI BSD City
                   </Link>
                 </li>
               </ul>
@@ -153,7 +150,7 @@ export default function InsightDetailPage() {
               <span className="text-xs font-mono uppercase text-indigo-400 tracking-widest">[ Jaringan Pengetahuan ]</span>
               <h2 className="text-2xl sm:text-3xl font-bold text-white mt-1">Artikel & Analisis Terkait</h2>
             </div>
-            <Link to="/blog" className="text-xs font-mono text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1">
+            <Link to="/id/blog" className="text-xs font-mono text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1">
               <span>Buka Semua Jurnal Teknologi</span>
               <ArrowRight size={14} />
             </Link>
@@ -187,22 +184,22 @@ export default function InsightDetailPage() {
           <div className="p-6 rounded-2xl bg-white/[0.015] border border-white/5 space-y-3">
             <span className="text-xs font-mono text-slate-400 uppercase tracking-wider block">Glosarium Teknologi Relevan:</span>
             <div className="flex flex-wrap gap-2 text-xs font-mono">
-              <Link to="/kamus-ai-teknologi/nextjs-15" className="px-3 py-1.5 rounded-full bg-white/5 hover:bg-indigo-600 hover:text-white transition-colors text-slate-300 border border-white/10">
+              <Link to="/id/kamus-ai-teknologi/nextjs-15" className="px-3 py-1.5 rounded-full bg-white/5 hover:bg-indigo-600 hover:text-white transition-colors text-slate-300 border border-white/10">
                 Next.js 15
               </Link>
-              <Link to="/kamus-ai-teknologi/machine-learning" className="px-3 py-1.5 rounded-full bg-white/5 hover:bg-indigo-600 hover:text-white transition-colors text-slate-300 border border-white/10">
+              <Link to="/id/kamus-ai-teknologi/machine-learning" className="px-3 py-1.5 rounded-full bg-white/5 hover:bg-indigo-600 hover:text-white transition-colors text-slate-300 border border-white/10">
                 Machine Learning
               </Link>
-              <Link to="/kamus-ai-teknologi/roas" className="px-3 py-1.5 rounded-full bg-white/5 hover:bg-indigo-600 hover:text-white transition-colors text-slate-300 border border-white/10">
+              <Link to="/id/kamus-ai-teknologi/roas" className="px-3 py-1.5 rounded-full bg-white/5 hover:bg-indigo-600 hover:text-white transition-colors text-slate-300 border border-white/10">
                 ROAS Ads
               </Link>
-              <Link to="/kamus-ai-teknologi/aeo" className="px-3 py-1.5 rounded-full bg-white/5 hover:bg-indigo-600 hover:text-white transition-colors text-slate-300 border border-white/10">
+              <Link to="/id/kamus-ai-teknologi/aeo" className="px-3 py-1.5 rounded-full bg-white/5 hover:bg-indigo-600 hover:text-white transition-colors text-slate-300 border border-white/10">
                 AEO (Answer Engine)
               </Link>
-              <Link to="/kamus-ai-teknologi/pwa" className="px-3 py-1.5 rounded-full bg-white/5 hover:bg-indigo-600 hover:text-white transition-colors text-slate-300 border border-white/10">
+              <Link to="/id/kamus-ai-teknologi/pwa" className="px-3 py-1.5 rounded-full bg-white/5 hover:bg-indigo-600 hover:text-white transition-colors text-slate-300 border border-white/10">
                 PWA Super App
               </Link>
-              <Link to="/kamus-ai-teknologi/cybersecurity" className="px-3 py-1.5 rounded-full bg-white/5 hover:bg-indigo-600 hover:text-white transition-colors text-slate-300 border border-white/10">
+              <Link to="/id/kamus-ai-teknologi/cybersecurity" className="px-3 py-1.5 rounded-full bg-white/5 hover:bg-indigo-600 hover:text-white transition-colors text-slate-300 border border-white/10">
                 Cybersecurity
               </Link>
             </div>
@@ -220,7 +217,7 @@ export default function InsightDetailPage() {
           </p>
           <div className="pt-2">
             <Link
-              to="/"
+              to="/id"
               onClick={() => {
                 const chatLauncher = document.querySelector('[aria-label="Konsultasi Arsitektur"]') as HTMLButtonElement;
                 if (chatLauncher) chatLauncher.click();

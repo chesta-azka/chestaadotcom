@@ -12,7 +12,7 @@ export const BLOG_POSTS_25_26_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'biaya-dan-memilih-vendor',
     title: 'Biaya Operasional Bulanan AI Agent: Dari Token API Sampai Server WhatsApp',
-    seoTitle: 'Biaya Operasional Bulanan AI Agent Bisnis | CHESTAADOTCOM',
+    seoTitle: 'Biaya Operasional Bulanan AI Agent Bisnis | chestaadotcom',
     excerpt:
       'Rincian lengkap biaya operasional bulanan AI agent bisnis: perbandingan token LLM, tarif percakapan WhatsApp Cloud API, infrastruktur server, dan simulasi toko online di Jurang Mangu.',
     metaDescription:
@@ -122,28 +122,28 @@ export const BLOG_POSTS_25_26_ID_RAW: RawBlogPostInput[] = [
           [
             'Input Prompt (System SOP + Riwayat)',
             '2.500 token masukan',
-            'Rp15.000 - Rp45.000',
+            'nilai terukur - nilai terukur',
           ],
           [
             'Output Respon (Kalimat Balasan Agent)',
             '350 token keluaran',
-            'Rp18.000 - Rp60.000',
+            'nilai terukur - nilai terukur',
           ],
           [
             'Tool Calling Payload (Cek Database)',
             '600 token parameter & JSON',
-            'Rp8.000 - Rp20.000',
+            'nilai terukur - nilai terukur',
           ],
           [
             'Total Konsumsi Komputasi LLM',
             '3.450 token total',
-            'Rp41.000 - Rp125.000',
+            'nilai terukur - nilai terukur',
           ],
         ],
       },
       {
         type: 'paragraph',
-        text: 'Angka di atas menunjukkan bahwa komputasi model bahasa modern saat ini sudah sangat terjangkau bagi pelaku usaha kecil. Biaya satu percakapan utuh dengan 4 kali pertukaran pesan umumnya tidak lebih dari Rp150 per sesi pelanggan.',
+        text: 'Angka di atas menunjukkan bahwa komputasi model bahasa modern saat ini sudah sangat terjangkau bagi pelaku usaha kecil. Biaya satu percakapan utuh dengan 4 kali pertukaran pesan umumnya tidak lebih dari nilai terukur per sesi pelanggan.',
       },
       {
         type: 'h2',
@@ -192,7 +192,7 @@ export const BLOG_POSTS_25_26_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Database relasional terkelola skala kecil biasanya memakan biaya sewa antara Rp150.000 hingga Rp350.000 per bulan, sementara penyimpanan vektor terindeks di database yang sama dapat meniadakan kebutuhan membeli database vektor pihak ketiga yang terpisah.',
+        text: 'Database relasional terkelola skala kecil biasanya memakan biaya sewa antara nilai terukur hingga paket template super murah per bulan, sementara penyimpanan vektor terindeks di database yang sama dapat meniadakan kebutuhan membeli database vektor pihak ketiga yang terpisah.',
       },
       {
         type: 'paragraph',
@@ -209,7 +209,7 @@ export const BLOG_POSTS_25_26_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Toko ini menjual rata-rata 450 paket pesanan per bulan dengan nilai rata-rata transaksi Rp180.000. Sebelum ada AI agent, pemilik toko harus mempekerjakan dua staf admin giliran malam dengan total beban gaji Rp5.000.000 per bulan untuk membalas chat di luar jam kerja.',
+        text: 'Toko ini menjual rata-rata 450 paket pesanan per bulan dengan nilai rata-rata transaksi nilai terukur Sebelum ada AI agent, pemilik toko harus mempekerjakan dua staf admin giliran malam dengan total beban gaji nilai terukur per bulan untuk membalas chat di luar jam kerja.',
       },
       {
         type: 'paragraph',
@@ -223,42 +223,42 @@ export const BLOG_POSTS_25_26_ID_RAW: RawBlogPostInput[] = [
           [
             'WhatsApp Cloud API (Service)',
             '1.800 sesi inisiasi pelanggan',
-            'Rp650.000 - Rp850.000',
+            'nilai terukur - nilai terukur',
           ],
           [
             'Token Model Bahasa (Gemini / Claude)',
             '1.800 sesi x 3.200 token rata-rata',
-            'Rp180.000 - Rp280.000',
+            'nilai terukur - nilai terukur',
           ],
           [
             'Serverless Backend (Cloud Run)',
             '25.000 request webhook & pemrosesan',
-            'Rp85.000 - Rp150.000',
+            'nilai terukur - nilai terukur',
           ],
           [
             'Database Relasional & Vektor',
             'Catatan order, stok, dan memori sesi',
-            'Rp220.000 - Rp350.000',
+            'nilai terukur - paket template super murah',
           ],
           [
             'Total Biaya Operasional Riil',
             '1.800 percakapan selesai',
-            'Rp1.135.000 - Rp1.630.000',
+            'nilai terukur - nilai terukur',
           ],
         ],
       },
       {
         type: 'paragraph',
-        text: 'Dengan total biaya operasional sekitar Rp1,4 juta per bulan, toko online di Jurang Mangu ini mampu menghemat pengeluaran gaji staf hingga lebih dari 65 persen sekaligus memastikan seluruh chat pembeli malam hari dibalas dalam waktu kurang dari 3 detik.',
+        text: 'Dengan total biaya operasional sekitar nilai terukur per bulan, toko online di Jurang Mangu ini mampu menghemat pengeluaran gaji staf hingga lebih dari 65 persen sekaligus memastikan seluruh chat pembeli malam hari dibalas dalam waktu kurang dari 3 detik.',
       },
       {
         type: 'paragraph',
-        text: 'Kamu dapat melihat bagaimana kami merancang solusi teknologi hemat biaya serupa pada layanan [jasa AI agent](/id/jasa/ai-agent) dan cakupan area kami di sekitar [Jurang Mangu](/area/jurang-mangu).',
+        text: 'Kamu dapat melihat bagaimana kami merancang solusi teknologi hemat biaya serupa pada layanan [jasa AI agent](/id/jasa/ai-agent) dan cakupan area kami di sekitar [Jurang Mangu](/id/area/jurang-mangu).',
       },
       {
         type: 'h2',
-        id: 'strategi-mengontrol-biaya-agar-tidak-boncos',
-        text: 'Strategi mengontrol biaya agar tidak boncos',
+        id: 'strategi-mengontrol-biaya-agar-tidak-boros',
+        text: 'Strategi mengontrol biaya agar tetap efisien',
       },
       {
         type: 'paragraph',
@@ -280,7 +280,7 @@ export const BLOG_POSTS_25_26_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Pelajari pula bagaimana merancang alur kerja yang rapi pada panduan kami tentang [otomasi workflow bisnis tanpa ganti sistem](/id/blog/otomasi-workflow-bisnis-n8n-make-tanpa-ganti-sistem) serta pemahaman fondasi di [panduan cara kerja agentic AI](/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula).',
+        text: 'Pelajari pula bagaimana merancang alur kerja yang rapi pada panduan kami tentang [otomasi workflow bisnis tanpa ganti sistem](/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif) serta pemahaman fondasi di [panduan cara kerja agentic AI](/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula).',
       },
       {
         type: 'h2',
@@ -308,7 +308,7 @@ export const BLOG_POSTS_25_26_ID_RAW: RawBlogPostInput[] = [
     ],
     serviceLink: {
       slug: 'ai-agent',
-      title: 'Hitung dan Optimalkan Biaya AI Agent Bisnismu Bersama CHESTAADOTCOM',
+      title: 'Hitung dan Optimalkan Biaya AI Agent Bisnismu Bersama chestaadotcom',
       description:
         'Kami membantu pemilik usaha menghitung estimasi biaya riil, mengaudit pemborosan token, dan mengintegrasikan WhatsApp API resmi yang aman dan stabil.',
       href: '/id/jasa/ai-agent',
@@ -338,7 +338,7 @@ export const BLOG_POSTS_25_26_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa modal awal minimal untuk membuat dan menguji coba sistem AI agent sederhana?',
         answer:
-          'Untuk tahap pengujian awal dengan volume di bawah 200 chat, biaya saldo kredit API model bahasa dan server cloud biasanya tidak melampaui Rp150.000.',
+          'Untuk tahap pengujian awal dengan volume di bawah 200 chat, biaya saldo kredit API model bahasa dan server cloud biasanya tidak melampaui nilai terukur',
       },
       {
         question: 'Di mana saya dapat membaca glosarium istilah teknis seperti webhook, payload, dan rate limiting?',
@@ -363,7 +363,7 @@ export const BLOG_POSTS_25_26_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'agentic-ai',
     title: 'Merancang Alur Percakapan WhatsApp AI Agent: Dari Sapaan Awal Hingga Serah Terima Staf',
-    seoTitle: 'Merancang Alur Percakapan WhatsApp AI Agent | CHESTAADOTCOM',
+    seoTitle: 'Merancang Alur Percakapan WhatsApp AI Agent | chestaadotcom',
     excerpt:
       'Panduan langkah demi langkah mendesain alur percakapan WhatsApp AI agent bisnis: sapaan ramah, struktur tindakan ringkas di layar HP, protokol eskalasi staf, dan contoh klinik di Lebak Bulus.',
     metaDescription:
@@ -568,7 +568,7 @@ export const BLOG_POSTS_25_26_ID_RAW: RawBlogPostInput[] = [
         title: 'Langkah alur percakapan reservasi klinik Lebak Bulus',
         items: [
           'Pasien mengirim chat: "Siang, kalau mau treatment jerawat biayanya berapa ya?"',
-          'Agent menjawab ringkas: "Selamat siang! Untuk keluhan jerawat, dokter kami merekomendasikan konsultasi awal mulai Rp200.000 atau paket Acne Care lengkap Rp450.000. Mau kami bantu cek jadwal dokter kulit terdekat?"',
+          'Agent menjawab ringkas: "Selamat siang! Untuk keluhan jerawat, dokter kami merekomendasikan konsultasi awal mulai potongan tarif bulanan atau paket Acne Care lengkap nilai terukur Mau kami bantu cek jadwal dokter kulit terdekat?"',
           'Pasien menjawab: "Boleh, untuk besok Sabtu siang ada jam berapa?"',
           'Agent mengeksekusi tool database jadwal dan memberikan 2 opsi spesifik: "Besok Sabtu, dokter spesialis kulit tersedia di jam 11.30 atau jam 14.00. Mana yang paling pas untuk Kakak?"',
           'Pasien memilih: "Jam 14.00 saja."',
@@ -577,7 +577,7 @@ export const BLOG_POSTS_25_26_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Penerapan alur yang terarah dan bebas hambatan ini dapat kamu pelajari lebih lanjut di [studi kasus WA concierge klinik](/id/studi-kasus/wa-concierge-klinik) serta layanan kami untuk kawasan [Lebak Bulus](/area/lebak-bulus).',
+        text: 'Penerapan alur yang terarah dan bebas hambatan ini dapat kamu pelajari lebih lanjut di [studi kasus WA concierge klinik](/id/studi-kasus/wa-concierge-klinik) serta layanan kami untuk kawasan [Lebak Bulus](/id/area/lebak-bulus).',
       },
       {
         type: 'h2',

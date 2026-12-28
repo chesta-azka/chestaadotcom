@@ -312,7 +312,7 @@ export const BLOG_POSTS_60_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'After mapping their front-desk bottleneck during a free 30-minute audit session, the studio owner decided against building a heavy mobile app and instead deployed a fast web booking page on their own domain. On that page, clients select their branch (Bintaro or BSD), pick their therapy session type, see transparent starting rates (for example, Rp350,000 per session as an illustrative figure), and tap an open time slot without creating an account or password.',
+        text: 'After mapping their front-desk bottleneck during a free 30-minute audit session, the studio owner decided against building a heavy mobile app and instead deployed a fast web booking page on their own domain. On that page, clients select their branch (Bintaro or BSD), pick their therapy session type, see transparent starting rates (for example, ultra-low template per session as an illustrative figure), and tap an open time slot without creating an account or password.',
       },
       {
         type: 'paragraph',
@@ -353,7 +353,7 @@ export const BLOG_POSTS_60_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'The cost of building an online booking flow at chestaadotcom scales by scope: starting from Rp1,200,000 for a fast business website with a structured schedule-request form to WhatsApp, up to automated slot-locking workflows and custom multi-branch software whose starting prices are listed on our Pricing page and finalized after a free 30-minute audit.',
+        text: 'The cost of building an online booking flow at chestaadotcom scales by scope: scoped transparently as Tailored to Business Scale for a fast business website with a structured schedule-request form to WhatsApp, up to automated slot-locking workflows and custom multi-branch software whose starting prices are listed on our Pricing page and finalized after a free 30-minute audit.',
       },
       {
         type: 'paragraph',
@@ -361,7 +361,7 @@ export const BLOG_POSTS_60_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'If your daily appointment volume is still moderate and your primary goal is stopping repetitive service inquiries, you can start with website development from Rp1,200,000. That scope already gives you a fast mobile service catalog, transparent starting prices, and a structured date-and-session selector that sends a pre-filled booking summary straight to your admin WhatsApp.',
+        text: 'If your daily appointment volume is still moderate and your primary goal is stopping repetitive service inquiries, you can start with website development from a tailored starter scope. That scope already gives you a fast mobile service catalog, transparent starting prices, and a structured date-and-session selector that sends a pre-filled booking summary straight to your admin WhatsApp.',
       },
       {
         type: 'paragraph',
@@ -414,7 +414,7 @@ export const BLOG_POSTS_60_EN_RAW: RawBlogPostInput[] = [
         question:
           'How much does it cost to build an online booking page at chestaadotcom?',
         answer:
-          'For a fast business website with a structured schedule-selection form routing to WhatsApp, pricing starts from Rp1,200,000. For real-time automatic calendar slot locking, H-1 reminder automation, or multi-branch custom software, starting prices are listed on our Pricing page and the final figure is set after a free 30-minute audit session with a 50% down payment and 50% final payment before handover.',
+          'For a fast business website with a structured schedule-selection form routing to WhatsApp, pricing is scoped transparently as Tailored to Business Scale. For real-time automatic calendar slot locking, H-1 reminder automation, or multi-branch custom software, starting prices are listed on our Pricing page and the final figure is set after a free 30-minute audit session with a 50% down payment and 50% final payment before handover.',
       },
       {
         question:

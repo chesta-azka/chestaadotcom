@@ -41,7 +41,7 @@ export const BLOG_POSTS_39_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'At eleven in the morning at the operations desk of your clinic, training center, workshop, or distributor in [Lebak Bulus](/area/lebak-bulus) and South Tangerang, your admin just sent price lists to five prospective customers on WhatsApp. An hour later, twenty new messages arrive asking about schedules and locations, pushing those five warm prospects far down the screen where they are forgotten. Deploying our [workflow automation service](/en/services/workflow-automation) as a background bridge stops follow-up leaks while eliminating the hours your staff spend manually copy-pasting order details from chat threads into daily recap sheets.',
+        text: 'At eleven in the morning at the operations desk of your clinic, training center, workshop, or distributor in [Lebak Bulus](/en/areas/lebak-bulus) and South Tangerang, your admin just sent price lists to five prospective customers on WhatsApp. An hour later, twenty new messages arrive asking about schedules and locations, pushing those five warm prospects far down the screen where they are forgotten. Deploying our [workflow automation service](/en/services/workflow-automation) as a background bridge stops follow-up leaks while eliminating the hours your staff spend manually copy-pasting order details from chat threads into daily recap sheets.',
       },
       {
         type: 'ul',
@@ -272,7 +272,7 @@ export const BLOG_POSTS_39_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Regarding commercial pricing, website development at chestaadotcom starts from Rp1,200,000, while our workflow automation, AI agent, and custom software services have transparent "starting from" prices listed on our Pricing page. The final figure is always determined after a free 30-minute audit session with Chesta Azka (who leads architecture, product, and technology and has been writing code since 2021) and Zeeshan (who leads operations and client success)—conducted online via WhatsApp and video call or in person across South Tangerang by agreement.',
+        text: 'Regarding commercial pricing, website development at chestaadotcom is scoped transparently as Tailored to Business Scale, while our workflow automation, AI agent, and custom software services have transparent "starting from" prices listed on our Pricing page. The final figure is always determined after a free 30-minute audit session with Chesta Azka (who leads architecture, product, and technology and has been writing code since 2021) and Zeeshan (who leads operations and client success)—conducted online via WhatsApp and video call or in person across South Tangerang by agreement.',
       },
       {
         type: 'paragraph',

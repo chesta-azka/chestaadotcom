@@ -53,10 +53,10 @@ import { parseLocalizedPath, toLocalizedHref, PrefixMode } from '../lib/i18n';
 import { getServicePath } from '../data/services';
 import { getUnifiedAreaPath } from '../data/area-slugs';
 import { trackWaClick } from '../lib/analytics';
-import {
-  DesktopWhatsAppBridge,
+import WhatsAppDesktopBridge, {
   isDesktopViewport,
-} from '../components/molecules/DesktopWhatsAppBridge';
+} from '../components/molecules/WhatsAppDesktopBridge';
+import TechnicalFactSheet from '../components/molecules/TechnicalFactSheet';
 import FlowIllustration from '../components/atoms/FlowIllustration';
 
 export default function ProjectDetailPage() {
@@ -104,13 +104,13 @@ export default function ProjectDetailPage() {
         <SEOMetadata
           title={
             isEn
-              ? 'Project Not Found | CHESTAADOTCOM'
-              : 'Proyek Tidak Ditemukan | CHESTAADOTCOM'
+              ? 'Project Not Found | chestaadotcom'
+              : 'Proyek Tidak Ditemukan | chestaadotcom'
           }
           description={
             isEn
-              ? 'The project page you requested was not found. View all projects we have built at CHESTAADOTCOM.'
-              : 'Halaman proyek yang kamu cari tidak ditemukan. Lihat daftar proyek yang sudah kami bangun di CHESTAADOTCOM.'
+              ? 'The project page you requested was not found. View all projects we have built at chestaadotcom.'
+              : 'Halaman proyek yang kamu cari tidak ditemukan. Lihat daftar proyek yang sudah kami bangun di chestaadotcom.'
           }
           path={toLocalizedHref(`/portfolio/${rawSlug}`, locale, prefixMode)}
         />
@@ -177,7 +177,7 @@ export default function ProjectDetailPage() {
         creator: {
           '@type': 'Organization',
           '@id': 'https://www.chestaa.com/#organization',
-          name: 'CHESTAADOTCOM',
+          name: 'chestaadotcom',
           url: 'https://www.chestaa.com',
         },
         ...(isSoftwareApp
@@ -751,6 +751,7 @@ function RealProjectDetailView({
     (areaSlug) => {
       const labels: Record<string, { id: string; en: string }> = {
         serpong: { id: 'Area Layanan Serpong', en: 'Serpong Service Area' },
+        bintaro: { id: 'Area Layanan Bintaro', en: 'Bintaro Service Area' },
         'bsd-city': { id: 'Area Layanan BSD City', en: 'BSD City Service Area' },
         'alam-sutera': { id: 'Area Layanan Alam Sutera', en: 'Alam Sutera Service Area' },
         'lebak-bulus': { id: 'Area Layanan Lebak Bulus', en: 'Lebak Bulus Service Area' },
@@ -788,6 +789,10 @@ function RealProjectDetailView({
       },
       about: {
         '@id': `${canonicalUrl}#work`,
+      },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['[data-aeo="answer-capsule"]', '.aeo-answer-capsule', 'h1'],
       },
       ...(realProject.updatedAt ? { dateModified: realProject.updatedAt } : {}),
     },
@@ -832,7 +837,7 @@ function RealProjectDetailView({
       creator: {
         '@type': 'Organization',
         '@id': 'https://www.chestaa.com/#organization',
-        name: 'CHESTAADOTCOM',
+        name: 'chestaadotcom',
         url: 'https://www.chestaa.com',
         email: 'chestacode@gmail.com',
         telephone: '+62-821-2544-7232',
@@ -851,7 +856,7 @@ function RealProjectDetailView({
       provider: {
         '@type': 'ProfessionalService',
         '@id': 'https://www.chestaa.com/#organization',
-        name: 'CHESTAADOTCOM',
+        name: 'chestaadotcom',
         url: 'https://www.chestaa.com',
         email: 'chestacode@gmail.com',
         telephone: '+62-821-2544-7232',
@@ -966,6 +971,8 @@ function RealProjectDetailView({
                 </p>
               </div>
             )}
+
+            <TechnicalFactSheet locale={locale} className="mt-4" />
           </div>
 
           {/* NDA-Safe System Architecture Diagram or Schematic Illustration */}
@@ -1302,13 +1309,23 @@ function RealProjectDetailView({
 
               <div className="pt-2 space-y-2.5 border-t border-[rgba(91,60,196,0.12)]">
                 <Link
-                  to={toLocalizedHref('/portfolio/rumah-tropis', locale, prefixMode)}
+                  to={toLocalizedHref(
+                    realProject.id === 'rumah-tropis'
+                      ? '/portfolio/sistem-operasional-gudang-logistik'
+                      : '/portfolio/rumah-tropis',
+                    locale,
+                    prefixMode
+                  )}
                   className="group flex items-center justify-between gap-3 p-3 rounded-[14px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)] hover:border-[#6A3FD0] transition-colors"
                 >
                   <span className="text-[14px] font-semibold text-[#17122B] group-hover:text-[#6A3FD0]">
-                    {isEn
-                      ? 'Flagship Case Study: Rumah Tropis (PropTech Web)'
-                      : 'Studi Kasus Unggulan: Rumah Tropis (PropTech Web)'}
+                    {realProject.id === 'rumah-tropis'
+                      ? isEn
+                        ? 'NDA Case Study: Warehouse Logistics System'
+                        : 'Proyek Nyata (NDA): Sistem Gudang Logistik'
+                      : isEn
+                        ? 'Flagship Case Study: Rumah Tropis (PropTech Web)'
+                        : 'Studi Kasus Unggulan: Rumah Tropis (PropTech Web)'}
                   </span>
                   <ArrowUpRight size={15} className="text-[#6A3FD0] shrink-0" />
                 </Link>
@@ -1445,6 +1462,12 @@ function RealProjectDetailView({
                   </Button>
                 </div>
 
+                <p className="text-[12.5px] text-[#5B5675] font-medium">
+                  {isEn
+                    ? 'Directly connected to Co-Founders Chesta Azka & Zeeshan · No sales team · No contract obligation'
+                    : 'Langsung terhubung dengan Co-Founder Chesta Azka & Zeeshan · Tanpa tenaga sales · Tanpa ikatan kontrak'}
+                </p>
+
                 <p className="pt-2 font-mono text-[11px] uppercase tracking-[0.08em] text-[#5B5675]">
                   {isEn
                     ? 'WHATSAPP +62 821-2544-7232 · BSD, SOUTH TANGERANG · 100% CLIENT OWNERSHIP'
@@ -1456,16 +1479,19 @@ function RealProjectDetailView({
         </Container>
       </section>
 
-      <DesktopWhatsAppBridge
+      <WhatsAppDesktopBridge
         isOpen={waBridgeOpen}
         onClose={() => setWaBridgeOpen(false)}
         waUrl={waHref}
-        summaryText={customWaMessage}
+        briefSummary={customWaMessage}
         locale={locale}
-        heading={
+        contextTitle={
           isEn
             ? 'Continue confidential project inquiry on WhatsApp'
             : 'Lanjutkan konsultasi proyek NDA di WhatsApp'
+        }
+        onOpenWhatsApp={() =>
+          trackWaClick('real_project_nda', 'real_project_desktop_web', locale)
         }
       />
     </div>

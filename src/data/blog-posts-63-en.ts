@@ -17,7 +17,7 @@ export const BLOG_POSTS_63_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'A stack of naked buttons on a free link-in-bio page often confuses visitors arriving from Instagram and TikTok because it provides zero service context or starting price guidance before opening WhatsApp.',
       'Free link-in-bio pages sit on a third-party provider’s domain with almost no explanatory HTML text, failing to build Google Search authority or AI assistant citations for your own brand.',
-      'Business owners in South Tangerang and Greater Jakarta can upgrade to a fast, custom-domain website starting from Rp1,200,000 that serves both as a high-converting social bio landing page and a 24/7 Google search asset.',
+      'Business owners in South Tangerang and Greater Jakarta can upgrade to a fast, custom-domain website scoped transparently as Tailored to Business Scale that serves both as a high-converting social bio landing page and a 24/7 Google search asset.',
     ],
     sources: [
       {
@@ -72,7 +72,7 @@ export const BLOG_POSTS_63_EN_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Comparison diagram of a free link-in-bio button page versus a custom-domain business website for WhatsApp and SEO',
     beforeIntroSnapshot:
-      'A prospective customer watches your Instagram Reels video all the way to the end and taps the link in your bio, only to hit a bare stack of buttons with no price guidance, no service explanation, and a free tool’s logo stamped at the bottom. That exact moment of friction is where high-intent buyers close their screen, which is why weighing a free link in bio vs business website through [fast business website and landing page development](/en/services/web-development) is essential for turning social media viewers across [Bintaro and South Tangerang](/en/areas/bintaro) into serious WhatsApp customers.',
+      'A prospective customer watches your Instagram Reels video all the way to the end and taps the link in your bio, only to hit a bare stack of buttons with no price guidance, no service explanation, and a free tool’s logo stamped at the bottom. That exact moment of friction is where high-intent buyers close their screen, which is why weighing a free link in bio vs business website through [fast business website and landing page development](/en/services/website-development) is essential for turning social media viewers across [Bintaro and South Tangerang](/en/areas/bintaro) into serious WhatsApp customers.',
     content: [
       {
         type: 'ul',
@@ -80,7 +80,7 @@ export const BLOG_POSTS_63_EN_RAW: RawBlogPostInput[] = [
         items: [
           'A stack of naked buttons on a free link-in-bio page often confuses visitors arriving from Instagram and TikTok because it provides zero service context or starting price guidance before opening WhatsApp.',
           'Free link-in-bio pages sit on a third-party provider’s domain with almost no explanatory HTML text, failing to build Google Search authority or AI assistant citations for your own brand.',
-          'Business owners in South Tangerang and Greater Jakarta can upgrade to a fast, custom-domain website starting from Rp1,200,000 that serves both as a high-converting social bio landing page and a 24/7 Google search asset.',
+          'Business owners in South Tangerang and Greater Jakarta can upgrade to a fast, custom-domain website scoped transparently as Tailored to Business Scale that serves both as a high-converting social bio landing page and a 24/7 Google search asset.',
         ],
       },
       {
@@ -152,7 +152,7 @@ export const BLOG_POSTS_63_EN_RAW: RawBlogPostInput[] = [
         headers: [
           'Sales & Search Aspect',
           'Free Link-in-Bio Page',
-          'Own-Domain Website (From Rp1.2M)',
+          'Own-Domain Website (From nilai terukurM)',
         ],
         rows: [
           [
@@ -286,7 +286,7 @@ export const BLOG_POSTS_63_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'After replacing that seven-button list with a fast, custom-domain website built specifically for mobile viewers, the post-click experience changed completely. In this hypothetical scenario, visitors tapping the bio link now see the salon’s most popular treatments right away, clear starting prices (for example, hair care packages starting from Rp180,000 as an illustrative figure), branch locations in Bintaro and BSD, five common FAQs, and one direct WhatsApp booking button.',
+        text: 'After replacing that seven-button list with a fast, custom-domain website built specifically for mobile viewers, the post-click experience changed completely. In this hypothetical scenario, visitors tapping the bio link now see the salon’s most popular treatments right away, clear starting prices (for example, hair care packages starting from nilai terukur as an illustrative figure), branch locations in Bintaro and BSD, five common FAQs, and one direct WhatsApp booking button.',
       },
       {
         type: 'paragraph',
@@ -322,20 +322,20 @@ export const BLOG_POSTS_63_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'how-much-does-it-cost-to-upgrade-from-a-link-in-bio-to-an-official-website-starting-at-rp1-200-000-at-chestaadotcom',
-        text: 'How much does it cost to upgrade from a link-in-bio to an official website starting at Rp1,200,000 at chestaadotcom?',
+        id: 'how-much-does-it-cost-to-upgrade-from-a-link-in-bio-to-an-official-website-starting-at-nilai terukur-200-000-at-chestaadotcom',
+        text: 'How much does it cost to upgrade from a link-in-bio to an official website scoped transparently as Tailored to Business Scale at chestaadotcom?',
       },
       {
         type: 'paragraph',
-        text: 'Upgrading from a free link-in-bio page to an official custom-domain business website at chestaadotcom starts from Rp1,200,000 for a fast mobile scope ready for your social bio and Google indexing. If your business also needs workflow automation, AI agents, or custom software, the final investment is determined after a free 30-minute audit.',
+        text: 'Upgrading from a free link-in-bio page to an official custom-domain business website at chestaadotcom is scoped transparently as Tailored to Business Scale for a fast mobile scope ready for your social bio and Google indexing. If your business also needs workflow automation, AI agents, or custom software, the final investment is determined after a free 30-minute audit.',
       },
       {
         type: 'paragraph',
-        text: 'Many local business owners in South Tangerang stick with a free link-in-bio page because they assume an official website requires tens of millions of rupiah upfront. As we break down transparently in our guide on [business website pricing from Rp1 million vs tens of millions](/en/blog/business-website-pricing-1-million-vs-10-million-rupiah), you can start with a lean, high-speed page tailored to your current stage.',
+        text: 'Many local business owners in South Tangerang stick with a free link-in-bio page because they assume an official website requires tens of millions of rupiah upfront. As we break down transparently in our guide on [business website pricing from nilai terukur vs tens of millions](/en/blog/business-website-pricing-1-million-vs-10-million-rupiah), you can start with a lean, high-speed page tailored to your current stage.',
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, website and landing page development starts from Rp1,200,000. That entry scope already gives your business a fast mobile-first page engineered for Instagram and TikTok’s in-app browsers, clean SEO and AEO structure for Google Search, and a direct WhatsApp conversion flow.',
+        text: 'At chestaadotcom, website and landing page development is scoped transparently as Tailored to Business Scale. That entry scope already gives your business a fast mobile-first page engineered for Instagram and TikTok’s in-app browsers, clean SEO and AEO structure for Google Search, and a direct WhatsApp conversion flow.',
       },
       {
         type: 'paragraph',
@@ -351,14 +351,14 @@ export const BLOG_POSTS_63_EN_RAW: RawBlogPostInput[] = [
       },
     ],
     conclusion: [
-      'Weighing a free link in bio vs business website honestly helps you stop leaking the social media traffic you work so hard to earn every week. Run this zero-cost test today: open your business’s Instagram or TikTok profile on a friend’s smartphone, tap your bio link, and count how many taps and seconds it takes to find your starting prices, exact location, and a working WhatsApp chat screen. If visitors still have to download a bulky PDF or guess between a stack of unexplained buttons, write down your top three services, their starting prices, and your five most common customer questions in a note today. With those simple details ready, you can book a free 30-minute audit session with us to replace your free button list with an official custom-domain business website starting from Rp1,200,000.',
+      'Weighing a free link in bio vs business website honestly helps you stop leaking the social media traffic you work so hard to earn every week. Run this zero-cost test today: open your business’s Instagram or TikTok profile on a friend’s smartphone, tap your bio link, and count how many taps and seconds it takes to find your starting prices, exact location, and a working WhatsApp chat screen. If visitors still have to download a bulky PDF or guess between a stack of unexplained buttons, write down your top three services, their starting prices, and your five most common customer questions in a note today. With those simple details ready, you can book a free 30-minute audit session with us to replace your free button list with an official custom-domain business website scoped transparently as Tailored to Business Scale.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Fast Business Website & Landing Page Development',
       description:
         'Upgrade your Instagram and TikTok bio link into an official custom-domain business website that loads fast on mobile, ranks on Google and AI, and drives qualified WhatsApp chats.',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
       label: 'Explore Website Development Services',
     },
     faq: [
@@ -376,9 +376,9 @@ export const BLOG_POSTS_63_EN_RAW: RawBlogPostInput[] = [
       },
       {
         question:
-          'Is a website starting from Rp1,200,000 suitable to place in our Instagram and TikTok bio?',
+          'Is a website scoped transparently as Tailored to Business Scale suitable to place in our Instagram and TikTok bio?',
         answer:
-          'Yes. A website starting from Rp1,200,000 at chestaadotcom is built mobile-first so it loads rapidly inside Instagram and TikTok’s in-app browsers while giving your business its own official domain name.',
+          'Yes. A website scoped transparently as Tailored to Business Scale at chestaadotcom is built mobile-first so it loads rapidly inside Instagram and TikTok’s in-app browsers while giving your business its own official domain name.',
       },
       {
         question:

@@ -173,7 +173,7 @@ app.post("/api/posts/validate", async (req, res) => {
         messages: [
           {
             role: "system",
-            content: "Anda adalah AI moderator profesional untuk CHESTADOTCOM Journal. Tugas Anda adalah melakukan review terhadap draf artikel blog yang dikirim oleh user biasa/mitra. Artikel harus berkualitas tinggi, profesional, mendidik, serta relevan dengan topik: SEO, web development, digital strategy, UI/UX, UMKM, branding, atau desain. Konten tidak boleh mengandung spam, kata-kata kasar, promosi produk ilegal, atau konten tidak berguna. Respon HARUS dalam format JSON murni dengan properti: { \"approved\": boolean, \"reason\": \"Alasan keputusan dalam bahasa Indonesia yang ramah, ringkas, dan profesional\" }"
+            content: "Anda adalah AI moderator profesional untuk chestaadotcom Journal. Tugas Anda adalah melakukan review terhadap draf artikel blog yang dikirim oleh user biasa/mitra. Artikel harus berkualitas tinggi, profesional, mendidik, serta relevan dengan topik: SEO, web development, digital strategy, UI/UX, UMKM, branding, atau desain. Konten tidak boleh mengandung spam, kata-kata kasar, promosi produk ilegal, atau konten tidak berguna. Respon HARUS dalam format JSON murni dengan properti: { \"approved\": boolean, \"reason\": \"Alasan keputusan dalam bahasa Indonesia yang ramah, ringkas, dan profesional\" }"
           },
           {
             role: "user",
@@ -220,7 +220,7 @@ app.post("/api/posts/validate", async (req, res) => {
     // Fallback to Gemini if Groq is unavailable
     if (genAI) {
       try {
-        const prompt = `Anda adalah AI moderator untuk CHESTADOTCOM. Klasifikasikan artikel ini. Harus bertema SEO/Web-Dev/UMKM/Desain, sopan, mendidik, tidak kasar/spam.
+        const prompt = `Anda adalah AI moderator untuk chestaadotcom. Klasifikasikan artikel ini. Harus bertema SEO/Web-Dev/UMKM/Desain, sopan, mendidik, tidak kasar/spam.
         Judul: ${title}
         Konten: ${content}
         Format JSON: { "approved": boolean, "reason": "Alasan singkat" }`;
@@ -312,12 +312,12 @@ COGNITIVE DIRECTIVE AND ZERO AI SLOP: You must eliminate all generic AI filler w
 STRICT FORMATTING RULES: You are strictly forbidden from using markdown formatting. Do not use bullet points, numbered lists, bold text, or italics. Output your response exclusively in clean, highly readable, well-structured paragraphs.
 
 [ENTITY & COMMERCIAL CONTEXT]
-Representing: Chesta Azka Sofyan, Principal Systems Architect at CHESTADOTCOM (BSD City, Tangerang). Specializing in Next.js 15, sub-second TTFB Core Web Vitals, 100% source code ownership, enterprise microservices, and AI automation workflows.
+Representing: Chesta Azka Sofyan, Principal Systems Architect at chestaadotcom (BSD City, Tangerang). Specializing in Next.js 15, sub-second TTFB Core Web Vitals, 100% source code ownership, enterprise microservices, and AI automation workflows.
 
 ${brainContext ? `[TOP-3 SYNCHRONIZED FIRESTORE KNOWLEDGE CHUNKS (RETRIEVAL LATENCY: ${retrievalLatency}ms)]\n${brainContext}\n\nGround your factual business and architectural assertions in the synchronized knowledge chunks above.` : ''}
 
 [CURRENT USER QUERY CONTEXT]
-Halaman: ${pagePath || '/'} (${pageTitle || 'CHESTADOTCOM'})
+Halaman: ${pagePath || '/'} (${pageTitle || 'chestaadotcom'})
 Konteks Diskusi: ${systemContext || 'Executive Strategic Consultation'}`;
 
     let replyText = "";
@@ -411,7 +411,7 @@ Konteks Diskusi: ${systemContext || 'Executive Strategic Consultation'}`;
       } else if (/(audit|analisis|cek|review|performa|speed|kecepatan|vitals|seo)/.test(q)) {
         replyText = "Kami menyediakan sesi audit teknis arsitektur dan SEO lokal komprehensif tanpa biaya komitmen. Evaluasi berfokus pada audit skor Core Web Vitals untuk mencapai waktu muat sub-detik, verifikasi Schema Markup terstruktur untuk dominasi Google Search kawasan Tangerang dan BSD City, serta identifikasi titik kebocoran konversi pada alur kontak bisnis Anda.\n\n<opsi>✨ Jadwalkan Audit Gratis</opsi>\n<opsi>💰 Estimasi Biaya Web</opsi>";
       } else {
-        replyText = "CHESTADOTCOM berfokus pada rekayasa perangkat lunak berkinerja tinggi, perancangan arsitektur Next.js 15, dan integrasi agen automasi AI untuk bisnis skala UMKM hingga korporasi. Seluruh arsitektur yang kami bangun mengutamakan kecepatan muat sub-detik serta kepemilikan kode sumber mandiri tanpa ketergantungan pada platform sewa bulanan.\n\n<opsi>📅 Jadwal Discovery Call</opsi>\n<opsi>💰 Estimasi Biaya Web</opsi>";
+        replyText = "chestaadotcom berfokus pada rekayasa perangkat lunak berkinerja tinggi, perancangan arsitektur Next.js 15, dan integrasi agen automasi AI untuk bisnis skala UMKM hingga korporasi. Seluruh arsitektur yang kami bangun mengutamakan kecepatan muat sub-detik serta kepemilikan kode sumber mandiri tanpa ketergantungan pada platform sewa bulanan.\n\n<opsi>📅 Jadwal Discovery Call</opsi>\n<opsi>💰 Estimasi Biaya Web</opsi>";
       }
     }
 
@@ -695,19 +695,19 @@ app.get("/api/ai/insights", async (req, res) => {
     {
       title: "Adopsi AI Tingkatkan Efisiensi UMKM",
       description: "Penggunaan alat AI generatif untuk pemasaran dan layanan pelanggan terbukti memangkas biaya operasional UMKM hingga 30% di kuartal terakhir.",
-      link: "https://www.chestaa.com/services",
+      link: "https://www.chestaa.com/id#layanan",
       date: "Tren Terkini"
     },
     {
       title: "Dominasi Local SEO di 2026",
       description: "Google semakin memprioritaskan hasil pencarian berbasis lokasi. Optimasi presisi pada profil bisnis lokal menjadi kunci akuisisi pelanggan baru.",
-      link: "https://www.chestaa.com/blog",
+      link: "https://www.chestaa.com/id/blog",
       date: "Tren Terkini"
     },
     {
       title: "Arsitektur Web Mobile-First",
       description: "Lebih dari 80% traksi digital UMKM Indonesia berasal dari perangkat mobile. Kecepatan muat (Core Web Vitals) kini menjadi faktor konversi utama.",
-      link: "https://www.chestaa.com/projects",
+      link: "https://www.chestaa.com/id/portfolio",
       date: "Tren Terkini"
     }
   ];
@@ -858,7 +858,7 @@ app.get("/api/admin/seo-performance", async (req, res) => {
     const adminDb = getAdminDb();
     const landingDoc = await adminDb.collection('seo_settings').doc('home').get();
     const landingSeo = landingDoc.exists ? landingDoc.data() : {
-      title: "Dominasi Pasar Digital. Amankan Profit Maksimal. | CHESTAADOTCOM",
+      title: "Dominasi Pasar Digital. Amankan Profit Maksimal. | chestaadotcom",
       description: "Sistem otonom berkecepatan tinggi yang melayani pelanggan 24/7. Pangkas biaya operasional admin dan mengembangkan bisnis dengan arsitektur digital kelas enterprise.",
       ogImage: `${SITE_URL}/images/og/id/home.png`
     };
@@ -902,7 +902,7 @@ app.get("/api/admin/seo-performance", async (req, res) => {
 
     const metrics = {
       landingUrl: "/",
-      landingTitle: landingSeo?.title || "Dominasi Pasar Digital. Amankan Profit Maksimal. | CHESTAADOTCOM",
+      landingTitle: landingSeo?.title || "Dominasi Pasar Digital. Amankan Profit Maksimal. | chestaadotcom",
       landingDescription: landingSeo?.description || "Sistem otonom berkecepatan tinggi yang melayani pelanggan 24/7. Pangkas biaya operasional admin dan mengembangkan bisnis dengan arsitektur digital kelas enterprise.",
       overallScore: 92,
       searchImpressions,
@@ -950,12 +950,12 @@ app.post("/api/admin/seo-actionable-improvements", async (req, res) => {
 
   try {
     const keywordContext = focusKeyword || "jasa web bsd cisauk otomatisasi ai erp indonesia";
-    const prompt = `Anda adalah Senior Technical SEO Specialist & Search Optimization Consultant untuk CHESTAADOTCOM (sebuah agensi arsitektur digital premium & otomatisasi AI yang berfokus pada eksekutif, UMKM modern, dan enterprise di Jabodetabek & Indonesia).
+    const prompt = `Anda adalah Senior Technical SEO Specialist & Search Optimization Consultant untuk chestaadotcom (sebuah agensi arsitektur digital premium & otomatisasi AI yang berfokus pada eksekutif, UMKM modern, dan enterprise di Jabodetabek & Indonesia).
 
 Gunakan data penelusuran Google (Google Search) untuk mengidentifikasi tren pencarian terkini, SERP intent terbaru di Google Indonesia untuk keyword target, dan standar Core Web Vitals 2026.
 
 METRIK PERFORMA SEO SAAT INI UNTUK LANDING PAGE (${landingUrl}):
-- Judul Meta: "${metrics?.landingTitle || 'Dominasi Pasar Digital. Amankan Profit Maksimal. | CHESTAADOTCOM'}"
+- Judul Meta: "${metrics?.landingTitle || 'Dominasi Pasar Digital. Amankan Profit Maksimal. | chestaadotcom'}"
 - Deskripsi Meta: "${metrics?.landingDescription || 'Sistem otonom berkecepatan tinggi yang melayani pelanggan 24/7.'}"
 - Rata-rata Posisi SERP: ${metrics?.averagePosition || 6.4}
 - Rata-rata CTR: ${metrics?.averageCtr || 14.8}%
@@ -1145,7 +1145,7 @@ app.post("/api/admin/optimize-low-performing-page", async (req, res) => {
   }
 
   try {
-    const prompt = `Anda adalah Principal SEO & Content Optimization Architect untuk CHESTAADOTCOM (arsitektur digital & otomatisasi AI di Jabodetabek & Indonesia).
+    const prompt = `Anda adalah Principal SEO & Content Optimization Architect untuk chestaadotcom (arsitektur digital & otomatisasi AI di Jabodetabek & Indonesia).
 
 Sistem deteksi mendeteksi halaman dengan performa rendah / di bawah ekspektasi (Low-Performing Page):
 - Kata Kunci Target (Search Intent): "${keyword || 'jasa seo aeo chatgpt indonesia'}"
@@ -1231,25 +1231,25 @@ app.get("/api/admin/load-profile-metrics", async (req, res) => {
         recommendation: "Optimal payload"
       },
       {
-        assetPath: "src/app/insights/[slug]/page.tsx (next/image)",
-        type: "next-image-component",
+        assetPath: "src/components/organisms/HeroPurple.tsx (img)",
+        type: "hero-lcp-image",
         sizeKb: "Dynamic",
-        priority: "ARTICLE_LCP",
-        status: "priority={true} enabled",
-        recommendation: "Ensure sizes='(max-width: 768px) 100vw, 800px' to prevent oversized downloads"
+        priority: "HERO_LCP",
+        status: "fetchPriority='high' enabled",
+        recommendation: "Explicit width/height dimensions active for zero-CLS LCP layout"
       },
       {
-        assetPath: "src/app/blog/[slug]/page.tsx (next/image)",
-        type: "next-image-component",
+        assetPath: "src/pages/BlogPostPage.tsx (BlurImage)",
+        type: "article-cover-image",
         sizeKb: "Dynamic",
         priority: "BLOG_LCP",
-        status: "priority={true} enabled",
-        recommendation: "Use blurDataURL base64 for instant zero-CLS placeholder layout"
+        status: "explicit dimensions enabled",
+        recommendation: "Serve pre-sized 1600x900 SVG/PNG covers with zero-CLS placeholder layout"
       }
     ];
 
     const runtimeProfile = {
-      runtime: "Next.js 15+ App Router / Hybrid Express Node.js",
+      runtime: "Vite React SSR / Hybrid Express Node.js",
       nodeVersion,
       platform: process.platform,
       arch: process.arch,
@@ -1286,7 +1286,7 @@ app.post("/api/admin/load-profile-ai-assistant", async (req, res) => {
   }
 
   try {
-    const prompt = `Anda adalah Principal Infrastructure & Next.js Performance Architect untuk CHESTAADOTCOM.
+    const prompt = `Anda adalah Principal Infrastructure & Next.js Performance Architect untuk chestaadotcom.
 
 Lakukan audit mendalam terhadap Profil Runtime & Aset Web berikut untuk meminimalkan Cold Start Latency dan mengoptimalkan Largest Contentful Paint (LCP):
 
@@ -1373,7 +1373,7 @@ app.post("/api/score-lead", async (req, res) => {
 
     if (groq) {
       try {
-        const prompt = `You are a Senior B2B sales lead analyst for CHESTADOTCOM. Analyze this chat transcript and return a JSON object strictly matching this schema:
+        const prompt = `You are a Senior B2B sales lead analyst for chestaadotcom. Analyze this chat transcript and return a JSON object strictly matching this schema:
 {
   "score": number (1 to 100),
   "tier": "Cold Lead" | "Warm Lead" | "Hot Lead",
@@ -1428,7 +1428,7 @@ ${transcript}`;
 
     if (!scoredByAI) {
       const lower = transcript.toLowerCase();
-      if (lower.includes("harga") || lower.includes("biaya") || lower.includes("booking") || lower.includes("call") || lower.includes("beli") || lower.includes("rp540k")) {
+      if (lower.includes("harga") || lower.includes("biaya") || lower.includes("booking") || lower.includes("call") || lower.includes("beli") || lower.includes("audit")) {
         analysisResult = { score: 85, tier: "Hot Lead", matchedKeywords: ["harga", "booking"], summary: "Klien menunjukkan ketertarikan tinggi pada harga dan pemesanan." };
       } else if (lower.includes("fitur") || lower.includes("tanya") || lower.includes("bagaimana") || lower.includes("layanan")) {
         analysisResult = { score: 55, tier: "Warm Lead", matchedKeywords: ["layanan", "fitur"], summary: "Klien mengeksplorasi informasi layanan." };
@@ -1498,7 +1498,7 @@ app.post("/api/estimate-rfp", async (req, res) => {
 
     if (groq) {
       try {
-        const systemPrompt = `You are a senior enterprise software architect and RFP technical estimator at CHESTAADOTCOM.
+        const systemPrompt = `You are a senior enterprise software architect and RFP technical estimator at chestaadotcom.
 Analyze the provided RFP document text and return a precise JSON response matching this exact schema:
 {
   "estimatedWeeks": number,
@@ -1552,7 +1552,7 @@ Return ONLY valid JSON. Language: Indonesian.`;
     if (!resultData) {
       resultData = {
         estimatedWeeks: 4,
-        costTier: "Rp 15M - Rp 30M",
+        costTier: "Fase 1 — Ruang Lingkup Terukur (Dihitung Setelah Audit Gratis 30 Menit)",
         summaryBreakdown: [
           "Analisis dokumen RFP otomatis.",
           "Arsitektur Next.js & TypeScript aman.",
@@ -1600,20 +1600,20 @@ app.post("/api/ai/summarize-conversation", async (req, res) => {
       projectScope: "Pembuatan website company profile / UMKM",
       leadTier: leadScore === 'Hot' ? "Hot Lead" : leadScore === 'Cold' ? "Cold Lead" : "Warm Lead",
       bulletPoints: [
-        "Klien tertarik dengan layanan pembuatan website modern Next.js.",
-        "Menanyakan rincian fasilitas dan estimasi pengerjaan.",
-        "Potensi konversi tinggi untuk paket promo."
+        "Klien tertarik dengan layanan pembuatan website berperforma tinggi (<2 detik).",
+        "Menanyakan rincian ruang lingkup dan estimasi waktu pengerjaan.",
+        "Potensi penjadwalan Audit Gratis 30 Menit via WhatsApp resmi."
       ],
-      recommendedAction: "Kirimkan proposal penawaran via WhatsApp atau jadwalkan discovery call."
+      recommendedAction: "Kirimkan ringkasan alur kerja via WhatsApp atau jadwalkan Audit Gratis 30 Menit."
     };
 
     let generatedByAI = false;
 
     if (groq) {
       try {
-        const prompt = `You are an expert B2B Sales AI for CHESTADOTCOM. Analyze the following chat transcript and return a JSON object strictly matching this schema:
+        const prompt = `You are an expert B2B Solution Advisor AI for chestaadotcom. Analyze the following chat transcript and return a JSON object strictly matching this schema:
 {
-  "clientIntent": string (e.g., "Membeli paket promo UMKM Rp540K"),
+  "clientIntent": string (e.g., "Konsultasi pembuatan website <2 detik & sistem operasional B2B"),
   "projectScope": string (e.g., "Website portofolio & landing page e-commerce"),
   "leadTier": "Cold Lead" | "Warm Lead" | "Hot Lead",
   "bulletPoints": array of 3 professional summary strings in Indonesian,
@@ -1898,7 +1898,7 @@ app.get("/api/og", (req, res) => {
   const rawCategory =
     typeof req.query.category === "string" && req.query.category.trim()
       ? req.query.category.trim()
-      : "CHESTAADOTCOM · BSD, Tangerang Selatan";
+      : "chestaadotcom · BSD, Tangerang Selatan";
 
   const escapeXmlText = (str: string) =>
     str
@@ -1949,7 +1949,7 @@ app.get("/api/og", (req, res) => {
     .join("\n  ")}
   <line x1="96" y1="470" x2="1104" y2="470" stroke="#6A3FD0" stroke-opacity="0.16" stroke-width="2" />
   <circle cx="110" cy="520" r="8" fill="#6A3FD0" />
-  <text x="130" y="527" fill="#17122B" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700">CHESTAADOTCOM</text>
+  <text x="130" y="527" fill="#17122B" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700">chestaadotcom</text>
   <text x="1104" y="527" text-anchor="end" fill="#5B5675" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="500">www.chestaa.com · BSD, Tangerang Selatan &amp; Jabodetabek</text>
 </svg>`;
 

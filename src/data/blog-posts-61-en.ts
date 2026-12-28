@@ -67,7 +67,7 @@ export const BLOG_POSTS_61_EN_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Workflow diagram of automated price quotes, PDF invoice generation, and payment tracking via WhatsApp',
     beforeIntroSnapshot:
-      'A prospective client requests an official price quote at two in the afternoon, yet your admin only finds time to edit a laptop template and send the PDF the next morning—after the client has already paid a down payment to a faster competitor. Slow document turnaround and scattered payment tracking can be eliminated when you automate quotes and invoices via whatsapp through [business workflow automation services](/en/services/workflow-automation) built for teams operating across [BSD and South Tangerang](/en/areas/bsd).',
+      'A prospective client requests an official price quote at two in the afternoon, yet your admin only finds time to edit a laptop template and send the PDF the next morning—after the client has already paid a down payment to a faster competitor. Slow document turnaround and scattered payment tracking can be eliminated when you automate quotes and invoices via whatsapp through [business workflow automation services](/en/services/workflow-automation) built for teams operating across [BSD and South Tangerang](/en/areas/bsd-city).',
     content: [
       {
         type: 'ul',
@@ -295,7 +295,7 @@ export const BLOG_POSTS_61_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'After isolating that bottleneck during a free 30-minute audit session, the owner deployed a lightweight mobile quote and invoice automation module. Now, when a WhatsApp inquiry arrives, the admin opens a simple mobile web form, selects the catering package, portion count, and delivery area (for example, a total package of Rp4,500,000 with a 50% down payment of Rp2,250,000 as an illustrative figure).',
+        text: 'After isolating that bottleneck during a free 30-minute audit session, the owner deployed a lightweight mobile quote and invoice automation module. Now, when a WhatsApp inquiry arrives, the admin opens a simple mobile web form, selects the catering package, portion count, and delivery area (for example, a total package of nilai terukur with a 50% down payment of nilai terukur as an illustrative figure).',
       },
       {
         type: 'paragraph',
@@ -332,7 +332,7 @@ export const BLOG_POSTS_61_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'You can start quote and invoice automation at chestaadotcom in phases tailored to your budget: starting from a Rp1,200,000 business website with a structured quote-request form to WhatsApp, up to automated PDF invoice generators and custom receivable tracking modules whose starting prices are listed on our Pricing page and finalized after a free 30-minute audit.',
+        text: 'You can start quote and invoice automation at chestaadotcom in phases tailored to your budget: starting from a a tailored starter scope business website with a structured quote-request form to WhatsApp, up to automated PDF invoice generators and custom receivable tracking modules whose starting prices are listed on our Pricing page and finalized after a free 30-minute audit.',
       },
       {
         type: 'paragraph',
@@ -340,7 +340,7 @@ export const BLOG_POSTS_61_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'If your primary bottleneck is that prospects message your WhatsApp with vague questions forcing your admin to ask ten basic intake questions first, you can start with website development from Rp1,200,000. We equip your page with a clear service catalog and an interactive quote-request form that sends structured specifications straight to your admin WhatsApp.',
+        text: 'If your primary bottleneck is that prospects message your WhatsApp with vague questions forcing your admin to ask ten basic intake questions first, you can start with website development from a tailored starter scope. We equip your page with a clear service catalog and an interactive quote-request form that sends structured specifications straight to your admin WhatsApp.',
       },
       {
         type: 'paragraph',
@@ -393,7 +393,7 @@ export const BLOG_POSTS_61_EN_RAW: RawBlogPostInput[] = [
         question:
           'How much does it cost to build quote and invoice automation at chestaadotcom?',
         answer:
-          'Starting prices for workflow automation and custom software are listed transparently on our Pricing page, while website development starts from Rp1,200,000. The final investment is set after a free 30-minute audit session based on your document scope and integrations, with a 50% down payment before work begins and 50% final payment before handover.',
+          'Starting prices for workflow automation and custom software are listed transparently on our Pricing page, while website development is scoped transparently as Tailored to Business Scale. The final investment is set after a free 30-minute audit session based on your document scope and integrations, with a 50% down payment before work begins and 50% final payment before handover.',
       },
       {
         question:

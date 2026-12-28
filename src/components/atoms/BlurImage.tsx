@@ -130,6 +130,22 @@ export default function BlurImage({
     };
   }, [isInView, src]);
 
+  const [ratioW, ratioH] = (aspectRatio || '16/9').split('/').map((n) => Number(n));
+  const safeRatioW = Number.isFinite(ratioW) && ratioW > 0 ? ratioW : 16;
+  const safeRatioH = Number.isFinite(ratioH) && ratioH > 0 ? ratioH : 9;
+  const resolvedWidth =
+    typeof width === 'number'
+      ? width
+      : typeof width === 'string' && /^\d+$/.test(width.trim())
+        ? Number(width.trim())
+        : 1200;
+  const resolvedHeight =
+    typeof height === 'number'
+      ? height
+      : typeof height === 'string' && /^\d+$/.test(height.trim())
+        ? Number(height.trim())
+        : Math.round((resolvedWidth * safeRatioH) / safeRatioW);
+
   // Maintain precise container aspect ratio to prevent CLS (Layout Shift = 0)
   const containerStyle: React.CSSProperties = {
     position: 'relative',
@@ -150,6 +166,9 @@ export default function BlurImage({
         src={placeholderBase64}
         alt=""
         aria-hidden="true"
+        width={resolvedWidth}
+        height={resolvedHeight}
+        decoding="async"
         referrerPolicy="no-referrer"
         className={`absolute inset-0 w-full h-full object-${objectFit} transition-opacity duration-700 ease-out filter blur-lg scale-105 pointer-events-none select-none ${
           isLoaded && !hasError ? 'opacity-0' : 'opacity-100'
@@ -162,6 +181,8 @@ export default function BlurImage({
           {...restProps}
           src={src}
           alt={alt}
+          width={resolvedWidth}
+          height={resolvedHeight}
           referrerPolicy="no-referrer"
           loading={priority ? 'eager' : 'lazy'}
           decoding={priority ? 'sync' : 'async'}

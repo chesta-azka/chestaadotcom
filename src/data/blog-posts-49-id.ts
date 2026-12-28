@@ -8,7 +8,7 @@ export const BLOG_POSTS_49_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'agentic-ai',
     title: 'MCP dan AI Agent WhatsApp: Cara Menghubungkan Agent ke Database dan CRM Bisnis Tanpa Halusinasi',
-    seoTitle: 'MCP & AI Agent WhatsApp ke Database CRM | CHESTAADOTCOM',
+    seoTitle: 'MCP & AI Agent WhatsApp ke Database CRM | chestaadotcom',
     excerpt:
       'Panduan teknis menghubungkan AI agent WhatsApp ke database dan CRM bisnis lewat Model Context Protocol (MCP) agar bebas halusinasi di Tangerang Selatan.',
     metaDescription:
@@ -36,7 +36,7 @@ export const BLOG_POSTS_49_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Banyak pemilik bisnis di Tangerang Selatan kecewa setelah memasang bot WhatsApp pintar yang ternyata mengarang sisa stok barang atau menjanjikan jadwal konsultasi yang sebenarnya sudah penuh di tabel admin. Masalah ini bukan karena model bahasanya kurang canggih, melainkan karena sistem tersebut dipaksa menjawab tanpa jalur akses terstruktur ke catatan operasional yang berubah setiap menit. Sebelum kamu mengembangkan [layanan AI agent WhatsApp](/layanan/ai-agent) untuk melayani pelanggan di [BSD City](/area/bsd-city) dan Jabodetabek, pahami cara menyambungkan agen ke basis data serta CRM menggunakan Model Context Protocol (MCP) yang melengkapi [panduan lengkap cara kerja Agentic AI untuk pemula](/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula).',
+        text: 'Banyak pemilik bisnis di Tangerang Selatan kecewa setelah memasang bot WhatsApp pintar yang ternyata mengarang sisa stok barang atau menjanjikan jadwal konsultasi yang sebenarnya sudah penuh di tabel admin. Masalah ini bukan karena model bahasanya kurang canggih, melainkan karena sistem tersebut dipaksa menjawab tanpa jalur akses terstruktur ke catatan operasional yang berubah setiap menit. Sebelum kamu mengembangkan [layanan AI agent WhatsApp](/id/jasa/ai-agent) untuk melayani pelanggan di [BSD City](/id/area/bsd-city) dan Jabodetabek, pahami cara menyambungkan agen ke basis data serta CRM menggunakan Model Context Protocol (MCP) yang melengkapi [panduan lengkap cara kerja Agentic AI untuk pemula](/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula).',
       },
       {
         type: 'ul',
@@ -44,7 +44,7 @@ export const BLOG_POSTS_49_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Penyebab utama AI agent WhatsApp berhalusinasi soal stok, harga, atau jadwal bukanlah kecerdasan model bahasanya, melainkan ketiadaan jalur baca real-time yang tervalidasi ke basis data operasional bisnis.',
           'Model Context Protocol (MCP) memisahkan logika percakapan AI dari jembatan akses database dan CRM lewat skema input-output ketat, hak akses baca-saja untuk kueri umum, serta jejak audit di setiap tindakan.',
-          'Di CHESTAADOTCOM, perancangan arsitektur AI agent dan integrasi data dimulai dari sesi audit gratis 30 menit dengan skema pembayaran DP 50% dan pelunasan 50% sebelum serah terima, di mana domain serta data tetap 100% milik klien.',
+          'Di chestaadotcom, perancangan arsitektur AI agent dan integrasi data dimulai dari sesi audit gratis 30 menit dengan skema pembayaran DP 50% dan pelunasan 50% sebelum serah terima, di mana domain serta data tetap 100% milik klien.',
         ],
       },
       {
@@ -79,7 +79,7 @@ export const BLOG_POSTS_49_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Sebelum ada standar seperti yang kami jelaskan di [panduan Model Context Protocol (MCP) untuk pemilik bisnis](/blog/mcp-model-context-protocol-untuk-pemilik-bisnis), setiap kali perusahaan ingin menyambungkan asisten percakapan ke tabel pelanggan, tim teknis harus membuat jalur khusus yang terikat erat pada satu merek model AI. Jika suatu hari perusahaan ingin mengganti model bahasa atau menambah koneksi ke sistem kasir baru, seluruh kode penghubung tersebut harus dibongkar ulang.',
+        text: 'Sebelum ada standar seperti yang kami jelaskan di [panduan Model Context Protocol (MCP) untuk pemilik bisnis](/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis), setiap kali perusahaan ingin menyambungkan asisten percakapan ke tabel pelanggan, tim teknis harus membuat jalur khusus yang terikat erat pada satu merek model AI. Jika suatu hari perusahaan ingin mengganti model bahasa atau menambah koneksi ke sistem kasir baru, seluruh kode penghubung tersebut harus dibongkar ulang.',
       },
       {
         type: 'paragraph',
@@ -145,7 +145,7 @@ export const BLOG_POSTS_49_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Dari tabel perbandingan di atas, terlihat bahwa RAG dan MCP bukanlah dua hal yang saling menggantikan, melainkan saling melengkapi. Kamu bisa tetap memakai pencarian dokumen untuk menjawab pertanyaan seputar prosedur persiapan perawatan, sambil mengandalkan fungsi terstruktur sebagaimana dibahas di [cara kerja tool use dan function calling pada AI agent bisnis](/blog/tool-use-function-calling-ai-agent-bisnis) yang dikelola di atas server MCP untuk memeriksa ketersediaan kursi atau stok barang detik itu juga.',
+        text: 'Dari tabel perbandingan di atas, terlihat bahwa RAG dan MCP bukanlah dua hal yang saling menggantikan, melainkan saling melengkapi. Kamu bisa tetap memakai pencarian dokumen untuk menjawab pertanyaan seputar prosedur persiapan perawatan, sambil mengandalkan fungsi terstruktur sebagaimana dibahas di [cara kerja tool use dan function calling pada AI agent bisnis](/id/blog/tool-use-function-calling-ai-agent-bisnis) yang dikelola di atas server MCP untuk memeriksa ketersediaan kursi atau stok barang detik itu juga.',
       },
       {
         type: 'h2',
@@ -211,7 +211,7 @@ export const BLOG_POSTS_49_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kami pernah mengerjakan proyek nyata berupa sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, serta sistem operasional untuk sebuah gudang logistik. Dari pengalaman membangun sistem operasional tersebut, kami melihat bahwa kerapian struktur tabel di belakang layar adalah fondasi mutlak sebelum sebuah bisnis memasang asisten otomatis di ruang chat.',
+        text: 'Di chestaadotcom, kami pernah mengerjakan proyek nyata berupa sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, serta sistem operasional untuk sebuah gudang logistik. Dari pengalaman membangun sistem operasional tersebut, kami melihat bahwa kerapian struktur tabel di belakang layar adalah fondasi mutlak sebelum sebuah bisnis memasang asisten otomatis di ruang chat.',
       },
       {
         type: 'paragraph',
@@ -219,7 +219,7 @@ export const BLOG_POSTS_49_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Masalah penumpukan chat serupa juga kerap kami petakan dalam [studi kasus rancangan alur WhatsApp concierge klinik](/studi-kasus/wa-concierge-klinik). Ketika arsitekturnya diperbaiki menggunakan server MCP, asisten WhatsApp klinik di BSD tersebut tidak lagi menebak jadwal dari teks brosur, melainkan memanggil fungsi `lookup_jadwal_dokter` yang membaca tabel reservasi secara langsung dengan akses baca-saja.',
+        text: 'Masalah penumpukan chat serupa juga kerap kami petakan dalam [studi kasus rancangan alur WhatsApp concierge klinik](/id/studi-kasus/wa-concierge-klinik). Ketika arsitekturnya diperbaiki menggunakan server MCP, asisten WhatsApp klinik di BSD tersebut tidak lagi menebak jadwal dari teks brosur, melainkan memanggil fungsi `lookup_jadwal_dokter` yang membaca tabel reservasi secara langsung dengan akses baca-saja.',
       },
       {
         type: 'paragraph',
@@ -276,11 +276,11 @@ export const BLOG_POSTS_49_ID_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'bagaimana-tahapan-implementasi-kepemilikan-akses-dan-cara-memulai-proyek-ai-agent-di-chestaadotcom',
-        text: 'Bagaimana tahapan implementasi, kepemilikan akses, dan cara memulai proyek AI agent di CHESTAADOTCOM?',
+        text: 'Bagaimana tahapan implementasi, kepemilikan akses, dan cara memulai proyek AI agent di chestaadotcom?',
       },
       {
         type: 'paragraph',
-        text: 'Tahapan implementasi AI agent WhatsApp di CHESTAADOTCOM dimulai dari sesi audit alur kerja gratis selama 30 menit untuk memetakan tabel data dan batas wewenang fungsi yang dibutuhkan bisnis. Seluruh pengerjaan menggunakan skema DP 50 persen di awal serta pelunasan 50 persen sebelum serah terima, dengan domain, server, dan data tetap milik klien sepenuhnya.',
+        text: 'Tahapan implementasi AI agent WhatsApp di chestaadotcom dimulai dari sesi audit alur kerja gratis selama 30 menit untuk memetakan tabel data dan batas wewenang fungsi yang dibutuhkan bisnis. Seluruh pengerjaan menggunakan skema DP 50 persen di awal serta pelunasan 50 persen sebelum serah terima, dengan domain, server, dan data tetap milik klien sepenuhnya.',
       },
       {
         type: 'h3',
@@ -289,7 +289,7 @@ export const BLOG_POSTS_49_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) bersama Zeeshan (yang menangani operasional dan client success) selalu memulai dari pemetaan alur kerja nyata timmu. Untuk pembuatan website dan landing page, harga kami mulai dari Rp1.200.000, sedangkan layanan AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" di halaman Harga yang angka finalnya dikunci setelah sesi audit gratis 30 menit; kami tidak memberikan diskon di depan, sehingga bila anggaran klien lebih terbatas, yang kami sesuaikan adalah ruang lingkup fiturnya agar keamanan dan kualitas inti tetap terjaga.',
+        text: 'Di chestaadotcom, Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) bersama Zeeshan (yang menangani operasional dan client success) selalu memulai dari pemetaan alur kerja nyata timmu. Untuk pembuatan website dan landing page, harga kami sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" di halaman Harga yang angka finalnya dikunci setelah sesi audit gratis 30 menit; kami tidak memberikan diskon di depan, sehingga bila anggaran klien lebih terbatas, yang kami sesuaikan adalah ruang lingkup fiturnya agar keamanan dan kualitas inti tetap terjaga.',
       },
       {
         type: 'h3',
@@ -305,14 +305,14 @@ export const BLOG_POSTS_49_ID_RAW: RawBlogPostInput[] = [
       'Menghubungkan AI agent WhatsApp ke basis data dan CRM bisnis melalui Model Context Protocol (MCP) adalah cara paling tertib untuk menghentikan masalah bot yang mengarang stok, jadwal, atau harga di depan pelanggan.',
       'Langkah pertama yang bisa langsung kamu lakukan hari ini tanpa mengeluarkan uang sepeser pun adalah membuka riwayat WhatsApp adminmu, lalu mencatat 10 pertanyaan pelanggan yang paling sering membuat staf harus membuka tabel stok atau jadwal sebelum membalas.',
       'Tandai dari 10 pertanyaan tersebut mana yang hanya membutuhkan izin baca data (read-only) dan mana yang membutuhkan izin pencatatan prospek baru ke tabel antrean.',
-      'Setelah daftar singkat itu siap, kamu bisa menjadwalkan sesi audit gratis 30 menit bersama tim CHESTAADOTCOM untuk memetakan rancangan fungsi MCP yang paling pas dengan anggaran dan alur kerja bisnismu.',
+      'Setelah daftar singkat itu siap, kamu bisa menjadwalkan sesi audit gratis 30 menit bersama tim chestaadotcom untuk memetakan rancangan fungsi MCP yang paling pas dengan anggaran dan alur kerja bisnismu.',
     ],
     serviceLink: {
       slug: 'ai-agent',
       title: 'Jasa Pembuatan AI Agent WhatsApp Terhubung ke Database & CRM Bisnis',
       description:
         'Bangun AI agent WhatsApp yang terhubung aman ke tabel stok, jadwal, dan CRM bisnis melalui arsitektur Model Context Protocol (MCP) dengan kepemilikan penuh klien.',
-      href: '/layanan/ai-agent',
+      href: '/id/jasa/ai-agent',
       label: 'Pelajari Layanan AI Agent',
     },
     faq: [
@@ -337,7 +337,7 @@ export const BLOG_POSTS_49_ID_RAW: RawBlogPostInput[] = [
           'Server MCP yang dirancang dengan benar memiliki batas waktu tunggu (timeout) dan status kesalahan eksplisit. Jika basis data tidak merespons tepat waktu, AI agent tidak akan menebak jawaban, melainkan memberi tahu pelanggan secara sopan dan langsung mengalihkan percakapan ke admin manusia.',
       },
       {
-        question: 'Bagaimana skema pembayaran dan kepemilikan data jika membangun AI agent WhatsApp di CHESTAADOTCOM?',
+        question: 'Bagaimana skema pembayaran dan kepemilikan data jika membangun AI agent WhatsApp di chestaadotcom?',
         answer:
           'Kami menerapkan skema pembayaran DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover). Seluruh domain dan hosting didaftarkan atas nama klien, serta seluruh data percakapan maupun database CRM tetap menjadi milik klien sepenuhnya.',
       },

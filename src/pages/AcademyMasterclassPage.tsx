@@ -253,7 +253,7 @@ export default function AcademyMasterclassPage() {
             {sidebarOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
           
-          <Link to="/" className="flex items-center gap-2 group">
+          <Link to="/id" className="flex items-center gap-2 group">
              <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-slate-900 text-white flex items-center justify-center shadow-md group-hover:bg-purple-900 transition-colors">
                <span className="font-display font-bold text-sm sm:text-base tracking-tighter">Ai</span>
              </div>
@@ -261,11 +261,11 @@ export default function AcademyMasterclassPage() {
           
           <div className="w-px h-6 bg-slate-200 mx-1"></div>
 
-          <Link to="/academy" className="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full hover:bg-slate-100 transition-colors text-slate-600 font-medium text-sm">
+          <Link to="/id/academy" className="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full hover:bg-slate-100 transition-colors text-slate-600 font-medium text-sm">
             <ArrowLeft size={16} />
             Keluar Kelas
           </Link>
-          <Link to="/academy" className="sm:hidden flex items-center justify-center w-8 h-8 rounded-full hover:bg-slate-100 transition-colors text-slate-600">
+          <Link to="/id/academy" className="sm:hidden flex items-center justify-center w-8 h-8 rounded-full hover:bg-slate-100 transition-colors text-slate-600">
             <ArrowLeft size={18} />
           </Link>
 
@@ -383,11 +383,12 @@ export default function AcademyMasterclassPage() {
         <main id="academy-content-area" className="flex-1 h-full overflow-y-auto bg-white custom-scrollbar scroll-smooth">
 
       <SEOMetadata 
-        title={`${courseTitle} | CHESTAADOTCOM`}
+        title={`${courseTitle} | chestaadotcom`}
         description={courseData?.desc || "Ikuti masterclass intensif di BSD City & Cisauk untuk menguasai pengembangan aplikasi web modern dengan Agentic AI dan Next.js."}
         path={`/academy/${slug || courseData.slug}`}
         breadcrumbs={[{ name: 'Home', item: '/' }, { name: 'Academy', item: '/academy' }, { name: courseTitle, item: `/academy/${slug || courseData.slug}` }]}
         schemaString={JSON.stringify(generateCourseSchema(courseTitle, courseData?.desc || 'Kelas intensif AI dan Web Dev', `https://www.chestaa.com/academy/${slug || courseData.slug}`))}
+        noindex
       />
   
           {/* Breadcrumb Navigation */}
@@ -399,11 +400,11 @@ export default function AcademyMasterclassPage() {
               className="flex flex-wrap items-center gap-2 px-3.5 py-1.5 bg-purple-50 border border-purple-100 rounded-full w-max font-sans text-xs"
               aria-label="Breadcrumb"
             >
-              <Link to="/" className="text-slate-600 hover:text-purple-900 transition-colors flex items-center gap-1 font-medium shrink-0">
+              <Link to="/id" className="text-slate-600 hover:text-purple-900 transition-colors flex items-center gap-1 font-medium shrink-0">
                 <Home className="w-3.5 h-3.5" /> Beranda
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-slate-300 shrink-0" />
-              <Link to="/academy" className="text-slate-600 hover:text-purple-900 transition-colors font-medium shrink-0">
+              <Link to="/id/academy" className="text-slate-600 hover:text-purple-900 transition-colors font-medium shrink-0">
                 Academy & Docs
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-slate-300 shrink-0" />
@@ -535,7 +536,7 @@ export default function AcademyMasterclassPage() {
                 {ACADEMY_DATA.filter(mod => mod.slug !== courseData?.slug).slice(0, 2).map((mod) => (
                   <Link key={mod.slug} to={`/academy/${mod.slug}`} className="group flex flex-col bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl hover:border-purple-200 transition-all">
                     <div className="h-48 bg-slate-100 relative overflow-hidden">
-                      <img src={"https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=800"} alt={mod.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                      <img src={"https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=800"} alt={mod.title} width={800} height={450} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                     </div>
                     <div className="p-6">
                       <h3 className="font-display font-bold text-xl text-slate-900 mb-2 group-hover:text-purple-700 transition-colors line-clamp-2">{mod.title}</h3>

@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SINGLE SOURCE OF TRUTH: data/services — CHESTAADOTCOM
+ * SINGLE SOURCE OF TRUTH: data/services — chestaadotcom
  * ============================================================================
  * Bilingual (Indonesian /id and English /en) service dataset.
  * Routes:
@@ -258,7 +258,7 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     h1: 'Jasa pembuatan website dan landing page untuk bisnis di Tangerang Selatan',
     sub: 'Website yang cepat dibuka, jelas menawarkan apa, dan siap dipasangi iklan. Dibuat supaya pengunjung benar-benar menghubungi kamu, bukan sekadar melihat.',
     ringkasanSingkat:
-      'Pembuatan website di CHESTAADOTCOM mencakup landing page, company profile, dan web custom untuk bisnis di Tangerang Selatan dan Jabodetabek. Setiap halaman dibuat berkecepatan tinggi (<2 detik), nyaman dibaca di HP, dan punya satu tujuan konversi jelas, misalnya booking atau konsultasi WhatsApp. Solusi terukur sesuai skala bisnis dan ruang lingkup setelah audit gratis.',
+      'Jasa pembuatan website B2B chestaadotcom berfokus pada arsitektur statis dan server-side dengan kecepatan muat <2 detik di ponsel, seperti terbukti pada studi kasus publik Rumah Tropis. Setiap situs dibekali struktur Schema.org bersih agar mudah dikutip mesin AI, terhubung langsung ke WhatsApp resmi, serta diserahkan 100% atas nama klien melalui Audit Gratis 30 Menit.',
     cocokKalau: [
       'Sudah memasang iklan tapi pengunjung langsung pergi.',
       'Belum punya website, atau websitemu lambat dan susah dibuka di HP.',
@@ -416,38 +416,38 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
       {
         question: 'Bagaimana skema estimasi biaya pembuatan website?',
         answer:
-          'Setiap proyek dihitung secara terukur sesuai skala bisnis, baik untuk landing page fokus konversi, company profile korporat, maupun website dengan fitur khusus. Estimasi final disampaikan secara transparan setelah audit gratis 30 menit.',
+          'Setiap proyek website dihitung secara terukur sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), baik untuk landing page fokus konversi, company profile korporat, maupun situs berfitur khusus. Estimasi final dan termin DP 50%/50% disampaikan tertulis setelah Audit Gratis 30 Menit tanpa biaya tersembunyi.',
       },
       {
         question: 'Berapa lama pengerjaannya?',
         answer:
-          'Landing page sederhana biasanya selesai dalam hitungan hari. Website dengan banyak halaman atau fitur butuh hitungan minggu. Estimasi pastinya kami beri setelah audit.',
+          'Landing page fokus konversi umumnya selesai dalam beberapa hari kerja setelah materi dan struktur disepakati, sedangkan website perusahaan multi-halaman atau integrasi sistem khusus memerlukan beberapa minggu. Jadwal tahap demi tahap hingga serah terima dikunci secara tertulis di dalam proposal setelah sesi audit.',
       },
       {
         question: 'Apakah website bisa muncul di Google?',
         answer:
-          'Kami menyiapkan dasar SEO: judul dan deskripsi tiap halaman, struktur heading, sitemap, dan data terstruktur. Peringkat tetap bergantung pada persaingan dan waktu, jadi tidak ada yang bisa menjanjikan posisi tertentu.',
+          'Kami membangun fondasi SEO teknis dan AEO meliputi waktu muat di bawah 2 detik di ponsel, metadata unik, struktur heading semantik, sitemap XML, dan Schema.org JSON-LD. Posisi peringkat tetap bergantung pada persaingan pasar sehingga kami menjamin standar teknis tanpa menjanjikan peringkat instan.',
       },
       {
         question: 'Domain dan hosting atas nama siapa?',
         answer:
-          'Atas namamu. Kamu pemilik domain dan hostingnya, jadi tidak terkunci pada kami.',
+          'Seluruh domain, akun cloud hosting, repositori kode sumber, dan data website didaftarkan langsung atas nama perusahaan Anda sebagai pemilik sah. Dengan pendekatan 100% kepemilikan aset ini, bisnis Anda memegang kendali penuh infrastruktur digital tanpa ketergantungan vendor maupun biaya sewa per pengguna.',
       },
       {
         question: 'Setelah rilis, siapa yang merawat?',
         answer:
-          'Kamu bisa memakai paket rawat bulanan dari kami atau memegangnya sendiri. Kita tentukan di awal.',
+          'Setelah peluncuran dan masa dukungan perbaikan awal berakhir, perusahaan Anda bebas memilih paket pemeliharaan berkala bersama chestaadotcom atau mengelola website secara mandiri dengan tim internal. Seluruh kode disusun rapi serta terdokumentasi agar tim mana pun dapat meneruskannya dengan aman.',
       },
     ],
     hasAreaPages: true,
-    updatedAt: '2026-03-20',
+    updatedAt: '2026-12-24',
     title: 'Pembuatan website dan landing page',
     shortTitle: 'Pembuatan Website',
     tagline: 'Pembuatan website dan landing page',
     shortPromise:
       'Infrastruktur website berkecepatan tinggi (<2 detik) yang menjaga efisiensi iklan dan meningkatkan kepercayaan calon klien B2B.',
     summary:
-      'Pembuatan website di CHESTAADOTCOM mencakup landing page, company profile, dan web custom untuk bisnis di Tangerang Selatan dan Jabodetabek. Setiap halaman dibuat berkecepatan tinggi (<2 detik), nyaman dibaca di HP, dan punya satu tujuan konversi jelas, misalnya booking atau konsultasi WhatsApp. Solusi terukur sesuai skala bisnis.',
+      'Pembuatan website di chestaadotcom mencakup landing page, company profile, dan web custom untuk bisnis di Tangerang Selatan dan Jabodetabek. Setiap halaman dibuat berkecepatan tinggi (<2 detik), nyaman dibaca di HP, dan punya satu tujuan konversi jelas, misalnya booking atau konsultasi WhatsApp. Solusi terukur sesuai skala bisnis.',
     bentoSpan: 'large',
     timeline: 'Hitungan hari (landing page sederhana)',
     bestForSummary: 'Landing page iklan, company profile, dan web custom bisnis',
@@ -522,12 +522,12 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     relatedPostSlugs: [
       'kenapa-landing-page-lambat-bikin-iklan-boncos',
       'berapa-biaya-bikin-website-bisnis-panduan-harga',
-      'checklist-landing-page-konversi-tinggi-umkm-b2b',
+      'checklist-landing-page-konversi-tinggi-bisnis-jasa',
     ],
     seo: {
-      title: 'Jasa Pembuatan Website Bisnis & B2B di Tangsel | CHESTAADOTCOM',
+      title: 'Jasa Website B2B Cepat (<2 Detik) Tangsel | chestaadotcom',
       description:
-        'Infrastruktur website dan landing page berkecepatan tinggi (<2 detik) untuk bisnis di BSD, Pamulang, dan Tangerang Selatan. Solusi terukur sesuai skala bisnis.',
+        'Arsitektur website B2B berkecepatan <2 detik mobile (terbukti pada Rumah Tropis), siap Schema.org & GEO/AEO, 100% kepemilikan aset. Klaim Audit Gratis 30 Menit.',
     },
     imageKey: 'serviceWebLandingPage',
   },
@@ -541,7 +541,7 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     h1: 'Jasa AI agent untuk bisnis: balas WhatsApp, booking, dan follow-up berjalan sendiri',
     sub: 'AI agent membaca maksud pelanggan, memakai tool seperti kalender dan database, lalu mengerjakan tugasnya sampai selesai. Kalau perlu manusia, agent menyerahkannya ke timmu beserta ringkasan.',
     ringkasanSingkat:
-      'AI agent adalah sistem yang memahami pesan pelanggan, memakai tool seperti kalender, database, atau CRM, lalu menyelesaikan tugas, misalnya membuat booking atau mengirim follow-up. CHESTAADOTCOM membangun AI agent untuk bisnis di Tangerang Selatan dan Jabodetabek, lengkap dengan batas tindakan dan serah ke manusia. Biaya dihitung setelah audit gratis.',
+      'chestaadotcom membangun AI Agent WhatsApp resmi dan Internal AI untuk perusahaan B2B di Tangerang Selatan dan Jabodetabek. Sistem dilengkapi batas tindakan deterministik (guardrails), persetujuan human-in-the-loop, ekstraksi dokumen, serta 100% kepemilikan kode tanpa biaya per-user. Mulai dengan Audit Gratis 30 Menit bersama Co-Founder untuk memetakan alur kerja, integrasi CRM, dan termin DP 50%/50%.',
     cocokKalau: [
       'Menjawab pertanyaan yang sama berulang kali setiap hari.',
       'Punya pesan masuk malam hari yang baru terbalas besok pagi.',
@@ -726,38 +726,38 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
       {
         question: 'Apa bedanya chatbot dan AI agent?',
         answer:
-          'Chatbot menjawab dari daftar jawaban yang sudah disiapkan. AI agent memahami konteks, memakai tool seperti kalender atau database, lalu mengerjakan tugasnya sampai selesai.',
+          'Chatbot standar hanya membalas dari skrip statis dan sering buntu di luar kata kunci. AI agent operasional membaca maksud pesan, mengakses SOP perusahaan yang terisolasi, memanggil tool seperti kalender atau CRM, serta menyelesaikan alur kerja lengkap dengan serah terima ke staf manusia.',
       },
       {
         question: 'Berapa biaya membuat AI agent?',
         answer:
-          'Dihitung setelah audit gratis, karena bergantung pada jumlah tool, aturan, dan volume pesan. Kamu menerima angkanya sebelum membayar apa pun.',
+          'Investasi pembangunan AI agent dihitung menggunakan pendekatan Solusi Terukur Sesuai Skala Bisnis setelah Audit Gratis 30 Menit. Penentuannya mencakup jumlah integrasi tool, aturan guardrails bisnis, dan volume pesan, dengan termin DP 50% plus pelunasan 50% tanpa biaya per-user meski tim Anda bertumbuh.',
       },
       {
         question: 'Bagaimana kalau agent salah menjawab?',
         answer:
-          'Agent punya batas tindakan dan aturan serah ke manusia. Kasus sensitif diteruskan ke stafmu, dan semua percakapan tercatat supaya bisa diperiksa dan diperbaiki.',
+          'Setiap AI agent dilengkapi guardrails deterministik serta mekanisme human-in-the-loop (HITL). Apabila muncul pertanyaan sensitif, keluhan pelanggan, atau nominal di luar SOP perusahaan, agent langsung menghentikan tindakan otomatis dan meneruskan ringkasan percakapan beserta log lengkap kepada staf berwenang untuk verifikasi.',
       },
       {
         question: 'Apakah data pelanggan saya aman?',
         answer:
-          'Data tetap milikmu. Kami hanya mengakses yang diperlukan untuk membangun dan merawat sistem, dan aksesnya dicabut saat proyek atau kontrak rawat berakhir.',
+          'Seluruh data pelanggan, SOP internal, dan riwayat percakapan tetap menjadi hak milik penuh perusahaan Anda sesuai prinsip UU PDP. Tim chestaadotcom menerapkan prinsip akses seminimal mungkin selama masa integrasi dan mencabut seluruh kredensial akses teknis setelah sistem resmi diserahterimakan.',
       },
       {
         question: 'Apakah bisa lewat WhatsApp?',
         answer:
-          'Bisa. Agent berjalan lewat WhatsApp Business Platform resmi dari Meta, yang punya ketentuan akun dan nomor sendiri. Kami jelaskan opsinya dan membantu pendaftaran saat audit.',
+          'Ya, AI agent beroperasi melalui WhatsApp Business Platform resmi dari Meta yang memastikan keamanan nomor perusahaan dan kepatuhan aturan pesan bisnis. Selama Audit Gratis 30 Menit, kami menjelaskan persyaratan registrasi nomor, memilih alur konversi terbaik, serta mendampingi integrasi hingga siap digunakan.',
       },
     ],
     hasAreaPages: true,
-    updatedAt: '2026-03-20',
+    updatedAt: '2026-12-24',
     title: 'AI agent',
     shortTitle: 'AI Agent',
     tagline: 'AI agent',
     shortPromise:
       'AI agent membaca maksud pelanggan, memakai tool seperti kalender dan database, lalu mengerjakan tugasnya sampai selesai.',
     summary:
-      'AI agent adalah sistem yang memahami pesan pelanggan, memakai tool seperti kalender, database, atau CRM, lalu menyelesaikan tugas, misalnya membuat booking atau mengirim follow-up. CHESTAADOTCOM membangun AI agent untuk bisnis di Tangerang Selatan dan Jabodetabek, lengkap dengan batas tindakan dan serah ke manusia. Biaya dihitung setelah audit gratis.',
+      'AI agent adalah sistem yang memahami pesan pelanggan, memakai tool seperti kalender, database, atau CRM, lalu menyelesaikan tugas, misalnya membuat booking atau mengirim follow-up. chestaadotcom membangun AI agent untuk bisnis di Tangerang Selatan dan Jabodetabek, lengkap dengan batas tindakan dan serah ke manusia. Biaya dihitung setelah audit gratis.',
     bentoSpan: 'large',
     timeline: 'Hitungan minggu (estimasi pasti setelah audit)',
     bestForSummary: 'Balas WhatsApp, booking kalender, pencatatan CRM, dan follow-up',
@@ -834,13 +834,13 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     relatedCaseSlugs: ['wa-concierge-klinik', 'pemroses-dokumen'],
     relatedPostSlugs: [
       'otomasi-whatsapp-ai-klinik-fnb-alur-kerja',
-      'Apa-Bedanya-AI-Agent-dan-Chatbot-Biasa-untuk-Operasional-Bisnis',
-      'Mengenal-Model-Context-Protocol-MCP-Cara-AI-Terkoneksi-ke-Data-Bisnis',
+      'ai-agent-vs-chatbot-perbedaan-untuk-bisnis',
+      'mcp-model-context-protocol-untuk-pemilik-bisnis',
     ],
     seo: {
-      title: 'Jasa AI Agent untuk Bisnis di Tangsel | CHESTAADOTCOM',
+      title: 'Jasa Internal AI & Agent WhatsApp B2B | chestaadotcom',
       description:
-        'AI agent untuk bisnis di BSD, Pamulang, dan Tangerang Selatan: balas WhatsApp, booking, dan follow-up berjalan sendiri. Biaya dihitung setelah audit gratis.',
+        'Jasa AI Agent WhatsApp & Internal AI dengan guardrails, human-in-the-loop, dan ekstraksi SOP. Tanpa biaya per-user, 100% hak milik klien. Audit gratis 30 menit.',
     },
     imageKey: 'serviceAiAgent',
   },
@@ -854,7 +854,7 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     h1: 'Jasa pembuatan software custom: aplikasi web, dashboard, dan sistem operasional',
     sub: 'Sistem yang mengikuti cara kerjamu, bukan sebaliknya. Dari dashboard laporan sampai aplikasi operasional untuk timmu.',
     ringkasanSingkat:
-      'Software custom dari CHESTAADOTCOM mencakup aplikasi web, dashboard, dan sistem operasional untuk bisnis di Tangerang Selatan dan Jabodetabek. Dibangun mengikuti alur kerja yang sudah berjalan di timmu, dimulai dari versi kecil yang bisa dipakai cepat lalu dikembangkan bertahap. Biaya dihitung setelah audit gratis.',
+      'chestaadotcom merancang software custom berbasis web dan kontrol akses RBAC untuk menggantikan spreadsheet berisiko salah ketik tanpa biaya langganan per-user. Berbekal pengalaman tiga proyek nyata (klien dirahasiakan) pada Brand Minuman, Gudang Logistik, dan Pondok Pesantren, seluruh kode sumber diserahkan 100% dengan termin DP 50% plus pelunasan 50% sebelum serah terima.',
     cocokKalau: [
       'Memakai spreadsheet yang makin berat dan sering salah.',
       'Punya beberapa aplikasi yang tidak saling terhubung.',
@@ -975,38 +975,38 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
       {
         question: 'Kapan saya perlu software custom, bukan aplikasi jadi?',
         answer:
-          'Pilih aplikasi jadi kalau alurmu standar dan kamu nyaman menyesuaikan cara kerja. Pilih custom kalau alurmu khas, datamu perlu terhubung antar sistem, atau biaya langganan per pengguna mulai membengkak.',
+          'Pilih aplikasi jadi apabila alur operasional perusahaan Anda masih standar. Software custom diperlukan saat aturan kerja Anda spesifik, data gudang atau keuangan harus terhubung antar divisi dengan kontrol akses RBAC, atau ketika biaya langganan SaaS per pengguna semakin membebani pertumbuhan tim.',
       },
       {
         question: 'Berapa biayanya?',
         answer:
-          'Dihitung setelah audit gratis, sesuai jumlah peran, fitur, dan integrasi. Kamu menerima angkanya sebelum membayar apa pun.',
+          'Biaya pembangunan software custom diterapkan melalui skema Solusi Terukur Sesuai Skala Bisnis setelah Audit Gratis 30 Menit. Nilainya menyesuaikan jumlah peran pengguna, modul operasional, integrasi API, dan laporan yang dibutuhkan, dengan pembayaran DP 50% plus pelunasan 50% sebelum serah terima.',
       },
       {
         question: 'Apakah bisa dibangun bertahap?',
         answer:
-          'Bisa, dan itu cara yang kami sarankan. Versi pertama berisi fitur yang paling berguna, lalu ditambah setelah dipakai.',
+          'Bisa, dan pendekatan bertahap merupakan standar rekayasa yang selalu kami rekomendasikan. Versi fase pertama memprioritaskan modul paling mendesak agar staf lapangan segera merasakan efisiensi nyata, lalu fitur tambahan dikembangkan bertahap berdasarkan hasil pemakaian langsung tanpa mengganggu operasional harian perusahaan.',
       },
       {
         question: 'Bagaimana dengan kepemilikan kode dan data?',
         answer:
-          'Data bisnismu tetap milikmu. Kepemilikan kode kita sepakati tertulis di awal proyek.',
+          'Seluruh data operasional perusahaan, repositori kode sumber, domain, dan infrastruktur database menjadi 100% milik perusahaan Anda sesuai perjanjian tertulis sejak awal proyek. Tidak ada skema kunci vendor maupun tagihan sewa lisensi per akun meski seluruh karyawan mengakses sistem tersebut.',
       },
       {
         question: 'Siapa yang merawat setelah rilis?',
         answer:
-          'Kamu bisa memakai paket rawat dari kami atau menyerahkannya ke tim lain, karena kodenya didokumentasikan. Kita tentukan di awal.',
+          'Setelah sistem rilis dan melewati masa dukungan perbaikan awal, perusahaan Anda dapat memilih kontrak pemeliharaan berkala bersama tim kami atau menyerahkannya kepada tim IT internal. Karena kode sumber ditulis modular dengan dokumentasi arsitektur jelas, peralihan pengelolaan berlangsung lancar tanpa hambatan.',
       },
     ],
     hasAreaPages: false,
-    updatedAt: '2026-03-20',
+    updatedAt: '2026-12-24',
     title: 'Software custom',
     shortTitle: 'Software Custom',
     tagline: 'Software custom',
     shortPromise:
       'Sistem yang mengikuti cara kerjamu, bukan sebaliknya. Dari dashboard laporan sampai aplikasi operasional untuk timmu.',
     summary:
-      'Software custom dari CHESTAADOTCOM mencakup aplikasi web, dashboard, dan sistem operasional untuk bisnis di Tangerang Selatan dan Jabodetabek. Dibangun mengikuti alur kerja yang sudah berjalan di timmu, dimulai dari versi kecil yang bisa dipakai cepat lalu dikembangkan bertahap. Biaya dihitung setelah audit gratis.',
+      'Software custom dari chestaadotcom mencakup aplikasi web, dashboard, dan sistem operasional untuk bisnis di Tangerang Selatan dan Jabodetabek. Dibangun mengikuti alur kerja yang sudah berjalan di timmu, dimulai dari versi kecil yang bisa dipakai cepat lalu dikembangkan bertahap. Biaya dihitung setelah audit gratis.',
     bentoSpan: 'small',
     timeline: 'Hitungan minggu (estimasi pasti setelah audit)',
     bestForSummary: 'Aplikasi web, dashboard laporan, dan sistem operasional',
@@ -1080,12 +1080,12 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     relatedCaseSlugs: ['dashboard-kafe', 'pemroses-dokumen'],
     relatedPostSlugs: [
       'berapa-biaya-bikin-website-bisnis-panduan-harga',
-      'Vibe-Coding-untuk-Bisnis-Kapan-Pakai-AI-dan-Kapan-Harus-Rekayasa-Software-Asli',
+      'vibe-coding-untuk-bisnis-kapan-cukup-kapan-berbahaya',
     ],
     seo: {
-      title: 'Jasa Software Custom dan Dashboard di Tangsel | CHESTAADOTCOM',
+      title: 'Jasa Software Custom & RBAC B2B Tangsel | chestaadotcom',
       description:
-        'Aplikasi web, dashboard, dan sistem operasional sesuai alur kerja bisnismu. Melayani Tangerang Selatan, BSD, dan Jabodetabek. Mulai dari audit gratis.',
+        'Software custom web, dashboard RBAC & sistem gudang tanpa biaya langganan per-user. Teruji di proyek NDA logistik, F&B & pesantren. Audit Gratis 30 Menit.',
     },
     imageKey: 'serviceSoftwareCustom',
   },
@@ -1099,7 +1099,7 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     h1: 'Jasa otomasi workflow bisnis: sambungkan WhatsApp, Sheets, kalender, dan invoice',
     sub: 'Pekerjaan berulang yang selama ini disalin manual antar aplikasi jadi berjalan otomatis, lengkap dengan notifikasi kalau ada yang gagal.',
     ringkasanSingkat:
-      'Otomasi workflow adalah menyambungkan aplikasi yang sudah kamu pakai, seperti WhatsApp, Google Sheets, kalender, dan invoice, supaya tugas berulang berjalan sendiri. CHESTAADOTCOM membangun otomasi untuk bisnis di Tangerang Selatan dan Jabodetabek, lengkap dengan log dan notifikasi kegagalan. Biaya dihitung setelah audit gratis.',
+      'Jasa otomasi workflow B2B chestaadotcom menyambungkan WhatsApp Business, Google Sheets, kalender, dan invoice agar pekerjaan berulang berjalan otomatis tanpa salin-tempel manual, lengkap dengan audit log dan notifikasi gagal. Dibangun dengan skema Solusi Terukur Sesuai Skala Bisnis, tanpa biaya per pengguna, termin DP 50%/50%, 100% kepemilikan aset, dan Audit Gratis 30 Menit.',
     cocokKalau: [
       'Memasukkan data yang sama ke dua atau tiga tempat.',
       'Menyusun laporan mingguan secara manual.',
@@ -1210,7 +1210,7 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     prinsipTeknis:
       'Setiap alur punya penanganan kegagalan dan notifikasi, jadi masalah ketahuan sebelum pelanggan yang menemukannya. Akses ke tiap aplikasi dibatasi seperlunya. Alur didokumentasikan supaya tidak bergantung pada satu orang.',
     hargaDanScope:
-      'Dihitung setelah audit gratis, sesuai jumlah alur, jumlah tool yang dihubungkan, dan volume data. Langganan aplikasi pihak ketiga dibayar langsung oleh kamu sesuai paket penyedianya; biaya bangun dan rawat otomasi dari kami.',
+      'Dihitung secara terukur sesuai skala bisnis setelah Audit Gratis 30 Menit bersama Chesta Azka dan Zeeshan, berdasarkan jumlah alur integrasi, aplikasi yang dihubungkan, dan volume pemrosesan data. Pembayaran mengikuti termin DP 50% di awal dan pelunasan 50% sebelum serah terima, tanpa biaya per pengguna dan 100% kepemilikan alur milik perusahaan Anda.',
     siapkanSebelumAudit: [
       'Daftar tugas berulang dan seberapa sering terjadi',
       'Aplikasi yang dipakai di tiap langkah',
@@ -1221,38 +1221,38 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
       {
         question: 'Apa bedanya otomasi workflow dan AI agent?',
         answer:
-          'Otomasi menjalankan langkah yang aturannya tetap, misalnya "jika ada pesanan baru, catat ke Sheets". AI agent dipakai kalau tugasnya butuh memahami pesan dan mengambil keputusan.',
+          'Otomasi workflow menjalankan urutan tugas beraturan deterministik, seperti menyalin pesanan masuk ke Google Sheets atau mengirim invoice tepat waktu. Sebaliknya, AI agent digunakan saat proses butuh memahami bahasa alami pesan pelanggan, membaca dokumen bebas, serta mengambil keputusan bertahap dengan pengawasan human-in-the-loop.',
       },
       {
         question: 'Aplikasi apa saja yang bisa dihubungkan?',
         answer:
-          'Selama aplikasinya punya API atau integrasi resmi. Kami periksa saat audit.',
+          'Hampir seluruh perangkat lunak modern yang menyediakan API resmi, webhook, atau konektor terstandar dapat kami hubungkan, mulai dari WhatsApp Business, Google Sheets, kalender, software akuntansi, hingga sistem CRM internal. Kelayakan dan batas integrasinya selalu kami periksa tuntas saat Audit Gratis 30 Menit.',
       },
       {
         question: 'Bagaimana kalau satu langkah gagal?',
         answer:
-          'Alur dirancang dengan notifikasi kegagalan dan log, jadi masalahnya ketahuan dan prosesnya bisa diulang.',
+          'Setiap alur otomasi dirancang dengan mekanisme retry terukur, log eksekusi yang mudah diaudit, serta notifikasi kegagalan seketika ke penanggung jawab tim Anda. Dengan sistem monitoring ini, kendala integrasi pihak ketiga langsung terdeteksi lebih cepat sebelum memengaruhi pelayanan pelanggan maupun pencatatan keuangan.',
       },
       {
         question: 'Apakah ada biaya bulanan?',
         answer:
-          'Langganan aplikasi pihak ketiga dibayar langsung olehmu sesuai paket penyedia. Biaya rawat otomasi dari kami hanya kalau kamu memilih paket rawat.',
+          'Pembangunan otomasi kami mengikuti skema Solusi Terukur Sesuai Skala Bisnis tanpa biaya per-user yang membebani tim Anda. Langganan aplikasi pihak ketiga dibayarkan langsung oleh perusahaan Anda ke penyedia terkait, sedangkan biaya pemeliharaan berkala dari kami hanya berlaku jika Anda memilih kontrak perawatan.',
       },
       {
         question: 'Berapa lama pengerjaannya?',
         answer:
-          'Satu alur sederhana biasanya selesai dalam hitungan hari, beberapa alur yang saling terhubung butuh hitungan minggu. Estimasi pastinya kami beri setelah audit.',
+          'Satu alur otomasi tunggal yang jelas aturannya umumnya selesai dalam hitungan hari kerja, sedangkan rangkaian beberapa alur lintas divisi dan integrasi sistem internal memerlukan beberapa minggu hingga uji coba penuh. Estimasi jadwal terukur kami cantumkan tertulis di proposal setelah sesi audit selesai.',
       },
     ],
     hasAreaPages: false,
-    updatedAt: '2026-03-20',
+    updatedAt: '2026-12-24',
     title: 'Otomasi workflow',
     shortTitle: 'Otomasi Workflow',
     tagline: 'Otomasi workflow',
     shortPromise:
       'Pekerjaan berulang yang selama ini disalin manual antar aplikasi jadi berjalan otomatis, lengkap dengan notifikasi kalau ada yang gagal.',
     summary:
-      'Otomasi workflow adalah menyambungkan aplikasi yang sudah kamu pakai, seperti WhatsApp, Google Sheets, kalender, dan invoice, supaya tugas berulang berjalan sendiri. CHESTAADOTCOM membangun otomasi untuk bisnis di Tangerang Selatan dan Jabodetabek, lengkap dengan log dan notifikasi kegagalan. Biaya dihitung setelah audit gratis.',
+      'Otomasi workflow chestaadotcom menghubungkan WhatsApp Business, Google Sheets, kalender, dan invoice agar pekerjaan berulang berjalan otomatis lengkap dengan audit log serta notifikasi gagal. Melayani perusahaan di Tangerang Selatan dan Jabodetabek dengan skema Solusi Terukur Sesuai Skala Bisnis, 100% kepemilikan aset, dan Audit Gratis 30 Menit.',
     bentoSpan: 'small',
     timeline: 'Hitungan hari hingga minggu (estimasi setelah audit)',
     bestForSummary: 'Sambungkan WhatsApp, Sheets, kalender, dan invoice otomatis',
@@ -1317,11 +1317,11 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     useCases: [],
     stackChips: ['WhatsApp', 'Google Sheets', 'Kalender & Invoice', 'Log & Notifikasi'],
     pricingNote: {
-      label: 'Dihitung setelah audit gratis',
+      label: 'Solusi Terukur Sesuai Skala Bisnis',
       reason:
-        'Dihitung setelah audit gratis, sesuai jumlah alur, jumlah tool yang dihubungkan, dan volume data.',
+        'Dihitung sesuai skala bisnis berdasarkan jumlah alur kerja, integrasi API, dan mekanisme log kegagalan setelah audit gratis 30 menit.',
       scopeNote:
-        'Langganan aplikasi pihak ketiga dibayar langsung oleh kamu sesuai paket penyedianya; biaya bangun dan rawat otomasi dari kami.',
+        'Termin DP 50%/50%, tanpa biaya per-user, dan seluruh dokumentasi alur diserahkan 100% milik perusahaan Anda.',
     },
     relatedCaseSlugs: ['lead-properti'],
     relatedPostSlugs: [
@@ -1329,9 +1329,9 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
       'otomasi-whatsapp-ai-klinik-fnb-alur-kerja',
     ],
     seo: {
-      title: 'Jasa Otomasi Workflow Bisnis di Tangsel | CHESTAADOTCOM',
+      title: 'Jasa Otomasi Workflow Bisnis B2B Tangsel | chestaadotcom',
       description:
-        'Sambungkan WhatsApp, Google Sheets, kalender, dan invoice supaya kerja berulang berjalan otomatis. Melayani bisnis di Tangsel dan Jabodetabek. Audit gratis.',
+        'Jasa otomasi workflow B2B sambungkan WhatsApp, Sheets, kalender & invoice dengan log gagal. Tanpa biaya per-user, 100% kepemilikan. Audit gratis 30 menit.',
     },
     imageKey: 'serviceOtomasiWorkflow',
   },
@@ -1350,7 +1350,7 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     h1: 'Website and landing page development for businesses in South Tangerang',
     sub: 'Websites that open quickly, state clearly what you offer, and are ready for ads. Built so visitors actually contact you, not just browse.',
     ringkasanSingkat:
-      'Website development at CHESTAADOTCOM covers landing pages, company profiles, and custom websites for businesses in South Tangerang and Greater Jakarta. Every page is engineered to load fast (<2 seconds), read comfortably on mobile phones, and focus on one clear conversion goal, such as a booking or a WhatsApp consultation. Tailored to your business scale after a free 30-minute audit.',
+      'chestaadotcom engineers B2B websites using static and server-side architecture loading in <2 seconds on mobile, proven on the public Rumah Tropis case study. Every site ships with clean Schema.org for AI citation, direct WhatsApp conversion, Tailored to Business Scale scoping, and 100% client ownership via a Free 30-Minute Audit.',
     cocokKalau: [
       'You are already running ads, but visitors leave right away.',
       'You do not have a website yet, or your current site is slow and hard to open on mobile phones.',
@@ -1508,38 +1508,38 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
       {
         question: 'How is website development investment calculated?',
         answer:
-          'Every project is scoped to your business scale, whether for a conversion-focused landing page, corporate profile, or website with custom features. The exact figure is provided after the free 30-minute audit.',
+          'Every website project follows our Tailored to Business Scale model, covering conversion landing pages, corporate company profiles, or custom-feature builds. Exact scope, deliverable specifications, and 50%/50% milestone terms are provided transparently in writing right after your Free 30-Minute Audit.',
       },
       {
         question: 'How long does it take to build?',
         answer:
-          'Simple landing pages usually take days. Websites with many pages or features take weeks. We give the exact estimate after the audit.',
+          'Focused B2B landing pages typically launch within a few business days once copy and wireframes are approved, while multi-page corporate sites or integrated web platforms take a few weeks. Every phase includes real-device mobile speed testing before going live.',
       },
       {
         question: 'Can my website appear on Google?',
         answer:
-          'We prepare the SEO foundation: title and description for each page, heading structure, sitemap, and structured data. Rankings still depend on competition and time, so no one can promise a specific position.',
+          'We engineer complete technical SEO and AEO foundations covering sub-2-second mobile load speed, unique metadata, semantic HTML headings, XML sitemaps, and Schema.org JSON-LD. Because search rankings also reflect market competition, we guarantee clean engineering standards without promising instant rank positions.',
       },
       {
         question: 'Whose name are the domain and hosting registered under?',
         answer:
-          'Under your name. You own the domain and hosting, so you are never locked in with us.',
+          'All domain names, cloud hosting accounts, source code repositories, and operational databases are registered directly under your company’s legal name. Your organization retains 100% asset ownership and infrastructure control from day one with zero vendor lock-in or recurring per-user licensing fees.',
       },
       {
         question: 'After release, who maintains the website?',
         answer:
-          'You can use our monthly maintenance plan or manage it yourself. We agree on this upfront.',
+          'After launch and your initial post-release support window, your company can freely choose a monthly care plan with chestaadotcom or transition ongoing management to an internal team. Every project ships with clean, documented code so handovers remain completely seamless.',
       },
     ],
     hasAreaPages: true,
-    updatedAt: '2026-03-20',
+    updatedAt: '2026-12-24',
     title: 'Website and landing page development',
     shortTitle: 'Website Development',
     tagline: 'Website and landing page development',
     shortPromise:
       'High-speed web infrastructure (<2 seconds) that keeps ad spend efficient and builds B2B client trust.',
     summary:
-      'Website development at CHESTAADOTCOM covers landing pages, company profiles, and custom websites for businesses in South Tangerang and Greater Jakarta. Every page is engineered to load fast (<2 seconds), read comfortably on mobile phones, and focus on one clear conversion goal, such as a booking or a WhatsApp consultation. Tailored to your business scale.',
+      'Website development at chestaadotcom covers landing pages, company profiles, and custom websites for businesses in South Tangerang and Greater Jakarta. Every page is engineered to load fast (<2 seconds), read comfortably on mobile phones, and focus on one clear conversion goal, such as a booking or a WhatsApp consultation. Tailored to your business scale.',
     bentoSpan: 'large',
     timeline: 'Days (simple landing page)',
     bestForSummary: 'Ad landing pages, company profiles, and custom business websites',
@@ -1617,9 +1617,9 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
       'checklist-landing-page-konversi-tinggi-umkm-b2b',
     ],
     seo: {
-      title: 'B2B & Business Website Development in Tangsel | CHESTAADOTCOM',
+      title: 'Fast B2B Website Development (<2s) Tangsel | chestaadotcom',
       description:
-        'High-speed website and landing page infrastructure (<2 seconds) for businesses in BSD, Pamulang, and South Tangerang. Tailored to your business scale.',
+        'High-speed B2B web architecture (<2s mobile, proven on Rumah Tropis), Schema.org & GEO/AEO ready, 100% client asset ownership. Book a Free 30-Minute Audit.',
     },
     imageKey: 'serviceWebLandingPage',
   },
@@ -1633,7 +1633,7 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     h1: 'AI agent services for business: automated WhatsApp replies, bookings, and follow-ups',
     sub: 'An AI agent reads customer intent, uses tools like your calendar and database, and completes the task through to the end. When a human is needed, the agent hands it over to your team with a summary.',
     ringkasanSingkat:
-      'An AI agent is a system that understands customer messages, uses tools like calendars, databases, or CRMs, and completes tasks such as creating a booking or sending a follow-up. CHESTAADOTCOM builds AI agents for businesses in South Tangerang and Greater Jakarta, complete with action boundaries and human handover. Pricing is calculated after a free audit.',
+      'chestaadotcom builds official WhatsApp AI Agents and Internal AI for B2B companies in South Tangerang and Greater Jakarta. Systems feature deterministic guardrails, human-in-the-loop approval, document extraction, zero per-user fees, and 100% code ownership. Start with a Free 30-Minute Audit with our Co-Founders to scope CRM integration and 50%/50% milestones.',
     cocokKalau: [
       'You answer the exact same questions repeatedly every day.',
       'You receive incoming messages at night that only get answered the next morning.',
@@ -1819,38 +1819,38 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
       {
         question: 'What is the difference between a chatbot and an AI agent?',
         answer:
-          'A chatbot replies from a prepared list of answers. An AI agent understands context, uses tools like a calendar or database, and completes the task through to the end.',
+          'Standard chatbots reply only from rigid preset scripts and break on unfamiliar phrasing. An operational AI agent reads customer intent, retrieves strictly from your isolated company SOP knowledge base, invokes tools like calendars or CRMs, and escalates complex cases cleanly to staff.',
       },
       {
         question: 'How much does it cost to build an AI agent?',
         answer:
-          'Calculated after the free audit, because it depends on the number of tools, rules, and message volume. You receive the exact figure before paying anything.',
+          'AI agent projects are scoped transparently under our Tailored to Business Scale model after a Free 30-Minute Audit. Final scope reflects connected business tools, deterministic guardrail complexity, and message volume, billed on 50% deposit and 50% handover terms with zero per-user fees.',
       },
       {
         question: 'What if the agent gives a wrong answer?',
         answer:
-          'The agent has action boundaries and human handover rules. Sensitive cases are forwarded to your staff, and all conversations are logged so they can be inspected and improved.',
+          'Every agent enforces deterministic guardrails and mandatory human-in-the-loop (HITL) handover protocols. Whenever customer requests involve edge-case pricing, sensitive complaints, or ambiguous inputs, the agent halts automated replies and sends a structured conversation summary plus action logs to your authorized staff.',
       },
       {
         question: 'Is my customer data safe?',
         answer:
-          'Your data stays yours. We only access what is needed to build and maintain the system, and access is removed when the project or maintenance contract ends.',
+          'Your company retains 100% ownership of all customer records, internal SOP documents, and conversation histories in compliance with Indonesian PDP principles. Our engineers enforce strict least-privilege access during integration and revoke all technical credentials immediately upon handover or plan completion.',
       },
       {
         question: 'Can it run on WhatsApp?',
         answer:
-          'Yes. The agent runs via the official WhatsApp Business Platform from Meta, which has its own account and number requirements. We explain the options and assist with registration during the audit.',
+          'Yes, our AI agents operate over Meta’s official WhatsApp Business Platform to protect your business phone number and maintain messaging compliance. During the Free 30-Minute Audit, we explain verification policies, map optimal booking flows, and guide your onboarding end to end.',
       },
     ],
     hasAreaPages: true,
-    updatedAt: '2026-03-20',
+    updatedAt: '2026-12-24',
     title: 'AI agent',
     shortTitle: 'AI Agent',
     tagline: 'AI agent',
     shortPromise:
       'An AI agent reads customer intent, uses tools like your calendar and database, and completes the task through to the end.',
     summary:
-      'An AI agent is a system that understands customer messages, uses tools like calendars, databases, or CRMs, and completes tasks such as creating a booking or sending a follow-up. CHESTAADOTCOM builds AI agents for businesses in South Tangerang and Greater Jakarta, complete with action boundaries and human handover. Pricing is calculated after a free audit.',
+      'An AI agent is a system that understands customer messages, uses tools like calendars, databases, or CRMs, and completes tasks such as creating a booking or sending a follow-up. chestaadotcom builds AI agents for businesses in South Tangerang and Greater Jakarta, complete with action boundaries and human handover. Pricing is calculated after a free audit.',
     bentoSpan: 'large',
     timeline: 'Weeks (exact estimate after audit)',
     bestForSummary: 'WhatsApp replies, calendar bookings, CRM logging, and follow-ups',
@@ -1919,10 +1919,10 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     useCases: [],
     stackChips: ['WhatsApp Business', 'Calendar & CRM', 'Action Guardrails', 'Complete Log'],
     pricingNote: {
-      label: 'Calculated after free audit',
+      label: 'Tailored to Business Scale',
       reason:
-        'AI agent pricing is calculated after the free audit, because it depends on the number of connected tools, business rules, and message volume.',
-      scopeNote: 'You know the figure before paying anything.',
+        'Scoped to your business scale based on connected tools, deterministic guardrails, and WhatsApp message workflows.',
+      scopeNote: 'You receive the written scope before paying anything.',
     },
     relatedCaseSlugs: ['wa-concierge-klinik', 'pemroses-dokumen'],
     relatedPostSlugs: [
@@ -1931,9 +1931,9 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
       'Mengenal-Model-Context-Protocol-MCP-Cara-AI-Terkoneksi-ke-Data-Bisnis',
     ],
     seo: {
-      title: 'AI Agent Services for Business in Tangsel | CHESTAADOTCOM',
+      title: 'B2B Internal AI & WhatsApp Agent Agency | chestaadotcom',
       description:
-        'AI agents for businesses in BSD, Pamulang, and South Tangerang: automated WhatsApp replies, booking, and follow-ups. Priced after a free 30-min audit.',
+        'Official WhatsApp AI Agent & Internal AI engineering with guardrails, human-in-the-loop handover, and SOP extraction. Zero per-user fees, 100% ownership.',
     },
     imageKey: 'serviceAiAgent',
   },
@@ -1947,7 +1947,7 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     h1: 'Custom software development: web applications, dashboards, and operational systems',
     sub: 'Systems that follow the way you work, not the other way around. From reporting dashboards to operational applications for your team.',
     ringkasanSingkat:
-      'Custom software from CHESTAADOTCOM covers web applications, dashboards, and operational systems for businesses in South Tangerang and Greater Jakarta. Built around the workflows already running in your team, starting from a small version you can use quickly and expanded step by step. Pricing is calculated after a free audit.',
+      'chestaadotcom engineers web-based custom software and RBAC portals to replace error-prone spreadsheets with zero per-user SaaS fees. Proven across three real NDA engagements (confidential clients) in Beverage Brand operations, Logistics Warehousing, and Islamic Boarding Schools, full source code is handed over 100% on 50% deposit and 50% settlement before handover.',
     cocokKalau: [
       'You use spreadsheets that are getting heavier and prone to errors.',
       'You have several applications that do not connect to one another.',
@@ -2068,38 +2068,38 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
       {
         question: 'When do I need custom software instead of off-the-shelf apps?',
         answer:
-          'Choose off-the-shelf software if your workflow is standard and you are comfortable adapting how you work. Choose custom software if your workflow is specific, your data needs to connect across systems, or per-user subscription fees are ballooning.',
+          'Off-the-shelf SaaS works well when your workflow is completely standard. Custom operational software makes strong business sense when company rules are specific, warehouse or finance data must unify across divisions under strict RBAC, or recurring per-user seat fees keep multiplying.',
       },
       {
         question: 'How much does it cost?',
         answer:
-          'Calculated after the free audit, based on the number of roles, features, and integrations. You receive the figure before paying anything.',
+          'Custom software engagements follow our Tailored to Business Scale model scoped transparently after your Free 30-Minute Audit. Final terms reflect user role count, core workflow modules, API integrations, and reporting requirements—billed on 50% deposit and 50% final settlement prior to handover.',
       },
       {
         question: 'Can it be built in stages?',
         answer:
-          'Yes, and that is the approach we recommend. The first version includes the most useful features, and more are added after real use.',
+          'Yes, phased modular delivery is our recommended engineering practice. Phase one deploys the highest-impact operational screens so field and office teams realize immediate workflow reliability, while subsequent modules expand incrementally based on validated production usage without disrupting daily business.',
       },
       {
         question: 'What about code and data ownership?',
         answer:
-          'Your business data stays yours. Code ownership is agreed in writing at the start of the project.',
+          'Your organization holds 100% legal ownership of custom source code, Git repositories, domains, cloud infrastructure, and all operational databases under written agreement from day one. You can scale staff logins freely with zero per-seat licensing fees or vendor lock-in.',
       },
       {
         question: 'Who maintains it after release?',
         answer:
-          'You can use a maintenance plan from us or hand it over to another team, because the code is documented. We decide this upfront.',
+          'Once your initial post-launch support window concludes, you may opt into a recurring chestaadotcom care plan or transition stewardship to an internal engineering team. Every codebase ships modular, typed, and well-documented so ongoing maintenance remains straightforward and predictable.',
       },
     ],
     hasAreaPages: false,
-    updatedAt: '2026-03-20',
+    updatedAt: '2026-12-24',
     title: 'Custom software',
     shortTitle: 'Custom Software',
     tagline: 'Custom software',
     shortPromise:
       'Systems that follow the way you work, not the other way around. From reporting dashboards to operational applications for your team.',
     summary:
-      'Custom software from CHESTAADOTCOM covers web applications, dashboards, and operational systems for businesses in South Tangerang and Greater Jakarta. Built around the workflows already running in your team, starting from a small version you can use quickly and expanded step by step. Pricing is calculated after a free audit.',
+      'Custom software from chestaadotcom covers web applications, dashboards, and operational systems for businesses in South Tangerang and Greater Jakarta. Built around the workflows already running in your team, starting from a small version you can use quickly and expanded step by step. Pricing is calculated after a free audit.',
     bentoSpan: 'small',
     timeline: 'Weeks (exact estimate after audit)',
     bestForSummary: 'Web applications, reporting dashboards, and operational systems',
@@ -2165,10 +2165,10 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     useCases: [],
     stackChips: ['Web Application', 'Role Permissions', 'Reporting Dashboard', 'API Integration'],
     pricingNote: {
-      label: 'Calculated after free audit',
+      label: 'Tailored to Business Scale',
       reason:
-        'Calculated after the free audit. What affects the cost: number of user roles, number of features, integrations with other tools, and reporting needs.',
-      scopeNote: 'You receive the figure and scope of work before paying anything.',
+        'Scoped to your business scale based on user roles, operational modules, API integrations, and reporting requirements.',
+      scopeNote: 'You receive the written scope and milestone plan before paying anything.',
     },
     relatedCaseSlugs: ['dashboard-kafe', 'pemroses-dokumen'],
     relatedPostSlugs: [
@@ -2176,9 +2176,9 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
       'Vibe-Coding-untuk-Bisnis-Kapan-Pakai-AI-dan-Kapan-Harus-Rekayasa-Software-Asli',
     ],
     seo: {
-      title: 'Custom Software & Dashboards in Tangsel | CHESTAADOTCOM',
+      title: 'B2B Custom Software & RBAC Systems Tangsel | chestaadotcom',
       description:
-        'Web applications, dashboards, and operational systems built around your team\'s workflow in South Tangerang, BSD, and Greater Jakarta. Free 30-min audit.',
+        'Custom web software, RBAC dashboards & warehouse systems with zero per-user fees. Proven across logistics, F&B & boarding school NDA projects. Free 30-min audit.',
     },
     imageKey: 'serviceSoftwareCustom',
   },
@@ -2192,7 +2192,7 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     h1: 'Business workflow automation: connect WhatsApp, Sheets, calendar, and invoices',
     sub: 'Repetitive tasks that used to be copied manually between apps now run automatically, complete with notifications if anything fails.',
     ringkasanSingkat:
-      'Workflow automation connects the applications you already use, such as WhatsApp, Google Sheets, calendars, and invoices, so repetitive tasks run on their own. CHESTAADOTCOM builds automation for businesses in South Tangerang and Greater Jakarta, complete with execution logs and failure notifications. Pricing is calculated after a free audit.',
+      'chestaadotcom connects WhatsApp Business, Google Sheets, calendars, and invoicing systems so repetitive operations run automatically with execution logs and failure alerts. Delivered under a Tailored to Business Scale model with zero per-user fees, 50%/50% milestone payments, 100% asset ownership, and a Free 30-Minute Audit for companies in Greater Jakarta.',
     cocokKalau: [
       'You enter the exact same data into two or three different places.',
       'You compile weekly reports manually.',
@@ -2303,7 +2303,7 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     prinsipTeknis:
       'Every workflow includes failure handling and notifications, so issues are caught before customers notice them. Access to each application is limited strictly to what is needed. Workflows are documented so they never depend on a single person.',
     hargaDanScope:
-      'Calculated after the free audit, based on the number of workflows, connected tools, and data volume. Third-party app subscriptions are paid directly by you according to the provider’s plan; our fee covers building and maintaining the automation.',
+      'Scoped transparently under our Tailored to Business Scale model after a Free 30-Minute Audit with Chesta Azka and Zeeshan, based on workflow count, connected tools, and operational data volume. Terms follow a 50% deposit and 50% settlement prior to handover, with zero per-user SaaS fees and 100% client ownership.',
     siapkanSebelumAudit: [
       'A list of repetitive tasks and how often they happen',
       'The applications used at each step',
@@ -2314,38 +2314,38 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
       {
         question: 'What is the difference between workflow automation and an AI agent?',
         answer:
-          'Workflow automation runs steps with fixed rules, such as "when a new order arrives, record it to Sheets". An AI agent is used when the task requires understanding messages and making decisions.',
+          'Workflow automation executes deterministic rule-based steps, such as syncing incoming orders to Google Sheets or dispatching scheduled invoices. By contrast, an AI agent is deployed when workflows require parsing natural-language customer inquiries, reading unstructured documents, or escalating edge cases under human-in-the-loop review.',
       },
       {
         question: 'Which applications can be connected?',
         answer:
-          'Any application that provides an official API or integration. We check this during the audit.',
+          'Virtually any modern business application exposing an official API, webhook, or standardized connector can be integrated, including WhatsApp Business, Google Sheets, calendars, accounting tools, and internal CRMs. We audit exact API availability and rate limits during your Free 30-Minute Audit.',
       },
       {
         question: 'What happens if one step fails?',
         answer:
-          'The workflow is designed with failure notifications and logs, so the issue is caught and the process can be re-run.',
+          'Every automated pipeline includes bounded retry logic, auditable execution logs, and instant failure alerts sent directly to your designated operations lead. When a third-party service hiccups or inputs look anomalous, issues surface immediately before impacting customer communication or financial records.',
       },
       {
         question: 'Are there monthly fees?',
         answer:
-          'Third-party app subscriptions are paid directly by you to the provider. Maintenance fees from us apply only if you choose a maintenance plan.',
+          'Our workflow builds follow a Tailored to Business Scale model with zero recurring per-user seat fees from chestaadotcom. Third-party software subscriptions are billed directly by each vendor to your company, while optional ongoing monitoring or maintenance plans apply only if requested.',
       },
       {
         question: 'How long does it take to build?',
         answer:
-          'A single simple workflow usually takes days; multiple connected workflows take weeks. We provide the exact estimate after the audit.',
+          'A single focused workflow with clear business rules typically ships within a few business days, while interconnected multi-department automations integrated with internal software span a few weeks including exception testing. Exact milestone schedules are locked in your written proposal after the audit.',
       },
     ],
     hasAreaPages: false,
-    updatedAt: '2026-03-20',
+    updatedAt: '2026-12-24',
     title: 'Workflow automation',
     shortTitle: 'Workflow Automation',
     tagline: 'Workflow automation',
     shortPromise:
       'Repetitive tasks that used to be copied manually between apps now run automatically, complete with notifications if anything fails.',
     summary:
-      'Workflow automation connects the applications you already use, such as WhatsApp, Google Sheets, calendars, and invoices, so repetitive tasks run on their own. CHESTAADOTCOM builds automation for businesses in South Tangerang and Greater Jakarta, complete with execution logs and failure notifications. Pricing is calculated after a free audit.',
+      'chestaadotcom connects WhatsApp Business, Google Sheets, calendars, and invoicing systems so repetitive tasks run automatically with execution logs and failure alerts. Delivered across South Tangerang and Greater Jakarta under a Tailored to Business Scale model with 100% client ownership and a Free 30-Minute Audit.',
     bentoSpan: 'small',
     timeline: 'Days to weeks (exact estimate after audit)',
     bestForSummary: 'Connect WhatsApp, Sheets, calendars, and invoices automatically',
@@ -2410,11 +2410,11 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     useCases: [],
     stackChips: ['WhatsApp', 'Google Sheets', 'Calendar & Invoice', 'Logs & Alerts'],
     pricingNote: {
-      label: 'Calculated after free audit',
+      label: 'Tailored to Business Scale',
       reason:
-        'Calculated after the free audit, based on the number of workflows, connected tools, and data volume.',
+        'Scoped to your business scale based on workflow complexity, connected tools, and operational data volume.',
       scopeNote:
-        'Third-party app subscriptions are paid directly by you according to the provider’s plan; our fee covers building and maintaining the automation.',
+        '50%/50% milestone terms, zero per-user fees, and full workflow documentation owned 100% by your company.',
     },
     relatedCaseSlugs: ['lead-properti'],
     relatedPostSlugs: [
@@ -2422,9 +2422,9 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
       'otomasi-whatsapp-ai-klinik-fnb-alur-kerja',
     ],
     seo: {
-      title: 'Business Workflow Automation in Tangsel | CHESTAADOTCOM',
+      title: 'B2B Workflow Automation Services Tangsel | chestaadotcom',
       description:
-        'Connect WhatsApp, Google Sheets, calendars, and invoices so repetitive work runs automatically for businesses in Tangsel and Greater Jakarta. Free audit.',
+        'B2B workflow automation linking WhatsApp, Google Sheets, calendars & invoices with failure logs. Zero per-user fees, 100% client owned. Free 30-minute audit.',
     },
     imageKey: 'serviceOtomasiWorkflow',
   },

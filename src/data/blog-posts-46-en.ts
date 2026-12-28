@@ -36,7 +36,7 @@ export const BLOG_POSTS_46_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'At the end of every month when closing the kitchen cash book, many bakery owners, daily caterers, and frozen food producers are shocked to see high gross sales but razor-thin bank balances. Yet when they try taking direct pre-orders manually over chat, admins get overwhelmed compiling dozens of messy messages until couriers deliver the wrong items. Setting up your own direct ordering channel through [website development services](/en/services/web-development) connected straight to WhatsApp is the most practical way for food businesses in the [Bintaro area](/en/areas/bintaro) and South Tangerang to protect their margins.',
+        text: 'At the end of every month when closing the kitchen cash book, many bakery owners, daily caterers, and frozen food producers are shocked to see high gross sales but razor-thin bank balances. Yet when they try taking direct pre-orders manually over chat, admins get overwhelmed compiling dozens of messy messages until couriers deliver the wrong items. Setting up your own direct ordering channel through [website development services](/en/services/website-development) connected straight to WhatsApp is the most practical way for food businesses in the [Bintaro area](/en/areas/bintaro) and South Tangerang to protect their margins.',
       },
       {
         type: 'ul',
@@ -62,7 +62,7 @@ export const BLOG_POSTS_46_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Let us run a simple illustrative calculation to see the impact on bulk orders and repeat buyers. Suppose a catering and snack-box kitchen in South Tangerang receives an office order worth Rp2,500,000; if that transaction is subject to an illustrative 20% platform commission cut, Rp500,000 vanishes from a single order.',
+        text: 'Let us run a simple illustrative calculation to see the impact on bulk orders and repeat buyers. Suppose a catering and snack-box kitchen in South Tangerang receives an office order worth nilai terukur; if that transaction is subject to an illustrative 20% platform commission cut, nilai terukur vanishes from a single order.',
       },
       {
         type: 'paragraph',
@@ -129,7 +129,7 @@ export const BLOG_POSTS_46_EN_RAW: RawBlogPostInput[] = [
             'Setup Cost & Timeline',
             'Zero software cost, but burns hours of admin labor every week and causes recap errors.',
             'High; requires payment gateway approval and more complex ongoing maintenance.',
-            'Affordable (starting from Rp1,200,000) and quick to launch around your existing menu.',
+            'Affordable (scoped transparently as Tailored to Business Scale) and quick to launch around your existing menu.',
           ],
           [
             'Fit for Pre-Orders & Catering',
@@ -179,7 +179,7 @@ export const BLOG_POSTS_46_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'This lesson stood out clearly in our real project experiences at CHESTAADOTCOM when we built a temperature, inventory, and defective goods tracking system for a beverage brand, as well as an operational system for a logistics warehouse. In the beverage brand project, disciplined shift logging of cooling unit temperatures and packaging defects was the key to making sure sellable stock promised to buyers matched reality.',
+        text: 'This lesson stood out clearly in our real project experiences at chestaadotcom when we built a temperature, inventory, and defective goods tracking system for a beverage brand, as well as an operational system for a logistics warehouse. In the beverage brand project, disciplined shift logging of cooling unit temperatures and packaging defects was the key to making sure sellable stock promised to buyers matched reality.',
       },
       {
         type: 'paragraph',
@@ -256,20 +256,20 @@ export const BLOG_POSTS_46_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'how-can-you-start-with-a-catalog-page-from-rp1200000-and-expand-as-your-operations-grow',
-        text: 'How can you start with a catalog page from Rp1,200,000 and expand as your operations grow?',
+        id: 'how-can-you-start-with-a-catalog-page-from-nilai terukur-and-expand-as-your-operations-grow',
+        text: 'How can you start with a catalog page from a tailored starter scope and expand as your operations grow?',
       },
       {
         type: 'paragraph',
-        text: 'You can start by launching a clean mobile menu catalog and WhatsApp ordering page starting from Rp1,200,000 at CHESTAADOTCOM without buying an expensive POS or full e-commerce system. Once direct orders run steadily, workflow automation and kitchen tracking modules can be added in stages.',
+        text: 'You can start by launching a clean mobile menu catalog and WhatsApp ordering page scoped transparently as Tailored to Business Scale at chestaadotcom without buying an expensive POS or full e-commerce system. Once direct orders run steadily, workflow automation and kitchen tracking modules can be added in stages.',
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, we always advise F&B owners to match technology spending to their actual stage of growth. When your immediate goal is moving loyal buyers off high-commission apps onto your own direct channel, a fast, focused catalog page is more than enough to pay for itself through monthly commission savings.',
+        text: 'At chestaadotcom, we always advise F&B owners to match technology spending to their actual stage of growth. When your immediate goal is moving loyal buyers off high-commission apps onto your own direct channel, a fast, focused catalog page is more than enough to pay for itself through monthly commission savings.',
       },
       {
         type: 'paragraph',
-        text: 'Website and landing page development at CHESTAADOTCOM starts from Rp1,200,000, while our workflow automation, custom software (such as kitchen production recaps and raw material tracking), and AI agent services list transparent "starting from" prices on our Pricing page. Your final project price is set after a free 30-minute audit session with our two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and me, Zeeshan, leading operations and client success.',
+        text: 'Website and landing page development at chestaadotcom is scoped transparently as Tailored to Business Scale, while our workflow automation, custom software (such as kitchen production recaps and raw material tracking), and AI agent services list transparent "starting from" prices on our Pricing page. Your final project price is set after a free 30-minute audit session with our two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and me, Zeeshan, leading operations and client success.',
       },
       {
         type: 'paragraph',
@@ -284,14 +284,14 @@ export const BLOG_POSTS_46_EN_RAW: RawBlogPostInput[] = [
       'Protecting your F&B profit margins from third-party platform commissions does not mean shutting down your delivery app storefront; it means giving loyal customers a direct home to place repeat orders and bulk catering bookings.',
       'Today, without spending any money, open the last ten pre-order chat threads on your admin’s phone and count how many times your admin had to ask follow-up questions about delivery times, flavor variants, or addresses because buyers typed unstructured messages.',
       'Write down your ten best-selling menu items along with your daily order cut-off rules on a single page.',
-      'Once your list is ready, schedule a free 30-minute audit with us at CHESTAADOTCOM to build a fast mobile menu catalog that streamlines your kitchen’s WhatsApp order recaps across South Tangerang and Greater Jakarta.',
+      'Once your list is ready, schedule a free 30-minute audit with us at chestaadotcom to build a fast mobile menu catalog that streamlines your kitchen’s WhatsApp order recaps across South Tangerang and Greater Jakarta.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'F&B Menu Catalog Website & Direct WhatsApp Pre-Order Flow',
       description:
-        'Build a fast mobile menu catalog that automatically calculates order totals and sends structured order summaries to your admin’s WhatsApp starting from Rp1,200,000.',
-      href: '/en/services/web-development',
+        'Build a fast mobile menu catalog that automatically calculates order totals and sends structured order summaries to your admin’s WhatsApp scoped transparently as Tailored to Business Scale.',
+      href: '/en/services/website-development',
       label: 'Explore Website Development Services',
     },
     faq: [
@@ -306,9 +306,9 @@ export const BLOG_POSTS_46_EN_RAW: RawBlogPostInput[] = [
           'Menu items, prices, and pre-order date availability are structured so they can be updated easily without rebuilding the page. Before final handover, we make sure your team knows how to manage menu updates smoothly.',
       },
       {
-        question: 'How much does an F&B catalog website cost at CHESTAADOTCOM and how does payment work?',
+        question: 'How much does an F&B catalog website cost at chestaadotcom and how does payment work?',
         answer:
-          'Website development at CHESTAADOTCOM starts from Rp1,200,000, and the final price is agreed upon after a free 30-minute audit based on the exact feature scope you need. Payment follows a 50% down payment before work starts and 50% before handover.',
+          'Website development at chestaadotcom is scoped transparently as Tailored to Business Scale, and the final price is agreed upon after a free 30-minute audit based on the exact feature scope you need. Payment follows a 50% down payment before work starts and 50% before handover.',
       },
       {
         question: 'Can this catalog page later be connected to kitchen production recaps or ingredient stock tracking?',

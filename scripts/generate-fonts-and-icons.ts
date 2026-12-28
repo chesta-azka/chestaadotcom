@@ -109,8 +109,8 @@ async function main() {
 
   // 7. Write public/site.webmanifest
   const manifest = {
-    name: 'CHESTAADOTCOM — Software Custom & AI Agent',
-    short_name: 'CHESTAADOTCOM',
+    name: 'chestaadotcom — Software Custom & AI Agent',
+    short_name: 'chestaadotcom',
     description:
       'Pengembangan software custom, AI agent WhatsApp, otomasi workflow, dan pembuatan website di BSD, Tangerang Selatan dan Jabodetabek. Mulai Rp1.200.000.',
     start_url: '/id',

@@ -1,4 +1,4 @@
-// Centralized site-wide SEO metadata constants for all CHESTAADOTCOM routes
+// Centralized site-wide SEO metadata constants for all chestaadotcom routes
 import { SERVICES_DATA } from './services';
 import { getPublishedProjects } from './projects';
 import { getPublishedCaseStudies } from './case-studies';
@@ -12,8 +12,8 @@ export interface RouteSEO {
 }
 
 export const SITE_METADATA = {
-  brandName: 'CHESTAADOTCOM',
-  defaultTitle: 'Jasa Website, AI Agent & Software di Tangsel | CHESTAADOTCOM',
+  brandName: 'chestaadotcom',
+  defaultTitle: 'Jasa Website, AI Agent & Software di Tangsel | chestaadotcom',
   defaultDescription:
     'Infrastruktur website cepat (<2 detik), AI agent WhatsApp, otomasi workflow internal, dan software custom untuk efisiensi bisnis di BSD, Tangsel & Jabodetabek.',
   siteUrl: 'https://www.chestaa.com',
@@ -88,7 +88,7 @@ const SERVICE_ROUTES_SEO: Record<string, RouteSEO> = Object.fromEntries(
       description: s.seo.description,
       keywords: [
         s.shortTitle,
-        'CHESTAADOTCOM',
+        'chestaadotcom',
         'BSD City',
         'Tangerang Selatan',
         ...s.stackChips,
@@ -106,7 +106,7 @@ const REAL_PORTFOLIO_ROUTES_SEO: Record<string, RouteSEO> = Object.fromEntries(
       keywords: [
         rp.titleId,
         REAL_PROJECT_BADGE_ID,
-        'CHESTAADOTCOM',
+        'chestaadotcom',
         'BSD City',
         'Tangerang Selatan',
       ],
@@ -125,7 +125,7 @@ const PORTFOLIO_ROUTES_SEO: Record<string, RouteSEO> = {
         keywords: [
           proj.categoryLabel,
           proj.industry,
-          'CHESTAADOTCOM',
+          'chestaadotcom',
           'Contoh proyek',
           'BSD City',
           'Tangerang Selatan',
@@ -147,7 +147,7 @@ const CASE_STUDY_ROUTES_SEO: Record<string, RouteSEO> = Object.fromEntries(
       keywords: [
         cs.industry,
         ...cs.services,
-        'Studi kasus contoh CHESTAADOTCOM',
+        'Studi kasus contoh chestaadotcom',
         'BSD City',
         'Tangerang Selatan',
       ],
@@ -157,7 +157,7 @@ const CASE_STUDY_ROUTES_SEO: Record<string, RouteSEO> = Object.fromEntries(
 
 export const ROUTES_SEO_MAP: Record<string, RouteSEO> = {
   '/': {
-    title: 'Jasa Website, AI Agent & Software di Tangsel | CHESTAADOTCOM',
+    title: 'Jasa Website, AI Agent & Software di Tangsel | chestaadotcom',
     description:
       'Infrastruktur website cepat (<2 detik), AI agent WhatsApp, otomasi workflow internal, dan software custom untuk efisiensi bisnis di BSD, Tangsel & Jabodetabek.',
     keywords: [
@@ -165,15 +165,15 @@ export const ROUTES_SEO_MAP: Record<string, RouteSEO> = {
       'AI agent WhatsApp Tangsel',
       'jasa pembuatan website Tangerang Selatan',
       'otomasi workflow BSD City',
-      'CHESTAADOTCOM',
+      'chestaadotcom',
     ],
   },
   '/area': {
-    title: 'Area Layanan Tangerang Selatan & Jakarta | CHESTAADOTCOM',
+    title: 'Area Layanan Tangerang Selatan & Jakarta | chestaadotcom',
     description:
-      'CHESTAADOTCOM melayani jasa pembuatan website, software custom, dan AI agent di Tangerang Selatan, BSD City, Pamulang, Jurang Mangu, dan Lebak Bulus.',
+      'chestaadotcom melayani jasa pembuatan website, software custom, dan AI agent di Tangerang Selatan, BSD City, Pamulang, Jurang Mangu, dan Lebak Bulus.',
     keywords: [
-      'area layanan CHESTAADOTCOM',
+      'area layanan chestaadotcom',
       'jasa website Tangerang Selatan',
       'jasa AI agent BSD City',
       'jasa website Pamulang',
@@ -181,30 +181,30 @@ export const ROUTES_SEO_MAP: Record<string, RouteSEO> = {
     ],
   },
   '/portfolio': {
-    title: 'Proyek Nyata & Contoh Proyek Sistem | CHESTAADOTCOM',
+    title: 'Proyek Nyata & Contoh Proyek Sistem | chestaadotcom',
     description:
-      'Daftar proyek nyata (klien dirahasiakan) dan contoh proyek CHESTAADOTCOM: sistem brand minuman, pondok pesantren, gudang logistik, dan AI agent di Tangsel.',
+      'Daftar proyek nyata (klien dirahasiakan) dan contoh proyek chestaadotcom: sistem brand minuman, pondok pesantren, gudang logistik, dan AI agent di Tangsel.',
     keywords: [
-      'proyek CHESTAADOTCOM',
-      'contoh proyek CHESTAADOTCOM',
+      'proyek chestaadotcom',
+      'contoh proyek chestaadotcom',
       'proyek AI agent WhatsApp',
       'proyek web app Tangsel',
-      'CHESTAADOTCOM portofolio',
+      'chestaadotcom portofolio',
     ],
   },
   '/case-studies': {
-    title: 'Studi Kasus Contoh & Arsitektur Sistem | CHESTAADOTCOM',
+    title: 'Studi Kasus Contoh & Arsitektur Sistem | chestaadotcom',
     description:
-      'Contoh studi kasus yang memperlihatkan cara CHESTAADOTCOM menganalisis masalah, mengambil keputusan, dan menimbang kompromi teknis di Tangerang Selatan.',
+      'Contoh studi kasus yang memperlihatkan cara chestaadotcom menganalisis masalah, mengambil keputusan, dan menimbang kompromi teknis di Tangerang Selatan.',
     keywords: [
       'studi kasus contoh',
       'studi kasus AI agent WhatsApp',
       'otomasi operasional bisnis Tangsel',
-      'CHESTAADOTCOM case studies',
+      'chestaadotcom case studies',
     ],
   },
   '/blog': {
-    title: 'Blog AI Agent, Website & Otomasi Bisnis | CHESTAADOTCOM',
+    title: 'Blog AI Agent, Website & Otomasi Bisnis | chestaadotcom',
     description:
       'Panduan praktis dari Chesta Azka dan Zeeshan seputar software custom, AI agent WhatsApp, otomasi workflow, dan pembuatan website cepat di Tangerang Selatan.',
     keywords: [
@@ -212,50 +212,50 @@ export const ROUTES_SEO_MAP: Record<string, RouteSEO> = {
       'biaya bikin website BSD',
       'otomasi WhatsApp klinik',
       'landing page konversi',
-      'CHESTAADOTCOM blog',
+      'chestaadotcom blog',
     ],
   },
   '/about': {
-    title: 'Tentang CHESTAADOTCOM — Chesta Azka & Zeeshan | BSD',
+    title: 'Tentang chestaadotcom — Chesta Azka & Zeeshan | BSD',
     description:
-      'Kenali Chesta Azka (Arsitektur, Produk, Teknologi) dan Zeeshan (Operasional, Client Success), co-founder studio rekayasa CHESTAADOTCOM di BSD, Tangsel.',
-    keywords: ['Chesta Azka', 'Zeeshan', 'tentang CHESTAADOTCOM', 'partner teknologi BSD'],
+      'Kenali Chesta Azka (Arsitektur, Produk, Teknologi) dan Zeeshan (Operasional, Client Success), co-founder studio rekayasa chestaadotcom di BSD, Tangsel.',
+    keywords: ['Chesta Azka', 'Zeeshan', 'tentang chestaadotcom', 'partner teknologi BSD'],
   },
   '/audit-gratis': {
-    title: 'Audit Gratis 30 Menit Alur Kerja & Otomasi B2B | CHESTAADOTCOM',
+    title: 'Audit Gratis 30 Menit Alur Kerja & Otomasi B2B | chestaadotcom',
     description:
-      'Jadwalkan audit gratis 30 menit bersama Co-Founder CHESTAADOTCOM untuk arsitektur web <2 detik, Internal AI HITL, dan otomasi workflow B2B di Tangsel.',
+      'Jadwalkan audit gratis 30 menit bersama Co-Founder chestaadotcom untuk arsitektur web <2 detik, Internal AI HITL, dan otomasi workflow B2B di Tangsel.',
     keywords: ['audit gratis alur kerja', 'konsultasi AI agent BSD', 'audit otomasi bisnis Tangsel'],
   },
   '/harga': {
-    title: 'Estimasi Solusi Website, AI Agent & Software | CHESTAADOTCOM',
+    title: 'Model Solusi & Termin Kerja B2B Tangsel | chestaadotcom',
     description:
-      'Panduan ruang lingkup solusi pembuatan website cepat (<2 detik), AI agent WhatsApp, otomasi workflow internal, dan software custom sesuai skala bisnis Anda.',
+      'Solusi Terukur Sesuai Skala Bisnis: website <2 detik, Internal AI & software custom tanpa biaya per-user. Termin DP 50%/50% & 100% aset milikmu. Audit gratis.',
     keywords: ['solusi pembuatan website BSD', 'estimasi AI agent WhatsApp', 'software custom B2B'],
   },
   '/cara-kerja': {
-    title: 'Cara Kerja & Proses Pengerjaan 4 Langkah | CHESTAADOTCOM',
+    title: 'Cara Kerja & Proses Pengerjaan 4 Langkah | chestaadotcom',
     description:
-      'Pelajari empat langkah kerja CHESTAADOTCOM di BSD, Tangerang Selatan: audit gratis 30 menit, rancang dan prototipe, bangun dan uji, serta rilis dan rawat.',
-    keywords: ['cara kerja CHESTAADOTCOM', 'proses pembuatan website', 'audit 30 menit'],
+      'Pelajari empat langkah kerja chestaadotcom di BSD, Tangerang Selatan: audit gratis 30 menit, rancang dan prototipe, bangun dan uji, serta rilis dan rawat.',
+    keywords: ['cara kerja chestaadotcom', 'proses pembuatan website', 'audit 30 menit'],
   },
   '/faq': {
-    title: 'Pertanyaan Umum (FAQ) Website & AI Agent | CHESTAADOTCOM',
+    title: 'FAQ B2B: Kepemilikan Kode, DP & AI Agent | chestaadotcom',
     description:
-      'Jawaban jujur untuk 21 pertanyaan seputar harga pembuatan website, batas keamanan AI agent WhatsApp, kepemilikan kode, dan garansi di Tangerang Selatan.',
-    keywords: ['FAQ CHESTAADOTCOM', 'tanya jawab AI agent', 'harga website Tangerang Selatan'],
+      'Jawaban resmi 23 pertanyaan B2B: 100% kepemilikan kode, termin DP 50%/50%, tanpa biaya per-user, guardrails Internal AI, serta jadwal Audit Gratis 30 Menit.',
+    keywords: ['FAQ chestaadotcom', 'tanya jawab AI agent', 'kepemilikan kode software Tangerang Selatan'],
   },
   '/privasi': {
-    title: 'Kebijakan Privasi & Pelindungan Data (UU PDP) | CHESTAADOTCOM',
+    title: 'Kebijakan Privasi & Pelindungan Data (UU PDP) | chestaadotcom',
     description:
-      'Kebijakan privasi CHESTAADOTCOM dalam bahasa lugas sesuai UU PDP No. 27 Tahun 2022: analitik tanpa cookie, tidak ada cookie dari situs, dan tanpa jual data.',
-    keywords: ['kebijakan privasi CHESTAADOTCOM', 'UU PDP No 27 Tahun 2022', 'privasi data'],
+      'Kebijakan privasi chestaadotcom dalam bahasa lugas sesuai UU PDP No. 27 Tahun 2022: analitik tanpa cookie, tidak ada cookie dari situs, dan tanpa jual data.',
+    keywords: ['kebijakan privasi chestaadotcom', 'UU PDP No 27 Tahun 2022', 'privasi data'],
   },
   '/workflow': {
-    title: 'Alur Kerja Teknis & Tahap Implementasi | CHESTAADOTCOM',
+    title: 'Alur Kerja Teknis & Tahap Implementasi | chestaadotcom',
     description:
-      'Empat langkah kerja teknis CHESTAADOTCOM di BSD, Tangsel: audit gratis 30 menit, rancang dan prototipe, bangun dan uji, serta rilis dan rawat bersama timmu.',
-    keywords: ['cara kerja CHESTAADOTCOM', 'proses pembuatan AI agent', 'audit software BSD'],
+      'Empat langkah kerja teknis chestaadotcom di BSD, Tangsel: audit gratis 30 menit, rancang dan prototipe, bangun dan uji, serta rilis dan rawat bersama timmu.',
+    keywords: ['cara kerja chestaadotcom', 'proses pembuatan AI agent', 'audit software BSD'],
   },
   ...SERVICE_ROUTES_SEO,
   ...PORTFOLIO_ROUTES_SEO,
@@ -264,9 +264,9 @@ export const ROUTES_SEO_MAP: Record<string, RouteSEO> = {
     BLOG_CATEGORIES.map((cat) => [
       `/blog/kategori/${cat.slug}`,
       {
-        title: `Artikel ${cat.shortLabel} — Catatan dari Kami | CHESTAADOTCOM`,
+        title: `Artikel ${cat.shortLabel} — Catatan dari Kami | chestaadotcom`,
         description: cat.description,
-        keywords: [cat.name, cat.shortLabel, 'Blog CHESTAADOTCOM', 'BSD City', 'Tangerang Selatan'],
+        keywords: [cat.name, cat.shortLabel, 'Blog chestaadotcom', 'BSD City', 'Tangerang Selatan'],
       },
     ])
   ),

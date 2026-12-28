@@ -1,5 +1,5 @@
 /**
- * WCAG Contrast Ratio Audit Script for CHESTAADOTCOM Home Page
+ * WCAG Contrast Ratio Audit Script for chestaadotcom Home Page
  * Accurately calculates Relative Luminance and Contrast Ratios across all text-to-background pairs.
  */
 
@@ -92,7 +92,7 @@ interface AuditRow {
 
 function runAudit() {
   console.log('========================================================================================');
-  console.log('CHESTAADOTCOM - WCAG 2.1 CONTRAST AUDIT: HOME PAGE & SIMULASI KINERJA AGENT');
+  console.log('chestaadotcom - WCAG 2.1 CONTRAST AUDIT: HOME PAGE & SIMULASI KINERJA AGENT');
   console.log('========================================================================================\n');
 
   // 1. BEFORE (Old "Simulasi Kinerja Agent" Section)

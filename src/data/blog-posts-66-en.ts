@@ -17,7 +17,7 @@ export const BLOG_POSTS_66_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Buying fake reviews or offering financial incentives in exchange for five-star ratings violates Google policies and risks getting your map profile suspended; the safest strategy is requesting honest feedback right after service completion.',
       'Disappointed customers usually post harsh public reviews not out of malice, but because they could not find a fast, direct channel to report their issue to the owner or store manager.',
-      'With a lightweight web feedback page (starting from a Rp1,200,000 website scope) connected to WhatsApp workflow automation, complaints trigger an instant alert on the manager’s phone for immediate resolution while happy customers easily reach your official Google Maps review link.',
+      'With a lightweight web feedback page (starting from a focused Phase 1 website scope) connected to WhatsApp workflow automation, complaints trigger an instant alert on the manager’s phone for immediate resolution while happy customers easily reach your official Google Maps review link.',
     ],
     sources: [
       {
@@ -48,7 +48,7 @@ export const BLOG_POSTS_66_EN_RAW: RawBlogPostInput[] = [
     ],
     links: {
       service: '/en/services/workflow-automation',
-      area: '/en/areas/south-tangerang',
+      area: '/en/areas/tangerang-selatan',
       posts: [
         '/en/blog/connect-google-business-profile-to-your-website',
         '/en/blog/customer-repeat-order-and-loyalty-system-via-whatsapp',
@@ -77,7 +77,7 @@ export const BLOG_POSTS_66_EN_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram of an automated feedback system via a fast web page and WhatsApp to resolve complaints and grow Google Maps reviews',
     beforeIntroSnapshot:
-      'Dozens of customers walked out of your shop happy this week without writing a single word on Google Maps, yet one buyer frustrated by a delayed order posted a one-star review that hundreds of new prospects will read tonight. You do not need to buy fake reviews that put your business listing at risk; set up an automated feedback system for google maps reviews using a fast web page and instant manager alerts through [business workflow automation services](/en/services/workflow-automation) to protect your reputation across [South Tangerang and Greater Jakarta](/en/areas/south-tangerang).',
+      'Dozens of customers walked out of your shop happy this week without writing a single word on Google Maps, yet one buyer frustrated by a delayed order posted a one-star review that hundreds of new prospects will read tonight. You do not need to buy fake reviews that put your business listing at risk; set up an automated feedback system for google maps reviews using a fast web page and instant manager alerts through [business workflow automation services](/en/services/workflow-automation) to protect your reputation across [South Tangerang and Greater Jakarta](/en/areas/tangerang-selatan).',
     content: [
       {
         type: 'ul',
@@ -85,7 +85,7 @@ export const BLOG_POSTS_66_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Buying fake reviews or offering financial incentives in exchange for five-star ratings violates Google policies and risks getting your map profile suspended; the safest strategy is requesting honest feedback right after service completion.',
           'Disappointed customers usually post harsh public reviews not out of malice, but because they could not find a fast, direct channel to report their issue to the owner or store manager.',
-          'With a lightweight web feedback page (starting from a Rp1,200,000 website scope) connected to WhatsApp workflow automation, complaints trigger an instant alert on the manager’s phone for immediate resolution while happy customers easily reach your official Google Maps review link.',
+          'With a lightweight web feedback page (starting from a focused Phase 1 website scope) connected to WhatsApp workflow automation, complaints trigger an instant alert on the manager’s phone for immediate resolution while happy customers easily reach your official Google Maps review link.',
         ],
       },
       {
@@ -326,11 +326,11 @@ export const BLOG_POSTS_66_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Building a customer feedback page and automated WhatsApp alert flow at chestaadotcom can be phased to match your needs: starting from a Rp1,200,000 business website that includes a fast feedback page, up to WhatsApp complaint-alert workflow automation and custom multi-branch reporting software whose starting prices appear on our Pricing page.',
+        text: 'Building a customer feedback page and automated WhatsApp alert flow at chestaadotcom can be phased to match your needs: starting from a a tailored starter scope business website that includes a fast feedback page, up to WhatsApp complaint-alert workflow automation and custom multi-branch reporting software whose starting prices appear on our Pricing page.',
       },
       {
         type: 'paragraph',
-        text: 'For clinic, restaurant, salon, or specialist workshop owners across South Tangerang and Greater Jakarta who want to establish a clean digital front door first, you can start with an official custom-domain website that includes your service catalog and a fast customer feedback page starting from Rp1,200,000.',
+        text: 'For clinic, restaurant, salon, or specialist workshop owners across South Tangerang and Greater Jakarta who want to establish a clean digital front door first, you can start with an official custom-domain website that includes your service catalog and a fast customer feedback page scoped transparently as Tailored to Business Scale.',
       },
       {
         type: 'paragraph',
@@ -383,7 +383,7 @@ export const BLOG_POSTS_66_EN_RAW: RawBlogPostInput[] = [
         question:
           'How much does it cost to build a feedback page and WhatsApp alert automation at chestaadotcom?',
         answer:
-          'A business website including a lightweight feedback page starts from Rp1,200,000, while WhatsApp alert workflow automation, AI agents, and custom branch-reporting software have transparent starting prices listed on our Pricing page. The final investment is set after a free 30-minute audit session with a 50% down payment before work begins and 50% final payment before handover.',
+          'A business website including a lightweight feedback page is scoped transparently as Tailored to Business Scale, while WhatsApp alert workflow automation, AI agents, and custom branch-reporting software have transparent starting prices listed on our Pricing page. The final investment is set after a free 30-minute audit session with a 50% down payment before work begins and 50% final payment before handover.',
       },
       {
         question:

@@ -8,7 +8,7 @@ export const BLOG_POSTS_41_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'website-dan-performa',
     title: 'Mengapa Iklan Klinik Sering Habis di Klik dan Cara Menyusun Website serta Alur Booking WhatsApp yang Rapi',
-    seoTitle: 'Website dan Alur Booking Klinik agar Iklan Tidak Boncos',
+    seoTitle: 'Website dan Alur Booking Klinik agar Iklan Lebih Efektif',
     excerpt:
       'Panduan menyusun halaman website dan jadwal konsultasi untuk klinik di Tangerang Selatan dan Jabodetabek agar calon pasien langsung memesan via WhatsApp.',
     metaDescription:
@@ -41,14 +41,14 @@ export const BLOG_POSTS_41_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Pukul sembilan pagi di meja depan klinik estetika, klinik gigi, atau fisioterapi kamu di [Alam Sutera](/area/alam-sutera), BSD, dan Bintaro, ponsel admin resepsionis berbunyi tanpa henti dari klik iklan media sosial. Sayangnya, dari tiga puluh orang yang menanyakan harga promo pagi itu, hampir semuanya berhenti membalas begitu dikirimi daftar tarif tindakan. Menyusun halaman informasi dan alur jadwal melalui [layanan pembuatan website](/layanan/pembuatan-website) yang bersih akan menyaring rasa ragu calon pasien sejak awal, sehingga resepsionis hanya melayani chat dari pasien yang sudah siap memesan jadwal kedatangan.',
+        text: 'Pukul sembilan pagi di meja depan klinik estetika, klinik gigi, atau fisioterapi kamu di [Alam Sutera](/id/area/alam-sutera), BSD, dan Bintaro, ponsel admin resepsionis berbunyi tanpa henti dari klik iklan media sosial. Sayangnya, dari tiga puluh orang yang menanyakan harga promo pagi itu, hampir semuanya berhenti membalas begitu dikirimi daftar tarif tindakan. Menyusun halaman informasi dan alur jadwal melalui [layanan pembuatan website](/id/jasa/pembuatan-website) yang bersih akan menyaring rasa ragu calon pasien sejak awal, sehingga resepsionis hanya melayani chat dari pasien yang sudah siap memesan jadwal kedatangan.',
       },
       {
         type: 'ul',
         title: 'Poin utama',
         items: [
           'Calon pasien klinik jarang langsung mau tindakan hanya karena melihat satu poster diskon; mereka butuh membaca penjelasan prosedur, siapa dokternya, kisaran biaya awal yang jujur, dan lokasi klinik di halaman website yang tenang sebelum berani klik WhatsApp.',
-          'Sistem booking klinik tidak harus langsung memakai aplikasi rekam medis raksasa yang rumit; sering kali satu halaman landing page cepat (mulai Rp1.200.000) yang mengarahkan calon pasien mengisi format keluhan, pilihan cabang, dan rencana jam kedatangan ke WhatsApp sudah memangkas separuh beban resepsionis.',
+          'Sistem booking klinik tidak harus langsung memakai aplikasi rekam medis raksasa yang rumit; sering kali satu halaman landing page cepat (sesuai skala bisnis) yang mengarahkan calon pasien mengisi format keluhan, pilihan cabang, dan rencana jam kedatangan ke WhatsApp sudah memangkas separuh beban resepsionis.',
           'Bila chat pasien banyak masuk di malam hari saat klinik tutup, barulah alur tersebut ditambah dengan AI agent atau otomasi workflow untuk mencatat jadwal sementara.',
         ],
       },
@@ -117,7 +117,7 @@ export const BLOG_POSTS_41_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Banyak pemilik klinik ragu apakah harus mengarahkan tombol iklan ke pesan langsung media sosial, langsung ke WhatsApp, atau melewati halaman website terlebih dahulu. Jika kamu ingin melihat bedah konversi iklan secara umum di luar industri kesehatan, kamu juga bisa membaca panduan kami tentang [kapan bisnis harus memilih landing page atau langsung mengarahkan iklan ke WhatsApp](/blog/landing-page-untuk-iklan-bisnis). Untuk konteks klinik, perhatikan tabel perbandingan tiga jalur berikut.',
+        text: 'Banyak pemilik klinik ragu apakah harus mengarahkan tombol iklan ke pesan langsung media sosial, langsung ke WhatsApp, atau melewati halaman website terlebih dahulu. Jika kamu ingin melihat bedah konversi iklan secara umum di luar industri kesehatan, kamu juga bisa membaca panduan kami tentang [kapan bisnis harus memilih landing page atau langsung mengarahkan iklan ke WhatsApp](/id/blog/landing-page-untuk-iklan-bisnis). Untuk konteks klinik, perhatikan tabel perbandingan tiga jalur berikut.',
       },
       {
         type: 'table',
@@ -215,7 +215,7 @@ export const BLOG_POSTS_41_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Dengan format pesan seperti itu, resepsionis tidak perlu lagi melakukan tanya-jawab dasar yang memakan waktu sepuluh menit per pasien; admin cukup membuka buku jadwal dokter hari Sabtu pagi lalu langsung membalas ketersediaan jamnya. Dan apabila klinikmu sering menerima chat reservasi pada pukul sepuluh malam saat resepsionis sudah pulang, kamu bisa menyambungkan alur ini dengan panduan kami tentang [cara balas chat WhatsApp pelanggan otomatis tanpa terasa kaku](/blog/cara-balas-chat-whatsapp-pelanggan-otomatis) agar pasien malam hari langsung tercatat jadwal sementaranya.',
+        text: 'Dengan format pesan seperti itu, resepsionis tidak perlu lagi melakukan tanya-jawab dasar yang memakan waktu sepuluh menit per pasien; admin cukup membuka buku jadwal dokter hari Sabtu pagi lalu langsung membalas ketersediaan jamnya. Dan apabila klinikmu sering menerima chat reservasi pada pukul sepuluh malam saat resepsionis sudah pulang, kamu bisa menyambungkan alur ini dengan panduan kami tentang [cara balas chat WhatsApp pelanggan otomatis tanpa terasa kaku](/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis) agar pasien malam hari langsung tercatat jadwal sementaranya.',
       },
       {
         type: 'h2',
@@ -267,12 +267,12 @@ export const BLOG_POSTS_41_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'kapan-klinik-cukup-memakai-landing-page-rp1200000-dan-kapan-perlu-ditambah-otomasi-jadwal',
-        text: 'Kapan klinik cukup memakai landing page Rp1.200.000 dan kapan perlu ditambah otomasi jadwal?',
+        id: 'kapan-klinik-cukup-memakai-landing-page-nilai terukur-dan-kapan-perlu-ditambah-otomasi-jadwal',
+        text: 'Kapan klinik cukup memakai landing page skala awal terukur dan kapan perlu ditambah otomasi jadwal?',
       },
       {
         type: 'paragraph',
-        text: 'Klinik cukup memakai landing page mulai Rp1.200.000 apabila jumlah chat harian masih sanggup dibalas langsung oleh resepsionis pada jam kerja dan kendala utamanya hanya menyaring penanya harga. Otomasi jadwal atau AI agent baru diperlukan ketika puluhan chat masuk di malam hari atau jadwal antar-dokter sering bentrok.',
+        text: 'Klinik cukup memakai landing page sesuai skala bisnis apabila jumlah chat harian masih sanggup dibalas langsung oleh resepsionis pada jam kerja dan kendala utamanya hanya menyaring penanya harga. Otomasi jadwal atau AI agent baru diperlukan ketika puluhan chat masuk di malam hari atau jadwal antar-dokter sering bentrok.',
       },
       {
         type: 'paragraph',
@@ -280,7 +280,7 @@ export const BLOG_POSTS_41_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Untuk klinik yang baru memiliki satu atau dua cabang di Tangerang Selatan dan ingin agar anggaran iklannya tidak lagi habis di klik penanya iseng, memulai dari layanan pembuatan website dan landing page cepat mulai dari Rp1.200.000 sudah sangat memadai untuk memangkas separuh beban ketik ulang resepsionis.',
+        text: 'Untuk klinik yang baru memiliki satu atau dua cabang di Tangerang Selatan dan ingin agar anggaran iklannya tidak lagi habis di klik penanya iseng, memulai dari layanan pembuatan website dan landing page cepat sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) sudah sangat memadai untuk memangkas separuh beban ketik ulang resepsionis.',
       },
       {
         type: 'paragraph',
@@ -320,7 +320,7 @@ export const BLOG_POSTS_41_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya pembuatan website atau landing page untuk klinik di chestaadotcom dan bagaimana cara pembayarannya?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000, sedangkan penambahan fitur otomasi jadwal atau AI agent memiliki harga "mulai dari" di halaman Harga yang angka finalnya ditetapkan setelah sesi audit gratis 30 menit. Pembayaran menggunakan skema DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum handover (serah terima).',
+          'Pembuatan website dan landing page disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan penambahan fitur otomasi jadwal atau AI agent memiliki harga "mulai dari" di halaman Harga yang angka finalnya ditetapkan setelah sesi audit gratis 30 menit. Pembayaran menggunakan skema DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum handover (serah terima).',
       },
       {
         question: 'Bagaimana jika anggaran pemasaran klinik kami saat ini terbatas, apakah ada diskon harga?',
@@ -336,10 +336,10 @@ export const BLOG_POSTS_41_ID_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Jasa Pembuatan Website Klinik & Landing Page Booking WhatsApp',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website',
       description:
-        'Bangun halaman website klinik dan landing page cepat mulai Rp1.200.000 dengan alur reservasi WhatsApp terformat agar iklanmu menghasilkan jadwal kunjungan pasien nyata.',
+        'Bangun halaman website klinik dan landing page cepat sesuai skala bisnis dengan alur reservasi WhatsApp terformat agar iklanmu menghasilkan jadwal kunjungan pasien nyata.',
     },
     relatedSlugs: [
       'landing-page-untuk-iklan-bisnis',

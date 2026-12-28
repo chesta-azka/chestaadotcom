@@ -2,7 +2,7 @@
 /**
  * scripts/url-check.mjs
  * Validates HTTP status codes, redirect chains (hops), and final destination URLs
- * for reproduction, audit, and regression testing across CHESTAADOTCOM routes.
+ * for reproduction, audit, and regression testing across chestaadotcom routes.
  *
  * Usage:
  *   node scripts/url-check.mjs [baseUrl]
@@ -152,7 +152,7 @@ async function checkUrl(path) {
 
 async function run() {
   console.log(`\n========================================================================`);
-  console.log(`CHESTAADOTCOM Route & Redirect Audit`);
+  console.log(`chestaadotcom Route & Redirect Audit`);
   console.log(`Testing Base URL: ${BASE_URL}`);
   console.log(`Timestamp: ${new Date().toISOString()}`);
   console.log(`========================================================================\n`);

@@ -35,13 +35,13 @@ export const BLOG_POSTS_36_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'At nine in the evening, the admin phone at your aesthetic clinic, specialist workshop, or training center in [BSD](/en/area/bsd-city) receives a dozen messages from office workers who finally have time to look for services after work. When your admin staff replies at eight the next morning, most of those prospects have already booked an appointment with a faster competitor. Understanding how our [AI agent service](/en/services/ai-agents) works alongside a clear webpage pre-filter will help you maintain instant after-hours responses without driving prospective buyers away with stiff number-menu bots.',
+        text: 'At nine in the evening, the admin phone at your aesthetic clinic, specialist workshop, or training center in [BSD](/en/areas/bsd-city) receives a dozen messages from office workers who finally have time to look for services after work. When your admin staff replies at eight the next morning, most of those prospects have already booked an appointment with a faster competitor. Understanding how our [AI agent service](/en/services/ai-agents) works alongside a clear webpage pre-filter will help you maintain instant after-hours responses without driving prospective buyers away with stiff number-menu bots.',
       },
       {
         type: 'ul',
         title: 'Key takeaways',
         items: [
-          'Half of the problem of admins drowning in raw chats can actually be solved upfront with a business website or landing page (starting from Rp1,200,000) that explains your services and price ranges before people tap the WhatsApp button.',
+          'Half of the problem of admins drowning in raw chats can actually be solved upfront with a business website or landing page (scoped transparently as Tailored to Business Scale) that explains your services and price ranges before people tap the WhatsApp button.',
           'Never deploy an AI agent if your price lists, service schedules, and operational rules inside the company are still messy or exist only in the owner’s head, because an AI is only as accurate as the written documents it relies on.',
           'An AI agent must never replace humans for complaints, sensitive cases, or final price negotiations; you must enforce strict handover rules to transfer conversation summaries directly to a human admin.',
         ],
@@ -65,7 +65,7 @@ export const BLOG_POSTS_36_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'That said, half of the problem of admins getting overwhelmed by raw, repetitive inquiries can be solved first by a focused website or landing page (starting from Rp1,200,000 at chestaadotcom). A page that loads quickly on mobile devices in line with the [official web.dev documentation on Core Web Vitals metrics and real-device user experience](https://web.dev/articles/vitals) sets clear expectations on service scope and starting prices upfront, so the people who tap WhatsApp at night are pre-filtered prospects ready to be assisted by an AI agent.',
+        text: 'That said, half of the problem of admins getting overwhelmed by raw, repetitive inquiries can be solved first by a focused website or landing page (scoped transparently as Tailored to Business Scale at chestaadotcom). A page that loads quickly on mobile devices in line with the [official web.dev documentation on Core Web Vitals metrics and real-device user experience](https://web.dev/articles/vitals) sets clear expectations on service scope and starting prices upfront, so the people who tap WhatsApp at night are pre-filtered prospects ready to be assisted by an AI agent.',
       },
       {
         type: 'h2',
@@ -176,7 +176,7 @@ export const BLOG_POSTS_36_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'In this hypothetical scenario, the clinic deploys an AI agent connected directly to its official clinic SOP document. When a message arrives at nine at night, the AI agent replies within seconds in a polite, natural tone: explaining starting treatment cost ranges (for example, starting from Rp300,000 as an illustrative figure), sharing the Saturday doctor schedule at the BSD branch, and noting pre-visit preparation rules. Next, the AI agent asks for the patient’s name, brief complaint, and preferred Saturday time slot, compiling a neat summary so the clinic admin can confirm the final appointment first thing in the morning without retyping basic explanations.',
+        text: 'In this hypothetical scenario, the clinic deploys an AI agent connected directly to its official clinic SOP document. When a message arrives at nine at night, the AI agent replies within seconds in a polite, natural tone: explaining starting treatment cost ranges (for example, starting from nilai terukur as an illustrative figure), sharing the Saturday doctor schedule at the BSD branch, and noting pre-visit preparation rules. Next, the AI agent asks for the patient’s name, brief complaint, and preferred Saturday time slot, compiling a neat summary so the clinic admin can confirm the final appointment first thing in the morning without retyping basic explanations.',
       },
       {
         type: 'h2',
@@ -250,7 +250,7 @@ export const BLOG_POSTS_36_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Calculating a reasonable implementation scope and cost is done by measuring your daily after-hours chat volume and prioritizing the features that immediately reduce admin workload. If your root problem is a lack of upfront information, start with a website from Rp1,200,000 before moving on to an AI agent.',
+        text: 'Calculating a reasonable implementation scope and cost is done by measuring your daily after-hours chat volume and prioritizing the features that immediately reduce admin workload. If your root problem is a lack of upfront information, start with a website from a tailored starter scope before moving on to an AI agent.',
       },
       {
         type: 'paragraph',
@@ -258,7 +258,7 @@ export const BLOG_POSTS_36_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'In terms of commercial pricing, website and landing page development at chestaadotcom starts from Rp1,200,000, while our AI agent, custom software, and workflow automation services have "starting from" prices listed on our Pricing page. The final figure is determined after a free 30-minute audit session with Chesta Azka (who has been writing code since 2021 and leads architecture, product, and technology) and Zeeshan (who leads operations and client success), conducted online via WhatsApp and video call or in person across South Tangerang by agreement.',
+        text: 'In terms of commercial pricing, website and landing page development at chestaadotcom is scoped transparently as Tailored to Business Scale, while our AI agent, custom software, and workflow automation services have "starting from" prices listed on our Pricing page. The final figure is determined after a free 30-minute audit session with Chesta Azka (who has been writing code since 2021 and leads architecture, product, and technology) and Zeeshan (who leads operations and client success), conducted online via WhatsApp and video call or in person across South Tangerang by agreement.',
       },
       {
         type: 'paragraph',
@@ -296,7 +296,7 @@ export const BLOG_POSTS_36_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'Which should I build first: a business website or a WhatsApp AI agent?',
         answer:
-          'If your business does not yet have a written webpage explaining your service details and starting price ranges, build a website or landing page (starting from Rp1,200,000) first to filter out raw inquiries. Once your webpage is clear but your admin team is still overwhelmed by late-night and peak-hour chats, deploy an AI agent.',
+          'If your business does not yet have a written webpage explaining your service details and starting price ranges, build a website or landing page (scoped transparently as Tailored to Business Scale) first to filter out raw inquiries. Once your webpage is clear but your admin team is still overwhelmed by late-night and peak-hour chats, deploy an AI agent.',
       },
       {
         question: 'What happens if my service prices or doctor schedules change every month?',

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" fill="none" role="img" aria-label="Side-by-side workflow architecture diagram comparing Legacy FAQ Menu Chatbot against chestaadotcom SOP-Locked Agentic AI with CRM tool-calling and human handover">
+  <defs>
+    <pattern id="grid48" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#17122B" stroke-width="1" stroke-opacity="0.04" />
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" rx="24" fill="#F8F6FE" />
+  <rect width="1280" height="720" rx="24" fill="url(#grid48)" />
+  <rect x="16" y="16" width="1248" height="688" rx="20" stroke="#C5B8EC" stroke-width="2" />
+
+  <!-- Top Header Strip -->
+  <rect x="44" y="38" width="1192" height="58" rx="14" fill="#17122B" />
+  <text x="72" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="0.08em" fill="#FFFFFF">WHATSAPP B2B WORKFLOW ARCHITECTURE COMPARISON</text>
+  <rect x="978" y="51" width="234" height="32" rx="8" fill="#6A3FD0" />
+  <text x="1095" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#FFFFFF">META CLOUD API READY</text>
+
+  <!-- LEFT PANEL: Legacy Menu FAQ Chatbot -->
+  <rect x="44" y="118" width="560" height="558" rx="20" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="2" stroke-dasharray="8 6" />
+  <rect x="70" y="142" width="508" height="50" rx="12" fill="#EFEAFB" />
+  <text x="92" y="172" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#17122B">Legacy FAQ Menu Chatbot (1-2-3 Loop)</text>
+
+  <!-- Legacy Flow Step 1 -->
+  <rect x="76" y="218" width="496" height="78" rx="14" fill="#F8F6FE" stroke="#DED8F2" stroke-width="1.5" />
+  <text x="98" y="246" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#5230B0">1. MULTI-PART B2B INQUIRY</text>
+  <text x="98" y="272" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#3E3954">&quot;Serpong delivery + corporate invoice + call this week?&quot;</text>
+
+  <line x1="324" y1="296" x2="324" y2="330" stroke="#C5B8EC" stroke-width="3" stroke-dasharray="5 5" />
+
+  <!-- Legacy Flow Step 2 -->
+  <rect x="76" y="330" width="496" height="86" rx="14" fill="#F8F6FE" stroke="#C5B8EC" stroke-width="1.5" />
+  <text x="98" y="358" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#5230B0">2. KEYWORD MATCH FAILURE</text>
+  <text x="98" y="384" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#17122B">&quot;Sorry, I did not understand. Reply 1, 2, or 3.&quot;</text>
+
+  <line x1="324" y1="416" x2="324" y2="450" stroke="#C5B8EC" stroke-width="3" stroke-dasharray="5 5" />
+
+  <!-- Legacy Flow Step 3 -->
+  <rect x="76" y="450" width="496" height="90" rx="14" fill="#EFEAFB" stroke="#C5B8EC" stroke-width="1.5" />
+  <text x="98" y="478" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#5230B0">3. ZERO OPERATIONAL ACTION</text>
+  <text x="98" y="504" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#3E3954">No CRM log, no calendar check, no staff alert</text>
+
+  <!-- Legacy Dead End Outcome -->
+  <rect x="76" y="568" width="496" height="80" rx="14" fill="#17122B" />
+  <circle cx="116" cy="608" r="18" fill="#9E7BF0" />
+  <line x1="108" y1="600" x2="124" y2="616" stroke="#17122B" stroke-width="3.5" stroke-linecap="round" />
+  <line x1="124" y1="600" x2="108" y2="616" stroke="#17122B" stroke-width="3.5" stroke-linecap="round" />
+  <text x="150" y="603" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Result: Prospect Abandons Chat</text>
+  <text x="150" y="625" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#D8C8FF">High-value buyer messages the next vendor after hours</text>
+
+  <!-- RIGHT PANEL: chestaadotcom SOP-Locked Agentic AI -->
+  <rect x="636" y="118" width="600" height="558" rx="20" fill="#FFFFFF" stroke="#6A3FD0" stroke-width="3" />
+  <rect x="662" y="142" width="548" height="50" rx="12" fill="#6A3FD0" />
+  <text x="684" y="172" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">chestaadotcom SOP-Locked Agentic AI</text>
+
+  <!-- Agentic Step 1 -->
+  <rect x="668" y="218" width="536" height="72" rx="14" fill="#F8F6FE" stroke="#6A3FD0" stroke-width="1.5" />
+  <text x="690" y="246" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#6A3FD0">1. INTENT &amp; CONTEXT PARSING (ID / EN)</text>
+  <text x="690" y="271" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#17122B">Extracts industry, area corridor, scope &amp; call window</text>
+
+  <line x1="936" y1="290" x2="936" y2="314" stroke="#6A3FD0" stroke-width="3" />
+
+  <!-- Agentic Step 2 -->
+  <rect x="668" y="314" width="536" height="72" rx="14" fill="#17122B" />
+  <text x="690" y="342" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#B9A2F2">2. DETERMINISTIC SOP GUARDRAILS</text>
+  <text x="690" y="367" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#FFFFFF">Answers strictly from verified SOP; zero guessed pricing</text>
+
+  <line x1="936" y1="386" x2="936" y2="410" stroke="#6A3FD0" stroke-width="3" />
+
+  <!-- Agentic Step 3 -->
+  <rect x="668" y="410" width="536" height="78" rx="14" fill="#EFEAFB" stroke="#6A3FD0" stroke-width="1.5" />
+  <text x="690" y="438" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#5230B0">3. LIVE OPERATIONAL TOOL-CALLING</text>
+  <text x="690" y="464" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#17122B">Logs brief to Sheets/CRM + checks open 30-min audit slots</text>
+
+  <line x1="936" y1="488" x2="936" y2="512" stroke="#6A3FD0" stroke-width="3" />
+
+  <!-- Agentic Step 4: Handover Outcome -->
+  <rect x="668" y="512" width="536" height="136" rx="16" fill="#2B1763" />
+  <circle cx="712" cy="560" r="20" fill="#6A3FD0" stroke="#FFFFFF" stroke-width="2" />
+  <path d="M 702 560 L 709 567 L 723 552" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="748" y="553" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">4. Clean Human Handover &amp; Audit Brief</text>
+  <text x="748" y="577" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#D8C8FF">Pauses bot on negotiation/NDA &amp; alerts sales with full context</text>
+  <rect x="694" y="600" width="484" height="30" rx="8" fill="#6A3FD0" />
+  <text x="936" y="620" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#FFFFFF">ZERO PER-USER SAAS FEES · 100% CLIENT-OWNED CODE &amp; DATA</text>
+</svg>

@@ -319,7 +319,7 @@ export const BLOG_POSTS_59_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Because report messages get mixed up with leave requests and blurry receipt photos, the owner in this scenario example only discovers a spike in spoiled bakery stock (for example, Rp4,500,000 in a single month as an illustrative figure) at the Bintaro branch when the Excel recap comes out two weeks later. Upon inspection, the culprit turns out to be a loose chiller door seal that started leaking cold air at the beginning of the month.',
+        text: 'Because report messages get mixed up with leave requests and blurry receipt photos, the owner in this scenario example only discovers a spike in spoiled bakery stock (for example, nilai terukur in a single month as an illustrative figure) at the Bintaro branch when the Excel recap comes out two weeks later. Upon inspection, the culprit turns out to be a loose chiller door seal that started leaking cold air at the beginning of the month.',
       },
       {
         type: 'paragraph',
@@ -368,7 +368,7 @@ export const BLOG_POSTS_59_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'This phased budgeting principle is the exact same approach we explain in our [business website pricing comparison from 1 million to 10 million rupiah](/en/blog/business-website-pricing-1-million-vs-10-million-rupiah). At chestaadotcom, professional website development starts from Rp1,200,000, while our custom software, workflow automation, and AI agent services have transparent starting prices listed on our Pricing page.',
+        text: 'This phased budgeting principle is the exact same approach we explain in our [business website pricing comparison from 1 million to 10 million rupiah](/en/blog/business-website-pricing-1-million-vs-10-million-rupiah). At chestaadotcom, professional website development is scoped transparently as Tailored to Business Scale, while our custom software, workflow automation, and AI agent services have transparent starting prices listed on our Pricing page.',
       },
       {
         type: 'paragraph',
@@ -421,7 +421,7 @@ export const BLOG_POSTS_59_EN_RAW: RawBlogPostInput[] = [
         question:
           'How much does it cost to build an operational logging and dashboard module at chestaadotcom?',
         answer:
-          'Starting prices for custom software and workflow automation are listed transparently on our Pricing page, while website development starts from Rp1,200,000. The final investment is set after a free 30-minute audit session based on your module scope, with a 50% down payment before work begins and 50% final payment before handover.',
+          'Starting prices for custom software and workflow automation are listed transparently on our Pricing page, while website development is scoped transparently as Tailored to Business Scale. The final investment is set after a free 30-minute audit session based on your module scope, with a 50% down payment before work begins and 50% final payment before handover.',
       },
       {
         question:

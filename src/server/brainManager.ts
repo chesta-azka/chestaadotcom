@@ -369,7 +369,7 @@ export async function seedCoreKnowledgeNodes(genAI: any): Promise<number> {
       id: 'node_arch_nextjs15',
       title: 'Arsitektur Next.js 15 Sub-Detik & Core Web Vitals 100/100',
       category: 'architecture' as const,
-      content: 'CHESTADOTCOM merancang seluruh aplikasi web menggunakan arsitektur Next.js 15 App Router, React Server Components, Tailwind CSS, dan dynamic edge caching. Pendekatan ini menjamin waktu muat sub-detik serta skor Core Web Vitals 100 per 100 yang memangkas bounce rate hingga 40 persen dan menurunkan biaya iklan perolehan CPA Google dan Meta hingga 35 persen.',
+      content: 'chestaadotcom merancang seluruh aplikasi web menggunakan arsitektur Next.js 15 App Router, React Server Components, Tailwind CSS, dan dynamic edge caching. Pendekatan ini menjamin waktu muat sub-detik serta skor Core Web Vitals 100 per 100 yang memangkas bounce rate hingga 40 persen dan menurunkan biaya iklan perolehan CPA Google dan Meta hingga 35 persen.',
       tags: ['Next.js 15', 'Core Web Vitals', 'Performance', 'Sub-Detik']
     },
     {
@@ -383,7 +383,7 @@ export async function seedCoreKnowledgeNodes(genAI: any): Promise<number> {
       id: 'node_pricing_custom',
       title: 'Internal AI, Otomasi Workflow & Arsitektur Software Custom B2B',
       category: 'pricing' as const,
-      content: 'Untuk kebutuhan bisnis skala menengah ke atas dan B2B, CHESTAADOTCOM merancang arsitektur software custom, asisten AI internal, ekstraksi dokumen otomatis, serta integrasi alur konversi WhatsApp ke spreadsheet atau CRM. Seluruh estimasi ruang lingkup disampaikan secara tertulis di proposal setelah audit gratis 30 menit.',
+      content: 'Untuk kebutuhan bisnis skala menengah ke atas dan B2B, chestaadotcom merancang arsitektur software custom, asisten AI internal, ekstraksi dokumen otomatis, serta integrasi alur konversi WhatsApp ke spreadsheet atau CRM. Seluruh estimasi ruang lingkup disampaikan secara tertulis di proposal setelah audit gratis 30 menit.',
       tags: ['Custom', 'Enterprise', 'Internal AI', 'Integrasi']
     },
     {
@@ -404,7 +404,7 @@ export async function seedCoreKnowledgeNodes(genAI: any): Promise<number> {
       id: 'node_arch_ownership',
       title: '100% Hak Milik Source Code & Zero Vendor Lock-in',
       category: 'architecture' as const,
-      content: 'Klien CHESTADOTCOM mendapatkan serah terima 100 persen repositori kode sumber, hak cipta penuh, dan konfigurasi cloud mandiri. Kami menolak model vendor lock-in yang membebankan sewa platform bulanan terus menerus kepada pemilik bisnis.',
+      content: 'Klien chestaadotcom mendapatkan serah terima 100 persen repositori kode sumber, hak cipta penuh, dan konfigurasi cloud mandiri. Kami menolak model vendor lock-in yang membebankan sewa platform bulanan terus menerus kepada pemilik bisnis.',
       tags: ['Hak Milik', 'Source Code', 'Zero Lock-in', 'Kebebasan']
     }
   ];

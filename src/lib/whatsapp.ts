@@ -168,7 +168,7 @@ export function buildWhatsAppMessage(
 
     if (locale === 'en') {
       const parts: string[] = [
-        'Hello CHESTAADOTCOM, I would like to book a free 30-minute audit.',
+        'Hello chestaadotcom, I would like to book a free 30-minute audit.',
       ];
       if (name) parts.push(`Name: ${name}`);
       if (business) parts.push(`Business / sector: ${business}`);
@@ -178,7 +178,7 @@ export function buildWhatsAppMessage(
     }
 
     const parts: string[] = [
-      'Halo CHESTAADOTCOM, saya ingin jadwal audit gratis 30 menit.',
+      'Halo chestaadotcom, saya ingin jadwal audit gratis 30 menit.',
     ];
     if (name) parts.push(`Nama: ${name}`);
     if (business) parts.push(`Jenis usaha: ${business}`);
@@ -198,8 +198,8 @@ export function buildWhatsAppMessage(
       (locale === 'en' ? 'South Tangerang' : 'Tangerang Selatan');
 
     return locale === 'en'
-      ? `Hello CHESTAADOTCOM, I would like a consultation about ${service} for a business in ${area}. I was viewing: ${pageUrl}`
-      : `Halo CHESTAADOTCOM, saya mau konsultasi soal ${service} untuk bisnis di ${area}. Saya melihat halaman: ${pageUrl}`;
+      ? `Hello chestaadotcom, I would like a consultation about ${service} for a business in ${area}. I was viewing: ${pageUrl}`
+      : `Halo chestaadotcom, saya mau konsultasi soal ${service} untuk bisnis di ${area}. Saya melihat halaman: ${pageUrl}`;
   }
 
   if (type === 'service') {
@@ -208,16 +208,16 @@ export function buildWhatsAppMessage(
       (locale === 'en' ? 'digital services' : 'layanan digital');
 
     return locale === 'en'
-      ? `Hello CHESTAADOTCOM, I would like a consultation about ${service}. I was viewing: ${pageUrl}`
-      : `Halo CHESTAADOTCOM, saya mau konsultasi soal ${service}. Saya melihat halaman: ${pageUrl}`;
+      ? `Hello chestaadotcom, I would like a consultation about ${service}. I was viewing: ${pageUrl}`
+      : `Halo chestaadotcom, saya mau konsultasi soal ${service}. Saya melihat halaman: ${pageUrl}`;
   }
 
   if (type === 'article' || type === 'blog') {
     const title = context.title?.trim();
     if (title) {
       return locale === 'en'
-        ? `Hello CHESTAADOTCOM, I just read the article "${title}" and would like to discuss. Link: ${pageUrl}`
-        : `Halo CHESTAADOTCOM, saya baru membaca artikel "${title}" dan ingin berdiskusi. Link: ${pageUrl}`;
+        ? `Hello chestaadotcom, I just read the article "${title}" and would like to discuss. Link: ${pageUrl}`
+        : `Halo chestaadotcom, saya baru membaca artikel "${title}" dan ingin berdiskusi. Link: ${pageUrl}`;
     }
   }
 
@@ -225,8 +225,8 @@ export function buildWhatsAppMessage(
     const title = context.title?.trim();
     if (title) {
       return locale === 'en'
-        ? `Hello CHESTAADOTCOM, I am interested in the case study "${title}" and would like to know if the workflow fits my business.`
-        : `Halo CHESTAADOTCOM, saya tertarik dengan studi kasus "${title}" dan ingin tahu apakah alurnya cocok untuk bisnis saya.`;
+        ? `Hello chestaadotcom, I am interested in the case study "${title}" and would like to know if the workflow fits my business.`
+        : `Halo chestaadotcom, saya tertarik dengan studi kasus "${title}" dan ingin tahu apakah alurnya cocok untuk bisnis saya.`;
     }
   }
 

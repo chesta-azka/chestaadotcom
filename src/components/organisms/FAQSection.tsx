@@ -17,74 +17,74 @@ interface FAQSectionProps {
 const categoryFaqsMap: Record<string, FAQItem[]> = {
   "AI Automation": [
     {
-      question: "Bagaimana Karyawan Digital AI menghemat biaya operasional?",
-      answer: "Karyawan Digital AI bekerja 24/7 tanpa cuti, merespons chat prospek dalam milidetik, dan mengeliminasi kebutuhan rekrutmen admin manual hingga 100 percent."
+      question: "Bagaimana AI Agent operasional menghemat beban kerja tim?",
+      answer: "AI Agent operasional merespons pertanyaan pelanggan secara terarah, menyaring data masuk sesuai SOP perusahaan, dan mengurangi pekerjaan rekap manual dengan verifikasi human-in-the-loop."
     },
     {
-      question: "Apakah AI ini bisa terintegrasi dengan WhatsApp Business korporat?",
-      answer: "Ya, kami menginjeksi LLM kustom langsung ke API WhatsApp Business resmi milik perusahaan Anda dengan standar keamanan tingkat bank."
+      question: "Apakah AI ini dapat terintegrasi dengan WhatsApp Business perusahaan?",
+      answer: "Ya, kami mengintegrasikan alur AI langsung ke WhatsApp Business dengan guardrails deterministik, kontrol akses berbasis peran (RBAC), dan enkripsi data perusahaan."
     },
     {
-      question: "Berapa lama waktu implementasi sistem AI Automation di Chestaa?",
-      answer: "Arsitektur otonom siap di-deploy dalam waktu 5 hingga 10 hari kerja setelah audit infrastruktur selesai."
+      question: "Berapa lama waktu implementasi sistem AI Automation di chestaadotcom?",
+      answer: "Setelah Audit Gratis 30 Menit dan persetujuan Proposal 1 Halaman, alur otomasi tahap awal umumnya siap dalam hitungan hari hingga minggu sesuai ruang lingkup."
     }
   ],
   "Performance Web": [
     {
-      question: "Kenapa website lambat bisa membunuh hasil iklan Meta & Google saya?",
-      answer: "Setiap penundaan 1 detik pada loading website menurunkan konversi hingga 20 percent. Arsitektur Next.js 15 Chestaa menjamin kecepatan sub-detik untuk menyelamatkan ROAS Anda."
+      question: "Mengapa website lambat menurunkan efektivitas iklan Meta & Google?",
+      answer: "Penundaan muat di ponsel membuat calon klien keluar sebelum konten tampil. Arsitektur web chestaadotcom menargetkan kecepatan <2 detik di perangkat seluler untuk menjaga konversi ke WhatsApp."
     },
     {
-      question: "Apa bedanya website buatan Chestaa dibanding WordPress biasa?",
-      answer: "Kami tidak menggunakan plugin menumpuk yang memperlambat sistem. Kami merakit infrastruktur dari nol menggunakan Edge Caching dan SSR."
+      question: "Apa perbedaan website buatan chestaadotcom dibanding template biasa?",
+      answer: "Kami tidak menumpuk plugin berat yang memperlambat sistem. Kami membangun arsitektur bersih dengan rendering cepat dan optimasi gambar dinamis."
     },
     {
-      question: "Bagaimana cara kerja kalkulator keborosan profit di website?",
-      answer: "Kalkulator kami menghitung secara matematis jumlah anggaran iklan yang terbuang sia-sia berdasarkan kecepatan muat halaman Anda saat ini."
+      question: "Bagaimana cara kerja simulasi kebocoran konversi di website?",
+      answer: "Simulasi kami memperkirakan jumlah pengunjung ponsel yang hilang akibat waktu muat halaman yang lambat di atas 2 detik."
     }
   ],
   "Enterprise System": [
     {
-      question: "Apa itu layanan Fractional CTO dari Chestaa?",
-      answer: "Layanan di mana Principal Architect kami masuk untuk membedah sistem perusahaan, membereskan spaghetti code, dan merancang infrastruktur terpusat."
+      question: "Apa cakupan pendampingan arsitektur sistem di chestaadotcom?",
+      answer: "Tim kami bersama co-founder membedah hambatan alur kerja perusahaan, merapikan integrasi database, dan membangun aplikasi operasional custom bebas biaya per-user."
     },
     {
-      question: "Bagaimana cara menangani vendor IT lama yang kabur?",
-      answer: "Kami melakukan proses Tech Rescue dengan mengaudit kode sumber yang ada, menyelamatkan data penting, dan membangun ulang fondasi keamanan sistem."
+      question: "Bagaimana cara menangani sistem lama yang tidak terdokumentasi?",
+      answer: "Kami melakukan audit kode sumber dan struktur data terlebih dahulu, lalu merancang migrasi bertahap agar operasional tetap berjalan aman."
     },
     {
-      question: "Apakah data korporat kami dijamin aman?",
-      answer: "Sistem yang kami bangun dilengkapi enkripsi end-to-end dan arsitektur Secure Cloud Data Vault untuk mencegah kebocoran data."
+      question: "Apakah data dan kode sumber sepenuhnya menjadi milik perusahaan?",
+      answer: "Ya, 100% domain, server, kode sumber, dan basis data terdaftar atas nama perusahaan Anda tanpa ketergantungan vendor."
     }
   ],
   "SEO & AEO": [
     {
-      question: "Apa bedanya SEO tradisional dengan Answer Engine Optimization (AEO)?",
-      answer: "SEO tradisional fokus mengejar keyword teks di Google, sedangkan AEO mengoptimalkan struktur data JSON-LD agar bisnis Anda direkomendasikan langsung oleh AI seperti ChatGPT dan Gemini."
+      question: "Apa perbedaan SEO tradisional dengan Answer Engine Optimization (AEO)?",
+      answer: "SEO tradisional fokus pada peringkat kata kunci di Google, sedangkan AEO menyusun struktur fakta, Answer Capsule, dan JSON-LD agar bisnis Anda lebih mudah dikutip oleh mesin pencari dan AI."
     },
     {
-      question: "Kenapa ranking 1 Google saja tidak cukup untuk closing klien B2B?",
-      answer: "Karena sebagian besar pencari keyword receh adalah non-pembeli. AEO menyasar eksekutif dan pembuat keputusan yang mencari solusi bisnis berbiaya tinggi."
+      question: "Mengapa peringkat pencarian saja perlu dilengkapi AEO?",
+      answer: "Pengambil keputusan B2B kini membandingkan vendor melalui mesin penjawab AI. Struktur fakta yang jelas dan studi kasus terverifikasi membantu AI mengenali kredibilitas perusahaan Anda."
     },
     {
-      question: "Bagaimana cara Chestaa mendominasi pencarian eksekutif?",
-      answer: "Melalui kombinasi Programmatic SEO (PSEO) nasional dan injeksi skema terstruktur tingkat lanjut yang membuat AI mengenali otoritas korporat Anda."
+      question: "Bagaimana cara chestaadotcom membangun otoritas pencarian B2B?",
+      answer: "Melalui kombinasi halaman layanan <2 detik, HTML semantik yang rapi, llms.txt terstruktur, dan pembuktian studi kasus nyata."
     }
   ]
 };
 
 const defaultFaqs: FAQItem[] = [
   {
-    question: "Kenapa website lambat bisa membunuh hasil iklan Meta saya?",
-    answer: "Website dengan loading di atas 3 detik menyebabkan 50 percent bounce rate. Chestaa menggunakan arsitektur Next.js untuk mencapai kecepatan sub-detik, menyelamatkan budget iklan Anda."
+    question: "Mengapa website lambat menurunkan efektivitas iklan Meta?",
+    answer: "Website dengan waktu muat di atas 3 detik meningkatkan rasio pengunjung keluar hingga 50%. chestaadotcom merancang arsitektur cepat di bawah 2 detik untuk menjaga efisiensi kampanye Anda."
   },
   {
-    question: "Bagaimana cara memangkas biaya admin operasional?",
-    answer: "Chestaa membangun Karyawan Digital AI yang beroperasi 24/7 tanpa henti, memangkas biaya gaji admin manual hingga 100 percent."
+    question: "Bagaimana cara memangkas beban kerja admin operasional?",
+    answer: "chestaadotcom membangun otomasi workflow dan AI Agent operasional dengan guardrails human-in-the-loop sehingga staf berfokus pada tugas bernilai tinggi."
   },
   {
-    question: "Apakah Chestaa bisa memperbaiki proyek IT yang mangkrak dari vendor lama?",
-    answer: "Ya, layanan Fractional CTO kami fokus melakukan tech rescue, membersihkan spaghetti code, dan menata ulang infrastruktur data perusahaan Anda."
+    question: "Apakah chestaadotcom melayani perusahaan di Tangerang Selatan & Jabodetabek?",
+    answer: "Ya, kami berbasis di BSD, Tangerang Selatan dan melayani perusahaan di Tangerang Selatan, Lebak Bulus, Jakarta Selatan, dan Jabodetabek secara online maupun tatap muka terjadwal."
   }
 ];
 
@@ -115,12 +115,16 @@ export default function FAQSection({ category = 'AI Automation' }: FAQSectionPro
       <div className="space-y-4">
         {faqs.map((faq, index) => {
           const isOpen = openIndex === index;
+          const panelId = `faq-section-panel-${index}`;
           return (
             <div
               key={index}
               className="rounded-2xl bg-white/[0.02] border border-white/10 backdrop-blur-xl overflow-hidden transition-all duration-300 hover:border-indigo-500/40"
             >
               <button
+                type="button"
+                aria-expanded={isOpen}
+                aria-controls={panelId}
                 onClick={() => toggleFAQ(index)}
                 className="w-full p-6 flex items-center justify-between text-left font-bold text-white text-base sm:text-lg cursor-pointer gap-4 focus:outline-none"
               >
@@ -137,22 +141,18 @@ export default function FAQSection({ category = 'AI Automation' }: FAQSectionPro
                 </motion.span>
               </button>
 
-              <AnimatePresence initial={false}>
-                {isOpen && (
-                  <motion.div
-                    key="content"
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: 'auto', opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    transition={{ duration: 0.3, ease: 'easeInOut' }}
-                    style={{ overflow: 'hidden' }}
-                  >
-                    <div className="px-6 pb-6 pt-2 border-t border-white/10 text-slate-300 text-sm sm:text-base leading-relaxed font-sans">
-                      {faq.answer}
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
+              <div
+                id={panelId}
+                className={`grid transition-[grid-template-rows,opacity] duration-300 ease-in-out ${
+                  isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                }`}
+              >
+                <div className="overflow-hidden">
+                  <div className="px-6 pb-6 pt-2 border-t border-white/10 text-slate-300 text-sm sm:text-base leading-relaxed font-sans">
+                    {faq.answer}
+                  </div>
+                </div>
+              </div>
             </div>
           );
         })}

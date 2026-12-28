@@ -297,7 +297,7 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
 
     if (isEn) {
       return [
-        'Hello Chesta Azka & Zeeshan (CHESTAADOTCOM),',
+        'Hello Chesta Azka & Zeeshan (chestaadotcom),',
         'I completed the Interactive B2B Proof Sandbox and would like to schedule a Free 30-Minute Audit.',
         '',
         'Simulation Summary:',
@@ -309,7 +309,7 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
     }
 
     return [
-      'Halo Chesta Azka & Zeeshan (CHESTAADOTCOM),',
+      'Halo Chesta Azka & Zeeshan (chestaadotcom),',
       'Saya baru mencoba Interactive B2B Proof Sandbox dan ingin menjadwalkan Audit Gratis 30 Menit.',
       '',
       'Ringkasan Hasil Simulasi:',
@@ -334,7 +334,7 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
       e.preventDefault();
       const modalTitle = isEn
         ? 'Book Your Free 30-Minute B2B Audit'
-        : 'Jadwalkan Audit Gratis 30 Menit Bersama Tim CHESTAADOTCOM';
+        : 'Jadwalkan Audit Gratis 30 Menit Bersama Tim chestaadotcom';
       if (onRequestWhatsAppBridge) {
         onRequestWhatsAppBridge(calculatorWaUrl, calculatorWaBrief, modalTitle);
       } else {
@@ -568,16 +568,21 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
             {viewMode === 'table' ? (
               <div className="overflow-x-auto rounded-[16px] border border-[rgba(91,60,196,0.14)]">
                 <table className="w-full text-left border-collapse text-[13px]">
+                  <caption className="sr-only">
+                    {isEn
+                      ? 'Structured extraction comparison between Purchase Order and Supplier Invoice under Human-in-the-Loop guardrails'
+                      : 'Tabel perbandingan ekstraksi terstruktur antara Purchase Order dan Faktur Pemasok dengan guardrail Human-in-the-Loop'}
+                  </caption>
                   <thead>
                     <tr className="bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)] text-[#17122B]">
-                      <th className="py-3 px-4 font-semibold">SKU & Item</th>
-                      <th className="py-3 px-4 font-semibold">
+                      <th scope="col" className="py-3 px-4 font-semibold">SKU & Item</th>
+                      <th scope="col" className="py-3 px-4 font-semibold">
                         {isEn ? 'PO Qty vs Invoice' : 'Qty PO vs Faktur'}
                       </th>
-                      <th className="py-3 px-4 font-semibold">
+                      <th scope="col" className="py-3 px-4 font-semibold">
                         {isEn ? 'PO Rate Index vs Invoice' : 'Indeks Satuan PO vs Faktur'}
                       </th>
-                      <th className="py-3 px-4 font-semibold">
+                      <th scope="col" className="py-3 px-4 font-semibold">
                         {isEn ? 'Guardrail Status' : 'Status Guardrail'}
                       </th>
                     </tr>
@@ -594,14 +599,14 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
                           key={item.sku}
                           className={isRowMismatch ? 'bg-[#FEF2F2]/60' : ''}
                         >
-                          <td className="py-3 px-4">
+                          <th scope="row" className="py-3 px-4 text-left font-normal">
                             <p className="font-mono text-[11px] text-[#6A3FD0] font-semibold">
                               {item.sku}
                             </p>
                             <p className="font-medium text-[#17122B]">
                               {isEn ? item.itemEn : item.itemId}
                             </p>
-                          </td>
+                          </th>
                           <td className="py-3 px-4 font-mono">
                             <span className="text-[#5B5675]">{item.poQty}</span>
                             <span className="mx-1.5 text-[#5B5675]">→</span>
@@ -960,7 +965,7 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
           contextTitle={
             isEn
               ? 'Book Your Free 30-Minute B2B Audit'
-              : 'Jadwalkan Audit Gratis 30 Menit Bersama Tim CHESTAADOTCOM'
+              : 'Jadwalkan Audit Gratis 30 Menit Bersama Tim chestaadotcom'
           }
           onOpenWhatsApp={() =>
             trackWaClick('service', `sandbox_bridge_${serviceSlug}`, isEn ? 'en' : 'id')

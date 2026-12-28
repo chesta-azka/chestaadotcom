@@ -34,7 +34,7 @@ export default function AcademyPage() {
         type: 'case-study' as const,
         title: p.title,
         description: p.description,
-        link: `/portfolio/${p.id}`,
+        link: `/id/portfolio/${p.id}`,
         category: p.category,
         tags: p.techStack || [],
         meta: p.badgeLabel,
@@ -46,7 +46,7 @@ export default function AcademyPage() {
         type: 'quiz' as const,
         title: 'Interactive Coding Quiz',
         description: 'Evaluasi pemahaman Anda dalam Next.js, Node.js, dan arsitektur AI modern dengan tes interaktif langsung.',
-        link: '/academy/quiz',
+        link: '/id/academy/quiz',
         category: 'Assessment',
         tags: ['Next.js', 'AI', 'Node.js'],
         meta: 'Tech Engine',
@@ -70,9 +70,10 @@ export default function AcademyPage() {
   return (
     <div className="min-h-screen bg-[#fbfbfd] pt-32 pb-24 font-sans select-none relative overflow-hidden">
       <SEOMetadata 
-        title="CHESTAADOTCOM Academy | Belajar Web Dev & AI"
+        title="chestaadotcom Academy | Belajar Web Dev & AI"
         description="Tingkatkan skill coding Anda dengan materi eksklusif React, Next.js, dan AI. Tech academy & resource hub terkemuka di BSD City & Cisauk, Tangerang."
         schema={generateCourseSchema('Full-Stack Web Development & AI', 'Belajar programming modern dan AI integration', 'https://www.chestaa.com/academy')}
+        noindex
       />
       
       <main className="max-w-7xl mx-auto px-6 relative z-10">
@@ -113,7 +114,7 @@ export default function AcademyPage() {
                 className="group block h-full"
               >
                 <Link
-                  to={`/academy/${path.slug}`}
+                  to={`/id/academy/${path.slug}`}
                   onClick={() => window.scrollTo(0, 0)}
                   className="relative flex flex-col h-full justify-between py-8 px-8 sm:px-10 bg-white/60 backdrop-blur-xl border border-slate-200 shadow-xl shadow-purple-900/5 rounded-2xl hover:bg-white/80 hover:border-[#6b21a8]/30 transition-all duration-500 overflow-hidden transform hover:scale-[1.02] hover:shadow-[0_20px_60px_-15px_rgba(107,33,168,0.15)] hover:z-20"
                 >

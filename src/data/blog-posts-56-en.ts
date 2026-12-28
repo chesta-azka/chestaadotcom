@@ -8,7 +8,7 @@ export const BLOG_POSTS_56_EN_RAW: RawBlogPostInput[] = [
     locale: 'en',
     clusterId: 'seo-lokal-dan-geo',
     title: 'SEO, GEO, and AEO Strategy to Cut Ad Spend for Local Firms',
-    seoTitle: 'SEO, GEO & AEO Strategy for Local Business | CHESTAADOTCOM',
+    seoTitle: 'SEO, GEO & AEO Strategy for Local Business | chestaadotcom',
     primaryKeyword: 'seo geo and aeo strategy for local businesses',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
@@ -17,7 +17,7 @@ export const BLOG_POSTS_56_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Paid ads and an SEO/GEO/AEO website are not mutually exclusive; when prospective buyers see your social media ad, they routinely verify your brand on Google or ask an AI assistant first. If your website fails to show up or lacks clear facts, your ad spend goes to waste.',
       'SEO, GEO, and AEO share the exact same foundation: a mobile-fast website with honest HTML text that answers specific buyer questions (services, operating areas, and starting-from prices) rather than keyword-stuffing tricks.',
-      'You do not need a massive content team to start; a lightweight website starting from Rp1,200,000 equipped with structured service sections, Schema.org markup, and factual FAQs builds a strong foundation to support paid ads and capture organic searchers.',
+      'You do not need a massive content team to start; a lightweight website scoped transparently as Tailored to Business Scale equipped with structured service sections, Schema.org markup, and factual FAQs builds a strong foundation to support paid ads and capture organic searchers.',
     ],
     sources: [
       {
@@ -76,7 +76,7 @@ export const BLOG_POSTS_56_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'The moment a business pauses its paid ad balance for a single day, incoming WhatsApp inquiries fall completely silent because no organic discovery channel is working in the background. Relying on paid ads alone grows more expensive every quarter as click competition rises, making an integrated **seo geo and aeo strategy for local businesses** essential so your website ranks on Google Search while getting cited by AI assistants. Engineering a clean, fast web foundation through [business website development services](/en/services/web-development) helps companies across [South Tangerang](/en/areas/south-tangerang), BSD, Bintaro, Alam Sutera, Pamulang, and Jurang Mangu build an organic lead engine that also boosts paid ad conversions.',
+        text: 'The moment a business pauses its paid ad balance for a single day, incoming WhatsApp inquiries fall completely silent because no organic discovery channel is working in the background. Relying on paid ads alone grows more expensive every quarter as click competition rises, making an integrated **seo geo and aeo strategy for local businesses** essential so your website ranks on Google Search while getting cited by AI assistants. Engineering a clean, fast web foundation through [business website development services](/en/services/website-development) helps companies across [South Tangerang](/en/areas/tangerang-selatan), BSD, Bintaro, Alam Sutera, Pamulang, and Jurang Mangu build an organic lead engine that also boosts paid ad conversions.',
       },
       {
         type: 'ul',
@@ -84,7 +84,7 @@ export const BLOG_POSTS_56_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Paid ads and an SEO/GEO/AEO website are not mutually exclusive; when prospective buyers see your social media ad, they routinely verify your brand on Google or ask an AI assistant first. If your website fails to show up or lacks clear facts, your ad spend goes to waste.',
           'SEO, GEO, and AEO share the exact same foundation: a mobile-fast website with honest HTML text that answers specific buyer questions (services, operating areas, and starting-from prices) rather than keyword-stuffing tricks.',
-          'You do not need a massive content team to start; a lightweight website starting from Rp1,200,000 equipped with structured service sections, Schema.org markup, and factual FAQs builds a strong foundation to support paid ads and capture organic searchers.',
+          'You do not need a massive content team to start; a lightweight website scoped transparently as Tailored to Business Scale equipped with structured service sections, Schema.org markup, and factual FAQs builds a strong foundation to support paid ads and capture organic searchers.',
         ],
       },
       {
@@ -261,7 +261,7 @@ export const BLOG_POSTS_56_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Example scenario:** Imagine a family dental and orthodontic clinic in the BSD and Alam Sutera area of South Tangerang that runs monthly social media ads. The clinic owner noticed that many prospective patients who saw their ads did not tap the message button immediately; instead, they searched Google and asked AI assistants for reviews and initial consultation fees (for example Rp250,000 as an illustrative figure) first. Once the clinic rebuilt its website with clean HTML sections answering common questions about procedures, weekend doctor schedules, service coverage from BSD to Bintaro, and LocalBusiness plus FAQ structured data, the page not only reassured visitors coming from paid ads but also began generating organic WhatsApp bookings from people searching directly on Google and AI assistants.',
+        text: '**Example scenario:** Imagine a family dental and orthodontic clinic in the BSD and Alam Sutera area of South Tangerang that runs monthly social media ads. The clinic owner noticed that many prospective patients who saw their ads did not tap the message button immediately; instead, they searched Google and asked AI assistants for reviews and initial consultation fees (for example nilai terukur as an illustrative figure) first. Once the clinic rebuilt its website with clean HTML sections answering common questions about procedures, weekend doctor schedules, service coverage from BSD to Bintaro, and LocalBusiness plus FAQ structured data, the page not only reassured visitors coming from paid ads but also began generating organic WhatsApp bookings from people searching directly on Google and AI assistants.',
       },
       {
         type: 'paragraph',
@@ -269,7 +269,7 @@ export const BLOG_POSTS_56_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'This discipline of structuring information so both humans and machines can parse it without ambiguity mirrors the real field projects built by Chesta Azka and Zeeshan at CHESTAADOTCOM (client names are kept confidential by agreement): including a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. Whether in field software or public web architecture, clean data structure always wins.',
+        text: 'This discipline of structuring information so both humans and machines can parse it without ambiguity mirrors the real field projects built by Chesta Azka and Zeeshan at chestaadotcom (client names are kept confidential by agreement): including a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. Whether in field software or public web architecture, clean data structure always wins.',
       },
       {
         type: 'h2',
@@ -303,15 +303,15 @@ export const BLOG_POSTS_56_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, building a fast business website engineered for SEO, GEO, AEO, and paid ad conversion starts from Rp1,200,000, while WhatsApp AI agents, workflow automation, and custom software modules have transparent starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit session.',
+        text: 'At chestaadotcom, building a fast business website engineered for SEO, GEO, AEO, and paid ad conversion is scoped transparently as Tailored to Business Scale, while WhatsApp AI agents, workflow automation, and custom software modules have transparent starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit session.',
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, you consult directly with two equal co-founders rather than commissioned sales reps: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success. Based in BSD, South Tangerang, we serve business owners across South Tangerang and Greater Jakarta via WhatsApp, video call, or in-person meetings in the South Tangerang area by agreement.',
+        text: 'At chestaadotcom, you consult directly with two equal co-founders rather than commissioned sales reps: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success. Based in BSD, South Tangerang, we serve business owners across South Tangerang and Greater Jakarta via WhatsApp, video call, or in-person meetings in the South Tangerang area by agreement.',
       },
       {
         type: 'paragraph',
-        text: 'During a free 30-minute audit session, we inspect how Google and AI assistants currently read your website and test how quickly your page loads on mobile after an ad click. If your business only needs a fast initial website starting from Rp1,200,000 with clean heading hierarchy, factual FAQs, and a structured WhatsApp flow, we build that foundation cleanly; if you need multi-area pages, a WhatsApp AI agent, workflow automation, or custom software, final pricing is locked transparently from our Pricing page baseline after auditing your scope.',
+        text: 'During a free 30-minute audit session, we inspect how Google and AI assistants currently read your website and test how quickly your page loads on mobile after an ad click. If your business only needs a fast initial website scoped transparently as Tailored to Business Scale with clean heading hierarchy, factual FAQs, and a structured WhatsApp flow, we build that foundation cleanly; if you need multi-area pages, a WhatsApp AI agent, workflow automation, or custom software, final pricing is locked transparently from our Pricing page baseline after auditing your scope.',
       },
       {
         type: 'paragraph',
@@ -320,7 +320,7 @@ export const BLOG_POSTS_56_EN_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Breaking free from total dependence on monthly paid ad top-ups does not mean abandoning paid ads altogether; it means building a fast digital storefront that captures organic searchers 24/7 while validating your brand for people who click your ads. Implementing an **seo geo and aeo strategy for local businesses** through fast mobile HTML, honest starting-from price anchors, 40-to-60-word direct answer capsules, and Schema.org structured data ensures your website ranks on Google and gets cited by AI assistants.',
-      'If you run a clinic, interior studio, boarding house, catering business, or professional service firm in BSD, Bintaro, Alam Sutera, Pamulang, Jurang Mangu, South Tangerang, or Greater Jakarta, schedule a free 30-minute audit session with Chesta Azka and Zeeshan at CHESTAADOTCOM to strengthen your website and WhatsApp conversion flow.',
+      'If you run a clinic, interior studio, boarding house, catering business, or professional service firm in BSD, Bintaro, Alam Sutera, Pamulang, Jurang Mangu, South Tangerang, or Greater Jakarta, schedule a free 30-minute audit session with Chesta Azka and Zeeshan at chestaadotcom to strengthen your website and WhatsApp conversion flow.',
     ],
     faq: [
       {
@@ -334,9 +334,9 @@ export const BLOG_POSTS_56_EN_RAW: RawBlogPostInput[] = [
           'The core requirement is having an official business website with clean HTML text that clearly states your services, real operating areas, starting-from prices, factual customer FAQs, and Schema.org LocalBusiness structured data that matches your Google Maps profile.',
       },
       {
-        question: 'Can a simple website starting from Rp1,200,000 already use SEO, GEO, and AEO structure?',
+        question: 'Can a simple website scoped transparently as Tailored to Business Scale already use SEO, GEO, and AEO structure?',
         answer:
-          'Yes. Even a lightweight single-page website starting from Rp1,200,000 at CHESTAADOTCOM is built with clean heading hierarchy, fast mobile load performance, direct service and pricing answers, and a structured WhatsApp button under your own business domain.',
+          'Yes. Even a lightweight single-page website scoped transparently as Tailored to Business Scale at chestaadotcom is built with clean heading hierarchy, fast mobile load performance, direct service and pricing answers, and a structured WhatsApp button under your own business domain.',
       },
       {
         question: 'Why does my website look great on a laptop but still fail to appear on Google search?',
@@ -346,16 +346,16 @@ export const BLOG_POSTS_56_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How can I find out which part of my website needs to be fixed first?',
         answer:
-          'You can book a free 30-minute audit session with Chesta Azka and Zeeshan at CHESTAADOTCOM via WhatsApp, video call, or an in-person meeting in the South Tangerang area by agreement to diagnose your page readability and WhatsApp conversion flow.',
+          'You can book a free 30-minute audit session with Chesta Azka and Zeeshan at chestaadotcom via WhatsApp, video call, or an in-person meeting in the South Tangerang area by agreement to diagnose your page readability and WhatsApp conversion flow.',
       },
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Fast Business Website Development Ready for SEO, GEO, AEO & Paid Ads',
       description:
-        'Build a mobile-fast business website starting from Rp1,200,000 with clean HTML structure, Schema.org markup, and a pre-filled WhatsApp flow that supports both paid ads and organic AI search.',
+        'Build a mobile-fast business website scoped transparently as Tailored to Business Scale with clean HTML structure, Schema.org markup, and a pre-filled WhatsApp flow that supports both paid ads and organic AI search.',
       label: 'Explore Business Website Development Services',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
     },
     relatedSlugs: [
       'meta-and-google-ads-not-converting-fix-web-and-whatsapp',

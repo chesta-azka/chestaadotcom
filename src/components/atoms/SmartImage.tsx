@@ -17,7 +17,7 @@ interface SmartImageProps {
 const IMAGE_KEY_MAP: Record<string, { src: string; alt: string; width: number; height: number }> = {
   ogDefault: {
     src: '/images/og-default.svg',
-    alt: 'Ilustrasi layanan pembuatan website, AI agent, software custom, dan otomasi workflow CHESTAADOTCOM',
+    alt: 'Ilustrasi layanan pembuatan website, AI agent, software custom, dan otomasi workflow chestaadotcom',
     width: 1200,
     height: 630,
   },
@@ -81,7 +81,7 @@ export default function SmartImage({
   const resolvedSrc = src && (src.startsWith('/') || src.startsWith('http'))
     ? src
     : mapped?.src || (keyOrSrc.startsWith('cover-') ? `/images/blog/covers/${keyOrSrc.slice(6)}.svg` : '/images/og-default.svg');
-  const resolvedAlt = alt || mapped?.alt || 'Ilustrasi software custom dan AI agent CHESTAADOTCOM';
+  const resolvedAlt = alt || mapped?.alt || 'Ilustrasi software custom dan AI agent chestaadotcom';
   const resolvedWidth = width || mapped?.width || 1200;
   const resolvedHeight = height || mapped?.height || 900;
 
@@ -128,7 +128,7 @@ export default function SmartImage({
         }}
       >
         <div className="relative z-10 flex items-center justify-between text-xs font-mono text-[#5B5675]">
-          <span className="font-semibold text-[#17122B]">CHESTAADOTCOM</span>
+          <span className="font-semibold text-[#17122B]">chestaadotcom</span>
           {badgeLabel && <span className="text-[#6A3FD0] font-medium">{badgeLabel}</span>}
         </div>
         <div className="relative z-10 my-auto py-4">

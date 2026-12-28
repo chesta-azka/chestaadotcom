@@ -13,7 +13,7 @@ export const BLOG_POSTS_17_18_ID_RAW: RawBlogPostInput[] = [
     title:
       'Schema Markup untuk Bisnis Lokal: Panduan Praktis untuk Pemilik Website',
     seoTitle:
-      'Panduan Schema Markup JSON-LD untuk Bisnis Lokal | CHESTAADOTCOM',
+      'Panduan Schema Markup JSON-LD untuk Bisnis Lokal | chestaadotcom',
     excerpt:
       'Panduan jujur dan praktis memasang schema markup JSON-LD (LocalBusiness, Service, FAQPage, BreadcrumbList) pada website bisnis lokal agar struktur informasimu mudah dibaca mesin pencari.',
     metaDescription:
@@ -54,7 +54,7 @@ export const BLOG_POSTS_17_18_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ketika seorang calon pelanggan membuka halaman utama situs klinik atau bengkel milikmu, mata mereka langsung mengenali bahwa tulisan "Senin sampai Sabtu, 09.00 hingga 17.00" adalah jam operasional, dan "Mulai dari Rp1.200.000" adalah patokan harga layanan. Manusia memiliki intuisi visual untuk membedakan antara alamat kantor dan nomor telepon.',
+        text: 'Ketika seorang calon pelanggan membuka halaman utama situs klinik atau bengkel milikmu, mata mereka langsung mengenali bahwa tulisan "Senin sampai Sabtu, 09.00 hingga 17.00" adalah jam operasional, dan "Mulai dari skala awal terukur" adalah patokan harga layanan. Manusia memiliki intuisi visual untuk membedakan antara alamat kantor dan nomor telepon.',
       },
       {
         type: 'paragraph',
@@ -199,7 +199,7 @@ export const BLOG_POSTS_17_18_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Sebagai rujukan nyata, kamu bisa melihat bagaimana kami menerapkan penandaan data terstruktur dan pemetaan rute dwibahasa pada contoh proyek kami di [studi kasus pembangunan ulang situs chestaa.com v2](/studi-kasus/chestaa-v2). Contoh proyek kami tersebut menyematkan schema sesuai konteks halaman tanpa menambah beban skrip pihak ketiga.',
+        text: 'Sebagai rujukan nyata, kamu bisa melihat bagaimana kami menerapkan penandaan data terstruktur dan pemetaan rute dwibahasa pada contoh proyek kami di [studi kasus pembangunan ulang situs chestaa.com v2](/id/studi-kasus/chestaa-v2). Contoh proyek kami tersebut menyematkan schema sesuai konteks halaman tanpa menambah beban skrip pihak ketiga.',
       },
       {
         type: 'h2',
@@ -254,11 +254,11 @@ export const BLOG_POSTS_17_18_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario (klinik perawatan dan kantor konsultan di BSD City):** Bayangkan kamu mengelola sebuah kantor jasa akuntansi atau klinik fisioterapi di [area layanan BSD City](/area/bsd-city). Kamu ingin memastikan saat warga sekitar mencari layananmu, informasi cakupan wilayah dan nomor telepon yang muncul benar-benar akurat.',
+        text: '**Contoh skenario (klinik perawatan dan kantor konsultan di BSD City):** Bayangkan kamu mengelola sebuah kantor jasa akuntansi atau klinik fisioterapi di [area layanan BSD City](/id/area/bsd-city). Kamu ingin memastikan saat warga sekitar mencari layananmu, informasi cakupan wilayah dan nomor telepon yang muncul benar-benar akurat.',
       },
       {
         type: 'paragraph',
-        text: 'Dalam contoh skenario tersebut, langkah pertama adalah menyamakan penulisan alamat dan nomor kontak di profil Google Business Profile sebagaimana dijelaskan dalam artikel [panduan SEO lokal untuk bisnis di BSD dan Tangerang Selatan](/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps). Selanjutnya, saat memperbarui halaman melalui [jasa pembuatan website](/jasa/pembuatan-website), data yang persis sama dituangkan ke dalam schema `LocalBusiness` dan footer halaman.',
+        text: 'Dalam contoh skenario tersebut, langkah pertama adalah menyamakan penulisan alamat dan nomor kontak di profil Google Business Profile sebagaimana dijelaskan dalam artikel [panduan SEO lokal untuk bisnis di BSD dan Tangerang Selatan](/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps). Selanjutnya, saat memperbarui halaman melalui [jasa pembuatan website](/id/jasa/pembuatan-website), data yang persis sama dituangkan ke dalam schema `LocalBusiness` dan footer halaman.',
       },
       {
         type: 'h2',
@@ -325,8 +325,8 @@ export const BLOG_POSTS_17_18_ID_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Bangun Website Bisnis dengan Struktur HTML & Schema JSON-LD yang Rapi',
       description:
-        'Setiap website yang kami rancang mulai dari Rp1.200.000 sudah dilengkapi struktur HTML semantik, metadata unik, dan schema JSON-LD yang valid. Mulai dari audit gratis 30 menit.',
-      href: '/jasa/pembuatan-website',
+        'Setiap website yang kami rancang sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) sudah dilengkapi struktur HTML semantik, metadata unik, dan schema JSON-LD yang valid. Mulai dari audit gratis 30 menit.',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Jasa Pembuatan Website',
     },
     faq: [
@@ -362,7 +362,7 @@ export const BLOG_POSTS_17_18_ID_RAW: RawBlogPostInput[] = [
       },
       {
         question:
-          'Apakah website dari CHESTAADOTCOM sudah termasuk pemasangan schema markup dasar?',
+          'Apakah website dari chestaadotcom sudah termasuk pemasangan schema markup dasar?',
         answer:
           'Ya. Setiap halaman website dan landing page yang kami kerjakan sudah menyertakan penandaan JSON-LD yang relevan seperti identitas bisnis, struktur navigasi breadcrumb, serta schema FAQ pada halaman yang memiliki seksi tanya-jawab.',
       },
@@ -385,7 +385,7 @@ export const BLOG_POSTS_17_18_ID_RAW: RawBlogPostInput[] = [
     title:
       'Otomasi Invoice dan Penagihan untuk Jasa Profesional: Alur yang Bisa Dibangun Kecil-kecilan',
     seoTitle:
-      'Otomasi Invoice & Penagihan Jasa Profesional | CHESTAADOTCOM',
+      'Otomasi Invoice & Penagihan Jasa Profesional | chestaadotcom',
     excerpt:
       'Panduan bertahap membangun alur otomasi pembuatan invoice, pengiriman tagihan, pengingat jatuh tempo yang sopan, dan pencatatan pembayaran untuk bisnis jasa profesional.',
     metaDescription:
@@ -508,7 +508,7 @@ export const BLOG_POSTS_17_18_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Pendekatan menyambungkan tabel kerja yang sudah ada tanpa harus mengganti sistem secara drastis ini sejalan dengan prinsip yang kami bahas di artikel [panduan otomasi workflow bisnis menggunakan n8n dan Make](/blog/otomasi-workflow-bisnis-n8n-make-tanpa-ganti-sistem).',
+        text: 'Pendekatan menyambungkan tabel kerja yang sudah ada tanpa harus mengganti sistem secara drastis ini sejalan dengan prinsip yang kami bahas di artikel [panduan otomasi workflow bisnis menggunakan n8n dan Make](/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif).',
       },
       {
         type: 'h2',
@@ -571,7 +571,7 @@ export const BLOG_POSTS_17_18_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika klienmu terbiasa mengirimkan foto atau file PDF bukti transfer melalui WhatsApp atau email, kamu dapat memanfaatkan ekstraksi data terstruktur disertai verifikasi staf. Pendekatan mengekstrak dokumen masuk ke dalam tabel tinjauan manusia ini dapat kamu lihat cara kerjanya pada contoh proyek kami di [studi kasus Pemroses Dokumen AI](/studi-kasus/pemroses-dokumen).',
+        text: 'Jika klienmu terbiasa mengirimkan foto atau file PDF bukti transfer melalui WhatsApp atau email, kamu dapat memanfaatkan ekstraksi data terstruktur disertai verifikasi staf. Pendekatan mengekstrak dokumen masuk ke dalam tabel tinjauan manusia ini dapat kamu lihat cara kerjanya pada contoh proyek kami di [studi kasus Pemroses Dokumen AI](/id/studi-kasus/pemroses-dokumen).',
       },
       {
         type: 'h2',
@@ -603,11 +603,11 @@ export const BLOG_POSTS_17_18_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario (studio arsitektur interior dan agensi konsultan di Tangerang Selatan):** Bayangkan kamu menjalankan biro desain interior atau kantor jasa hukum di kawasan [area layanan Tangerang Selatan](/area/tangerang-selatan) yang menangani sepuluh hingga lima belas proyek klien berjalan dengan sistem pembayaran tiga termin.',
+        text: '**Contoh skenario (studio arsitektur interior dan agensi konsultan di Tangerang Selatan):** Bayangkan kamu menjalankan biro desain interior atau kantor jasa hukum di kawasan [area layanan Tangerang Selatan](/id/area/tangerang-selatan) yang menangani sepuluh hingga lima belas proyek klien berjalan dengan sistem pembayaran tiga termin.',
       },
       {
         type: 'paragraph',
-        text: 'Dalam contoh skenario tersebut, sebelumnya staf admin sering salah mengirim tagihan termin kedua ke grup diskusi teknis, bukan ke email staf keuangan klien, sehingga tagihan tidak diproses. Dengan merapikan pemisahan kontak dan membangun alur bertahap melalui [jasa otomasi workflow bisnis](/jasa/otomasi-workflow), setiap termin yang selesai disetujui langsung memicu pembuatan draf invoice yang rapi dan pengingat sopan ke meja bagian keuangan yang tepat.',
+        text: 'Dalam contoh skenario tersebut, sebelumnya staf admin sering salah mengirim tagihan termin kedua ke grup diskusi teknis, bukan ke email staf keuangan klien, sehingga tagihan tidak diproses. Dengan merapikan pemisahan kontak dan membangun alur bertahap melalui [jasa otomasi workflow bisnis](/id/jasa/otomasi-workflow), setiap termin yang selesai disetujui langsung memicu pembuatan draf invoice yang rapi dan pengingat sopan ke meja bagian keuangan yang tepat.',
       },
       {
         type: 'h2',
@@ -655,7 +655,7 @@ export const BLOG_POSTS_17_18_ID_RAW: RawBlogPostInput[] = [
       title: 'Rapikan Alur Pembuatan Invoice & Pengingat Tagihan Bisnismu',
       description:
         'Kami membantu menyambungkan spreadsheet, pembuatan PDF invoice, email, dan pengingat WhatsApp sesuai SOP bisnismu tanpa harus mengganti sistem yang sudah ada. Mulai dari audit gratis 30 menit.',
-      href: '/jasa/otomasi-workflow',
+      href: '/id/jasa/otomasi-workflow',
       label: 'Lihat Jasa Otomasi Workflow',
     },
     faq: [

@@ -36,7 +36,7 @@ export const BLOG_POSTS_48_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Almost every week when speaking with business owners in BSD, Bintaro, or Alam Sutera, we hear stories about an old company website that cannot be updated because the previous developer disappeared with the domain password. Other owners paid in full upfront, only to watch their internal software project stall for months because feature boundaries were never written down. Before hiring [website development services](/en/services/web-development) or commissioning a custom system across [South Tangerang](/en/areas/tangerang-selatan) and Greater Jakarta, learn the practical rules for choosing a technical partner so your business assets are never held hostage.',
+        text: 'Almost every week when speaking with business owners in BSD, Bintaro, or Alam Sutera, we hear stories about an old company website that cannot be updated because the previous developer disappeared with the domain password. Other owners paid in full upfront, only to watch their internal software project stall for months because feature boundaries were never written down. Before hiring [website development services](/en/services/website-development) or commissioning a custom system across [South Tangerang](/en/areas/tangerang-selatan) and Greater Jakarta, learn the practical rules for choosing a technical partner so your business assets are never held hostage.',
       },
       {
         type: 'ul',
@@ -44,7 +44,7 @@ export const BLOG_POSTS_48_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Your first question when evaluating a vendor should never be how big a discount they offer, but who holds the official registrar, hosting, and database accounts once the project finishes.',
           'A vendor that immediately says yes to every feature request without mapping your daily workflow upfront is dangerous, because vague scope guarantees extra charges or disputes later.',
-          'At CHESTAADOTCOM, we lock down scope through a free 30-minute audit, use a 50% down payment and 50% pre-handover settlement structure, register domains and hosting under the client’s own name, and adjust feature scope (rather than discounting quality) when budgets are tight.',
+          'At chestaadotcom, we lock down scope through a free 30-minute audit, use a 50% down payment and 50% pre-handover settlement structure, register domains and hosting under the client’s own name, and adjust feature scope (rather than discounting quality) when budgets are tight.',
         ],
       },
       {
@@ -110,7 +110,7 @@ export const BLOG_POSTS_48_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Beyond domain ownership, isolating server and database access credentials is also a foundational application security principle, as highlighted in the [official OWASP Top 10 web application security documentation](https://owasp.org/www-project-top-ten/) (check official documentation for the latest figures and terms). At CHESTAADOTCOM, all domains and hosting accounts are registered under the client’s name, and all client data belongs 100% to the client from day one.',
+        text: 'Beyond domain ownership, isolating server and database access credentials is also a foundational application security principle, as highlighted in the [official OWASP Top 10 web application security documentation](https://owasp.org/www-project-top-ten/) (check official documentation for the latest figures and terms). At chestaadotcom, all domains and hosting accounts are registered under the client’s name, and all client data belongs 100% to the client from day one.',
       },
       {
         type: 'h2',
@@ -133,7 +133,7 @@ export const BLOG_POSTS_48_EN_RAW: RawBlogPostInput[] = [
           'Collaboration Aspect',
           'Unstructured Solo Freelancer',
           'Large Layered Intermediary Agency',
-          'Direct Practitioner Partner (CHESTAADOTCOM)',
+          'Direct Practitioner Partner (chestaadotcom)',
         ],
         rows: [
           [
@@ -206,7 +206,7 @@ export const BLOG_POSTS_48_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, we follow a transparent commercial rule: no upfront discounts. If your current budget is smaller than the full wish-list scope, we sit down together and pick the two or three highest-impact features to build first at full engineering quality, leaving secondary modules for phase two once the system is already paying for itself.',
+        text: 'At chestaadotcom, we follow a transparent commercial rule: no upfront discounts. If your current budget is smaller than the full wish-list scope, we sit down together and pick the two or three highest-impact features to build first at full engineering quality, leaving secondary modules for phase two once the system is already paying for itself.',
       },
       {
         type: 'h2',
@@ -219,7 +219,7 @@ export const BLOG_POSTS_48_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, you work directly with two equal co-founders who divide responsibilities cleanly. Chesta Azka leads architecture, product, and technology (writing code since 2021), making sure your system architecture, data security, and mobile speed are engineered properly without middlemen.',
+        text: 'At chestaadotcom, you work directly with two equal co-founders who divide responsibilities cleanly. Chesta Azka leads architecture, product, and technology (writing code since 2021), making sure your system architecture, data security, and mobile speed are engineered properly without middlemen.',
       },
       {
         type: 'paragraph',
@@ -256,16 +256,16 @@ export const BLOG_POSTS_48_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'what-is-the-safest-way-to-start-a-website-from-rp1200000-or-your-first-custom-system',
-        text: 'What is the safest way to start a website from Rp1,200,000 or your first custom system?',
+        id: 'what-is-the-safest-way-to-start-a-website-from-nilai terukur-or-your-first-custom-system',
+        text: 'What is the safest way to start a website from a tailored starter scope or your first custom system?',
       },
       {
         type: 'paragraph',
-        text: 'The safest way to start your first technology project is testing the partnership on a well-defined scope, such as a business website starting from Rp1,200,000 or a single urgent custom software module. With a 50% down payment upfront and 50% settlement before handover, your financial and operational risk stays controlled.',
+        text: 'The safest way to start your first technology project is testing the partnership on a well-defined scope, such as a business website scoped transparently as Tailored to Business Scale or a single urgent custom software module. With a 50% down payment upfront and 50% settlement before handover, your financial and operational risk stays controlled.',
       },
       {
         type: 'paragraph',
-        text: 'You never need to sign a massive multi-module contract on day one just to see whether an engineering team fits your company’s working style. At CHESTAADOTCOM, we offer four core services that can be adopted step by step: website and landing page development (starting from Rp1,200,000), AI agents, custom software, and workflow automation.',
+        text: 'You never need to sign a massive multi-module contract on day one just to see whether an engineering team fits your company’s working style. At chestaadotcom, we offer four core services that can be adopted step by step: website and landing page development (scoped transparently as Tailored to Business Scale), AI agents, custom software, and workflow automation.',
       },
       {
         type: 'paragraph',
@@ -280,14 +280,14 @@ export const BLOG_POSTS_48_EN_RAW: RawBlogPostInput[] = [
       'Choosing the right website, AI agent, or custom software partner in South Tangerang and Greater Jakarta starts with asking who owns the accounts and what is written in the scope before you wire a deposit.',
       'Today, without spending any money, check who currently holds the registrar login for your company domain (if you already have a website), or write down the top three operational bottlenecks you want a new website or internal system to solve.',
       'Pair that short list with a phase-one budget range that feels comfortable for your business cash flow.',
-      'Once your notes are ready, schedule a free 30-minute audit with us at CHESTAADOTCOM to map out a clear, practical project scope that keeps 100% of your domain and data ownership in your own hands.',
+      'Once your notes are ready, schedule a free 30-minute audit with us at chestaadotcom to map out a clear, practical project scope that keeps 100% of your domain and data ownership in your own hands.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Website & Custom Software Development with 100% Client Asset Ownership',
       description:
-        'Build a high-speed business website starting from Rp1,200,000 or a custom operational system with transparent scope, 50% DP terms, and 100% client ownership of your domain and data.',
-      href: '/en/services/web-development',
+        'Build a high-speed business website scoped transparently as Tailored to Business Scale or a custom operational system with transparent scope, 50% DP terms, and 100% client ownership of your domain and data.',
+      href: '/en/services/website-development',
       label: 'Explore Website Development Services',
     },
     faq: [
@@ -297,17 +297,17 @@ export const BLOG_POSTS_48_EN_RAW: RawBlogPostInput[] = [
           'During our free 30-minute audit, we can help inspect your current domain registration records and guide you on the exact steps and transfer code (EPP code) requests needed to move the domain into your official business email account.',
       },
       {
-        question: 'Is the 30-minute audit session at CHESTAADOTCOM genuinely free with no obligation to buy?',
+        question: 'Is the 30-minute audit session at chestaadotcom genuinely free with no obligation to buy?',
         answer:
           'Yes, the 30-minute audit is completely free. Its purpose is to examine your operational workflow, agree on a realistic phase-one feature scope, and give you a firm final price before you decide to proceed.',
       },
       {
-        question: 'Why does CHESTAADOTCOM adjust feature scope instead of giving upfront discounts when budgets are tight?',
+        question: 'Why does chestaadotcom adjust feature scope instead of giving upfront discounts when budgets are tight?',
         answer:
           'Cutting price without reducing engineering workload forces shortcuts in code quality, mobile speed, and security testing. When your budget is smaller, we narrow the initial feature scope so the core foundation you launch with remains rock-solid.',
       },
       {
-        question: 'How do project payment milestones work at CHESTAADOTCOM?',
+        question: 'How do project payment milestones work at chestaadotcom?',
         answer:
           'We use a straightforward two-stage payment structure: a 50% down payment before work begins once the written scope is agreed upon, and 50% final settlement right before complete handover.',
       },

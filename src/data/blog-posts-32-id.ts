@@ -44,17 +44,17 @@ export const BLOG_POSTS_32_ID_RAW: RawBlogPostInput[] = [
         title: 'Poin utama',
         items: [
           'Harga pembuatan website bisnis ditentukan oleh kerumitan alur kerja, pengolahan data, dan kecepatan muat di perangkat seluler, bukan dari banyaknya halaman profil yang jarang dibaca pengunjung.',
-          'Jika anggaranmu terbatas, jangan meminta diskon yang membuat vendor menurunkan mutu teknis; pangkaslah ruang lingkup fitur ke halaman yang paling cepat mendatangkan pelanggan mulai dari Rp1.200.000.',
+          'Jika anggaranmu terbatas, jangan meminta diskon yang membuat vendor menurunkan mutu teknis; pangkaslah ruang lingkup fitur ke halaman yang paling cepat mendatangkan pelanggan sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
           'Pastikan domain, akun hosting, dan seluruh data bisnis didaftarkan resmi atas namamu sendiri sejak hari pertama agar usahamu tidak tersandera saat ingin berganti partner teknologi.',
         ],
       },
       {
         type: 'paragraph',
-        text: 'Kamu meminta penawaran harga pembuatan website ke tiga tempat berbeda di pagi hari, dan sore harinya kamu menerima tiga angka yang terpaut sangat jauh. Satu pihak menawarkan harga beberapa ratus ribu rupiah terima beres dalam sehari, sementara pihak lain menyodorkan proposal puluhan juta rupiah dengan istilah teknis yang memusingkan.',
+        text: 'Kamu meminta penawaran harga pembuatan website ke tiga tempat berbeda di pagi hari, dan sore harinya kamu menerima tiga angka yang terpaut sangat jauh. Satu pihak menawarkan harga beberapa ratus ribu rupiah terima beres dalam sehari, sementara pihak lain menyodorkan proposal anggaran skala besar dengan istilah teknis yang memusingkan.',
       },
       {
         type: 'paragraph',
-        text: 'Kebingungan ini wajar dialami pemilik usaha di [BSD](/area/bsd), Bintaro, Alam Sutera, hingga Jabodetabek yang ingin merapikan kehadiran onlinenya lewat layanan [pembuatan website dan landing page](/layanan/pembuatan-website). Tanpa patokan yang jujur, kamu berisiko membayar kemahalan untuk fitur yang tidak pernah disentuh pelanggan atau justru terjebak paket murah yang menyandera nama domain bisnismu sendiri.',
+        text: 'Kebingungan ini wajar dialami pemilik usaha di [BSD](/id/area/bsd-city), Bintaro, Alam Sutera, hingga Jabodetabek yang ingin merapikan kehadiran onlinenya lewat layanan [pembuatan website dan landing page](/id/jasa/pembuatan-website). Tanpa patokan yang jujur, kamu berisiko membayar kemahalan untuk fitur yang tidak pernah disentuh pelanggan atau justru terjebak paket murah yang menyandera nama domain bisnismu sendiri.',
       },
       {
         type: 'h2',
@@ -138,20 +138,20 @@ export const BLOG_POSTS_32_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'kapan-anggaran-mulai-rp1-200-000-sudah-cukup-untuk-kebutuhan-bisnismu',
-        text: 'Kapan anggaran mulai Rp1.200.000 sudah cukup untuk kebutuhan bisnismu?',
+        id: 'kapan-anggaran-mulai-nilai terukur-200-000-sudah-cukup-untuk-kebutuhan-bisnismu',
+        text: 'Kapan anggaran sesuai skala bisnis sudah cukup untuk kebutuhan bisnismu?',
       },
       {
         type: 'paragraph',
-        text: 'Anggaran pembuatan website mulai dari Rp1.200.000 sudah cukup ketika kebutuhan utamamu adalah satu halaman fokus untuk memvalidasi penawaran layanan, menampung trafik iklan secara rapi, menampilkan bukti kerja nyata, dan mengarahkan calon pelanggan siap beli langsung ke WhatsApp admin.',
+        text: 'Anggaran pembuatan website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) sudah cukup ketika kebutuhan utamamu adalah satu halaman fokus untuk memvalidasi penawaran layanan, menampung trafik iklan secara rapi, menampilkan bukti kerja nyata, dan mengarahkan calon pelanggan siap beli langsung ke WhatsApp admin.',
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kami membuka harga pembuatan website dan landing page mulai dari Rp1.200.000. Ruang lingkup ini dirancang khusus untuk pemilik usaha yang tidak ingin membuang waktu berbulan-bulan mengurus belasan halaman yang belum tentu dibaca oleh calon pembeli.',
+        text: 'Di chestaadotcom, kami membuka harga pembuatan website dan landing page sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Ruang lingkup ini dirancang khusus untuk pemilik usaha yang tidak ingin membuang waktu berbulan-bulan mengurus belasan halaman yang belum tentu dibaca oleh calon pembeli.',
       },
       {
         type: 'paragraph',
-        text: 'Pada tingkatan ruang lingkup awal ini, seluruh perhatian difokuskan pada satu tujuan komersial: menjawab keraguan calon pelanggan tentang apa yang kamu jual, di mana area layananmu, berapa kisaran harganya, dan bagaimana cara memesannya sekarang. Kamu bisa membaca ulasan mendalam kami tentang cara kerja halaman tunggal ini di artikel [landing page untuk iklan bisnis](/blog/landing-page-untuk-iklan-bisnis).',
+        text: 'Pada tingkatan ruang lingkup awal ini, seluruh perhatian difokuskan pada satu tujuan komersial: menjawab keraguan calon pelanggan tentang apa yang kamu jual, di mana area layananmu, berapa kisaran harganya, dan bagaimana cara memesannya sekarang. Kamu bisa membaca ulasan mendalam kami tentang cara kerja halaman tunggal ini di artikel [landing page untuk iklan bisnis](/id/blog/landing-page-untuk-iklan-bisnis).',
       },
       {
         type: 'paragraph',
@@ -203,7 +203,7 @@ export const BLOG_POSTS_32_ID_RAW: RawBlogPostInput[] = [
         type: 'callout',
         variant: 'warning',
         title: 'Peringatan',
-        text: 'Jangan pernah menyetujui penawaran pembuatan website yang menyembunyikan akses akun pendaftar domain (registrar) dan panel hosting dari tanganmu. Pastikan akun domain dan hosting dibuka menggunakan alamat email resmi bisnismu sendiri sehingga tagihan perpanjangan resmi dan hak kepemilikan hukumnya berada 100% di bawah kendalimu. Di CHESTAADOTCOM, seluruh domain dan hosting selalu didaftarkan resmi atas nama klien, dan seluruh data tetap menjadi milik klien.',
+        text: 'Jangan pernah menyetujui penawaran pembuatan website yang menyembunyikan akses akun pendaftar domain (registrar) dan panel hosting dari tanganmu. Pastikan akun domain dan hosting dibuka menggunakan alamat email resmi bisnismu sendiri sehingga tagihan perpanjangan resmi dan hak kepemilikan hukumnya berada 100% di bawah kendalimu. Di chestaadotcom, seluruh domain dan hosting selalu didaftarkan resmi atas nama klien, dan seluruh data tetap menjadi milik klien.',
       },
       {
         type: 'h2',
@@ -216,7 +216,7 @@ export const BLOG_POSTS_32_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kami memegang satu kebijakan harga yang tegas: tidak ada diskon di depan. Ketika seorang pemilik bisnis menawar harga proyek dengan meminta potongan langsung tanpa mengubah daftar pekerjaan, vendor yang menyanggupinya terpaksa memotong jam pengujian kualitas atau mengabaikan celah keamanan dasar.',
+        text: 'Di chestaadotcom, kami memegang satu kebijakan harga yang tegas: tidak ada diskon di depan. Ketika seorang pemilik bisnis menawar harga proyek dengan meminta potongan langsung tanpa mengubah daftar pekerjaan, vendor yang menyanggupinya terpaksa memotong jam pengujian kualitas atau mengabaikan celah keamanan dasar.',
       },
       {
         type: 'paragraph',
@@ -291,7 +291,7 @@ export const BLOG_POSTS_32_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika kamu mulai merasakan gejala serupa di tempat usahamu, pelajari langkah transisinya secara bertahap di panduan kami mengenai [kapan harus pindah dari spreadsheet ke software custom](/blog/pindah-dari-spreadsheet-ke-software-custom). Di sana kami membahas cara membangun modul operasional satu per satu sesuai prioritas anggaran tanpa menghentikan pekerjaan harian stafmu.',
+        text: 'Jika kamu mulai merasakan gejala serupa di tempat usahamu, pelajari langkah transisinya secara bertahap di panduan kami mengenai [kapan harus pindah dari spreadsheet ke software custom](/id/blog/pindah-dari-spreadsheet-ke-software-custom). Di sana kami membahas cara membangun modul operasional satu per satu sesuai prioritas anggaran tanpa menghentikan pekerjaan harian stafmu.',
       },
       {
         type: 'ul',
@@ -308,12 +308,12 @@ export const BLOG_POSTS_32_ID_RAW: RawBlogPostInput[] = [
     ],
     faq: [
       {
-        question: 'Berapa biaya awal pembuatan website bisnis di CHESTAADOTCOM?',
+        question: 'Berapa biaya awal pembuatan website bisnis di chestaadotcom?',
         answer:
-          'Pembuatan website dan landing page di CHESTAADOTCOM dimulai dari Rp1.200.000. Untuk kebutuhan dengan cakupan halaman atau alur yang lebih luas, angka finalnya ditentukan secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup yang disepakati bersama.',
+          'Pembuatan website dan landing page di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Untuk kebutuhan dengan cakupan halaman atau alur yang lebih luas, angka finalnya ditentukan secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup yang disepakati bersama.',
       },
       {
-        question: 'Bagaimana skema pembayaran proyek pembuatan website di CHESTAADOTCOM?',
+        question: 'Bagaimana skema pembayaran proyek pembuatan website di chestaadotcom?',
         answer:
           'Kami menggunakan skema pembayaran dua tahap yang jelas: DP 50% dibayarkan sebelum pengerjaan dimulai, dan pelunasan 50% dibayarkan sebelum serah terima penuh (handover). Seluruh batas pekerjaan sudah tertulis rapi sebelum kamu membayar DP.',
       },
@@ -336,10 +336,10 @@ export const BLOG_POSTS_32_ID_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Jasa Pembuatan Website Bisnis & Landing Page di BSD dan Tangerang Selatan',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website',
       description:
-        'Bangun website bisnis dan landing page mulai dari Rp1.200.000 dengan ruang lingkup jujur, cepat di jaringan seluler, dan domain 100% atas namamu sendiri.',
+        'Bangun website bisnis dan landing page sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) dengan ruang lingkup jujur, cepat di jaringan seluler, dan domain 100% atas namamu sendiri.',
     },
     relatedSlugs: [
       'landing-page-untuk-iklan-bisnis',

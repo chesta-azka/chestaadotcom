@@ -38,8 +38,8 @@ export const insightsDatabase: Record<string, InsightArticle> = {
       'Arsitektur yang kami bangun di Chestaa memastikan bahwa sistem otomasi terintegrasi langsung dengan basis data perusahaan Anda secara aman dengan batas tindakan (guardrails) yang jelas.'
     ],
     mentions: [
-      { term: 'Machine Learning', slug: 'machine-learning', serviceLink: '/services/karyawan-digital-ai', serviceName: 'Karyawan Digital & AI Automation' },
-      { term: 'Automation', slug: 'automation', serviceLink: '/services/karyawan-digital-ai', serviceName: 'Karyawan Digital & AI Automation' }
+      { term: 'Machine Learning', slug: 'machine-learning', serviceLink: '/en/services/ai-agents', serviceName: 'Karyawan Digital & AI Automation' },
+      { term: 'Automation', slug: 'automation', serviceLink: '/en/services/ai-agents', serviceName: 'Karyawan Digital & AI Automation' }
     ]
   },
   'mengapa-website-lambat-bakar-duit-iklan': {
@@ -60,9 +60,9 @@ export const insightsDatabase: Record<string, InsightArticle> = {
       'Optimasi Search Engine Optimization (SEO), Generative Engine Optimization (GEO), dan Answer Engine Optimization (AEO) juga sangat bergantung pada seberapa cepat dan terstruktur halaman Anda merespons peramban maupun mesin pencari.'
     ],
     mentions: [
-      { term: 'Next.js 15', slug: 'nextjs-15', serviceLink: '/services/website-mesin-konversi', serviceName: 'Website Mesin Konversi' },
-      { term: 'ROAS', slug: 'roas', serviceLink: '/services/mesin-pelipatganda-roas', serviceName: 'Mesin Pelipatganda ROAS' },
-      { term: 'SEO', slug: 'seo', serviceLink: '/services/dominasi-pencarian-seo-aeo', serviceName: 'Dominasi Pencarian SEO & AEO' }
+      { term: 'Next.js 15', slug: 'nextjs-15', serviceLink: '/en/services/website-development', serviceName: 'Website Mesin Konversi' },
+      { term: 'ROAS', slug: 'roas', serviceLink: '/en/services/website-development', serviceName: 'Mesin Pelipatganda ROAS' },
+      { term: 'SEO', slug: 'seo', serviceLink: '/en/services/website-development', serviceName: 'Dominasi Pencarian SEO & AEO' }
     ]
   }
 };
@@ -92,8 +92,8 @@ export function getInsightArticle(slug: string): InsightArticle {
       'Hubungi tim kami via WhatsApp untuk menjadwalkan sesi audit gratis 30 menit terhadap infrastruktur digital perusahaan Anda.'
     ],
     mentions: [
-      { term: 'Automation', slug: 'automation', serviceLink: '/services/karyawan-digital-ai', serviceName: 'Karyawan Digital & AI Automation' },
-      { term: 'Next.js 15', slug: 'nextjs-15', serviceLink: '/services/website-mesin-konversi', serviceName: 'Website Mesin Konversi' }
+      { term: 'Automation', slug: 'automation', serviceLink: '/en/services/ai-agents', serviceName: 'Karyawan Digital & AI Automation' },
+      { term: 'Next.js 15', slug: 'nextjs-15', serviceLink: '/en/services/website-development', serviceName: 'Website Mesin Konversi' }
     ]
   };
 }

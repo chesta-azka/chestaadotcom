@@ -216,8 +216,8 @@ export default function CaseStudyDetailPage() {
         <SEOMetadata
           title={
             isEn
-              ? 'Case Study Not Found | CHESTAADOTCOM'
-              : 'Studi Kasus Tidak Ditemukan | CHESTAADOTCOM'
+              ? 'Case Study Not Found | chestaadotcom'
+              : 'Studi Kasus Tidak Ditemukan | chestaadotcom'
           }
           description={
             isEn
@@ -307,8 +307,8 @@ export default function CaseStudyDetailPage() {
         },
         publisher: {
           '@type': 'Organization',
-          '@id': 'https://www.chestaa.com/#org',
-          name: 'CHESTAADOTCOM',
+          '@id': 'https://www.chestaa.com/#organization',
+          name: 'chestaadotcom',
           url: 'https://www.chestaa.com',
         },
         about: [

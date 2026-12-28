@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SHARED SAMPLE DEMO DATASET: data/projects — CHESTAADOTCOM
+ * SHARED SAMPLE DEMO DATASET: data/projects — chestaadotcom
  * ============================================================================
  * Sample project rule:
  * - Every project in this dataset is a SAMPLE project ("Contoh proyek" / "Sample project").
@@ -195,7 +195,7 @@ const RAW_PORTFOLIO_PROJECTS: PortfolioProjectRaw[] = [
       },
     ],
     summaryParagraphs: [
-      'WA Concierge adalah contoh proyek CHESTAADOTCOM yang dirancang untuk memperlihatkan cara AI agent membaca maksud calon pasien di WhatsApp, mengecek slot kalender terapis, membuat booking, mencatat data ke CRM, dan mengirim pengingat sehari sebelumnya.',
+      'WA Concierge adalah contoh proyek chestaadotcom yang dirancang untuk memperlihatkan cara AI agent membaca maksud calon pasien di WhatsApp, mengecek slot kalender terapis, membuat booking, mencatat data ke CRM, dan mengirim pengingat sehari sebelumnya.',
       'Sistem ini dilengkapi batas tindakan dan aturan serah ke manusia: pertanyaan di luar aturan atau keluhan khusus diteruskan ke staf klinik beserta ringkasan percakapan, dan setiap tindakan agent punya log yang bisa diperiksa.',
     ],
     features: [
@@ -242,9 +242,9 @@ const RAW_PORTFOLIO_PROJECTS: PortfolioProjectRaw[] = [
     draft: false,
     updatedAt: '2026-03-20',
     seo: {
-      title: 'WA Concierge Booking Klinik — Contoh Proyek | CHESTAADOTCOM',
+      title: 'WA Concierge Booking Klinik — Contoh Proyek | chestaadotcom',
       description:
-        'Contoh proyek CHESTAADOTCOM: agen booking WhatsApp untuk klinik yang menjawab pertanyaan perawatan, mengecek slot terapis, dan membuat booking.',
+        'Contoh proyek chestaadotcom: agen booking WhatsApp untuk klinik yang menjawab pertanyaan perawatan, mengecek slot terapis, dan membuat booking.',
     },
   },
 
@@ -295,7 +295,7 @@ const RAW_PORTFOLIO_PROJECTS: PortfolioProjectRaw[] = [
       },
     ],
     summaryParagraphs: [
-      'Dashboard Operasional Kafe adalah contoh proyek CHESTAADOTCOM yang memperlihatkan bagaimana aplikasi web custom menggantikan spreadsheet yang makin berat untuk usaha F&B dengan beberapa cabang.',
+      'Dashboard Operasional Kafe adalah contoh proyek chestaadotcom yang memperlihatkan bagaimana aplikasi web custom menggantikan spreadsheet yang makin berat untuk usaha F&B dengan beberapa cabang.',
       'Staf tiap cabang mencatat stok bahan dan penjualan harian dari HP atau desktop sesuai hak akses perannya, sementara pemilik melihat laporan gabungan yang diperbarui dari data yang sama.',
     ],
     features: [
@@ -342,9 +342,9 @@ const RAW_PORTFOLIO_PROJECTS: PortfolioProjectRaw[] = [
     draft: false,
     updatedAt: '2026-03-24',
     seo: {
-      title: 'Dashboard Operasional Kafe — Contoh Proyek | CHESTAADOTCOM',
+      title: 'Dashboard Operasional Kafe — Contoh Proyek | chestaadotcom',
       description:
-        'Contoh proyek CHESTAADOTCOM: dashboard aplikasi web custom untuk memantau stok bahan baku, penjualan harian, dan laporan beberapa cabang kafe.',
+        'Contoh proyek chestaadotcom: dashboard aplikasi web custom untuk memantau stok bahan baku, penjualan harian, dan laporan beberapa cabang kafe.',
     },
   },
 
@@ -395,7 +395,7 @@ const RAW_PORTFOLIO_PROJECTS: PortfolioProjectRaw[] = [
       },
     ],
     summaryParagraphs: [
-      'Alur Lead Properti adalah contoh proyek CHESTAADOTCOM untuk memperlihatkan otomasi workflow yang menyambungkan formulir iklan properti langsung ke CRM, Google Sheets, dan notifikasi WhatsApp agen.',
+      'Alur Lead Properti adalah contoh proyek chestaadotcom untuk memperlihatkan otomasi workflow yang menyambungkan formulir iklan properti langsung ke CRM, Google Sheets, dan notifikasi WhatsApp agen.',
       'Tanpa perlu menyalin data calon pembeli secara manual antar aplikasi, setiap formulir yang masuk tercatat otomatis, agen yang bertugas langsung diberi tahu, jadwal follow-up dibuat, dan kegagalan langkah apa pun memicu notifikasi beserta log eksekusi.',
     ],
     features: [
@@ -435,9 +435,9 @@ const RAW_PORTFOLIO_PROJECTS: PortfolioProjectRaw[] = [
     draft: false,
     updatedAt: '2026-03-20',
     seo: {
-      title: 'Alur Lead Properti Otomatis — Contoh Proyek | CHESTAADOTCOM',
+      title: 'Alur Lead Properti Otomatis — Contoh Proyek | chestaadotcom',
       description:
-        'Contoh proyek CHESTAADOTCOM: otomasi workflow yang memasukkan lead dari formulir iklan ke CRM, memberi tahu agen, dan menjadwalkan follow-up.',
+        'Contoh proyek chestaadotcom: otomasi workflow yang memasukkan lead dari formulir iklan ke CRM, memberi tahu agen, dan menjadwalkan follow-up.',
     },
   },
 
@@ -488,7 +488,7 @@ const RAW_PORTFOLIO_PROJECTS: PortfolioProjectRaw[] = [
       },
     ],
     summaryParagraphs: [
-      'Landing Page Klinik Estetika adalah contoh proyek CHESTAADOTCOM yang mendemonstrasikan struktur halaman tujuan iklan dan pencarian lokal untuk klinik perawatan.',
+      'Landing Page Klinik Estetika adalah contoh proyek chestaadotcom yang mendemonstrasikan struktur halaman tujuan iklan dan pencarian lokal untuk klinik perawatan.',
       'Setiap halaman perawatan disusun untuk menjawab pertanyaan calon pasien sebelum mereka bertanya—mulai dari penjelasan tindakan, harga mulai dari, hingga jadwal praktik—lengkap dengan tombol booking via WhatsApp tanpa banyak langkah.',
     ],
     features: [
@@ -528,9 +528,9 @@ const RAW_PORTFOLIO_PROJECTS: PortfolioProjectRaw[] = [
     draft: false,
     updatedAt: '2026-03-20',
     seo: {
-      title: 'Landing Page Klinik Estetika — Contoh Proyek | CHESTAADOTCOM',
+      title: 'Landing Page Klinik Estetika — Contoh Proyek | chestaadotcom',
       description:
-        'Contoh proyek CHESTAADOTCOM: landing page klinik estetika per perawatan lengkap dengan harga mulai dari, jadwal praktik, dan booking WhatsApp.',
+        'Contoh proyek chestaadotcom: landing page klinik estetika per perawatan lengkap dengan harga mulai dari, jadwal praktik, dan booking WhatsApp.',
     },
   },
 
@@ -581,7 +581,7 @@ const RAW_PORTFOLIO_PROJECTS: PortfolioProjectRaw[] = [
       },
     ],
     summaryParagraphs: [
-      'Membangun ulang chestaa.com adalah contoh proyek situs kami sendiri di CHESTAADOTCOM, dirancang sebagai situs dua bahasa (/id dan /en) yang statis, cepat dibuka di HP, dan berfokus pada layanan pembuatan website, AI agent, software custom, serta otomasi workflow.',
+      'Membangun ulang chestaa.com adalah contoh proyek situs kami sendiri di chestaadotcom, dirancang sebagai situs dua bahasa (/id dan /en) yang statis, cepat dibuka di HP, dan berfokus pada layanan pembuatan website, AI agent, software custom, serta otomasi workflow.',
       'Setiap halaman layanan dan area lokal diawali dengan ringkasan singkat yang langsung menjawab pertanyaan pembaca, dilengkapi struktur heading yang rapi, data terstruktur JSON-LD @graph, serta berkas sitemap dan llms.txt.',
     ],
     features: [
@@ -622,9 +622,9 @@ const RAW_PORTFOLIO_PROJECTS: PortfolioProjectRaw[] = [
     draft: false,
     updatedAt: '2026-03-20',
     seo: {
-      title: 'Membangun Ulang chestaa.com — Contoh Proyek | CHESTAADOTCOM',
+      title: 'Membangun Ulang chestaa.com — Contoh Proyek | chestaadotcom',
       description:
-        'Contoh proyek CHESTAADOTCOM: membangun ulang situs web dua bahasa chestaa.com yang statis dan cepat dengan fokus software custom dan AI agent.',
+        'Contoh proyek chestaadotcom: membangun ulang situs web dua bahasa chestaa.com yang statis dan cepat dengan fokus software custom dan AI agent.',
     },
   },
 
@@ -675,7 +675,7 @@ const RAW_PORTFOLIO_PROJECTS: PortfolioProjectRaw[] = [
       },
     ],
     summaryParagraphs: [
-      'Pemroses Dokumen AI adalah contoh proyek CHESTAADOTCOM yang menggabungkan pemroses dokumen berbasis AI dengan antarmuka tabel web custom untuk tim jasa profesional yang setiap hari menyalin isi dokumen ke tabel.',
+      'Pemroses Dokumen AI adalah contoh proyek chestaadotcom yang menggabungkan pemroses dokumen berbasis AI dengan antarmuka tabel web custom untuk tim jasa profesional yang setiap hari menyalin isi dokumen ke tabel.',
       'Alih-alih langsung memakai hasil bacaan AI tanpa pemeriksaan, sistem menempatkan data hasil ekstraksi ke layar tinjauan supaya staf manusia bisa memeriksa, mengoreksi bila perlu, dan menyetujui baris data sebelum dipakai.',
     ],
     features: [
@@ -715,9 +715,9 @@ const RAW_PORTFOLIO_PROJECTS: PortfolioProjectRaw[] = [
     draft: false,
     updatedAt: '2026-03-24',
     seo: {
-      title: 'Pemroses Dokumen AI — Contoh Proyek | CHESTAADOTCOM',
+      title: 'Pemroses Dokumen AI — Contoh Proyek | chestaadotcom',
       description:
-        'Contoh proyek CHESTAADOTCOM: pemroses dokumen AI dan aplikasi tabel web custom yang mengekstrak data dari dokumen bisnis dengan tinjauan staf.',
+        'Contoh proyek chestaadotcom: pemroses dokumen AI dan aplikasi tabel web custom yang mengekstrak data dari dokumen bisnis dengan tinjauan staf.',
     },
   },
 ];

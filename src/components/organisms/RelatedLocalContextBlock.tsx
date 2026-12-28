@@ -23,8 +23,8 @@ const PRIORITY_AREA_META: Partial<Record<AreaSlug, PriorityAreaCardMeta>> = {
     slug: 'bsd-city',
     nameId: 'BSD City',
     nameEn: 'BSD City',
-    focusId: 'Hub perkantoran B2B, properti, & basis operasional CHESTAADOTCOM',
-    focusEn: 'B2B office hub, property, & CHESTAADOTCOM operational base',
+    focusId: 'Hub perkantoran B2B, properti, & basis operasional chestaadotcom',
+    focusEn: 'B2B office hub, property, & chestaadotcom operational base',
   },
   'alam-sutera': {
     slug: 'alam-sutera',

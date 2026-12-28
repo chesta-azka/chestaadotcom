@@ -17,7 +17,7 @@ export const BLOG_POSTS_73_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Chronic inventory variance in B2B logistics warehouses rarely stems from understaffed admin teams; it comes from the time lag between physical dock movements and end-of-shift transcription of paper delivery notes or WhatsApp photos into Excel.',
       'A mobile-first B2B warehouse and logistics operational management system (<2 seconds load) with Delivery Order (DO) validation, server-side timestamps, and RBAC eliminates per-user SaaS subscription bloat as field staff grows.',
-      'At CHESTAADOTCOM, every custom warehouse build starts with a free 30-minute workflow audit under a Tailored to Business Scale model, strict NDA protection, and 100% client ownership of domain, server, source code, and data.',
+      'At chestaadotcom, every custom warehouse build starts with a free 30-minute workflow audit under a Tailored to Business Scale model, strict NDA protection, and 100% client ownership of domain, server, source code, and data.',
     ],
     sources: [
       {
@@ -79,7 +79,7 @@ export const BLOG_POSTS_73_EN_RAW: RawBlogPostInput[] = [
     coverAlt:
       'B2B mobile-first warehouse management web architecture diagram showing inbound receiving, outbound dispatch, delivery note verification, and live RBAC stock',
     beforeIntroSnapshot:
-      'Across logistics warehouses and B2B distributors in Serpong, Alam Sutera, BSD City, and Lebak Bulus, sales teams routinely promise same-day delivery to corporate buyers even though the physical rack is already empty—simply because inbound logs and paper delivery notes are still stacked on an admin desk waiting for end-of-shift Excel entry. Closing that recurring inventory gap requires a lightweight **b2b warehouse and logistics operational management system** built around your real loading dock flow through [CHESTAADOTCOM custom operational software services](/en/services/custom-software).',
+      'Across logistics warehouses and B2B distributors in Serpong, Alam Sutera, BSD City, and Lebak Bulus, sales teams routinely promise same-day delivery to corporate buyers even though the physical rack is already empty—simply because inbound logs and paper delivery notes are still stacked on an admin desk waiting for end-of-shift Excel entry. Closing that recurring inventory gap requires a lightweight **b2b warehouse and logistics operational management system** built around your real loading dock flow through [chestaadotcom custom operational software services](/en/services/custom-software).',
     content: [
       {
         type: 'ul',
@@ -87,7 +87,7 @@ export const BLOG_POSTS_73_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Recurring B2B warehouse stock discrepancies usually originate from the delay between physical loading-dock movement and manual end-of-shift re-entry of paper delivery notes and WhatsApp photos into spreadsheets.',
           'A mobile-first B2B warehouse and logistics operational management system (<2 seconds load) with verified Delivery Order (DO) matching, server timestamps, and RBAC keeps field checkers moving fast with zero per-user subscription fees.',
-          'CHESTAADOTCOM builds custom warehouse systems starting from a free 30-minute workflow audit under a Tailored to Business Scale model, full NDA protection, and 100% client ownership of domain, server, source code, and database.',
+          'chestaadotcom builds custom warehouse systems starting from a free 30-minute workflow audit under a Tailored to Business Scale model, full NDA protection, and 100% client ownership of domain, server, source code, and database.',
         ],
       },
       {
@@ -126,7 +126,7 @@ export const BLOG_POSTS_73_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'As a B2B engineering team based in BSD, South Tangerang, CHESTAADOTCOM states architectural boundaries honestly during every initial discussion. If your operation currently runs out of a single storage shophouse with limited daily dispatches handled by one coordinator, disciplining a clean spreadsheet template is far smarter than commissioning custom software prematurely.',
+        text: 'As a B2B engineering team based in BSD, South Tangerang, chestaadotcom states architectural boundaries honestly during every initial discussion. If your operation currently runs out of a single storage shophouse with limited daily dispatches handled by one coordinator, disciplining a clean spreadsheet template is far smarter than commissioning custom software prematurely.',
       },
       {
         type: 'paragraph',
@@ -143,11 +143,11 @@ export const BLOG_POSTS_73_EN_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'comparing-manual-saas-wms-and-custom-warehouse-system',
-        text: 'Comparing manual paper logs, per-user SaaS WMS platforms, and CHESTAADOTCOM custom warehouse systems',
+        text: 'Comparing manual paper logs, per-user SaaS WMS platforms, and chestaadotcom custom warehouse systems',
       },
       {
         type: 'paragraph',
-        text: 'Comparing paper delivery notes and Excel, per-user SaaS WMS platforms, and CHESTAADOTCOM custom warehouse systems helps leadership weigh dock input speed, DO matching accuracy, access security, and long-term cost stability. The comparison matrix below breaks down five critical dimensions of daily B2B warehouse execution.',
+        text: 'Comparing paper delivery notes and Excel, per-user SaaS WMS platforms, and chestaadotcom custom warehouse systems helps leadership weigh dock input speed, DO matching accuracy, access security, and long-term cost stability. The comparison matrix below breaks down five critical dimensions of daily B2B warehouse execution.',
       },
       {
         type: 'table',
@@ -155,7 +155,7 @@ export const BLOG_POSTS_73_EN_RAW: RawBlogPostInput[] = [
           'Warehouse Operational Aspect',
           'Paper Delivery Notes & Excel',
           'SaaS WMS Software (Per-User)',
-          'CHESTAADOTCOM Custom Warehouse System',
+          'chestaadotcom Custom Warehouse System',
         ],
         rows: [
           [
@@ -201,11 +201,11 @@ export const BLOG_POSTS_73_EN_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'confidential-real-project-breakdown-warehouse-logistics',
-        text: 'Real project breakdown (client kept confidential): 4 warehouse logistics problems solved by CHESTAADOTCOM',
+        text: 'Real project breakdown (client kept confidential): 4 warehouse logistics problems solved by chestaadotcom',
       },
       {
         type: 'paragraph',
-        text: 'In our confidential real-world logistics warehouse operational system, CHESTAADOTCOM solved four daily execution bottlenecks: sub-2-second mobile inbound and outbound logging for checkers, anti-variance Delivery Order validation with server timestamps and photo proof, real-time SKU stock visibility with minimum thresholds, and server-enforced RBAC with zero per-user fees.',
+        text: 'In our confidential real-world logistics warehouse operational system, chestaadotcom solved four daily execution bottlenecks: sub-2-second mobile inbound and outbound logging for checkers, anti-variance Delivery Order validation with server timestamps and photo proof, real-time SKU stock visibility with minimum thresholds, and server-enforced RBAC with zero per-user fees.',
       },
       {
         type: 'paragraph',
@@ -226,7 +226,7 @@ export const BLOG_POSTS_73_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'This same operational engineering discipline underpins our other **"Real project · client kept confidential"** engagements, including the [beverage cold-chain temperature, inventory, and defect tracking system](/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking)—analyzed in full in our [cold-chain temperature and defect tracking pillar guide](/en/blog/cold-chain-temperature-inventory-defect-tracking-system-b2b)—as well as a proprietary operational administration system built for an Islamic boarding school (**"Real project · client kept confidential"**). For public proof of CHESTAADOTCOM’s sub-2-second web engineering standard, explore our featured public case study [Rumah Tropis](/en/portfolio/rumah-tropis).',
+        text: 'This same operational engineering discipline underpins our other **"Real project · client kept confidential"** engagements, including the [beverage cold-chain temperature, inventory, and defect tracking system](/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking)—analyzed in full in our [cold-chain temperature and defect tracking pillar guide](/en/blog/cold-chain-temperature-inventory-defect-tracking-system-b2b)—as well as a proprietary operational administration system built for an Islamic boarding school (**"Real project · client kept confidential"**). For public proof of chestaadotcom’s sub-2-second web engineering standard, explore our featured public case study [Rumah Tropis](/en/portfolio/rumah-tropis).',
       },
       {
         type: 'h2',
@@ -325,22 +325,22 @@ export const BLOG_POSTS_73_EN_RAW: RawBlogPostInput[] = [
           '**Map your actual document trail from inbound receiving to outbound handover**: Document every physical paper touchpoint—from supplier Purchase Orders (PO) and inbound slips through Delivery Order (DO) issuance, fleet assignment, and signed customer proof of delivery.',
           '**Define a strict Role-Based Access Control (RBAC) permission matrix**: Separate permissions cleanly across dock checkers, warehouse supervisors, billing admins, and directors so each role sees only the forms and data required for its responsibilities.',
           '**Identify mandatory approval checkpoints for field exceptions**: Flag non-standard events that must never bypass oversight, such as short supplier receipts against a PO, damaged customer returns, or manual stock adjustments following cycle counts.',
-          '**Prioritize the highest-impact downstream workflow integrations**: Identify which cross-team handoffs save the most administrative hours first, such as syncing verified DO records into billing drafts or sending low-stock alerts via [CHESTAADOTCOM workflow automation services](/en/services/workflow-automation).',
+          '**Prioritize the highest-impact downstream workflow integrations**: Identify which cross-team handoffs save the most administrative hours first, such as syncing verified DO records into billing drafts or sending low-stock alerts via [chestaadotcom workflow automation services](/en/services/workflow-automation).',
           '**Lock in infrastructure ownership and NDA protection upfront**: Confirm from the start that hosting accounts, domains, source code repositories, and databases are registered directly under your company name and covered by a signed Non-Disclosure Agreement (NDA).',
         ],
       },
       {
         type: 'h2',
         id: 'designing-nda-protected-custom-warehouse-system-with-chestaadotcom',
-        text: 'How to design an NDA-protected custom logistics warehouse system with CHESTAADOTCOM',
+        text: 'How to design an NDA-protected custom logistics warehouse system with chestaadotcom',
       },
       {
         type: 'paragraph',
-        text: 'Designing an NDA-protected custom warehouse system with CHESTAADOTCOM begins with a free 30-minute workflow audit alongside Chesta Azka and Zeeshan to map your delivery notes and stock leak points. Scope is Tailored to Business Scale with zero per-user fees, NDA protection, and 100% client ownership of all assets.',
+        text: 'Designing an NDA-protected custom warehouse system with chestaadotcom begins with a free 30-minute workflow audit alongside Chesta Azka and Zeeshan to map your delivery notes and stock leak points. Scope is Tailored to Business Scale with zero per-user fees, NDA protection, and 100% client ownership of all assets.',
       },
       {
         type: 'paragraph',
-        text: 'At **CHESTAADOTCOM** (`https://www.chestaa.com`), your company works directly with both equal Co-Founders from initial discovery through field rollout: **Chesta Azka** leading Architecture, Product, and Technology (writing production code since 2021) and **Zeeshan** leading Operations and Client Success. Based in BSD, South Tangerang, Banten, we partner with businesses across BSD City, Bintaro, Alam Sutera, Pamulang, Jurang Mangu, Serpong, Ciputat, Pondok Aren, Gading Serpong, Lebak Bulus, South Jakarta, and Greater Jakarta through daily online collaboration plus scheduled in-person sessions in South Tangerang.',
+        text: 'At **chestaadotcom** (`https://www.chestaa.com`), your company works directly with both equal Co-Founders from initial discovery through field rollout: **Chesta Azka** leading Architecture, Product, and Technology (writing production code since 2021) and **Zeeshan** leading Operations and Client Success. Based in BSD, South Tangerang, Banten, we partner with businesses across BSD City, Bintaro, Alam Sutera, Pamulang, Jurang Mangu, Serpong, Ciputat, Pondok Aren, Gading Serpong, Lebak Bulus, South Jakarta, and Greater Jakarta through daily online collaboration plus scheduled in-person sessions in South Tangerang.',
       },
       {
         type: 'paragraph',
@@ -356,12 +356,12 @@ export const BLOG_POSTS_73_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Book your free 30-minute warehouse workflow audit directly via [CHESTAADOTCOM official WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232) or official email `chestacode@gmail.com`, and follow B2B operational architecture updates on our sole official Instagram [@chestaadotcom](https://instagram.com/chestaadotcom).',
+        text: 'Book your free 30-minute warehouse workflow audit directly via [chestaadotcom official WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232) or official email `chestacode@gmail.com`, and follow B2B operational architecture updates on our sole official Instagram [@chestaadotcom](https://instagram.com/chestaadotcom).',
       },
     ],
     conclusion: [
       'Recurring inventory variance across B2B logistics warehouses and distributors rarely disappears by adding administrative overtime or posting stricter reminders in WhatsApp groups. As long as physical loading-dock movement remains separated by hours from delivery-note reconciliation and spreadsheet entry, leadership will keep making fulfillment decisions on outdated stock numbers.',
-      'A mobile-first B2B warehouse and logistics operational management system (<2 seconds load) with anti-variance Delivery Order validation, server timestamps, server-enforced RBAC, and zero per-user fees unifies dock checkers, admins, and directors on one live source of truth. Start with a free 30-minute workflow audit with Chesta Azka and Zeeshan at CHESTAADOTCOM to scope an NDA-protected system built precisely for your warehouse scale.',
+      'A mobile-first B2B warehouse and logistics operational management system (<2 seconds load) with anti-variance Delivery Order validation, server timestamps, server-enforced RBAC, and zero per-user fees unifies dock checkers, admins, and directors on one live source of truth. Start with a free 30-minute workflow audit with Chesta Azka and Zeeshan at chestaadotcom to scope an NDA-protected system built precisely for your warehouse scale.',
     ],
     serviceLink: {
       slug: 'software-custom',
@@ -388,17 +388,17 @@ export const BLOG_POSTS_73_EN_RAW: RawBlogPostInput[] = [
         question:
           'Will software costs keep rising whenever our company adds more warehouse staff accounts or opens another branch warehouse?',
         answer:
-          'No. Custom warehouse systems built by CHESTAADOTCOM charge zero monthly per-user or per-branch software license fees. Your organization covers only its own cloud server infrastructure scaled to actual operational traffic, meaning new checker accounts, drivers, billing admins, or additional warehouse sites never trigger escalating seat subscriptions.',
+          'No. Custom warehouse systems built by chestaadotcom charge zero monthly per-user or per-branch software license fees. Your organization covers only its own cloud server infrastructure scaled to actual operational traffic, meaning new checker accounts, drivers, billing admins, or additional warehouse sites never trigger escalating seat subscriptions.',
       },
       {
         question:
-          'Does CHESTAADOTCOM protect our company identity, supplier list, and warehouse workflows under a Non-Disclosure Agreement (NDA)?',
+          'Does chestaadotcom protect our company identity, supplier list, and warehouse workflows under a Non-Disclosure Agreement (NDA)?',
         answer:
-          'Yes, CHESTAADOTCOM readily signs a Non-Disclosure Agreement (NDA) before auditing sample delivery notes or beginning development. Just as with all our confidential real-world systems—covering logistics warehouses, beverage operations, and an Islamic boarding school—your brand name, suppliers, warehouse addresses, and operational data are never disclosed without written consent.',
+          'Yes, chestaadotcom readily signs a Non-Disclosure Agreement (NDA) before auditing sample delivery notes or beginning development. Just as with all our confidential real-world systems—covering logistics warehouses, beverage operations, and an Islamic boarding school—your brand name, suppliers, warehouse addresses, and operational data are never disclosed without written consent.',
       },
       {
         question:
-          'How are scope investment and source code ownership handled for a custom warehouse system at CHESTAADOTCOM?',
+          'How are scope investment and source code ownership handled for a custom warehouse system at chestaadotcom?',
         answer:
           'Investment follows a Tailored to Business Scale model calculated strictly by scope after a free 30-minute workflow audit with Chesta Azka and Zeeshan. Commercial terms use a 50% down payment upfront and 50% before handover, transferring 100% ownership of the domain, server, source code, and database to your company.',
       },

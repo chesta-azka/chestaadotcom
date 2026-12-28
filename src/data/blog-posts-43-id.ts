@@ -41,7 +41,7 @@ export const BLOG_POSTS_43_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Saat kamu mengetik nama usaha jasa, klinik, distributor, atau bengkel kamu di [Tangerang Selatan](/area/tangerang-selatan) dan Jabodetabek ke peramban ponsel, halaman website yang kamu bayar mahal dua tahun lalu memang masih muncul di layar. Namun ketika kamu bertanya kepada staf adminmu berapa banyak pelanggan bulan ini yang masuk dari tombol WhatsApp di website tersebut, jawabannya nol besar. Membedah titik kemacetan halaman lama dan merapikan kembali struktur penawarannya melalui [layanan pembuatan website](/layanan/pembuatan-website) yang berorientasi konversi akan mengubah aset digital yang menganggur menjadi jalur masuknya calon pembeli nyata.',
+        text: 'Saat kamu mengetik nama usaha jasa, klinik, distributor, atau bengkel kamu di [Tangerang Selatan](/id/area/tangerang-selatan) dan Jabodetabek ke peramban ponsel, halaman website yang kamu bayar mahal dua tahun lalu memang masih muncul di layar. Namun ketika kamu bertanya kepada staf adminmu berapa banyak pelanggan bulan ini yang masuk dari tombol WhatsApp di website tersebut, jawabannya nol besar. Membedah titik kemacetan halaman lama dan merapikan kembali struktur penawarannya melalui [layanan pembuatan website](/id/jasa/pembuatan-website) yang berorientasi konversi akan mengubah aset digital yang menganggur menjadi jalur masuknya calon pembeli nyata.',
       },
       {
         type: 'ul',
@@ -100,7 +100,7 @@ export const BLOG_POSTS_43_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Dengan kalimat kedua, pengunjung yang memang tinggal di Tangerang Selatan langsung merasa berada di tempat yang tepat pada detik ketiga. Selain memperjelas pesan utama, apabila kamu sedang menjalankan iklan berbayar, pastikan kamu juga menyelaraskan halaman tujuanmu dengan panduan kami mengenai [kapan harus memakai landing page khusus untuk iklan bisnis](/blog/landing-page-untuk-iklan-bisnis) agar klik iklan tidak terbuang sia-sia di halaman beranda yang terlalu umum.',
+        text: 'Dengan kalimat kedua, pengunjung yang memang tinggal di Tangerang Selatan langsung merasa berada di tempat yang tepat pada detik ketiga. Selain memperjelas pesan utama, apabila kamu sedang menjalankan iklan berbayar, pastikan kamu juga menyelaraskan halaman tujuanmu dengan panduan kami mengenai [kapan harus memakai landing page khusus untuk iklan bisnis](/id/blog/landing-page-untuk-iklan-bisnis) agar klik iklan tidak terbuang sia-sia di halaman beranda yang terlalu umum.',
       },
       {
         type: 'h2',
@@ -184,13 +184,13 @@ export const BLOG_POSTS_43_ID_RAW: RawBlogPostInput[] = [
           [
             '**Efisiensi Biaya & Waktu:** Biaya merapikan konten dan tombol jauh lebih kecil daripada membuat situs baru.',
             '**Tindakan Tepat:** Eksekusi perbaikan alur pada halaman utama dan halaman layanan terlaris terlebih dahulu.',
-            '**Tindakan Tepat:** Jika biaya membongkar kode warisan vendor lama justru melebihi harga buat baru mulai Rp1.200.000, pilih bangun ulang yang bersih.',
+            '**Tindakan Tepat:** Jika biaya membongkar kode warisan vendor lama justru melebihi harga buat baru sesuai skala bisnis, pilih bangun ulang yang bersih.',
           ],
         ],
       },
       {
         type: 'paragraph',
-        text: 'Tabel di atas menjauhkan kamu dari pemborosan anggaran. Jika kamu ingin membandingkan berapa patokan wajar antara merapikan halaman dan membangun halaman baru sesuai cakupan fitur, baca juga panduan kami tentang [rincian biaya pembuatan website bisnis di Tangerang Selatan dan cara mengatur ruang lingkupnya](/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
+        text: 'Tabel di atas menjauhkan kamu dari pemborosan anggaran. Jika kamu ingin membandingkan berapa patokan wajar antara merapikan halaman dan membangun halaman baru sesuai cakupan fitur, baca juga panduan kami tentang [rincian biaya pembuatan website bisnis di Tangerang Selatan dan cara mengatur ruang lingkupnya](/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
       },
       {
         type: 'h2',
@@ -263,12 +263,12 @@ export const BLOG_POSTS_43_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'bagaimana-langkah-memulai-pembenahan-website-secara-bertahap-mulai-dari-rp1200000',
-        text: 'Bagaimana langkah memulai pembenahan website secara bertahap mulai dari Rp1.200.000?',
+        id: 'bagaimana-langkah-memulai-pembenahan-website-secara-bertahap-mulai-dari-nilai terukur',
+        text: 'Bagaimana langkah memulai pembenahan website secara bertahap sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis)?',
       },
       {
         type: 'paragraph',
-        text: 'Memulai pembenahan website secara bertahap dilakukan dengan menjalani sesi audit gratis 30 menit untuk menentukan apakah website lama cukup dirapikan alurnya atau dibangun ulang pada satu halaman layanan utama terlebih dahulu mulai dari Rp1.200.000, lalu memperluas halaman lainnya setelah chat pelanggan mulai mengalir.',
+        text: 'Memulai pembenahan website secara bertahap dilakukan dengan menjalani sesi audit gratis 30 menit untuk menentukan apakah website lama cukup dirapikan alurnya atau dibangun ulang pada satu halaman layanan utama terlebih dahulu sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), lalu memperluas halaman lainnya setelah chat pelanggan mulai mengalir.',
       },
       {
         type: 'paragraph',
@@ -276,7 +276,7 @@ export const BLOG_POSTS_43_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Dalam 30 menit tersebut, kami akan membuka website lamamu bersama-sama dan memberi tahu secara jujur bagian mana yang masih bisa diselamatkan dan bagian mana yang harus diganti. Pembuatan website dan landing page di tempat kami dimulai dari Rp1.200.000, sedangkan layanan AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" yang tertera di halaman Harga kami.',
+        text: 'Dalam 30 menit tersebut, kami akan membuka website lamamu bersama-sama dan memberi tahu secara jujur bagian mana yang masih bisa diselamatkan dan bagian mana yang harus diganti. Pembuatan website dan landing page di tempat kami disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" yang tertera di halaman Harga kami.',
       },
       {
         type: 'paragraph',
@@ -312,7 +312,7 @@ export const BLOG_POSTS_43_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya merombak atau membuat website bisnis di chestaadotcom dan bagaimana cara pembayarannya?',
         answer:
-          'Pembuatan website dan landing page dimulai dari Rp1.200.000, dan angka finalnya ditetapkan secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup halaman yang dibutuhkan. Pembayaran menggunakan skema DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum handover (serah terima).',
+          'Pembuatan website dan landing page disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), dan angka finalnya ditetapkan secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup halaman yang dibutuhkan. Pembayaran menggunakan skema DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum handover (serah terima).',
       },
       {
         question: 'Bagaimana jika anggaran pembenahan website saya terbatas, apakah bisa meminta diskon?',
@@ -328,10 +328,10 @@ export const BLOG_POSTS_43_ID_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Jasa Pembuatan & Perombakan Website Bisnis Berorientasi Konversi',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website',
       description:
-        'Ubah website bisnis yang sepi pembeli menjadi halaman web cepat dan terarah mulai Rp1.200.000 dengan kepemilikan domain 100% atas nama bisnismu sendiri.',
+        'Ubah website bisnis yang sepi pembeli menjadi halaman web cepat dan terarah sesuai skala bisnis dengan kepemilikan domain 100% atas nama bisnismu sendiri.',
     },
     relatedSlugs: [
       'biaya-pembuatan-website-bisnis-tangerang-selatan',

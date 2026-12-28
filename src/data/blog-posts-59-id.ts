@@ -67,7 +67,7 @@ export const BLOG_POSTS_59_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram alur pemantauan operasional bisnis harian dari layar HP staf cabang ke ringkasan pemilik bisnis',
     beforeIntroSnapshot:
-      'Banyak pemilik usaha baru menyadari stok bahan baku hilang atau produk gagal melonjak dua minggu setelah kejadian, karena laporan staf di grup WhatsApp baru sempat disalin admin ke Excel di akhir bulan. Kamu tidak perlu membeli sistem ERP pabrik yang mahal hanya untuk menerapkan cara pantau operasional bisnis dari hp secara bersih melalui [layanan pembuatan software custom bisnis](/layanan/software-custom) bagi operasional usaha di [area bisnis Alam Sutera dan Tangerang Selatan](/area/alam-sutera).',
+      'Banyak pemilik usaha baru menyadari stok bahan baku hilang atau produk gagal melonjak dua minggu setelah kejadian, karena laporan staf di grup WhatsApp baru sempat disalin admin ke Excel di akhir bulan. Kamu tidak perlu membeli sistem ERP pabrik yang mahal hanya untuk menerapkan cara pantau operasional bisnis dari hp secara bersih melalui [layanan pembuatan software custom bisnis](/id/jasa/software-custom) bagi operasional usaha di [area bisnis Alam Sutera dan Tangerang Selatan](/id/area/alam-sutera).',
     content: [
       {
         type: 'ul',
@@ -311,7 +311,7 @@ export const BLOG_POSTS_59_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Setelah data harian tersebut terkumpul rapi selama beberapa bulan, barulah kamu memiliki fondasi yang layak jika ingin membaca panduan [AI agent untuk bisnis lokal yang benar-benar berguna](/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna) guna membantu pencarian data internal. Tanpa tabel operasional yang bersih di bawahnya, asisten pintar tidak akan punya fakta akurat untuk dirangkum.',
+        text: 'Setelah data harian tersebut terkumpul rapi selama beberapa bulan, barulah kamu memiliki fondasi yang layak jika ingin membaca panduan [AI agent untuk bisnis lokal yang benar-benar berguna](/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna) guna membantu pencarian data internal. Tanpa tabel operasional yang bersih di bawahnya, asisten pintar tidak akan punya fakta akurat untuk dirangkum.',
       },
       {
         type: 'paragraph',
@@ -319,7 +319,7 @@ export const BLOG_POSTS_59_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Karena pesan laporan bercampur dengan obrolan jadwal cuti dan foto nota yang buram, pemilik dalam contoh skenario ini baru mengetahui adanya lonjakan produk roti rusak (misalnya senilai Rp4.500.000 dalam sebulan sebagai angka ilustrasi) di cabang Bintaro saat rekap Excel keluar dua minggu kemudian. Saat ditelusuri, penyebabnya ternyata karet pintu lemari pendingin yang longgar sejak awal bulan.',
+        text: 'Karena pesan laporan bercampur dengan obrolan jadwal cuti dan foto nota yang buram, pemilik dalam contoh skenario ini baru mengetahui adanya lonjakan produk roti rusak (misalnya senilai nilai terukur dalam sebulan sebagai angka ilustrasi) di cabang Bintaro saat rekap Excel keluar dua minggu kemudian. Saat ditelusuri, penyebabnya ternyata karet pintu lemari pendingin yang longgar sejak awal bulan.',
       },
       {
         type: 'paragraph',
@@ -368,7 +368,7 @@ export const BLOG_POSTS_59_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Prinsip penganggaran bertahap ini sama persis dengan yang kami bahas pada artikel [bedah harga website bisnis Rp1 jutaan vs belasan juta](/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta). Di chestaadotcom, layanan pembuatan website profesional dimulai dari Rp1.200.000, sedangkan untuk software custom, otomasi workflow, dan AI agent, kamu dapat melihat kisaran harga mulai dari secara transparan di halaman Harga kami.',
+        text: 'Prinsip penganggaran bertahap ini sama persis dengan yang kami bahas pada artikel [bedah harga website bisnis paket awal vs skala kustom](/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta). Di chestaadotcom, layanan pembuatan website profesional disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan untuk software custom, otomasi workflow, dan AI agent, kamu dapat melihat kisaran harga mulai dari secara transparan di halaman Harga kami.',
       },
       {
         type: 'paragraph',
@@ -395,7 +395,7 @@ export const BLOG_POSTS_59_ID_RAW: RawBlogPostInput[] = [
       title: 'Software Custom & Sistem Operasional Bisnis',
       description:
         'Bangun modul pencatatan harian, stok, suhu, dan dashboard operasional yang ringan di layar HP staf lapangan dengan kepemilikan data 100% di tangan bisnismu.',
-      href: '/layanan/software-custom',
+      href: '/id/jasa/software-custom',
       label: 'Lihat Layanan Software Custom',
     },
     faq: [
@@ -421,7 +421,7 @@ export const BLOG_POSTS_59_ID_RAW: RawBlogPostInput[] = [
         question:
           'Berapa biaya membangun modul pencatatan dan dashboard operasional di chestaadotcom?',
         answer:
-          'Harga mulai dari untuk layanan software custom dan otomasi workflow dapat dilihat langsung di halaman Harga kami, sedangkan pembuatan website mulai dari Rp1.200.000. Angka investasi final selalu ditentukan setelah sesi audit gratis 30 menit sesuai ruang lingkup modul yang kamu butuhkan, dengan skema DP 50% di awal dan pelunasan 50% sebelum serah terima.',
+          'Harga mulai dari untuk layanan software custom dan otomasi workflow dapat dilihat langsung di halaman Harga kami, sedangkan pembuatan website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Angka investasi final selalu ditentukan setelah sesi audit gratis 30 menit sesuai ruang lingkup modul yang kamu butuhkan, dengan skema DP 50% di awal dan pelunasan 50% sebelum serah terima.',
       },
       {
         question:

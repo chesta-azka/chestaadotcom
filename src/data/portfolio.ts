@@ -6,15 +6,10 @@ export interface SoftwareApplicationSchema {
   operatingSystem: string;
   description: string;
   image?: string;
-  aggregateRating?: {
-    '@type': string;
-    ratingValue: string;
-    reviewCount: string;
-  };
   offers: {
     '@type': string;
-    priceCurrency: string;
-    price: string;
+    name: string;
+    url: string;
   };
 }
 
@@ -57,8 +52,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       description: 'Arsitektur web katalog properti dan hunian dengan optimasi gambar dinamis (<2 detik) dan alur konversi prospek langsung ke WhatsApp.',
       offers: {
         '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '0'
+        name: 'Solusi Terukur Sesuai Skala Bisnis',
+        url: 'https://www.chestaa.com/id/audit-gratis'
       }
     },
     schemaData: {
@@ -71,8 +66,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop',
       offers: {
         '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '0'
+        name: 'Solusi Terukur Sesuai Skala Bisnis',
+        url: 'https://www.chestaa.com/id/audit-gratis'
       }
     }
   },
@@ -83,7 +78,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     category: 'Jasa Pembuatan Website B2B',
     industry: 'Enterprise & Corporate',
     metrics: ['LATENCY: 0.18s', 'CONVERSION: +340%', 'STATUS: DEPLOYED'],
-    description: 'Lebih dari sekadar jasa website di BSD dan Jakarta Selatan, Chestaa mengintegrasikan AI untuk mengotomatisasi bisnis Anda menjadi infrastruktur digital otonom.',
+    description: 'Lebih dari sekadar jasa website di BSD dan Jakarta Selatan, chestaadotcom mengintegrasikan AI untuk mengotomatisasi bisnis Anda menjadi infrastruktur digital terukur.',
     challenge: 'Traditional corporate websites act as passive brochures that fail to qualify inbound leads or automate sales follow-ups.',
     architecture: 'High-performance Next.js 15 architecture paired with autonomous AI lead qualification agents and edge caching.',
     coverType: 'isometric',
@@ -97,8 +92,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       description: 'Autonomous B2B website infrastructure integrated with AI lead qualification.',
       offers: {
         '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '0'
+        name: 'Solusi Terukur Sesuai Skala Bisnis',
+        url: 'https://www.chestaa.com/id/audit-gratis'
       }
     },
     schemaData: {
@@ -111,8 +106,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       image: 'https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1200&auto=format&fit=crop',
       offers: {
         '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '0'
+        name: 'Solusi Terukur Sesuai Skala Bisnis',
+        url: 'https://www.chestaa.com/id/audit-gratis'
       }
     }
   },
@@ -134,11 +129,11 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       name: 'TanyaSeo AI SEO Engine',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'All',
-      description: 'AI-powered SEO automation and schema injection engine developed by Chestaa.',
+      description: 'AI-powered SEO automation and schema injection engine developed by chestaadotcom.',
       offers: {
         '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '0'
+        name: 'Solusi Terukur Sesuai Skala Bisnis',
+        url: 'https://www.chestaa.com/id/audit-gratis'
       }
     },
     schemaData: {
@@ -147,12 +142,12 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       name: 'TanyaSeo AI SEO Engine',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'All',
-      description: 'AI-powered SEO automation and schema injection engine developed by Chestaa.',
+      description: 'AI-powered SEO automation and schema injection engine developed by chestaadotcom.',
       image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop',
       offers: {
         '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '0'
+        name: 'Solusi Terukur Sesuai Skala Bisnis',
+        url: 'https://www.chestaa.com/id/audit-gratis'
       }
     }
   },
@@ -177,8 +172,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       description: 'Autonomous B2B CRM powered by AI agents and real-time Firestore sync.',
       offers: {
         '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '0'
+        name: 'Solusi Terukur Sesuai Skala Bisnis',
+        url: 'https://www.chestaa.com/id/audit-gratis'
       }
     },
     schemaData: {
@@ -191,8 +186,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       image: 'https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=1200&auto=format&fit=crop',
       offers: {
         '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '0'
+        name: 'Solusi Terukur Sesuai Skala Bisnis',
+        url: 'https://www.chestaa.com/id/audit-gratis'
       }
     }
   },
@@ -203,7 +198,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     category: 'Enterprise System',
     industry: 'Creative Agency',
     metrics: ['100% Invoice Accuracy', '200+ Hours Saved/Month', 'Zero Data Leak'],
-    description: 'Sebuah agensi kreatif raksasa, NusaKarya Digital, kehilangan ratusan jam setiap bulan hanya untuk mengurus penagihan dan alur kerja proyek secara manual. Chestaa merancang sistem ERP operasional khusus.',
+    description: 'Sebuah perusahaan jasa kreatif membutuhkan otomatisasi penagihan dan alur kerja proyek. chestaadotcom merancang sistem ERP operasional khusus.',
     challenge: 'NusaKarya Digital experienced manual reconciliation errors, delayed client invoicing, and severe administrative overhead across multiple creative squads.',
     architecture: 'Custom enterprise ERP built with Next.js 15, PostgreSQL Edge, and automated PDF invoice generation engines with zero-leak role-based access control.',
     coverType: 'wireframe',
@@ -217,8 +212,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       description: 'Enterprise ERP and billing automation system for creative agencies.',
       offers: {
         '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '0'
+        name: 'Solusi Terukur Sesuai Skala Bisnis',
+        url: 'https://www.chestaa.com/id/audit-gratis'
       }
     },
     schemaData: {
@@ -231,8 +226,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop',
       offers: {
         '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '0'
+        name: 'Solusi Terukur Sesuai Skala Bisnis',
+        url: 'https://www.chestaa.com/id/audit-gratis'
       }
     }
   },
@@ -243,7 +238,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     category: 'AI Automation',
     industry: 'Media & Broadcasting',
     metrics: ['0.5s Resume Parsing', 'Bias-Free Scoring', 'Automated Interview Booking'],
-    description: 'Vanguard Creative menghadapi krisis dalam menyaring ribuan portofolio pelamar. Chestaa mengimplementasikan sistem HR operasional bertenaga AI.',
+    description: 'Perusahaan media menghadapi tantangan menyaring ribuan portofolio pelamar. chestaadotcom merancang sistem HR operasional berbasis AI dengan verifikasi tim.',
     challenge: 'HR team drowned in thousands of unstructured resumes, leading to delayed hiring cycles and top talent drop-off.',
     architecture: 'AI Talent Intelligence platform powered by LLMs and vector embeddings, executing instant resume parsing and automated calendar scheduling.',
     coverType: 'isometric',
@@ -257,8 +252,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       description: 'AI-powered HR talent parsing and interview scheduling engine.',
       offers: {
         '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '0'
+        name: 'Solusi Terukur Sesuai Skala Bisnis',
+        url: 'https://www.chestaa.com/id/audit-gratis'
       }
     },
     schemaData: {
@@ -271,8 +266,8 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop',
       offers: {
         '@type': 'Offer',
-        priceCurrency: 'IDR',
-        price: '0'
+        name: 'Solusi Terukur Sesuai Skala Bisnis',
+        url: 'https://www.chestaa.com/id/audit-gratis'
       }
     }
   }

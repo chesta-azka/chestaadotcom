@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SINGLE SOURCE OF TRUTH: data/areas — CHESTAADOTCOM
+ * SINGLE SOURCE OF TRUTH: data/areas — chestaadotcom
  * ============================================================================
  * 5 Indexable Areas (indexable: true):
  * - tangerang-selatan
@@ -837,12 +837,12 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     areaName: 'Tangerang Selatan',
     indexable: true,
     eyebrow: 'Pembuatan website · Tangerang Selatan',
-    metaTitle: 'Jasa Pembuatan Website di Tangerang Selatan | CHESTAADOTCOM',
+    metaTitle: 'Jasa Pembuatan Website di Tangerang Selatan | chestaadotcom',
     metaDescription:
       'Pembuatan website dan landing page untuk klinik, kafe, bimbel, dan bisnis di Tangerang Selatan. Cepat dibuka di HP, siap iklan, sesuai skala usaha.',
     h1: 'Jasa pembuatan website untuk bisnis di Tangerang Selatan',
     quickSummary:
-      'Layanan jasa pembuatan website Tangerang Selatan dari CHESTAADOTCOM membantu praktik dokter, klinik kecantikan, kafe, bimbel, properti, jasa profesional, dan toko online UMKM memiliki halaman yang cepat dibuka di HP dan jelas menawarkan apa. Harga sesuai skala usaha tergantung kompleksitas, dengan proses kerja online maupun tatap muka sesuai kesepakatan.',
+      'Layanan jasa pembuatan website Tangerang Selatan dari chestaadotcom membantu praktik dokter, klinik kecantikan, kafe, bimbel, properti, jasa profesional, dan toko online UMKM memiliki halaman yang cepat dibuka di HP dan jelas menawarkan apa. Solusi Terukur Sesuai Skala Bisnis tergantung kompleksitas, dengan proses kerja online maupun tatap muka sesuai kesepakatan.',
     cekCepat: {
       cocokKalau:
         'Kamu menjalankan bisnis di wilayah Tangerang Selatan yang ingin calon pelanggan langsung menghubungi lewat WhatsApp atau melakukan booking tanpa bingung mencari informasi.',
@@ -890,7 +890,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'Cara kami bekerja dengan klien di Tangerang Selatan',
     collaborationParagraphs: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani bisnis di seluruh Tangerang Selatan serta Jabodetabek. Pekerjaan sehari-hari seperti pengiriman materi, diskusi struktur halaman, dan peninjauan prototipe kami jalankan secara online lewat WhatsApp dan video call supaya praktis bagi waktumu.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan dan melayani bisnis di seluruh Tangerang Selatan serta Jabodetabek. Pekerjaan sehari-hari seperti pengiriman materi, diskusi struktur halaman, dan peninjauan prototipe kami jalankan secara online lewat WhatsApp dan video call supaya praktis bagi waktumu.',
       'Apabila kamu lebih nyaman berdiskusi secara langsung untuk membahas alur bisnis di awal proyek, pertemuan tatap muka di area Tangerang Selatan bisa dijadwalkan sesuai kesepakatan bersama. Setiap proyek dikerjakan langsung oleh Chesta Azka (arsitektur, produk, teknologi) dan Zeeshan (operasional dan client success) melalui empat langkah kerja yang terukur.',
     ],
     processSteps: [
@@ -958,12 +958,12 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     areaName: 'Tangerang Selatan',
     indexable: true,
     eyebrow: 'AI agent · Tangerang Selatan',
-    metaTitle: 'Jasa AI Agent Bisnis di Tangerang Selatan | CHESTAADOTCOM',
+    metaTitle: 'Jasa AI Agent Bisnis di Tangerang Selatan | chestaadotcom',
     metaDescription:
       'AI agent untuk bisnis di Tangerang Selatan: balas WhatsApp, cek jadwal klinik atau bimbel, buat booking, dan follow-up otomatis. Audit gratis 30 menit.',
     h1: 'Jasa AI agent untuk bisnis di Tangerang Selatan',
     quickSummary:
-      'Layanan AI agent untuk bisnis di Tangerang Selatan dari CHESTAADOTCOM membantu klinik kecantikan, praktik dokter, bimbel, kafe, properti, dan UMKM membalas pesan WhatsApp, mengecek jadwal di kalender, serta mencatat data ke database atau spreadsheet secara otomatis. Dilengkapi batas tindakan dan serah ke staf manusia, dengan biaya yang dihitung setelah audit gratis 30 menit.',
+      'Layanan AI agent untuk bisnis di Tangerang Selatan dari chestaadotcom membantu klinik kecantikan, praktik dokter, bimbel, kafe, properti, dan UMKM membalas pesan WhatsApp, mengecek jadwal di kalender, serta mencatat data ke database atau spreadsheet secara otomatis. Dilengkapi batas tindakan dan serah ke staf manusia, dengan biaya yang dihitung setelah audit gratis 30 menit.',
     cekCepat: {
       cocokKalau:
         'Timmu di Tangerang Selatan setiap hari menjawab pertanyaan chat yang sama berulang kali, sering menerima pesan malam hari, atau masih menyalin data booking dari WhatsApp ke spreadsheet secara manual.',
@@ -1010,7 +1010,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'Cara kami bekerja dengan klien di Tangerang Selatan',
     collaborationParagraphs: [
-      'Karena CHESTAADOTCOM berbasis di BSD, Tangerang Selatan, kami melayani bisnis di seluruh kecamatan Tangerang Selatan dan Jabodetabek dengan alur komunikasi yang ringkas. Diskusi pemetaan aturan, pengujian percakapan, hingga pemantauan log dapat dilakukan secara online melalui WhatsApp dan video call.',
+      'Karena chestaadotcom berbasis di BSD, Tangerang Selatan, kami melayani bisnis di seluruh kecamatan Tangerang Selatan dan Jabodetabek dengan alur komunikasi yang ringkas. Diskusi pemetaan aturan, pengujian percakapan, hingga pemantauan log dapat dilakukan secara online melalui WhatsApp dan video call.',
       'Jika diperlukan diskusi langsung untuk memetakan alur kerja tim adminmu di lapangan, kami juga dapat bertemu tatap muka di area Tangerang Selatan sesuai kesepakatan. Pengalaman kami mencakup sistem chat berbasis AI, API gateway pintar, dan pemroses dokumen berbasis AI, yang kami terapkan melalui empat langkah kerja berikut.',
     ],
     processSteps: [
@@ -1078,12 +1078,12 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     areaName: 'BSD City',
     indexable: true,
     eyebrow: 'Pembuatan website · BSD City',
-    metaTitle: 'Jasa Pembuatan Website Bisnis di BSD City | CHESTAADOTCOM',
+    metaTitle: 'Jasa Pembuatan Website Bisnis di BSD City | chestaadotcom',
     metaDescription:
       'Pembuatan website dan landing page untuk klinik estetika, restoran, properti, dan kantor di BSD City, Serpong. Cepat di HP, sesuai skala usaha.',
     h1: 'Jasa pembuatan website untuk bisnis di BSD City',
     quickSummary:
-      'Layanan jasa pembuatan website BSD City dari CHESTAADOTCOM dirancang untuk klinik estetika, restoran, kantor, startup, agen properti, dan studio arsitektur di kawasan Serpong, Tangerang Selatan. Setiap halaman dibuat cepat dibuka di HP, jelas menampilkan penawaran, dan mengarahkan pengunjung ke booking atau WhatsApp. Harga sesuai skala usaha tergantung kompleksitas.',
+      'Layanan jasa pembuatan website BSD City dari chestaadotcom dirancang untuk klinik estetika, restoran, kantor, startup, agen properti, dan studio arsitektur di kawasan Serpong, Tangerang Selatan. Setiap halaman dibuat cepat dibuka di HP, jelas menampilkan penawaran, dan mengarahkan pengunjung ke booking atau WhatsApp. Solusi Terukur Sesuai Skala Bisnis tergantung kompleksitas.',
     cekCepat: {
       cocokKalau:
         'Bisnismu di BSD City sudah menjalankan iklan atau sering dicari di Google, tetapi pengunjung pergi karena belum ada halaman yang langsung menjawab pertanyaan mereka.',
@@ -1130,7 +1130,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'Cara kami bekerja dengan klien di BSD City',
     collaborationParagraphs: [
-      'CHESTAADOTCOM berbasis langsung di BSD, Tangerang Selatan. Kami melayani klien secara online melalui WhatsApp dan video call untuk koordinasi harian, pengiriman materi, dan peninjauan rancangan, serta dapat bertemu tatap muka di area Tangerang Selatan—termasuk di BSD City—sesuai kesepakatan.',
+      'chestaadotcom berbasis langsung di BSD, Tangerang Selatan. Kami melayani klien secara online melalui WhatsApp dan video call untuk koordinasi harian, pengiriman materi, dan peninjauan rancangan, serta dapat bertemu tatap muka di area Tangerang Selatan—termasuk di BSD City—sesuai kesepakatan.',
       'Seluruh pengerjaan ditangani oleh Chesta Azka (arsitektur, produk, teknologi) dan Zeeshan (operasional dan client success) tanpa perantara berlapis, mengikuti empat tahapan kerja yang transparan dari awal hingga rilis.',
     ],
     processSteps: [
@@ -1198,12 +1198,12 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     areaName: 'BSD City',
     indexable: true,
     eyebrow: 'AI agent · BSD City',
-    metaTitle: 'Jasa AI Agent untuk Bisnis di BSD City | CHESTAADOTCOM',
+    metaTitle: 'Jasa AI Agent untuk Bisnis di BSD City | chestaadotcom',
     metaDescription:
       'AI agent WhatsApp untuk restoran, klinik estetika, agen properti, dan kantor di BSD City. Cek jadwal, catat reservasi, dan serah ke staf otomatis.',
     h1: 'Jasa AI agent untuk bisnis di BSD City',
     quickSummary:
-      'CHESTAADOTCOM membangun AI agent WhatsApp untuk bisnis di BSD City—mulai dari klinik estetika dan restoran hingga agen properti serta kantor di Serpong, Tangerang Selatan. Agent memahami maksud pesan pelanggan, memakai tool seperti kalender dan CRM untuk mencatat booking atau jadwal survei, serta menyerahkan kasus sensitif ke stafmu. Biaya dihitung setelah audit gratis.',
+      'chestaadotcom membangun AI agent WhatsApp untuk bisnis di BSD City—mulai dari klinik estetika dan restoran hingga agen properti serta kantor di Serpong, Tangerang Selatan. Agent memahami maksud pesan pelanggan, memakai tool seperti kalender dan CRM untuk mencatat booking atau jadwal survei, serta menyerahkan kasus sensitif ke stafmu. Biaya dihitung setelah audit gratis.',
     cekCepat: {
       cocokKalau:
         'Bisnismu di BSD City menerima banyak chat pertanyaan menu, jadwal perawatan, atau survei unit properti di jam sibuk dan malam hari yang belum sempat ditindaklanjuti.',
@@ -1250,7 +1250,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'Cara kami bekerja dengan klien di BSD City',
     collaborationParagraphs: [
-      'Berbasis di BSD, Tangerang Selatan, CHESTAADOTCOM bekerja bersama bisnis di BSD City baik secara online melalui WhatsApp dan video call maupun lewat pertemuan tatap muka di area Tangerang Selatan sesuai kesepakatan. Kami memulai setiap proyek dengan memeriksa alur percakapan nyata di bisnismu.',
+      'Berbasis di BSD, Tangerang Selatan, chestaadotcom bekerja bersama bisnis di BSD City baik secara online melalui WhatsApp dan video call maupun lewat pertemuan tatap muka di area Tangerang Selatan sesuai kesepakatan. Kami memulai setiap proyek dengan memeriksa alur percakapan nyata di bisnismu.',
       'Pengalaman kami mencakup sistem chat berbasis AI, API gateway pintar, dan pemroses dokumen berbasis AI. Seluruh pengerjaan dilakukan melalui empat tahapan berikut agar aturan tindakan agent benar-benar sesuai dengan cara kerja timmu.',
     ],
     processSteps: [
@@ -1318,12 +1318,12 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     areaName: 'Pamulang',
     indexable: true,
     eyebrow: 'Pembuatan website · Pamulang',
-    metaTitle: 'Jasa Pembuatan Website Bisnis di Pamulang | CHESTAADOTCOM',
+    metaTitle: 'Jasa Pembuatan Website Bisnis di Pamulang | chestaadotcom',
     metaDescription:
       'Pembuatan website dan landing page untuk kos-kosan, bimbel, kursus, tempat makan, dan UMKM di Pamulang, Tangsel. Rapi di HP, sesuai skala usaha.',
     h1: 'Jasa pembuatan website untuk bisnis di Pamulang',
     quickSummary:
-      'Layanan jasa pembuatan website Pamulang dari CHESTAADOTCOM membantu pemilik kos-kosan, tempat makan, bimbel dan kursus, toko online, bengkel, serta laundry di Kecamatan Pamulang, Tangerang Selatan memiliki halaman web yang cepat dibuka di HP dan langsung mengarahkan pengunjung ke WhatsApp. Harga sesuai skala usaha tergantung kompleksitas.',
+      'Layanan jasa pembuatan website Pamulang dari chestaadotcom membantu pemilik kos-kosan, tempat makan, bimbel dan kursus, toko online, bengkel, serta laundry di Kecamatan Pamulang, Tangerang Selatan memiliki halaman web yang cepat dibuka di HP dan langsung mengarahkan pengunjung ke WhatsApp. Solusi Terukur Sesuai Skala Bisnis tergantung kompleksitas.',
     cekCepat: {
       cocokKalau:
         'Usahamu di Pamulang sering dicari oleh mahasiswa, warga sekitar, atau pelanggan lewat HP, tetapi belum punya halaman yang merangkum harga, fasilitas, peta lokasi, dan tombol WhatsApp.',
@@ -1370,7 +1370,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'Cara kami bekerja dengan klien di Pamulang',
     collaborationParagraphs: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pelaku usaha di Kecamatan Pamulang serta wilayah Tangerang Selatan sekitarnya. Seluruh proses mulai dari konsultasi awal, pengiriman foto kamar atau materi kursus, hingga peninjauan halaman dapat dilakukan secara online lewat WhatsApp dan video call.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan dan melayani pelaku usaha di Kecamatan Pamulang serta wilayah Tangerang Selatan sekitarnya. Seluruh proses mulai dari konsultasi awal, pengiriman foto kamar atau materi kursus, hingga peninjauan halaman dapat dilakukan secara online lewat WhatsApp dan video call.',
       'Apabila diperlukan pertemuan langsung untuk membahas kebutuhan halaman bisnismu, kami juga dapat menjadwalkan tatap muka di area Tangerang Selatan sesuai kesepakatan bersama. Pengerjaan berjalan melalui empat tahap berikut.',
     ],
     processSteps: [
@@ -1438,12 +1438,12 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     areaName: 'Pamulang',
     indexable: true,
     eyebrow: 'AI agent · Pamulang',
-    metaTitle: 'Jasa AI Agent untuk Bisnis di Pamulang | CHESTAADOTCOM',
+    metaTitle: 'Jasa AI Agent untuk Bisnis di Pamulang | chestaadotcom',
     metaDescription:
       'AI agent WhatsApp untuk bisnis di Pamulang: cek kamar kos kosong, balas stok toko online, jadwalkan survei, dan catat data otomatis. Audit gratis.',
     h1: 'Jasa AI agent untuk bisnis di Pamulang',
     quickSummary:
-      'CHESTAADOTCOM membangun AI agent WhatsApp untuk bisnis di Pamulang, Tangerang Selatan—mulai dari usaha kos-kosan dan bimbel di sekitar kawasan Universitas Pamulang hingga toko online, tempat makan, bengkel, dan laundry. Agent memahami pertanyaan pelanggan, mengecek ketersediaan kamar atau stok di tabel, menjadwalkan survei, dan mencatat data otomatis. Biaya dihitung setelah audit gratis.',
+      'chestaadotcom membangun AI agent WhatsApp untuk bisnis di Pamulang, Tangerang Selatan—mulai dari usaha kos-kosan dan bimbel di sekitar kawasan Universitas Pamulang hingga toko online, tempat makan, bengkel, dan laundry. Agent memahami pertanyaan pelanggan, mengecek ketersediaan kamar atau stok di tabel, menjadwalkan survei, dan mencatat data otomatis. Biaya dihitung setelah audit gratis.',
     cekCepat: {
       cocokKalau:
         'Kamu atau adminmu di Pamulang setiap hari kewalahan membalas chat "ada kamar kosong?" atau "barang ini ready?" satu per satu di WhatsApp.',
@@ -1490,7 +1490,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'Cara kami bekerja dengan klien di Pamulang',
     collaborationParagraphs: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pelaku usaha di Pamulang baik secara online melalui WhatsApp dan video call maupun lewat pertemuan tatap muka di area Tangerang Selatan sesuai kesepakatan. Kami berbicara terus terang saat audit: jika volume pesan harianmu masih sedikit dan belum memerlukan agent, kami akan menyampaikannya sejak awal.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan dan melayani pelaku usaha di Pamulang baik secara online melalui WhatsApp dan video call maupun lewat pertemuan tatap muka di area Tangerang Selatan sesuai kesepakatan. Kami berbicara terus terang saat audit: jika volume pesan harianmu masih sedikit dan belum memerlukan agent, kami akan menyampaikannya sejak awal.',
       'Untuk usaha yang memang siap menggunakan AI agent, kami membangun dan mengujinya melalui empat langkah kerja yang jelas bersama Chesta Azka dan Zeeshan.',
     ],
     processSteps: [
@@ -1558,12 +1558,12 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     areaName: 'Jurang Mangu',
     indexable: true,
     eyebrow: 'Pembuatan website · Jurang Mangu',
-    metaTitle: 'Jasa Pembuatan Website di Jurang Mangu | CHESTAADOTCOM',
+    metaTitle: 'Jasa Pembuatan Website di Jurang Mangu | chestaadotcom',
     metaDescription:
       'Pembuatan website dan landing page untuk jasa renovasi, praktik dokter, kuliner, dan kursus di Jurang Mangu, Pondok Aren. Solusi B2B & UMKM.',
     h1: 'Jasa pembuatan website untuk bisnis di Jurang Mangu',
     quickSummary:
-      'Layanan jasa pembuatan website Jurang Mangu dari CHESTAADOTCOM membantu jasa renovasi, praktik dokter, kuliner rumahan atau kafe, dan tempat kursus di Kelurahan Jurang Mangu, Kecamatan Pondok Aren, Tangerang Selatan memiliki halaman yang cepat dibuka di HP dan langsung mengarahkan pengunjung ke WhatsApp. Harga sesuai skala usaha tergantung kompleksitas.',
+      'Layanan jasa pembuatan website Jurang Mangu dari chestaadotcom membantu jasa renovasi, praktik dokter, kuliner rumahan atau kafe, dan tempat kursus di Kelurahan Jurang Mangu, Kecamatan Pondok Aren, Tangerang Selatan memiliki halaman yang cepat dibuka di HP dan langsung mengarahkan pengunjung ke WhatsApp. Solusi Terukur Sesuai Skala Bisnis tergantung kompleksitas.',
     cekCepat: {
       cocokKalau:
         'Usahamu di Jurang Mangu dan sekitar Pondok Aren butuh halaman yang rapi untuk menampilkan portofolio renovasi, jadwal praktik, atau menu pre-order tanpa langkah rumit.',
@@ -1610,7 +1610,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'Cara kami bekerja dengan klien di Jurang Mangu',
     collaborationParagraphs: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pelaku usaha di Jurang Mangu, Kecamatan Pondok Aren, serta seluruh Tangerang Selatan dan Jabodetabek. Diskusi pengumpulan materi, peninjauan tampilan, hingga peluncuran website dilakukan secara online melalui WhatsApp dan video call.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan dan melayani pelaku usaha di Jurang Mangu, Kecamatan Pondok Aren, serta seluruh Tangerang Selatan dan Jabodetabek. Diskusi pengumpulan materi, peninjauan tampilan, hingga peluncuran website dilakukan secara online melalui WhatsApp dan video call.',
       'Karena Jurang Mangu berada di wilayah Tangerang Selatan, pertemuan tatap muka juga dapat dilakukan di area Tangerang Selatan sesuai kesepakatan bersama. Kami menjalankan setiap proyek lewat empat tahapan kerja berikut.',
     ],
     processSteps: [
@@ -1678,12 +1678,12 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     areaName: 'Jurang Mangu',
     indexable: true,
     eyebrow: 'AI agent · Jurang Mangu',
-    metaTitle: 'Jasa AI Agent untuk Bisnis di Jurang Mangu | CHESTAADOTCOM',
+    metaTitle: 'Jasa AI Agent untuk Bisnis di Jurang Mangu | chestaadotcom',
     metaDescription:
       'AI agent untuk praktik dokter, klinik, jasa renovasi, dan kursus di Jurang Mangu, Pondok Aren. Booking, pengingat kontrol, dan survei via WhatsApp.',
     h1: 'Jasa AI agent untuk bisnis di Jurang Mangu',
     quickSummary:
-      'CHESTAADOTCOM membangun AI agent untuk klinik dan praktik dokter di Jurang Mangu serta usaha jasa renovasi, kuliner, dan kursus di Kecamatan Pondok Aren, Tangerang Selatan. Agent membaca pesan WhatsApp pelanggan, mengecek jadwal kalender, mengumpulkan data survei atau membuat booking, serta mengirim pengingat kontrol otomatis. Biaya dihitung setelah audit gratis.',
+      'chestaadotcom membangun AI agent untuk klinik dan praktik dokter di Jurang Mangu serta usaha jasa renovasi, kuliner, dan kursus di Kecamatan Pondok Aren, Tangerang Selatan. Agent membaca pesan WhatsApp pelanggan, mengecek jadwal kalender, mengumpulkan data survei atau membuat booking, serta mengirim pengingat kontrol otomatis. Biaya dihitung setelah audit gratis.',
     cekCepat: {
       cocokKalau:
         'Praktik dokter, usaha renovasi, atau tempat kursusmu di Jurang Mangu sering terlambat membalas chat pendaftaran, pengingat jadwal kontrol, atau pengumpulan data survei awal.',
@@ -1730,7 +1730,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'Cara kami bekerja dengan klien di Jurang Mangu',
     collaborationParagraphs: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani klien di Jurang Mangu, Pondok Aren, serta seluruh Tangerang Selatan dan Jabodetabek. Koordinasi pemetaan aturan, peninjauan prototipe percakapan, dan pengujian dilakukan secara online lewat WhatsApp dan video call, atau melalui pertemuan tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan dan melayani klien di Jurang Mangu, Pondok Aren, serta seluruh Tangerang Selatan dan Jabodetabek. Koordinasi pemetaan aturan, peninjauan prototipe percakapan, dan pengujian dilakukan secara online lewat WhatsApp dan video call, atau melalui pertemuan tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       'Pengalaman kami mencakup sistem chat berbasis AI, API gateway pintar, dan pemroses dokumen berbasis AI. Setiap proyek dikerjakan melalui empat langkah berikut.',
     ],
     processSteps: [
@@ -1798,12 +1798,12 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     areaName: 'Lebak Bulus',
     indexable: true,
     eyebrow: 'Pembuatan website · Lebak Bulus',
-    metaTitle: 'Jasa Pembuatan Website di Lebak Bulus | CHESTAADOTCOM',
+    metaTitle: 'Jasa Pembuatan Website di Lebak Bulus | chestaadotcom',
     metaDescription:
       'Pembuatan website dan landing page untuk kafe, katering, dan jasa profesional di Lebak Bulus, Jakarta Selatan. Cepat dibuka di HP, sesuai skala usaha.',
     h1: 'Jasa pembuatan website untuk bisnis di Lebak Bulus',
     quickSummary:
-      'Layanan jasa pembuatan website Lebak Bulus dari CHESTAADOTCOM membantu kafe, usaha katering, konsultan, jasa profesional, dan bisnis online di Kelurahan Lebak Bulus, Kecamatan Cilandak, Jakarta Selatan memiliki halaman yang cepat dibuka di HP dan siap mengarahkan pengunjung ke WhatsApp. Harga sesuai skala usaha tergantung kompleksitas.',
+      'Layanan jasa pembuatan website Lebak Bulus dari chestaadotcom membantu kafe, usaha katering, konsultan, jasa profesional, dan bisnis online di Kelurahan Lebak Bulus, Kecamatan Cilandak, Jakarta Selatan memiliki halaman yang cepat dibuka di HP dan siap mengarahkan pengunjung ke WhatsApp. Solusi Terukur Sesuai Skala Bisnis tergantung kompleksitas.',
     cekCepat: {
       cocokKalau:
         'Bisnismu di sekitar Lebak Bulus ingin memudahkan komuter maupun klien melihat menu pre-order, jam buka, atau alur layanan dan langsung menghubungi lewat WhatsApp.',
@@ -1850,7 +1850,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'Cara kami bekerja dengan klien di Lebak Bulus',
     collaborationParagraphs: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani bisnis di Tangerang Selatan serta Jabodetabek, termasuk di Kelurahan Lebak Bulus, Jakarta Selatan. Pekerjaan utama—mulai dari sesi audit, pengiriman materi, peninjauan prototipe, hingga rilis—berjalan secara online lewat WhatsApp dan video call.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan dan melayani bisnis di Tangerang Selatan serta Jabodetabek, termasuk di Kelurahan Lebak Bulus, Jakarta Selatan. Pekerjaan utama—mulai dari sesi audit, pengiriman materi, peninjauan prototipe, hingga rilis—berjalan secara online lewat WhatsApp dan video call.',
       'Karena Lebak Bulus berada dekat dengan perbatasan Tangerang Selatan, pertemuan tatap muka juga dimungkinkan sesuai kesepakatan bersama apabila diperlukan. Seluruh proyek dikerjakan melalui empat langkah berikut.',
     ],
     processSteps: [
@@ -1918,12 +1918,12 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     areaName: 'Lebak Bulus',
     indexable: true,
     eyebrow: 'AI agent · Lebak Bulus',
-    metaTitle: 'Jasa AI Agent untuk Bisnis di Lebak Bulus | CHESTAADOTCOM',
+    metaTitle: 'Jasa AI Agent untuk Bisnis di Lebak Bulus | chestaadotcom',
     metaDescription:
       'AI agent WhatsApp untuk bisnis di Lebak Bulus, Jakarta Selatan: rekap pesanan kafe/katering, booking klinik, dan pengingat otomatis. Audit gratis.',
     h1: 'Jasa AI agent untuk bisnis di Lebak Bulus',
     quickSummary:
-      'CHESTAADOTCOM membangun AI agent WhatsApp untuk bisnis di Lebak Bulus, Kecamatan Cilandak, Jakarta Selatan—mulai dari kafe, katering, dan bisnis online hingga jasa profesional, servis, serta klinik. Agent memahami pesan masuk, mencatat pesanan atau membuat booking di kalender, dan menyerahkan kasus khusus ke stafmu. Biaya dihitung setelah audit gratis.',
+      'chestaadotcom membangun AI agent WhatsApp untuk bisnis di Lebak Bulus, Kecamatan Cilandak, Jakarta Selatan—mulai dari kafe, katering, dan bisnis online hingga jasa profesional, servis, serta klinik. Agent memahami pesan masuk, mencatat pesanan atau membuat booking di kalender, dan menyerahkan kasus khusus ke stafmu. Biaya dihitung setelah audit gratis.',
     cekCepat: {
       cocokKalau:
         'Usaha kafe, katering, klinik, atau jasa profesionalmu di Lebak Bulus setiap hari menyalin pesanan dan jadwal booking dari chat WhatsApp ke spreadsheet secara manual.',
@@ -1970,7 +1970,7 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'Cara kami bekerja dengan klien di Lebak Bulus',
     collaborationParagraphs: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani klien di Tangerang Selatan serta Jabodetabek, termasuk Lebak Bulus di Jakarta Selatan. Pekerjaan utama mulai dari sesi audit, perancangan aturan tindakan, pengujian percakapan nyata, hingga pemantauan log dilakukan secara online lewat WhatsApp dan video call.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan dan melayani klien di Tangerang Selatan serta Jabodetabek, termasuk Lebak Bulus di Jakarta Selatan. Pekerjaan utama mulai dari sesi audit, perancangan aturan tindakan, pengujian percakapan nyata, hingga pemantauan log dilakukan secara online lewat WhatsApp dan video call.',
       'Karena Lebak Bulus dekat dengan perbatasan Tangerang Selatan, pertemuan tatap muka juga dimungkinkan sesuai kesepakatan bersama. Kami menerapkan empat tahapan kerja berikut pada setiap proyek AI agent.',
     ],
     processSteps: [
@@ -2053,8 +2053,8 @@ export const PREPARED_NON_INDEXABLE_PAGES_ID: ServiceAreaPageData[] =
         indexable: false,
         eyebrow: `${isWeb ? 'Pembuatan website' : 'AI agent'} · ${area.name}`,
         metaTitle: isWeb
-          ? `Jasa Pembuatan Website di ${area.name} | CHESTAADOTCOM`
-          : `Jasa AI Agent untuk Bisnis di ${area.name} | CHESTAADOTCOM`,
+          ? `Jasa Pembuatan Website di ${area.name} | chestaadotcom`
+          : `Jasa AI Agent untuk Bisnis di ${area.name} | chestaadotcom`,
         metaDescription: isWeb
           ? `Pembuatan website dan landing page untuk bisnis di ${area.name} dan Tangerang Selatan. Cepat dibuka di HP, sesuai skala usaha.`
           : `AI agent untuk bisnis di ${area.name} dan Tangerang Selatan: balas WhatsApp, booking, dan follow-up otomatis. Audit gratis.`,
@@ -2062,8 +2062,8 @@ export const PREPARED_NON_INDEXABLE_PAGES_ID: ServiceAreaPageData[] =
           ? `Jasa pembuatan website untuk bisnis di ${area.name}`
           : `Jasa AI agent untuk bisnis di ${area.name}`,
         quickSummary: isWeb
-          ? `Pembuatan website dan landing page dari CHESTAADOTCOM untuk bisnis di ${area.name} dan Tangerang Selatan. Cepat dibuka di HP dan punya satu tujuan jelas. Harga sesuai skala usaha, tergantung kompleksitas.`
-          : `AI agent dari CHESTAADOTCOM untuk bisnis di ${area.name} dan Tangerang Selatan: memahami pesan pelanggan, memakai kalender atau database, dan menyerahkan kasus khusus ke manusia. Biaya dihitung setelah audit gratis.`,
+          ? `Pembuatan website dan landing page dari chestaadotcom untuk bisnis di ${area.name} dan Tangerang Selatan. Cepat dibuka di HP dan punya satu tujuan jelas. Solusi Terukur Sesuai Skala Bisnis, tergantung kompleksitas.`
+          : `AI agent dari chestaadotcom untuk bisnis di ${area.name} dan Tangerang Selatan: memahami pesan pelanggan, memakai kalender atau database, dan menyerahkan kasus khusus ke manusia. Biaya dihitung setelah audit gratis.`,
         cekCepat: {
           cocokKalau: isWeb
             ? `Bisnismu di ${area.name} butuh halaman cepat untuk iklan atau pencarian lokal.`
@@ -2098,7 +2098,7 @@ export const PREPARED_NON_INDEXABLE_PAGES_ID: ServiceAreaPageData[] =
         ],
         collaborationHeading: `Cara kami bekerja dengan klien di ${area.name}`,
         collaborationParagraphs: [
-          'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani klien secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+          'chestaadotcom berbasis di BSD, Tangerang Selatan dan melayani klien secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
         ],
         processSteps: [
           {

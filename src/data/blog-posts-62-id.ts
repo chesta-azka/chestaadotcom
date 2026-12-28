@@ -17,7 +17,7 @@ export const BLOG_POSTS_62_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'File PDF company profile berukuran puluhan megabita sering enggan diunduh oleh staf pengadaan di ponsel dan sama sekali tidak bisa ditemukan lewat pencarian Google maupun asisten AI.',
       'Website company profile B2B yang efektif tidak membutuhkan kalimat visi-misi bertele-tele, melainkan kejelasan ruang lingkup layanan, area operasional, bukti proyek nyata, dan kemudahan meminta penawaran resmi.',
-      'Vendor B2B di Tangerang Selatan dan Jabodetabek dapat memulai website company profile berdomain resmi milik sendiri yang cepat dan terstruktur mulai dari Rp1.200.000.',
+      'Vendor B2B di Tangerang Selatan dan Jabodetabek dapat memulai website company profile berdomain resmi milik sendiri yang cepat dan terstruktur sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
     ],
     sources: [
       {
@@ -72,7 +72,7 @@ export const BLOG_POSTS_62_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram perbandingan file PDF company profile di WhatsApp melawan website company profile B2B yang terindeks Google dan AI',
     beforeIntroSnapshot:
-      'Seorang staf pengadaan (procurement) di kawasan perkantoran BSD meminta profil perusahaanmu untuk seleksi vendor kuartal depan, lalu kamu mengirimkan file PDF tiga puluh megabita lewat WhatsApp yang akhirnya tidak pernah dibuka karena terlalu berat di ponsel dan tidak ada jejak website resminya saat dicek di Google. Di pasar korporasi saat ini, file PDF tetap berguna sebagai lampiran dokumen tender, tetapi membangun website company profile b2b untuk klien korporasi melalui [layanan pembuatan website bisnis](/layanan/pembuatan-website) adalah syarat pertama agar usahamu di [kawasan bisnis BSD dan Tangerang Selatan](/area/bsd) dianggap layak masuk daftar seleksi.',
+      'Seorang staf pengadaan (procurement) di kawasan perkantoran BSD meminta profil perusahaanmu untuk seleksi vendor kuartal depan, lalu kamu mengirimkan file PDF tiga puluh megabita lewat WhatsApp yang akhirnya tidak pernah dibuka karena terlalu berat di ponsel dan tidak ada jejak website resminya saat dicek di Google. Di pasar korporasi saat ini, file PDF tetap berguna sebagai lampiran dokumen tender, tetapi membangun website company profile b2b untuk klien korporasi melalui [layanan pembuatan website bisnis](/id/jasa/pembuatan-website) adalah syarat pertama agar usahamu di [kawasan bisnis BSD dan Tangerang Selatan](/id/area/bsd-city) dianggap layak masuk daftar seleksi.',
     content: [
       {
         type: 'ul',
@@ -80,7 +80,7 @@ export const BLOG_POSTS_62_ID_RAW: RawBlogPostInput[] = [
         items: [
           'File PDF company profile berukuran puluhan megabita sering enggan diunduh oleh staf pengadaan di ponsel dan sama sekali tidak bisa ditemukan lewat pencarian Google maupun asisten AI.',
           'Website company profile B2B yang efektif tidak membutuhkan kalimat visi-misi bertele-tele, melainkan kejelasan ruang lingkup layanan, area operasional, bukti proyek nyata, dan kemudahan meminta penawaran resmi.',
-          'Vendor B2B di Tangerang Selatan dan Jabodetabek dapat memulai website company profile berdomain resmi milik sendiri yang cepat dan terstruktur mulai dari Rp1.200.000.',
+          'Vendor B2B di Tangerang Selatan dan Jabodetabek dapat memulai website company profile berdomain resmi milik sendiri yang cepat dan terstruktur sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
         ],
       },
       {
@@ -226,7 +226,7 @@ export const BLOG_POSTS_62_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Agar website perusahaanmu tidak hanya bisa dibuka oleh orang yang sudah tahu alamat domainmu, halaman tersebut harus dibangun mengikuti [strategi SEO, GEO, dan AEO untuk bisnis lokal](/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal). Ketika staf pengadaan mengetik kata kunci jasa B2B spesifik di Tangerang Selatan, mesin pencari membutuhkan teks yang terstruktur jelas, bukan gambar brosur yang ditempel ke halaman web.',
+        text: 'Agar website perusahaanmu tidak hanya bisa dibuka oleh orang yang sudah tahu alamat domainmu, halaman tersebut harus dibangun mengikuti [strategi SEO, GEO, dan AEO untuk bisnis lokal](/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal). Ketika staf pengadaan mengetik kata kunci jasa B2B spesifik di Tangerang Selatan, mesin pencari membutuhkan teks yang terstruktur jelas, bukan gambar brosur yang ditempel ke halaman web.',
       },
       {
         type: 'paragraph',
@@ -320,7 +320,7 @@ export const BLOG_POSTS_62_ID_RAW: RawBlogPostInput[] = [
           '**Kumpulkan tiga hingga lima contoh jenis pekerjaan atau masalah klien yang pernah kamu selesaikan:** Jelaskan situasi awal di lapangan dan bagaimana timmu membereskannya tanpa harus menyebut nama perusahaan klien jika kamu terikat kesepakatan kerahasiaan.',
           '**Tuliskan alur kerja sama dan skema pembayaran standar agar tim pengadaan tahu cara kerjamu sejak awal:** Uraikan tahapan mulai dari diskusi awal, survei atau audit kebutuhan, hingga aturan termin pembayaran resmi (misalnya DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima).',
           '**Susun lima pertanyaan FAQ yang paling sering ditanyakan klien perusahaan sebelum meminta penawaran:** Jawab pertanyaan seputar area layanan di Tangerang Selatan dan Jabodetabek, waktu pengerjaan, garansi layanan, serta kelengkapan dokumen penagihan secara lugas dalam dua hingga tiga kalimat.',
-          '**Sambungkan tombol permintaan penawaran di website dengan alur pembuatan dokumen yang cepat:** Pastikan setiap permintaan penawaran yang masuk dari website langsung ditindaklanjuti secara rapi, misalnya dengan menerapkan [otomasi quotation, invoice, dan rekap tagihan via WhatsApp](/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp) agar calon klien korporasi tidak menunggu seharian.',
+          '**Sambungkan tombol permintaan penawaran di website dengan alur pembuatan dokumen yang cepat:** Pastikan setiap permintaan penawaran yang masuk dari website langsung ditindaklanjuti secara rapi, misalnya dengan menerapkan [otomasi quotation, invoice, dan rekap tagihan via WhatsApp](/id/blog/otomasi-quotation-invoice-dan-rekap-tagihan-whatsapp) agar calon klien korporasi tidak menunggu seharian.',
           '**Pastikan domain, hosting, dan seluruh data website terdaftar resmi atas nama perusahaan atau pemilik bisnis sendiri:** Gunakan akun email resmi milik perusahaan untuk mendaftarkan domain agar aset digitalmu aman untuk jangka panjang.',
         ],
       },
@@ -331,11 +331,11 @@ export const BLOG_POSTS_62_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Biaya membangun website company profile B2B yang rapi, cepat di ponsel, dan siap terbaca Google maupun asisten AI di chestaadotcom dimulai dari Rp1.200.000 untuk ruang lingkup awal. Apabila bisnismu membutuhkan modul tambahan seperti otomasi quotation PDF, AI agent, atau software custom, harga finalnya ditetapkan setelah sesi audit gratis 30 menit.',
+        text: 'Biaya membangun website company profile B2B yang rapi, cepat di ponsel, dan siap terbaca Google maupun asisten AI di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) untuk ruang lingkup awal. Apabila bisnismu membutuhkan modul tambahan seperti otomasi quotation PDF, AI agent, atau software custom, harga finalnya ditetapkan setelah sesi audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, kami percaya bahwa vendor B2B, kontraktor, dan penyedia jasa di Tangerang Selatan maupun Jabodetabek tidak perlu mengeluarkan anggaran puluhan juta rupiah hanya untuk memiliki halaman profil resmi yang cepat dan meyakinkan. Kamu bisa memulai dari ruang lingkup halaman yang ringkas, bersih, dan langsung siap menerima permintaan penawaran mulai dari Rp1.200.000.',
+        text: 'Di chestaadotcom, kami percaya bahwa vendor B2B, kontraktor, dan penyedia jasa di Tangerang Selatan maupun Jabodetabek tidak perlu mengeluarkan anggaran anggaran skala besar hanya untuk memiliki halaman profil resmi yang cepat dan meyakinkan. Kamu bisa memulai dari ruang lingkup halaman yang ringkas, bersih, dan langsung siap menerima permintaan penawaran sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
       },
       {
         type: 'paragraph',
@@ -362,7 +362,7 @@ export const BLOG_POSTS_62_ID_RAW: RawBlogPostInput[] = [
       title: 'Pembuatan Website Company Profile B2B & Landing Page Cepat',
       description:
         'Bangun website company profile B2B yang cepat di layar HP, siap ditemukan di Google dan asisten AI, serta langsung mengarahkan permintaan penawaran ke WhatsApp.',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website',
     },
     faq: [
@@ -388,7 +388,7 @@ export const BLOG_POSTS_62_ID_RAW: RawBlogPostInput[] = [
         question:
           'Berapa biaya membuat website company profile B2B di chestaadotcom?',
         answer:
-          'Pembuatan website dan landing page di chestaadotcom dimulai dari Rp1.200.000, sedangkan layanan tambahan seperti otomasi workflow, AI agent, dan software custom memiliki harga mulai dari di halaman Harga yang angka finalnya ditetapkan setelah sesi audit gratis 30 menit. Pembayaran dilakukan dengan DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover.',
+          'Pembuatan website dan landing page di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan tambahan seperti otomasi workflow, AI agent, dan software custom memiliki harga mulai dari di halaman Harga yang angka finalnya ditetapkan setelah sesi audit gratis 30 menit. Pembayaran dilakukan dengan DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover.',
       },
       {
         question:

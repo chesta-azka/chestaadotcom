@@ -13,7 +13,7 @@ export const BLOG_POSTS_13_14_ID_RAW: RawBlogPostInput[] = [
     title:
       'RAG untuk Pemilik Bisnis: Cara AI Menjawab dari Dokumenmu Tanpa Mengarang',
     seoTitle:
-      'Apa Itu RAG untuk Bisnis: AI Menjawab dari Dokumen | CHESTAADOTCOM',
+      'Apa Itu RAG untuk Bisnis: AI Menjawab dari Dokumen | chestaadotcom',
     excerpt:
       'Penjelasan praktis mengenai Retrieval-Augmented Generation (RAG) bagi pemilik bisnis: bagaimana AI mencari jawaban di dokumen SOP dan daftar harga resmi tanpa mengarang fakta.',
     metaDescription:
@@ -178,7 +178,7 @@ export const BLOG_POSTS_13_14_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Prinsip sampah masuk maka sampah keluar berlaku mutlak di sini. Misalnya, di dalam satu folder perusahaan terdapat file "Kebijakan_Pengiriman_2024.pdf" yang menyebutkan gratis ongkos kirim minimal Rp500.000, sekaligus file "Revisi_Ongkir_Baru.docx" yang menyebutkan minimal Rp1.000.000. Ketika pelanggan bertanya, mesin pencari bisa mengambil keduanya dan membuat AI bingung.',
+        text: 'Prinsip sampah masuk maka sampah keluar berlaku mutlak di sini. Misalnya, di dalam satu folder perusahaan terdapat file "Kebijakan_Pengiriman_2024.pdf" yang menyebutkan gratis ongkos kirim minimal nilai terukur sekaligus file "Revisi_Ongkir_Baru.docx" yang menyebutkan minimal nilai terukur Ketika pelanggan bertanya, mesin pencari bisa mengambil keduanya dan membuat AI bingung.',
       },
       {
         type: 'paragraph',
@@ -186,7 +186,7 @@ export const BLOG_POSTS_13_14_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Untuk dokumen masuk yang formatnya beragam seperti faktur vendor atau formulir pendaftaran PDF, kamu bisa melihat pendekatan pada contoh proyek kami, yakni [studi kasus Pemroses Dokumen AI dengan tabel tinjauan manusia](/studi-kasus/pemroses-dokumen). Contoh proyek kami tersebut mengekstrak isi dokumen ke dalam kolom terstruktur dan menandai bagian yang meragukan agar diperiksa staf sebelum disimpan ke database.',
+        text: 'Untuk dokumen masuk yang formatnya beragam seperti faktur vendor atau formulir pendaftaran PDF, kamu bisa melihat pendekatan pada contoh proyek kami, yakni [studi kasus Pemroses Dokumen AI dengan tabel tinjauan manusia](/id/studi-kasus/pemroses-dokumen). Contoh proyek kami tersebut mengekstrak isi dokumen ke dalam kolom terstruktur dan menandai bagian yang meragukan agar diperiksa staf sebelum disimpan ke database.',
       },
       {
         type: 'h2',
@@ -239,7 +239,7 @@ export const BLOG_POSTS_13_14_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika bisnismu membangun dua asisten berbeda, satu untuk menjawab calon pembeli di WhatsApp dan satu lagi untuk membantu staf gudang mencari SOP, buatlah dua basis data pencarian yang terpisah sepenuhnya. Selain itu, pelajari juga bagaimana izin akses alat diatur melalui standar protokol pada artikel [panduan Model Context Protocol (MCP) untuk bisnis](/blog/mcp-model-context-protocol-untuk-pemilik-bisnis).',
+        text: 'Jika bisnismu membangun dua asisten berbeda, satu untuk menjawab calon pembeli di WhatsApp dan satu lagi untuk membantu staf gudang mencari SOP, buatlah dua basis data pencarian yang terpisah sepenuhnya. Selain itu, pelajari juga bagaimana izin akses alat diatur melalui standar protokol pada artikel [panduan Model Context Protocol (MCP) untuk bisnis](/id/blog/mcp-model-context-protocol-untuk-pemilik-bisnis).',
       },
       {
         type: 'paragraph',
@@ -260,11 +260,11 @@ export const BLOG_POSTS_13_14_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario (perusahaan distributor alat kesehatan dan kantor jasa di Tangerang Selatan):** Bayangkan sebuah distributor peralatan laboratorium atau kantor konsultan di wilayah [area layanan Tangerang Selatan](/area/tangerang-selatan) yang memiliki ratusan halaman spesifikasi teknis alat dalam bentuk dokumen manual resmi.',
+        text: '**Contoh skenario (perusahaan distributor alat kesehatan dan kantor jasa di Tangerang Selatan):** Bayangkan sebuah distributor peralatan laboratorium atau kantor konsultan di wilayah [area layanan Tangerang Selatan](/id/area/tangerang-selatan) yang memiliki ratusan halaman spesifikasi teknis alat dalam bentuk dokumen manual resmi.',
       },
       {
         type: 'paragraph',
-        text: 'Dalam contoh skenario ini, staf penjualan sering menghabiskan waktu lima belas menit membuka banyak file PDF saat klien menanyakan daya listrik atau dimensi satu tipe alat. Dengan menerapkan sistem pencarian dokumen melalui layanan [pengembangan AI agent bisnis](/jasa/ai-agent), staf maupun pelanggan dapat menanyakan spesifikasi teknis dan langsung memperoleh kutipan akurat beserta nomor halaman manualnya.',
+        text: 'Dalam contoh skenario ini, staf penjualan sering menghabiskan waktu lima belas menit membuka banyak file PDF saat klien menanyakan daya listrik atau dimensi satu tipe alat. Dengan menerapkan sistem pencarian dokumen melalui layanan [pengembangan AI agent bisnis](/id/jasa/ai-agent), staf maupun pelanggan dapat menanyakan spesifikasi teknis dan langsung memperoleh kutipan akurat beserta nomor halaman manualnya.',
       },
       {
         type: 'h2',
@@ -293,7 +293,7 @@ export const BLOG_POSTS_13_14_ID_RAW: RawBlogPostInput[] = [
       title: 'Bangun AI Agent yang Menjawab Patuh dari Dokumen Resmi Bisnismu',
       description:
         'Kami merancang sistem AI agent dan basis pengetahuan dokumen dengan batas akses yang ketat dan aturan human handoff yang jelas. Mulai dari audit gratis 30 menit.',
-      href: '/jasa/ai-agent',
+      href: '/id/jasa/ai-agent',
       label: 'Lihat Jasa AI Agent',
     },
     faq: [
@@ -352,7 +352,7 @@ export const BLOG_POSTS_13_14_ID_RAW: RawBlogPostInput[] = [
     title:
       'Evaluasi AI Agent: Cara Mengukur Apakah Agent Bisnismu Benar-Benar Bekerja',
     seoTitle:
-      'Cara Evaluasi AI Agent Bisnis: Metrik & Set Uji | CHESTAADOTCOM',
+      'Cara Evaluasi AI Agent Bisnis: Metrik & Set Uji | chestaadotcom',
     excerpt:
       'Jangan menilai AI agent hanya dari tiga percakapan percobaan yang tampak lancar. Pelajari cara membuat set uji dari obrolan nyata, mengukur 4 metrik inti, dan memantau kinerja setelah rilis.',
     metaDescription:
@@ -492,7 +492,7 @@ export const BLOG_POSTS_13_14_ID_RAW: RawBlogPostInput[] = [
             '2. Ketepatan Serah Terima (Handoff Accuracy)',
             'Apakah agent berhenti dan menyerahkan ke staf tepat saat muncul topik sensitif?',
             'Periksa apakah ada komplain atau keluhan medis yang gagal dialihkan ke antrean staf manusia.',
-            'Perketat daftar pemicu pada aturan [human handoff untuk AI agent](/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia).',
+            'Perketat daftar pemicu pada aturan [human handoff untuk AI agent](/id/blog/human-handoff-ai-agent-kapan-serahkan-ke-manusia).',
           ],
           [
             '3. Tingkat Jawaban Salah (Hallucination / Error Rate)',
@@ -566,11 +566,11 @@ export const BLOG_POSTS_13_14_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Pada contoh proyek kami di [studi kasus WA Concierge untuk klinik](/studi-kasus/wa-concierge-klinik), seluruh tindakan agent mulai dari pengecekan slot terapis hingga alasan pengalihan ke staf dicatat ke dalam log aktivitas yang dapat diperiksa. Pencatatan log yang transparan memudahkan tim operasional melacak mengapa sebuah percakapan berhasil atau gagal.',
+        text: 'Pada contoh proyek kami di [studi kasus WA Concierge untuk klinik](/id/studi-kasus/wa-concierge-klinik), seluruh tindakan agent mulai dari pengecekan slot terapis hingga alasan pengalihan ke staf dicatat ke dalam log aktivitas yang dapat diperiksa. Pencatatan log yang transparan memudahkan tim operasional melacak mengapa sebuah percakapan berhasil atau gagal.',
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario (klinik perawatan dan studio kebugaran di BSD City):** Bayangkan kamu mengelola sebuah klinik atau studio pilates di [area layanan BSD City](/area/bsd-city) yang baru mengaktifkan asisten penjadwalan melalui [jasa pembuatan AI agent bisnis](/jasa/ai-agent). Pada minggu pertama, kamu meluangkan waktu dua puluh menit setiap hari Jumat sore untuk memeriksa log percakapan.',
+        text: '**Contoh skenario (klinik perawatan dan studio kebugaran di BSD City):** Bayangkan kamu mengelola sebuah klinik atau studio pilates di [area layanan BSD City](/id/area/bsd-city) yang baru mengaktifkan asisten penjadwalan melalui [jasa pembuatan AI agent bisnis](/id/jasa/ai-agent). Pada minggu pertama, kamu meluangkan waktu dua puluh menit setiap hari Jumat sore untuk memeriksa log percakapan.',
       },
       {
         type: 'paragraph',
@@ -636,7 +636,7 @@ export const BLOG_POSTS_13_14_ID_RAW: RawBlogPostInput[] = [
       title: 'Bangun dan Uji AI Agent Bisnismu dengan Standar Evaluasi yang Jelas',
       description:
         'Kami merancang AI agent lengkap dengan pengujian contoh skenario operasional, aturan human handoff, dan log aktivitas yang mudah diawasi pemilik bisnis. Mulai dari audit gratis 30 menit.',
-      href: '/jasa/ai-agent',
+      href: '/id/jasa/ai-agent',
       label: 'Lihat Jasa AI Agent',
     },
     faq: [

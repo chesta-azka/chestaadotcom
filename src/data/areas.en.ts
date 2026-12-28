@@ -20,12 +20,12 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     areaName: 'South Tangerang',
     indexable: true,
     eyebrow: 'Website development · South Tangerang',
-    metaTitle: 'Website Development in South Tangerang | CHESTAADOTCOM',
+    metaTitle: 'Website Development in South Tangerang | chestaadotcom',
     metaDescription:
       'Website and landing page development for clinics, cafes, tutoring centers, and businesses in South Tangerang. Fast on mobile, for your business.',
     h1: 'Website development for businesses in South Tangerang',
     quickSummary:
-      'Website development in South Tangerang from CHESTAADOTCOM helps medical practices, beauty clinics, cafes, tutoring centers, property agents, professional services, and SME online stores build pages that open fast on mobile phones and state clearly what you offer. Pricing starts for your business depending on complexity, with online or in-person collaboration by agreement.',
+      'Website development in South Tangerang from chestaadotcom helps medical practices, beauty clinics, cafes, tutoring centers, property agents, professional services, and SME online stores build pages that open fast on mobile phones and state clearly what you offer. Tailored to Business Scale depending on complexity, with online or in-person collaboration by agreement.',
     cekCepat: {
       cocokKalau:
         'You run a business in South Tangerang and want prospective customers to reach out directly via WhatsApp or make a booking without struggling to find information.',
@@ -73,7 +73,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'How we work with clients in South Tangerang',
     collaborationParagraphs: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang and serves businesses across South Tangerang and Greater Jakarta. Day-to-day work—such as sharing materials, discussing page structure, and reviewing prototypes—runs online via WhatsApp and video call so it stays convenient for your schedule.',
+      'chestaadotcom is based in BSD, South Tangerang and serves businesses across South Tangerang and Greater Jakarta. Day-to-day work—such as sharing materials, discussing page structure, and reviewing prototypes—runs online via WhatsApp and video call so it stays convenient for your schedule.',
       'If you prefer to meet in person to discuss your business flow at the start of a project, in-person meetings in the South Tangerang area can be scheduled by agreement. Every project is handled directly by Chesta Azka (architecture, product, technology) and Zeeshan (operations and client success) through four clear steps.',
     ],
     processSteps: [
@@ -141,12 +141,12 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     areaName: 'South Tangerang',
     indexable: true,
     eyebrow: 'AI agent · South Tangerang',
-    metaTitle: 'AI Agent Services in South Tangerang | CHESTAADOTCOM',
+    metaTitle: 'AI Agent Services in South Tangerang | chestaadotcom',
     metaDescription:
       'AI agents for businesses in South Tangerang: automated WhatsApp replies, clinic or tutoring slot checks, bookings, and follow-ups. Free 30-min audit.',
     h1: 'AI agent services for businesses in South Tangerang',
     quickSummary:
-      'AI agent services for businesses in South Tangerang from CHESTAADOTCOM help beauty clinics, medical practices, tutoring centers, cafes, property teams, and SMEs reply to WhatsApp messages, check calendar schedules, and record data to databases or spreadsheets automatically. Built with clear action boundaries and human staff handover, priced after a free 30-minute audit.',
+      'AI agent services for businesses in South Tangerang from chestaadotcom help beauty clinics, medical practices, tutoring centers, cafes, property teams, and SMEs reply to WhatsApp messages, check calendar schedules, and record data to databases or spreadsheets automatically. Built with clear action boundaries and human staff handover, priced after a free 30-minute audit.',
     cekCepat: {
       cocokKalau:
         'Your team in South Tangerang answers the same chat questions repeatedly every day, receives messages at night, or copies booking data manually from WhatsApp into spreadsheets.',
@@ -193,7 +193,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'How we work with clients in South Tangerang',
     collaborationParagraphs: [
-      'Because CHESTAADOTCOM is based in BSD, South Tangerang, we work with businesses across all districts of South Tangerang and Greater Jakarta through a straightforward communication flow. Mapping rules, testing conversations, and reviewing logs can all be done online via WhatsApp and video call.',
+      'Because chestaadotcom is based in BSD, South Tangerang, we work with businesses across all districts of South Tangerang and Greater Jakarta through a straightforward communication flow. Mapping rules, testing conversations, and reviewing logs can all be done online via WhatsApp and video call.',
       'If an in-person discussion is helpful to map your admin team’s workflow on-site, we can also meet in person in the South Tangerang area by agreement. Our experience includes AI-based chat systems, smart API gateways, and AI-based document processors, applied through the four steps below.',
     ],
     processSteps: [
@@ -261,12 +261,12 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     areaName: 'BSD City',
     indexable: true,
     eyebrow: 'Website development · BSD City',
-    metaTitle: 'Business Website Development in BSD City | CHESTAADOTCOM',
+    metaTitle: 'Business Website Development in BSD City | chestaadotcom',
     metaDescription:
       'Website and landing page development for aesthetic clinics, restaurants, property agents, and offices in BSD City, Serpong. From your scope.',
     h1: 'Website development for businesses in BSD City',
     quickSummary:
-      'Website development in BSD City from CHESTAADOTCOM is built for aesthetic clinics, restaurants, offices, startups, property agents, and architecture studios in Serpong, South Tangerang. Every page opens quickly on mobile phones, presents your offer clearly, and guides visitors toward a booking or WhatsApp chat. Pricing starts for your business depending on complexity.',
+      'Website development in BSD City from chestaadotcom is built for aesthetic clinics, restaurants, offices, startups, property agents, and architecture studios in Serpong, South Tangerang. Every page opens quickly on mobile phones, presents your offer clearly, and guides visitors toward a booking or WhatsApp chat. Tailored to Business Scale depending on complexity.',
     cekCepat: {
       cocokKalau:
         'Your business in BSD City is running ads or getting searched on Google, but visitors leave because there is no page that directly answers their questions.',
@@ -313,7 +313,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'How we work with clients in BSD City',
     collaborationParagraphs: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang. We work with clients online via WhatsApp and video call for daily coordination, sharing assets, and reviewing prototypes, and we can meet in person in the South Tangerang area—including BSD City—by agreement.',
+      'chestaadotcom is based in BSD, South Tangerang. We work with clients online via WhatsApp and video call for daily coordination, sharing assets, and reviewing prototypes, and we can meet in person in the South Tangerang area—including BSD City—by agreement.',
       'All work is handled directly by Chesta Azka (architecture, product, technology) and Zeeshan (operations and client success) through four transparent steps from audit to release.',
     ],
     processSteps: [
@@ -381,12 +381,12 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     areaName: 'BSD City',
     indexable: true,
     eyebrow: 'AI agent · BSD City',
-    metaTitle: 'AI Agent Services for Business in BSD City | CHESTAADOTCOM',
+    metaTitle: 'AI Agent Services for Business in BSD City | chestaadotcom',
     metaDescription:
       'WhatsApp AI agents for restaurants, aesthetic clinics, property agents, and offices in BSD City. Schedule checks, reservations, and staff handover.',
     h1: 'AI agent services for businesses in BSD City',
     quickSummary:
-      'CHESTAADOTCOM builds WhatsApp AI agents for businesses in BSD City—from aesthetic clinics and restaurants to property agents and offices in Serpong, South Tangerang. The agent understands customer messages, uses tools like calendars and CRMs to record bookings or site visits, and hands sensitive cases over to your staff. Pricing is calculated after a free audit.',
+      'chestaadotcom builds WhatsApp AI agents for businesses in BSD City—from aesthetic clinics and restaurants to property agents and offices in Serpong, South Tangerang. The agent understands customer messages, uses tools like calendars and CRMs to record bookings or site visits, and hands sensitive cases over to your staff. Pricing is calculated after a free audit.',
     cekCepat: {
       cocokKalau:
         'Your business in BSD City receives many chat inquiries about menus, treatment slots, or property unit viewings during peak hours and evenings that go unanswered.',
@@ -433,7 +433,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'How we work with clients in BSD City',
     collaborationParagraphs: [
-      'Based in BSD, South Tangerang, CHESTAADOTCOM works with businesses in BSD City both online via WhatsApp and video call and through in-person meetings in the South Tangerang area by agreement. We start every project by reviewing real conversation flows from your business.',
+      'Based in BSD, South Tangerang, chestaadotcom works with businesses in BSD City both online via WhatsApp and video call and through in-person meetings in the South Tangerang area by agreement. We start every project by reviewing real conversation flows from your business.',
       'Our experience includes AI-based chat systems, smart API gateways, and AI-based document processors. Every project follows the four steps below so the agent’s action rules match how your team actually works.',
     ],
     processSteps: [
@@ -501,12 +501,12 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     areaName: 'Pamulang',
     indexable: true,
     eyebrow: 'Website development · Pamulang',
-    metaTitle: 'Business Website Development in Pamulang | CHESTAADOTCOM',
+    metaTitle: 'Business Website Development in Pamulang | chestaadotcom',
     metaDescription:
       'Website and landing page development for boarding houses, courses, eateries, and SMEs in Pamulang, South Tangerang. Fast on mobile, for your business.',
     h1: 'Website development for businesses in Pamulang',
     quickSummary:
-      'Website development in Pamulang from CHESTAADOTCOM helps boarding house (kos-kosan) owners, eateries, tutoring and course centers, online shops, workshops, and laundries in Pamulang District, South Tangerang build web pages that open fast on mobile phones and guide visitors straight to WhatsApp. Pricing starts for your business depending on complexity.',
+      'Website development in Pamulang from chestaadotcom helps boarding house (kos-kosan) owners, eateries, tutoring and course centers, online shops, workshops, and laundries in Pamulang District, South Tangerang build web pages that open fast on mobile phones and guide visitors straight to WhatsApp. Tailored to Business Scale depending on complexity.',
     cekCepat: {
       cocokKalau:
         'Your business in Pamulang is frequently searched by students, local residents, or customers on their phones, but lacks a clean page summarizing prices, facilities, map location, and a WhatsApp button.',
@@ -553,7 +553,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'How we work with clients in Pamulang',
     collaborationParagraphs: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang and serves business owners in Pamulang District and surrounding South Tangerang areas. The entire process—from initial consultation and sending room photos or course materials to reviewing the page—can be done online via WhatsApp and video call.',
+      'chestaadotcom is based in BSD, South Tangerang and serves business owners in Pamulang District and surrounding South Tangerang areas. The entire process—from initial consultation and sending room photos or course materials to reviewing the page—can be done online via WhatsApp and video call.',
       'If an in-person meeting is needed to discuss your website structure, we can also schedule a meeting in the South Tangerang area by agreement. Every project follows the four steps below.',
     ],
     processSteps: [
@@ -621,12 +621,12 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     areaName: 'Pamulang',
     indexable: true,
     eyebrow: 'AI agent · Pamulang',
-    metaTitle: 'AI Agent Services for Business in Pamulang | CHESTAADOTCOM',
+    metaTitle: 'AI Agent Services for Business in Pamulang | chestaadotcom',
     metaDescription:
       'WhatsApp AI agents for businesses in Pamulang: check boarding room availability, reply to online shop stock, schedule visits, and log data. Free audit.',
     h1: 'AI agent services for businesses in Pamulang',
     quickSummary:
-      'CHESTAADOTCOM builds WhatsApp AI agents for businesses in Pamulang, South Tangerang—from boarding houses and tutoring centers near Universitas Pamulang to online shops, eateries, workshops, and laundries. The agent understands customer questions, checks room availability or stock tables, schedules viewings, and logs data automatically. Pricing is calculated after a free audit.',
+      'chestaadotcom builds WhatsApp AI agents for businesses in Pamulang, South Tangerang—from boarding houses and tutoring centers near Universitas Pamulang to online shops, eateries, workshops, and laundries. The agent understands customer questions, checks room availability or stock tables, schedules viewings, and logs data automatically. Pricing is calculated after a free audit.',
     cekCepat: {
       cocokKalau:
         'You or your admin in Pamulang spend every day replying to "are there any rooms available?" or "is this item in stock?" one by one on WhatsApp.',
@@ -673,7 +673,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'How we work with clients in Pamulang',
     collaborationParagraphs: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang and works with business owners in Pamulang both online via WhatsApp and video call and through in-person meetings in the South Tangerang area by agreement. We speak openly during the audit: if your daily message volume is still small and does not need an agent yet, we will tell you upfront.',
+      'chestaadotcom is based in BSD, South Tangerang and works with business owners in Pamulang both online via WhatsApp and video call and through in-person meetings in the South Tangerang area by agreement. We speak openly during the audit: if your daily message volume is still small and does not need an agent yet, we will tell you upfront.',
       'For businesses ready to use an AI agent, we build and test the system through four clear steps together with Chesta Azka and Zeeshan.',
     ],
     processSteps: [
@@ -741,12 +741,12 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     areaName: 'Jurang Mangu',
     indexable: true,
     eyebrow: 'Website development · Jurang Mangu',
-    metaTitle: 'Website Development in Jurang Mangu | CHESTAADOTCOM',
+    metaTitle: 'Website Development in Jurang Mangu | chestaadotcom',
     metaDescription:
       'Website and landing page development for renovation services, medical practices, food businesses, and courses in Jurang Mangu. From your scope.',
     h1: 'Website development for businesses in Jurang Mangu',
     quickSummary:
-      'Website development in Jurang Mangu from CHESTAADOTCOM helps renovation services, medical practices, home-based food businesses or cafes, and course providers in Jurang Mangu Subdistrict, Pondok Aren, South Tangerang build pages that open fast on mobile phones and guide visitors straight to WhatsApp. Pricing starts for your business depending on complexity.',
+      'Website development in Jurang Mangu from chestaadotcom helps renovation services, medical practices, home-based food businesses or cafes, and course providers in Jurang Mangu Subdistrict, Pondok Aren, South Tangerang build pages that open fast on mobile phones and guide visitors straight to WhatsApp. Tailored to Business Scale depending on complexity.',
     cekCepat: {
       cocokKalau:
         'Your business in Jurang Mangu and around Pondok Aren needs a clean page to show renovation portfolios, practice hours, or pre-order menus without complicated steps.',
@@ -793,7 +793,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'How we work with clients in Jurang Mangu',
     collaborationParagraphs: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang and serves business owners in Jurang Mangu, Pondok Aren, and across South Tangerang and Greater Jakarta. Gathering materials, reviewing layouts, and launching the website are all handled online via WhatsApp and video call.',
+      'chestaadotcom is based in BSD, South Tangerang and serves business owners in Jurang Mangu, Pondok Aren, and across South Tangerang and Greater Jakarta. Gathering materials, reviewing layouts, and launching the website are all handled online via WhatsApp and video call.',
       'Because Jurang Mangu is part of South Tangerang, in-person meetings can also be arranged in the South Tangerang area by agreement. Every project follows the four steps below.',
     ],
     processSteps: [
@@ -861,12 +861,12 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     areaName: 'Jurang Mangu',
     indexable: true,
     eyebrow: 'AI agent · Jurang Mangu',
-    metaTitle: 'Business AI Agent Services in Jurang Mangu | CHESTAADOTCOM',
+    metaTitle: 'Business AI Agent Services in Jurang Mangu | chestaadotcom',
     metaDescription:
       'AI agents for medical practices, clinics, renovation services, and courses in Jurang Mangu, Pondok Aren. Bookings, checkup reminders, and surveys.',
     h1: 'AI agent services for businesses in Jurang Mangu',
     quickSummary:
-      'CHESTAADOTCOM builds AI agents for clinics and medical practices in Jurang Mangu as well as renovation services, food businesses, and courses in Pondok Aren, South Tangerang. The agent reads customer WhatsApp messages, checks calendar slots, collects initial survey details or creates bookings, and sends checkup reminders automatically. Priced after a free audit.',
+      'chestaadotcom builds AI agents for clinics and medical practices in Jurang Mangu as well as renovation services, food businesses, and courses in Pondok Aren, South Tangerang. The agent reads customer WhatsApp messages, checks calendar slots, collects initial survey details or creates bookings, and sends checkup reminders automatically. Priced after a free audit.',
     cekCepat: {
       cocokKalau:
         'Your medical practice, renovation business, or course center in Jurang Mangu often falls behind on replying to booking chats, sending checkup reminders, or gathering initial survey details.',
@@ -913,7 +913,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'How we work with clients in Jurang Mangu',
     collaborationParagraphs: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang and serves clients in Jurang Mangu, Pondok Aren, and across South Tangerang and Greater Jakarta. Mapping rules, reviewing conversation prototypes, and testing are handled online via WhatsApp and video call, or through in-person meetings in the South Tangerang area by agreement.',
+      'chestaadotcom is based in BSD, South Tangerang and serves clients in Jurang Mangu, Pondok Aren, and across South Tangerang and Greater Jakarta. Mapping rules, reviewing conversation prototypes, and testing are handled online via WhatsApp and video call, or through in-person meetings in the South Tangerang area by agreement.',
       'Our experience includes AI-based chat systems, smart API gateways, and AI-based document processors. Every project follows the four steps below.',
     ],
     processSteps: [
@@ -981,12 +981,12 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     areaName: 'Lebak Bulus',
     indexable: true,
     eyebrow: 'Website development · Lebak Bulus',
-    metaTitle: 'Website Development in Lebak Bulus | CHESTAADOTCOM',
+    metaTitle: 'Website Development in Lebak Bulus | chestaadotcom',
     metaDescription:
       'Website and landing page development for cafes, catering, and professional services in Lebak Bulus, South Jakarta. Fast on mobile, for your business.',
     h1: 'Website development for businesses in Lebak Bulus',
     quickSummary:
-      'Website development in Lebak Bulus from CHESTAADOTCOM helps cafes, catering businesses, consultants, professional services, and online businesses in Lebak Bulus Subdistrict, Cilandak, South Jakarta build pages that open fast on mobile phones and guide visitors straight to WhatsApp. Pricing starts for your business depending on complexity.',
+      'Website development in Lebak Bulus from chestaadotcom helps cafes, catering businesses, consultants, professional services, and online businesses in Lebak Bulus Subdistrict, Cilandak, South Jakarta build pages that open fast on mobile phones and guide visitors straight to WhatsApp. Tailored to Business Scale depending on complexity.',
     cekCepat: {
       cocokKalau:
         'Your business around Lebak Bulus wants commuters and clients to view pre-order menus, opening hours, or service workflows and contact you on WhatsApp right away.',
@@ -1033,7 +1033,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'How we work with clients in Lebak Bulus',
     collaborationParagraphs: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang and serves businesses in South Tangerang and Greater Jakarta, including Lebak Bulus Subdistrict in South Jakarta. Primary work—from the free audit and asset sharing to prototype reviews and release—runs online via WhatsApp and video call.',
+      'chestaadotcom is based in BSD, South Tangerang and serves businesses in South Tangerang and Greater Jakarta, including Lebak Bulus Subdistrict in South Jakarta. Primary work—from the free audit and asset sharing to prototype reviews and release—runs online via WhatsApp and video call.',
       'Because Lebak Bulus is close to the South Tangerang border, in-person meetings are also possible by agreement when needed. Every project follows the four steps below.',
     ],
     processSteps: [
@@ -1101,12 +1101,12 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     areaName: 'Lebak Bulus',
     indexable: true,
     eyebrow: 'AI agent · Lebak Bulus',
-    metaTitle: 'Business AI Agent Services in Lebak Bulus | CHESTAADOTCOM',
+    metaTitle: 'Business AI Agent Services in Lebak Bulus | chestaadotcom',
     metaDescription:
       'WhatsApp AI agents for businesses in Lebak Bulus, South Jakarta: log daily cafe/catering orders, clinic bookings, and automated reminders. Free audit.',
     h1: 'AI agent services for businesses in Lebak Bulus',
     quickSummary:
-      'CHESTAADOTCOM builds WhatsApp AI agents for businesses in Lebak Bulus, Cilandak, South Jakarta—from cafes, catering providers, and online businesses to professional services, repair shops, and clinics. The agent understands incoming messages, records orders or creates calendar bookings, and hands special cases over to your staff. Priced after a free audit.',
+      'chestaadotcom builds WhatsApp AI agents for businesses in Lebak Bulus, Cilandak, South Jakarta—from cafes, catering providers, and online businesses to professional services, repair shops, and clinics. The agent understands incoming messages, records orders or creates calendar bookings, and hands special cases over to your staff. Priced after a free audit.',
     cekCepat: {
       cocokKalau:
         'Your cafe, catering business, clinic, or professional service in Lebak Bulus copies daily orders and booking schedules from WhatsApp chats into spreadsheets by hand.',
@@ -1153,7 +1153,7 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     ],
     collaborationHeading: 'How we work with clients in Lebak Bulus',
     collaborationParagraphs: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang and serves clients across South Tangerang and Greater Jakarta, including Lebak Bulus in South Jakarta. Primary work—from the free audit and designing action rules to testing with real conversations and monitoring logs—runs online via WhatsApp and video call.',
+      'chestaadotcom is based in BSD, South Tangerang and serves clients across South Tangerang and Greater Jakarta, including Lebak Bulus in South Jakarta. Primary work—from the free audit and designing action rules to testing with real conversations and monitoring logs—runs online via WhatsApp and video call.',
       'Because Lebak Bulus is near the South Tangerang border, in-person meetings are also possible by agreement. We apply the four steps below to every AI agent project.',
     ],
     processSteps: [
@@ -1235,8 +1235,8 @@ export const PREPARED_NON_INDEXABLE_PAGES_EN: ServiceAreaPageData[] =
         indexable: false,
         eyebrow: `${isWeb ? 'Website development' : 'AI agent'} · ${area.nameEn}`,
         metaTitle: isWeb
-          ? `Website Development in ${area.nameEn} | CHESTAADOTCOM`
-          : `AI Agent Services for Business in ${area.nameEn} | CHESTAADOTCOM`,
+          ? `Website Development in ${area.nameEn} | chestaadotcom`
+          : `AI Agent Services for Business in ${area.nameEn} | chestaadotcom`,
         metaDescription: isWeb
           ? `Website and landing page development for businesses in ${area.nameEn} and South Tangerang. Fast on mobile, scoped to your business ROI.`
           : `AI agents for businesses in ${area.nameEn} and South Tangerang: automated WhatsApp replies, booking, and follow-ups. Free audit.`,
@@ -1244,8 +1244,8 @@ export const PREPARED_NON_INDEXABLE_PAGES_EN: ServiceAreaPageData[] =
           ? `Website development for businesses in ${area.nameEn}`
           : `AI agent services for businesses in ${area.nameEn}`,
         quickSummary: isWeb
-          ? `Website and landing page development from CHESTAADOTCOM for businesses in ${area.nameEn} and South Tangerang. Fast on mobile phones with one clear goal. Pricing starts for your business, depending on complexity.`
-          : `AI agents from CHESTAADOTCOM for businesses in ${area.nameEn} and South Tangerang: understanding customer messages, using calendars or databases, and handing special cases over to humans. Priced after a free audit.`,
+          ? `Website and landing page development from chestaadotcom for businesses in ${area.nameEn} and South Tangerang. Fast on mobile phones with one clear goal. Tailored to Business Scale, depending on complexity.`
+          : `AI agents from chestaadotcom for businesses in ${area.nameEn} and South Tangerang: understanding customer messages, using calendars or databases, and handing special cases over to humans. Priced after a free audit.`,
         cekCepat: {
           cocokKalau: isWeb
             ? `Your business in ${area.nameEn} needs a fast page for ads or local search.`
@@ -1280,7 +1280,7 @@ export const PREPARED_NON_INDEXABLE_PAGES_EN: ServiceAreaPageData[] =
         ],
         collaborationHeading: `How we work with clients in ${area.nameEn}`,
         collaborationParagraphs: [
-          'CHESTAADOTCOM is based in BSD, South Tangerang and works with clients online via WhatsApp and video call or in person in the South Tangerang area by agreement.',
+          'chestaadotcom is based in BSD, South Tangerang and works with clients online via WhatsApp and video call or in person in the South Tangerang area by agreement.',
         ],
         processSteps: [
           {

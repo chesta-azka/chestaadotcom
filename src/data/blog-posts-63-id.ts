@@ -17,7 +17,7 @@ export const BLOG_POSTS_63_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Deretan tombol di halaman link-in-bio gratisan sering membuat pengunjung dari Instagram dan TikTok bingung karena tidak menyajikan konteks layanan maupun patokan harga sebelum masuk ke WhatsApp.',
       'Halaman link-in-bio menumpang pada domain pihak ketiga dan minim teks penjelasan, sehingga gagal membangun reputasi pencarian Google maupun kutipan asisten AI untuk nama bisnismu sendiri.',
-      'Pemilik bisnis di Tangerang Selatan dan Jabodetabek dapat beralih ke website ringan berdomain resmi milik sendiri mulai dari Rp1.200.000 yang bekerja ganda sebagai halaman arahan bio media sosial sekaligus aset pencarian Google.',
+      'Pemilik bisnis di Tangerang Selatan dan Jabodetabek dapat beralih ke website ringan berdomain resmi milik sendiri sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) yang bekerja ganda sebagai halaman arahan bio media sosial sekaligus aset pencarian Google.',
     ],
     sources: [
       {
@@ -72,7 +72,7 @@ export const BLOG_POSTS_63_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram perbandingan halaman link-in-bio gratisan melawan website bisnis berdomain sendiri untuk konversi WhatsApp dan Google',
     beforeIntroSnapshot:
-      'Calon pelanggan sudah menonton video Reels bisnismu sampai habis lalu mengeklik tautan di bio Instagram, tetapi yang muncul cuma deretan tombol kosong tanpa informasi harga, tanpa penjelasan layanan, dan berlogo penyedia gratisan di bagian bawah layar. Di titik itulah banyak calon pembeli serius langsung menutup layar ponsel mereka, sehingga memahami perbandingan link in bio gratisan vs website bisnis melalui [layanan pembuatan website dan landing page bisnis](/layanan/pembuatan-website) menjadi kunci agar trafik media sosial di [kawasan bisnis Bintaro dan Tangerang Selatan](/area/bintaro) benar-benar berubah menjadi chat WhatsApp yang siap transaksi.',
+      'Calon pelanggan sudah menonton video Reels bisnismu sampai habis lalu mengeklik tautan di bio Instagram, tetapi yang muncul cuma deretan tombol kosong tanpa informasi harga, tanpa penjelasan layanan, dan berlogo penyedia gratisan di bagian bawah layar. Di titik itulah banyak calon pembeli serius langsung menutup layar ponsel mereka, sehingga memahami perbandingan link in bio gratisan vs website bisnis melalui [layanan pembuatan website dan landing page bisnis](/id/jasa/pembuatan-website) menjadi kunci agar trafik media sosial di [kawasan bisnis Bintaro dan Tangerang Selatan](/id/area/bintaro) benar-benar berubah menjadi chat WhatsApp yang siap transaksi.',
     content: [
       {
         type: 'ul',
@@ -80,7 +80,7 @@ export const BLOG_POSTS_63_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Deretan tombol di halaman link-in-bio gratisan sering membuat pengunjung dari Instagram dan TikTok bingung karena tidak menyajikan konteks layanan maupun patokan harga sebelum masuk ke WhatsApp.',
           'Halaman link-in-bio menumpang pada domain pihak ketiga dan minim teks penjelasan, sehingga gagal membangun reputasi pencarian Google maupun kutipan asisten AI untuk nama bisnismu sendiri.',
-          'Pemilik bisnis di Tangerang Selatan dan Jabodetabek dapat beralih ke website ringan berdomain resmi milik sendiri mulai dari Rp1.200.000 yang bekerja ganda sebagai halaman arahan bio media sosial sekaligus aset pencarian Google.',
+          'Pemilik bisnis di Tangerang Selatan dan Jabodetabek dapat beralih ke website ringan berdomain resmi milik sendiri sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) yang bekerja ganda sebagai halaman arahan bio media sosial sekaligus aset pencarian Google.',
         ],
       },
       {
@@ -123,7 +123,7 @@ export const BLOG_POSTS_63_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Namun, situasi berubah total ketika bisnismu sudah menanggung biaya sewa ruko di Alam Sutera, menggaji staf operasional di Bintaro, atau menawarkan jasa bernilai ratusan ribu hingga jutaan rupiah per transaksi. Pada tahap ini, calon pembeli baru membutuhkan bukti kredibilitas sebelum menyerahkan nomor telepon atau uang muka mereka.',
+        text: 'Namun, situasi berubah total ketika bisnismu sudah menanggung biaya sewa ruko di Alam Sutera, menggaji staf operasional di Bintaro, atau menawarkan jasa bernilai nilai transaksi komersial signifikan per transaksi. Pada tahap ini, calon pembeli baru membutuhkan bukti kredibilitas sebelum menyerahkan nomor telepon atau uang muka mereka.',
       },
       {
         type: 'paragraph',
@@ -152,7 +152,7 @@ export const BLOG_POSTS_63_ID_RAW: RawBlogPostInput[] = [
         headers: [
           'Aspek Penjualan & Pencarian',
           'Halaman Link-in-Bio Gratisan',
-          'Website Domain Sendiri (Mulai Rp1,2 Juta)',
+          'Website Domain Sendiri (Mulai nilai terukur)',
         ],
         rows: [
           [
@@ -213,7 +213,7 @@ export const BLOG_POSTS_63_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ketika kamu mengganti halaman kumpulan tombol tersebut dengan website berdomain sendiri yang disusun mengikuti [strategi SEO, GEO, dan AEO untuk bisnis lokal](/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal), satu halaman yang sama bekerja untuk dua sumber pelanggan sekaligus: menjadi halaman pendaratan cepat bagi penonton Instagram dan TikTok, sekaligus menjadi pintu masuk organik dari pencarian Google dan kutipan asisten AI.',
+        text: 'Ketika kamu mengganti halaman kumpulan tombol tersebut dengan website berdomain sendiri yang disusun mengikuti [strategi SEO, GEO, dan AEO untuk bisnis lokal](/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal), satu halaman yang sama bekerja untuk dua sumber pelanggan sekaligus: menjadi halaman pendaratan cepat bagi penonton Instagram dan TikTok, sekaligus menjadi pintu masuk organik dari pencarian Google dan kutipan asisten AI.',
       },
       {
         type: 'h2',
@@ -286,7 +286,7 @@ export const BLOG_POSTS_63_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Setelah halaman kumpulan tombol itu diganti menjadi satu halaman website ringan berdomain resmi milik salon sendiri, tampilan saat calon pelanggan mengeklik bio langsung berubah. Kini, dalam skenario pengandaian ini, halaman web tersebut langsung menampilkan daftar perawatan terpopuler, patokan harga mulai dari (misalnya paket perawatan mulai Rp180.000 sebagai angka ilustrasi), jam operasional cabang Bintaro dan BSD, lima pertanyaan FAQ, serta satu tombol WhatsApp reservasi.',
+        text: 'Setelah halaman kumpulan tombol itu diganti menjadi satu halaman website ringan berdomain resmi milik salon sendiri, tampilan saat calon pelanggan mengeklik bio langsung berubah. Kini, dalam skenario pengandaian ini, halaman web tersebut langsung menampilkan daftar perawatan terpopuler, patokan harga mulai dari (misalnya paket perawatan mulai nilai terukur sebagai angka ilustrasi), jam operasional cabang Bintaro dan BSD, lima pertanyaan FAQ, serta satu tombol WhatsApp reservasi.',
       },
       {
         type: 'paragraph',
@@ -322,20 +322,20 @@ export const BLOG_POSTS_63_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'berapa-biaya-beralih-dari-link-in-bio-ke-website-resmi-mulai-rp1-200-000-di-chestaadotcom',
-        text: 'Berapa biaya beralih dari link-in-bio ke website resmi mulai Rp1.200.000 di chestaadotcom?',
+        id: 'berapa-biaya-beralih-dari-link-in-bio-ke-website-resmi-mulai-nilai terukur-200-000-di-chestaadotcom',
+        text: 'Berapa biaya beralih dari link-in-bio ke website resmi sesuai skala bisnis di chestaadotcom?',
       },
       {
         type: 'paragraph',
-        text: 'Biaya beralih dari halaman link-in-bio gratisan ke website bisnis resmi berdomain sendiri di chestaadotcom dimulai dari Rp1.200.000 untuk ruang lingkup awal yang cepat di HP dan siap dipasang di bio media sosial. Apabila bisnismu membutuhkan modul tambahan seperti otomasi workflow, AI agent, atau software custom, harga finalnya ditetapkan setelah audit gratis 30 menit.',
+        text: 'Biaya beralih dari halaman link-in-bio gratisan ke website bisnis resmi berdomain sendiri di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) untuk ruang lingkup awal yang cepat di HP dan siap dipasang di bio media sosial. Apabila bisnismu membutuhkan modul tambahan seperti otomasi workflow, AI agent, atau software custom, harga finalnya ditetapkan setelah audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
-        text: 'Banyak pemilik usaha lokal di Tangerang Selatan menahan diri memakai link-in-bio gratisan karena mengira pembuatan website resmi pasti menelan biaya belasan juta rupiah. Padahal, seperti yang kami rinci secara terbuka pada panduan [bedah harga website bisnis Rp1 jutaan vs belasan juta](/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta), kamu bisa memulai dari ruang lingkup halaman yang fokus dan ringan sesuai tahap perkembangan usahamu.',
+        text: 'Banyak pemilik usaha lokal di Tangerang Selatan menahan diri memakai link-in-bio gratisan karena mengira pembuatan website resmi pasti menelan biaya skala investasi menengah-besar. Padahal, seperti yang kami rinci secara terbuka pada panduan [bedah harga website bisnis paket awal vs skala kustom](/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta), kamu bisa memulai dari ruang lingkup halaman yang fokus dan ringan sesuai tahap perkembangan usahamu.',
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, pembuatan website dan landing page dimulai dari Rp1.200.000. Dengan titik awal ini, bisnismu sudah mendapatkan halaman web cepat yang nyaman dibuka dari in-app browser Instagram maupun TikTok, memiliki struktur SEO dan AEO yang rapi untuk pencarian Google, serta mengarahkan calon pembeli langsung ke WhatsApp.',
+        text: 'Di chestaadotcom, pembuatan website dan landing page disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Dengan titik awal ini, bisnismu sudah mendapatkan halaman web cepat yang nyaman dibuka dari in-app browser Instagram maupun TikTok, memiliki struktur SEO dan AEO yang rapi untuk pencarian Google, serta mengarahkan calon pembeli langsung ke WhatsApp.',
       },
       {
         type: 'paragraph',
@@ -351,14 +351,14 @@ export const BLOG_POSTS_63_ID_RAW: RawBlogPostInput[] = [
       },
     ],
     conclusion: [
-      'Memahami perbedaan link in bio gratisan vs website bisnis membantumu berhenti membuang trafik media sosial yang sudah susah payah kamu bangun setiap hari. Lakukan langkah pemeriksaan sederhana ini hari ini tanpa biaya: buka profil Instagram atau TikTok bisnismu dari ponsel seorang teman, ketuk tautan di bio, lalu hitung berapa kali kamu harus mengetuk layar sampai berhasil menemukan informasi harga dasar, lokasi jelas, dan ruang chat WhatsApp admin. Jika pengunjung masih harus membuka file PDF berat atau menebak di antara deretan tombol tanpa penjelasan, catat tiga layanan utamamu beserta patokan harga awalnya ke dalam satu lembar catatan hari ini. Dengan modal catatan ringkas tersebut, kamu siap menjadwalkan sesi audit gratis 30 menit bersama kami untuk mengganti kumpulan tombol gratisanmu menjadi website resmi berdomain sendiri mulai dari Rp1.200.000.',
+      'Memahami perbedaan link in bio gratisan vs website bisnis membantumu berhenti membuang trafik media sosial yang sudah susah payah kamu bangun setiap hari. Lakukan langkah pemeriksaan sederhana ini hari ini tanpa biaya: buka profil Instagram atau TikTok bisnismu dari ponsel seorang teman, ketuk tautan di bio, lalu hitung berapa kali kamu harus mengetuk layar sampai berhasil menemukan informasi harga dasar, lokasi jelas, dan ruang chat WhatsApp admin. Jika pengunjung masih harus membuka file PDF berat atau menebak di antara deretan tombol tanpa penjelasan, catat tiga layanan utamamu beserta patokan harga awalnya ke dalam satu lembar catatan hari ini. Dengan modal catatan ringkas tersebut, kamu siap menjadwalkan sesi audit gratis 30 menit bersama kami untuk mengganti kumpulan tombol gratisanmu menjadi website resmi berdomain sendiri sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Pembuatan Website Bisnis & Landing Page Pengganti Link-in-Bio',
       description:
         'Ubah tautan bio Instagram dan TikTok bisnismu menjadi website resmi berdomain sendiri yang cepat di HP, muncul di Google dan AI, serta menghasilkan chat WhatsApp berkualitas.',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website',
     },
     faq: [
@@ -376,9 +376,9 @@ export const BLOG_POSTS_63_ID_RAW: RawBlogPostInput[] = [
       },
       {
         question:
-          'Apakah website mulai Rp1.200.000 sudah cocok dipasang di bio Instagram dan TikTok?',
+          'Apakah website sesuai skala bisnis sudah cocok dipasang di bio Instagram dan TikTok?',
         answer:
-          'Sangat cocok. Halaman website mulai Rp1.200.000 di chestaadotcom dirancang khusus dengan tampilan mobile-first yang ringan saat dibuka di dalam in-app browser Instagram dan TikTok, sekaligus memiliki alamat domain resmi atas nama bisnismu sendiri.',
+          'Sangat cocok. Halaman website sesuai skala bisnis di chestaadotcom dirancang khusus dengan tampilan mobile-first yang ringan saat dibuka di dalam in-app browser Instagram dan TikTok, sekaligus memiliki alamat domain resmi atas nama bisnismu sendiri.',
       },
       {
         question:

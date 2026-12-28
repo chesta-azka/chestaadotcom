@@ -17,7 +17,7 @@ export const BLOG_POSTS_65_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Continuously burning ad budget to chase first-time buyers without recording when past customers last visited erodes your net profit margin every month.',
       'Paper stamp cards almost always get lost in wallets or forgotten at home, while asking customers to download a dedicated loyalty app triggers checkout resistance at the cashier desk.',
-      'The most practical solution is a WhatsApp-number loyalty log paired with a lightweight web page (starting from a Rp1,200,000 website scope up to custom software modules and workflow automation) that sends polite, cycle-based visit reminders.',
+      'The most practical solution is a WhatsApp-number loyalty log paired with a lightweight web page (starting from a focused Phase 1 website scope up to custom software modules and workflow automation) that sends polite, cycle-based visit reminders.',
     ],
     sources: [
       {
@@ -67,7 +67,7 @@ export const BLOG_POSTS_65_EN_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram of a customer repeat order and loyalty system via WhatsApp and a fast web page without mobile app downloads',
     beforeIntroSnapshot:
-      'Every month you top up your ad balance to bring in new buyers, while hundreds of customers who left your shop happy last month are never contacted again because their visit records vanished along with a paper stamp card. Building a customer repeat order and loyalty system via whatsapp does not require forcing buyers to download a heavy mobile app; you can combine WhatsApp phone-number logging at the cashier with a fast web page through [custom business software development services](/en/services/custom-software) for your operations across [BSD and South Tangerang](/en/areas/bsd).',
+      'Every month you top up your ad balance to bring in new buyers, while hundreds of customers who left your shop happy last month are never contacted again because their visit records vanished along with a paper stamp card. Building a customer repeat order and loyalty system via whatsapp does not require forcing buyers to download a heavy mobile app; you can combine WhatsApp phone-number logging at the cashier with a fast web page through [custom business software development services](/en/services/custom-software) for your operations across [BSD and South Tangerang](/en/areas/bsd-city).',
     content: [
       {
         type: 'ul',
@@ -75,7 +75,7 @@ export const BLOG_POSTS_65_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Continuously burning ad budget to chase first-time buyers without recording when past customers last visited erodes your net profit margin every month.',
           'Paper stamp cards almost always get lost in wallets or forgotten at home, while asking customers to download a dedicated loyalty app triggers checkout resistance at the cashier desk.',
-          'The most practical solution is a WhatsApp-number loyalty log paired with a lightweight web page (starting from a Rp1,200,000 website scope up to custom software modules and workflow automation) that sends polite, cycle-based visit reminders.',
+          'The most practical solution is a WhatsApp-number loyalty log paired with a lightweight web page (starting from a focused Phase 1 website scope up to custom software modules and workflow automation) that sends polite, cycle-based visit reminders.',
         ],
       },
       {
@@ -263,7 +263,7 @@ export const BLOG_POSTS_65_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Scenario example:** Imagine a veterinary clinic and pet grooming studio operating in Bintaro and BSD, South Tangerang, serving hundreds of pet owners every month. Previously, they handed out paper stamp cards offering a discount on every fifth grooming session (for example, grooming packages starting from Rp150,000 as an illustrative figure), yet most pet owners forgot to bring their paper cards and only remembered to book a bath two months later.',
+        text: '**Scenario example:** Imagine a veterinary clinic and pet grooming studio operating in Bintaro and BSD, South Tangerang, serving hundreds of pet owners every month. Previously, they handed out paper stamp cards offering a discount on every fifth grooming session (for example, grooming packages starting from nilai terukur as an illustrative figure), yet most pet owners forgot to bring their paper cards and only remembered to book a bath two months later.',
       },
       {
         type: 'paragraph',
@@ -308,11 +308,11 @@ export const BLOG_POSTS_65_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Building a repeat-order and customer loyalty system at chestaadotcom can be phased to fit your operational stage: starting from a Rp1,200,000 service catalog and reorder website, up to custom software modules for visit-point logging and WhatsApp reminder workflow automation whose starting prices are listed on our Pricing page.',
+        text: 'Building a repeat-order and customer loyalty system at chestaadotcom can be phased to fit your operational stage: starting from a a tailored starter scope service catalog and reorder website, up to custom software modules for visit-point logging and WhatsApp reminder workflow automation whose starting prices are listed on our Pricing page.',
       },
       {
         type: 'paragraph',
-        text: 'We always encourage business owners across South Tangerang and Greater Jakarta to start with the fastest-payback layer. If you want to begin with an official service catalog, loyalty program overview, and quick reorder form that routes directly to your admin’s WhatsApp, website development starts from Rp1,200,000.',
+        text: 'We always encourage business owners across South Tangerang and Greater Jakarta to start with the fastest-payback layer. If you want to begin with an official service catalog, loyalty program overview, and quick reorder form that routes directly to your admin’s WhatsApp, website development is scoped transparently as Tailored to Business Scale.',
       },
       {
         type: 'paragraph',
@@ -365,7 +365,7 @@ export const BLOG_POSTS_65_EN_RAW: RawBlogPostInput[] = [
         question:
           'How much does it cost to build a member-logging and automated reminder system at chestaadotcom?',
         answer:
-          'A service-catalog and quick-reorder website starts from Rp1,200,000, while custom software modules for loyalty point logging and WhatsApp workflow automation have transparent starting prices listed on our Pricing page. The final investment is set after a free 30-minute audit session, with a 50% down payment before work begins and 50% final payment before handover.',
+          'A service-catalog and quick-reorder website is scoped transparently as Tailored to Business Scale, while custom software modules for loyalty point logging and WhatsApp workflow automation have transparent starting prices listed on our Pricing page. The final investment is set after a free 30-minute audit session, with a 50% down payment before work begins and 50% final payment before handover.',
       },
       {
         question:

@@ -17,7 +17,7 @@ export const BLOG_POSTS_62_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Multi-megabyte PDF company profiles are frustrating for procurement officers to download on mobile phones and remain completely invisible to Google Search and AI assistants.',
       'An effective B2B company profile website does not need lengthy vision-mission essays; corporate buyers look for clear service scopes, operational areas, real project proof, and an easy quote request path.',
-      'B2B vendors across South Tangerang and Greater Jakarta can launch a fast, structured company profile website registered under their own official domain starting from Rp1,200,000.',
+      'B2B vendors across South Tangerang and Greater Jakarta can launch a fast, structured company profile website registered under their own official domain scoped transparently as Tailored to Business Scale.',
     ],
     sources: [
       {
@@ -72,7 +72,7 @@ export const BLOG_POSTS_62_EN_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Comparison diagram of a WhatsApp PDF company profile versus an official B2B company profile website indexed by Google and AI',
     beforeIntroSnapshot:
-      'A procurement officer at an office tower in BSD asks for your company profile during next quarter’s vendor screening, and you send over a thirty-megabyte PDF via WhatsApp that never gets opened because it stalls on mobile data and has zero official website footprint when checked on Google. In today’s corporate market, a PDF file remains useful as a tender folder attachment, but building a b2b company profile website for corporate clients through [professional business web development services](/en/services/web-development) is the first prerequisite for your business in [BSD and South Tangerang](/en/areas/bsd) to pass initial vendor verification.',
+      'A procurement officer at an office tower in BSD asks for your company profile during next quarter’s vendor screening, and you send over a thirty-megabyte PDF via WhatsApp that never gets opened because it stalls on mobile data and has zero official website footprint when checked on Google. In today’s corporate market, a PDF file remains useful as a tender folder attachment, but building a b2b company profile website for corporate clients through [professional business web development services](/en/services/website-development) is the first prerequisite for your business in [BSD and South Tangerang](/en/areas/bsd-city) to pass initial vendor verification.',
     content: [
       {
         type: 'ul',
@@ -80,7 +80,7 @@ export const BLOG_POSTS_62_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Multi-megabyte PDF company profiles are frustrating for procurement officers to download on mobile phones and remain completely invisible to Google Search and AI assistants.',
           'An effective B2B company profile website does not need lengthy vision-mission essays; corporate buyers look for clear service scopes, operational areas, real project proof, and an easy quote request path.',
-          'B2B vendors across South Tangerang and Greater Jakarta can launch a fast, structured company profile website registered under their own official domain starting from Rp1,200,000.',
+          'B2B vendors across South Tangerang and Greater Jakarta can launch a fast, structured company profile website registered under their own official domain scoped transparently as Tailored to Business Scale.',
         ],
       },
       {
@@ -331,11 +331,11 @@ export const BLOG_POSTS_62_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Building a clean, mobile-fast B2B company profile website structured for Google and AI assistants at chestaadotcom starts from Rp1,200,000 for an initial scope. If your company requires additional modules such as automated PDF quotation workflows, AI agents, or custom software, the final investment is determined after a free 30-minute audit.',
+        text: 'Building a clean, mobile-fast B2B company profile website structured for Google and AI assistants at chestaadotcom is scoped transparently as Tailored to Business Scale for an initial scope. If your company requires additional modules such as automated PDF quotation workflows, AI agents, or custom software, the final investment is determined after a free 30-minute audit.',
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, we believe B2B contractors, suppliers, and service providers in South Tangerang and Greater Jakarta should not have to spend tens of millions of rupiah just to launch a fast, credible official website. You can start with a clean, focused website scope starting from Rp1,200,000 that immediately equips your company with an official domain and a structured WhatsApp quote-request funnel.',
+        text: 'At chestaadotcom, we believe B2B contractors, suppliers, and service providers in South Tangerang and Greater Jakarta should not have to spend tens of millions of rupiah just to launch a fast, credible official website. You can start with a clean, focused website scope scoped transparently as Tailored to Business Scale that immediately equips your company with an official domain and a structured WhatsApp quote-request funnel.',
       },
       {
         type: 'paragraph',
@@ -362,7 +362,7 @@ export const BLOG_POSTS_62_EN_RAW: RawBlogPostInput[] = [
       title: 'Fast B2B Company Profile Website & Landing Page Development',
       description:
         'Build a fast mobile B2B company profile website structured for Google Search and AI assistants, complete with direct WhatsApp quote-request routing.',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
       label: 'Explore Website Development Services',
     },
     faq: [
@@ -388,7 +388,7 @@ export const BLOG_POSTS_62_EN_RAW: RawBlogPostInput[] = [
         question:
           'How much does it cost to build a B2B company profile website at chestaadotcom?',
         answer:
-          'Website and landing page development at chestaadotcom starts from Rp1,200,000, while additional services such as workflow automation, AI agents, and custom software have starting prices on our Pricing page finalized after a free 30-minute audit session. Payment is structured as a 50% down payment before work begins and 50% final payment before handover.',
+          'Website and landing page development at chestaadotcom is scoped transparently as Tailored to Business Scale, while additional services such as workflow automation, AI agents, and custom software have starting prices on our Pricing page finalized after a free 30-minute audit session. Payment is structured as a 50% down payment before work begins and 50% final payment before handover.',
       },
       {
         question:

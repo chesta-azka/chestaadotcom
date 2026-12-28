@@ -345,14 +345,14 @@ export default function B2BScopeDiagnostic({
   const waHref = useMemo(() => {
     if (!selectedProblem || !selectedScale || !selectedTimeline || !recommendation) {
       const fallbackMsg = isEn
-        ? 'Hello Chesta Azka & Zeeshan (CHESTAADOTCOM), I would like to schedule a free 30-minute B2B architecture audit for our company.'
-        : 'Halo Chesta Azka & Zeeshan (tim CHESTAADOTCOM), saya ingin menjadwalkan Audit Gratis 30 Menit untuk memetakan solusi digital bisnis kami.';
+        ? 'Hello Chesta Azka & Zeeshan (chestaadotcom), I would like to schedule a free 30-minute B2B architecture audit for our company.'
+        : 'Halo Chesta Azka & Zeeshan (tim chestaadotcom), saya ingin menjadwalkan Audit Gratis 30 Menit untuk memetakan solusi digital bisnis kami.';
       return buildWaUrl(fallbackMsg);
     }
 
     const message = isEn
       ? [
-          'Hello Chesta Azka & Zeeshan (CHESTAADOTCOM), I would like to schedule a Free 30-Minute Audit based on our B2B scope diagnostic:',
+          'Hello Chesta Azka & Zeeshan (chestaadotcom), I would like to schedule a Free 30-Minute Audit based on our B2B scope diagnostic:',
           `- Primary Bottleneck: ${selectedProblem.labelEn}`,
           `- Operational Scale: ${selectedScale.labelEn}`,
           `- Target Start Timeline: ${selectedTimeline.labelEn}`,
@@ -360,7 +360,7 @@ export default function B2BScopeDiagnostic({
           'Please let us know available slots for our audit session.',
         ].join('\n')
       : [
-          'Halo Chesta Azka & Zeeshan (tim CHESTAADOTCOM), saya ingin menjadwalkan Audit Gratis 30 Menit berdasarkan hasil diagnostik ruang lingkup B2B kami:',
+          'Halo Chesta Azka & Zeeshan (tim chestaadotcom), saya ingin menjadwalkan Audit Gratis 30 Menit berdasarkan hasil diagnostik ruang lingkup B2B kami:',
           `- Fokus Masalah Utama: ${selectedProblem.labelId}`,
           `- Skala Operasional: ${selectedScale.labelId}`,
           `- Target Waktu Mulai: ${selectedTimeline.labelId}`,

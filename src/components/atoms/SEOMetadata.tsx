@@ -51,23 +51,23 @@ function calibrateClientMetaLengths(
 
   if (title.length < 50) {
     const suffix = isEn
-      ? ' — BSD, South Tangerang | CHESTAADOTCOM'
-      : ' — BSD, Tangerang Selatan | CHESTAADOTCOM';
-    if (!title.includes('CHESTAADOTCOM')) {
+      ? ' — BSD, South Tangerang | chestaadotcom'
+      : ' — BSD, Tangerang Selatan | chestaadotcom';
+    if (!title.includes('chestaadotcom')) {
       title = `${title}${suffix}`;
     } else {
       title = title.replace(
-        /\|\s*CHESTAADOTCOM$/,
-        isEn ? 'in South Tangerang | CHESTAADOTCOM' : 'di Tangerang Selatan | CHESTAADOTCOM'
+        /\|\s*chestaadotcom$/,
+        isEn ? 'in South Tangerang | chestaadotcom' : 'di Tangerang Selatan | chestaadotcom'
       );
     }
   }
   if (title.length > 62) {
-    const withoutBrand = title.replace(/\s*\|\s*CHESTAADOTCOM$/i, '').trim();
+    const withoutBrand = title.replace(/\s*\|\s*chestaadotcom$/i, '').trim();
     title =
       withoutBrand.length >= 34 && withoutBrand.length <= 46
-        ? `${withoutBrand} | CHESTAADOTCOM`
-        : `${withoutBrand.slice(0, 45).trim().replace(/[,;:-]+$/, '')} | CHESTAADOTCOM`;
+        ? `${withoutBrand} | chestaadotcom`
+        : `${withoutBrand.slice(0, 45).trim().replace(/[,;:-]+$/, '')} | chestaadotcom`;
   }
 
   if (description.length < 150) {
@@ -108,8 +108,8 @@ function calibrateClientMetaLengths(
     }
     if (description.length < 150) {
       const filler = isEn
-        ? ' Built by CHESTAADOTCOM in BSD, South Tangerang.'
-        : ' Dibangun oleh CHESTAADOTCOM di BSD, Tangerang Selatan.';
+        ? ' Built by chestaadotcom in BSD, South Tangerang.'
+        : ' Dibangun oleh chestaadotcom di BSD, Tangerang Selatan.';
       const combined = description.endsWith('.')
         ? `${description}${filler}`
         : `${description}.${filler}`;
@@ -155,8 +155,8 @@ export default function SEOMetadata({
   const isEn = locale === 'en';
 
   const defaultTitle = isEn
-    ? 'Websites, AI Agents & Software in Tangsel | CHESTAADOTCOM'
-    : 'Jasa Website, AI Agent & Software di Tangsel | CHESTAADOTCOM';
+    ? 'Websites, AI Agents & Software in Tangsel | chestaadotcom'
+    : 'Jasa Website, AI Agent & Software di Tangsel | chestaadotcom';
 
   const defaultDescription = isEn
     ? 'Custom software development, WhatsApp AI agents, workflow automation, and high-speed websites in BSD, South Tangerang, and Greater Jakarta.'
@@ -172,8 +172,8 @@ export default function SEOMetadata({
   const seoKeywords =
     keywords ||
     (isEn
-      ? 'website development BSD, landing page South Tangerang, WhatsApp AI agent, custom software BSD City, workflow automation, CHESTAADOTCOM'
-      : 'jasa website BSD, jasa landing page Tangerang Selatan, AI agent WhatsApp, software custom BSD City, otomasi workflow, CHESTAADOTCOM');
+      ? 'website development BSD, landing page South Tangerang, WhatsApp AI agent, custom software BSD City, workflow automation, chestaadotcom'
+      : 'jasa website BSD, jasa landing page Tangerang Selatan, AI agent WhatsApp, software custom BSD City, otomasi workflow, chestaadotcom');
 
   const seoUrl = stripUrlQueryAndHash(url || `${SITE_URL}${routePath}`);
   const candidatePropImg = (ogImage || image || '').trim();
@@ -186,7 +186,7 @@ export default function SEOMetadata({
   const seoImage = validPngPropImg || `${SITE_URL}${getRouteOgPngPathInline(routePath)}`;
   const seoImageAlt =
     imageAlt ||
-    `${seoTitle} — ${isEn ? 'CHESTAADOTCOM Engineering Studio' : 'Studio Rekayasa CHESTAADOTCOM'}`;
+    `${seoTitle} — ${isEn ? 'chestaadotcom Engineering Studio' : 'Studio Rekayasa chestaadotcom'}`;
   const resolvedPreloadImage = preloadImage;
   const isArticleRoute =
     (barePath.startsWith('/blog/') &&
@@ -198,7 +198,7 @@ export default function SEOMetadata({
     barePath.startsWith('/case-studies/') ||
     barePath.startsWith('/studi-kasus/');
   const seoType = type || ogType || (isArticleRoute ? 'article' : 'website');
-  const htmlLang = isEn ? 'en' : 'id';
+  const htmlLang = isEn ? 'en' : 'id-ID';
   const ogLocale = isEn ? 'en_US' : 'id_ID';
   const ogLocaleAlternate = isEn ? 'id_ID' : 'en_US';
 
@@ -271,13 +271,13 @@ export default function SEOMetadata({
 
     upsertMeta('name', 'description', seoDescription);
     upsertMeta('name', 'keywords', seoKeywords);
-    upsertMeta('name', 'author', author || 'Chesta Azka & Zeeshan (CHESTAADOTCOM)');
+    upsertMeta('name', 'author', author || 'Chesta Azka & Zeeshan (chestaadotcom)');
     upsertMeta('name', 'theme-color', '#6A3FD0');
     upsertLink('canonical', seoUrl);
     upsertLink('author', articleAuthorUrl);
 
     if (alternates) {
-      upsertLink('alternate', alternates.idUrl, { hreflang: 'id' });
+      upsertLink('alternate', alternates.idUrl, { hreflang: 'id-ID' });
       upsertLink('alternate', alternates.enUrl, { hreflang: 'en' });
       upsertLink('alternate', alternates.xDefaultUrl, { hreflang: 'x-default' });
     }
@@ -292,7 +292,7 @@ export default function SEOMetadata({
     upsertMeta('property', 'og:image:width', '1200');
     upsertMeta('property', 'og:image:height', '630');
     upsertMeta('property', 'og:image:alt', seoImageAlt);
-    upsertMeta('property', 'og:site_name', 'CHESTAADOTCOM');
+    upsertMeta('property', 'og:site_name', 'chestaadotcom');
     upsertMeta('property', 'og:locale', ogLocale);
     upsertMeta('property', 'og:locale:alternate', ogLocaleAlternate);
 

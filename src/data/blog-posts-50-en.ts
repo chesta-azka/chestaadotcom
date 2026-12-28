@@ -8,7 +8,7 @@ export const BLOG_POSTS_50_EN_RAW: RawBlogPostInput[] = [
     locale: 'en',
     clusterId: 'agentic-ai',
     title: 'Agentic Commerce: Preparing Business Websites to Be Read, Selected, and Transacted by AI Agents',
-    seoTitle: 'Agentic Commerce for Business Websites | CHESTAADOTCOM',
+    seoTitle: 'Agentic Commerce for Business Websites | chestaadotcom',
     primaryKeyword: 'agentic commerce business website',
     datePublished: '2026-11-14',
     dateModified: '2026-11-14',
@@ -17,7 +17,7 @@ export const BLOG_POSTS_50_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Agentic Commerce shifts the role of a business website from a purely visual brochure for humans into a structured data source that customer AI assistants read, compare, and select directly.',
       'Websites that lock pricing inside image posters or hide service coverage areas get skipped by AI agents because machines cannot verify whether the offering matches buyer constraints.',
-      'At CHESTAADOTCOM, Agentic Commerce-ready websites start from Rp1,200,000 and AI agent integrations are scoped in a free 30-minute audit with a 50% deposit, 50% completion payment before handover, and 100% client domain ownership.',
+      'At chestaadotcom, Agentic Commerce-ready websites start from a tailored starter scope and AI agent integrations are scoped in a free 30-minute audit with a 50% deposit, 50% completion payment before handover, and 100% client domain ownership.',
     ],
     sources: [
       {
@@ -73,7 +73,7 @@ export const BLOG_POSTS_50_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'More prospective buyers across BSD, Bintaro, and Jakarta no longer open ten browser tabs on their own; instead, they instruct an AI assistant to shortlist service providers matching a specific budget and location. If your business website still locks price lists inside poster images and only displays a generic "Contact Us" button without clear scope details, the AI assistant will drop your company from its shortlist immediately. Before revamping your business pages through our [website development service](/en/services/pembuatan-website) to reach buyers in [BSD City](/area/bsd-city) and South Tangerang, learn how to build an Agentic Commerce architecture grounded in [a complete guide to how Agentic AI works for beginners](/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners).',
+        text: 'More prospective buyers across BSD, Bintaro, and Jakarta no longer open ten browser tabs on their own; instead, they instruct an AI assistant to shortlist service providers matching a specific budget and location. If your business website still locks price lists inside poster images and only displays a generic "Contact Us" button without clear scope details, the AI assistant will drop your company from its shortlist immediately. Before revamping your business pages through our [website development service](/en/services/website-development) to reach buyers in [BSD City](/en/areas/bsd-city) and South Tangerang, learn how to build an Agentic Commerce architecture grounded in [a complete guide to how Agentic AI works for beginners](/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners).',
       },
       {
         type: 'ul',
@@ -81,7 +81,7 @@ export const BLOG_POSTS_50_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Agentic Commerce shifts the role of a business website from a purely visual brochure for humans into a structured data source that customer AI assistants read, compare, and select directly.',
           'Websites that lock pricing inside image posters or hide service coverage areas get skipped by AI agents because machines cannot verify whether the offering matches buyer constraints.',
-          'At CHESTAADOTCOM, Agentic Commerce-ready websites start from Rp1,200,000 and AI agent integrations are scoped in a free 30-minute audit with a 50% deposit, 50% completion payment before handover, and 100% client domain ownership.',
+          'At chestaadotcom, Agentic Commerce-ready websites start from a tailored starter scope and AI agent integrations are scoped in a free 30-minute audit with a 50% deposit, 50% completion payment before handover, and 100% client domain ownership.',
         ],
       },
       {
@@ -99,7 +99,7 @@ export const BLOG_POSTS_50_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Today, busy buyers type specific instructions into their phone AI assistant, such as: "Find a meeting catering provider around BSD that can deliver 40 boxes tomorrow morning under Rp50,000 per box, and prepare the order draft." That AI assistant then acts as an intermediary buyer visiting multiple catering websites simultaneously within seconds.',
+        text: 'Today, busy buyers type specific instructions into their phone AI assistant, such as: "Find a meeting catering provider around BSD that can deliver 40 boxes tomorrow morning under nilai terukur per box, and prepare the order draft." That AI assistant then acts as an intermediary buyer visiting multiple catering websites simultaneously within seconds.',
       },
       {
         type: 'paragraph',
@@ -200,7 +200,7 @@ export const BLOG_POSTS_50_EN_RAW: RawBlogPostInput[] = [
           'Local Candidate Discovery: The agent filters web pages that declare explicit geographic service coverage following the [official Schema.org specification for LocalBusiness entities and service areas](https://schema.org/LocalBusiness) (check official documentation for the latest figures and terms).',
           'Offer Structure Extraction: The agent reads JSON-LD blocks and semantic HTML tables on the service page to retrieve package names and "starting from" prices without guessing from images.',
           'Scope & Term Verification: The agent inspects deliverable lists and FAQ entries to verify what is included in the baseline price and how payment stages work.',
-          'Live Availability Check: When the website exposes a conversational assistant bridge or schedule tool as detailed in our [guide to connecting MCP and WhatsApp AI agents to business CRM databases](/blog/mcp-and-whatsapp-ai-agent-database-crm-integration), the agent checks whether the requested slot is open.',
+          'Live Availability Check: When the website exposes a conversational assistant bridge or schedule tool as detailed in our [guide to connecting MCP and WhatsApp AI agents to business CRM databases](/en/blog/mcp-and-whatsapp-ai-agent-database-crm-integration), the agent checks whether the requested slot is open.',
           'Transaction Draft Assembly: The agent compiles the selected package, estimated cost, and preferred schedule into a structured message payload or pre-filled booking form.',
           'Human Confirmation Handover: The agent presents the final summary and confirmation link to the human buyer so the user personally clicks send to the official WhatsApp number or completes the deposit.',
         ],
@@ -224,7 +224,7 @@ export const BLOG_POSTS_50_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'For service businesses where final pricing depends on field complexity, you do not need to force a single flat price for every scenario. Use starting-price specifications inside your offer schema as explained in our [practical guide to Schema markup for local businesses](/blog/schema-markup-for-local-businesses-practical-guide), and clearly state which variables determine the final quote during a site survey or audit session.',
+        text: 'For service businesses where final pricing depends on field complexity, you do not need to force a single flat price for every scenario. Use starting-price specifications inside your offer schema as explained in our [practical guide to Schema markup for local businesses](/en/blog/schema-markup-for-local-businesses-practical-guide), and clearly state which variables determine the final quote during a site survey or audit session.',
       },
       {
         type: 'paragraph',
@@ -264,7 +264,7 @@ export const BLOG_POSTS_50_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, our real project experience includes building a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. Across those three real projects, we saw firsthand that clean underlying table structure not only prevents internal logging mistakes, but also makes business data effortless to expose accurately to customer-facing channels.',
+        text: 'At chestaadotcom, our real project experience includes building a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. Across those three real projects, we saw firsthand that clean underlying table structure not only prevents internal logging mistakes, but also makes business data effortless to expose accurately to customer-facing channels.',
       },
       {
         type: 'paragraph',
@@ -308,11 +308,11 @@ export const BLOG_POSTS_50_EN_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'how-much-does-it-cost-to-build-an-agentic-commerce-ready-website-at-chestaadotcom-and-how-do-you-start',
-        text: 'How much does it cost to build an Agentic Commerce-ready website at CHESTAADOTCOM and how do you start?',
+        text: 'How much does it cost to build an Agentic Commerce-ready website at chestaadotcom and how do you start?',
       },
       {
         type: 'paragraph',
-        text: 'Building a cleanly structured business website or landing page at CHESTAADOTCOM starts from Rp1,200,000, while AI agent and custom software integrations are scoped after a free 30-minute audit session. Every project uses a 50 percent deposit and 50 percent completion payment before handover, with domains, hosting, and data owned by the client.',
+        text: 'Building a cleanly structured business website or landing page at chestaadotcom is scoped transparently as Tailored to Business Scale, while AI agent and custom software integrations are scoped after a free 30-minute audit session. Every project uses a 50 percent deposit and 50 percent completion payment before handover, with domains, hosting, and data owned by the client.',
       },
       {
         type: 'h3',
@@ -321,7 +321,7 @@ export const BLOG_POSTS_50_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, every project is handled directly by two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success. We maintain a strict no-upfront-discount policy; if your budget is smaller, we reduce feature scope in phase one so page speed, JSON-LD structure, and core code quality remain uncompromised.',
+        text: 'At chestaadotcom, every project is handled directly by two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success. We maintain a strict no-upfront-discount policy; if your budget is smaller, we reduce feature scope in phase one so page speed, JSON-LD structure, and core code quality remain uncompromised.',
       },
       {
         type: 'h3',
@@ -337,14 +337,14 @@ export const BLOG_POSTS_50_EN_RAW: RawBlogPostInput[] = [
       'Preparing your business website for Agentic Commerce is not about adding expensive gimmicks; it is about presenting service tables, baseline prices, coverage areas, and booking paths honestly and structurally so both humans and AI agents can read them effortlessly.',
       'The first step you can take today without spending any money is opening your business website or profile on your phone and checking whether your service list, "starting from" prices, and coverage areas are written as plain HTML text or trapped inside poster images.',
       'Write down 3 to 5 of your core service packages along with their scope boundaries and the intake details a customer must provide before booking.',
-      'Once that list is ready, schedule a free 30-minute audit session with us at CHESTAADOTCOM to design a fast, structured website or WhatsApp AI agent integration that stays 100% owned by your business.',
+      'Once that list is ready, schedule a free 30-minute audit session with us at chestaadotcom to design a fast, structured website or WhatsApp AI agent integration that stays 100% owned by your business.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Fast, Structured Business Website Development Ready for AI Agents',
       description:
-        'Build a business website or landing page starting from Rp1,200,000 with semantic HTML structure, accurate Schema.org JSON-LD, and parameterized WhatsApp booking flows.',
-      href: '/en/services/pembuatan-website',
+        'Build a business website or landing page scoped transparently as Tailored to Business Scale with semantic HTML structure, accurate Schema.org JSON-LD, and parameterized WhatsApp booking flows.',
+      href: '/en/services/website-development',
       label: 'Explore Website Development Services',
     },
     faq: [
@@ -364,12 +364,12 @@ export const BLOG_POSTS_50_EN_RAW: RawBlogPostInput[] = [
           'Discovery agents and web crawlers prioritize reading semantic HTML text and JSON-LD structured data scripts so they can compare multiple vendors within seconds. Facts locked inside image files without accompanying text are frequently skipped to avoid misinterpretation.',
       },
       {
-        question: 'Does a website starting from Rp1,200,000 at CHESTAADOTCOM already include clean structure for search engines and AI?',
+        question: 'Does a website scoped transparently as Tailored to Business Scale at chestaadotcom already include clean structure for search engines and AI?',
         answer:
           'Yes, every website and landing page we build from the entry tier uses fast semantic HTML, clean metadata markup, and parameterized WhatsApp booking buttons. If you need live database or AI agent integration, we map the exact scope during a free 30-minute audit session.',
       },
       {
-        question: 'How do domain ownership and payment stages work at CHESTAADOTCOM?',
+        question: 'How do domain ownership and payment stages work at chestaadotcom?',
         answer:
           'All domains and hosting are registered directly under the client name and all business data remains 100% owned by the client. Projects follow a 50% upfront deposit before work begins and 50% completion payment before final handover.',
       },

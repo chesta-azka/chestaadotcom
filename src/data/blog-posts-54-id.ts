@@ -7,9 +7,9 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
     alternateSlug: 'meta-and-google-ads-not-converting-fix-web-and-whatsapp',
     locale: 'id',
     clusterId: 'website-dan-performa',
-    title: 'Iklan Meta & Google Ads Boncos? Cek Alur Web & WA Kamu',
-    seoTitle: 'Penyebab Iklan Meta & Google Ads Boncos | CHESTAADOTCOM',
-    primaryKeyword: 'penyebab iklan meta dan google ads boncos',
+    title: 'Iklan Meta & Google Ads Boros? Cek Alur Web & WA Kamu',
+    seoTitle: 'Penyebab Iklan Meta & Google Ads Boros | chestaadotcom',
+    primaryKeyword: 'penyebab iklan meta dan google ads boros',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
     coverIdea:
@@ -17,7 +17,7 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Banyak pemilik bisnis terburu-buru menyalahkan materi video iklan atau pengaturan target audiens, padahal kebocoran terbesar sering terjadi setelah calon pembeli mengeklik iklan: halaman web gagal terbuka cepat di HP atau tidak menjawab kisaran harga awal.',
       'Mengarahkan iklan langsung ke WhatsApp tanpa halaman penyaring membuat saldo iklan dan waktu admin habis untuk meladeni orang yang sekadar iseng, sehingga calon pembeli yang benar-benar serius justru terlambat dibalas.',
-      'Di CHESTAADOTCOM, membenahi fondasi setelah klik iklan bisa dimulai dari satu halaman landing page cepat mulai Rp1.200.000 atau membedah alur iklanmu lebih dulu lewat sesi audit gratis 30 menit dengan kepemilikan domain serta data 100% di tangan klien.',
+      'Di chestaadotcom, membenahi fondasi setelah klik iklan bisa dimulai dari satu halaman landing page cepat sesuai skala bisnis atau membedah alur iklanmu lebih dulu lewat sesi audit gratis 30 menit dengan kepemilikan domain serta data 100% di tangan klien.',
     ],
     sources: [
       {
@@ -71,7 +71,7 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Banyak pemilik bisnis sudah berkali-kali mengganti video promosi, mengubah pengaturan usia audiens, bahkan berganti pengelola iklan, tetapi saldo iklan bulanan tetap ludes tanpa jumlah transaksi yang sepadan. Iklan berbayar sebenarnya hanya bertugas mengantar calon pelanggan sampai ke depan pintu tokomu; kalau pintu halaman webnya lambat terbuka di layar ponsel dan alur sambutan admin WhatsApp-nya kewalahan, sebagus apa pun materi iklannya tetap akan bocor. Membedah **penyebab iklan meta dan google ads boncos** dari sisi kesiapan halaman tujuan melalui [layanan pembuatan website](/layanan/pembuatan-website) membantu pemilik usaha di kawasan seperti [BSD](/area/bsd), Alam Sutera, Bintaro, Pamulang, dan Jurang Mangu menyelamatkan anggaran pemasaran mereka.',
+        text: 'Banyak pemilik bisnis sudah berkali-kali mengganti video promosi, mengubah pengaturan usia audiens, bahkan berganti pengelola iklan, tetapi saldo iklan bulanan tetap ludes tanpa jumlah transaksi yang sepadan. Iklan berbayar sebenarnya hanya bertugas mengantar calon pelanggan sampai ke depan pintu tokomu; kalau pintu halaman webnya lambat terbuka di layar ponsel dan alur sambutan admin WhatsApp-nya kewalahan, sebagus apa pun materi iklannya tetap akan bocor. Membedah **penyebab iklan meta dan google ads boros** dari sisi kesiapan halaman tujuan melalui [layanan pembuatan website](/id/jasa/pembuatan-website) membantu pemilik usaha di kawasan seperti [BSD](/id/area/bsd-city), Alam Sutera, Bintaro, Pamulang, dan Jurang Mangu menyelamatkan anggaran pemasaran mereka.',
       },
       {
         type: 'ul',
@@ -79,17 +79,17 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Banyak pemilik bisnis terburu-buru menyalahkan materi video iklan atau pengaturan target audiens, padahal kebocoran terbesar sering terjadi setelah calon pembeli mengeklik iklan: halaman web gagal terbuka cepat di HP atau tidak menjawab kisaran harga awal.',
           'Mengarahkan iklan langsung ke WhatsApp tanpa halaman penyaring membuat saldo iklan dan waktu admin habis untuk meladeni orang yang sekadar iseng, sehingga calon pembeli yang benar-benar serius justru terlambat dibalas.',
-          'Di CHESTAADOTCOM, membenahi fondasi setelah klik iklan bisa dimulai dari satu halaman landing page cepat mulai Rp1.200.000 atau membedah alur iklanmu lebih dulu lewat sesi audit gratis 30 menit dengan kepemilikan domain serta data 100% di tangan klien.',
+          'Di chestaadotcom, membenahi fondasi setelah klik iklan bisa dimulai dari satu halaman landing page cepat sesuai skala bisnis atau membedah alur iklanmu lebih dulu lewat sesi audit gratis 30 menit dengan kepemilikan domain serta data 100% di tangan klien.',
         ],
       },
       {
         type: 'h2',
-        id: 'mengapa-mengganti-materi-iklan-tidak-selalu-menyembuhkan-boncos',
-        text: 'Mengapa mengganti materi iklan terus-menerus tidak selalu menyembuhkan iklan yang boncos?',
+        id: 'mengapa-mengganti-materi-iklan-tidak-selalu-menyembuhkan-boros',
+        text: 'Mengapa mengganti materi iklan terus-menerus tidak selalu menyembuhkan iklan yang boros?',
       },
       {
         type: 'paragraph',
-        text: 'Mengganti materi iklan terus-menerus tidak akan menyembuhkan biaya iklan yang boncos apabila masalah utamanya berada pada fase setelah klik terjadi. Ketika laporan dasbor iklan sudah mencatat ratusan klik namun kasir tetap sepi, kebocoran hampir pasti terletak pada halaman tujuan yang lambat atau alur tindak lanjut WhatsApp yang macet.',
+        text: 'Mengganti materi iklan terus-menerus tidak akan menyembuhkan biaya iklan yang boros apabila masalah utamanya berada pada fase setelah klik terjadi. Ketika laporan dasbor iklan sudah mencatat ratusan klik namun kasir tetap sepi, kebocoran hampir pasti terletak pada halaman tujuan yang lambat atau alur tindak lanjut WhatsApp yang macet.',
       },
       {
         type: 'paragraph',
@@ -97,7 +97,7 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika materi iklanmu buruk atau salah sasaran, gejalanya sangat mudah dikenali: hampir tidak ada orang yang mengeklik iklan tersebut. Namun, sebagian besar pemilik klinik, studio interior, katering, maupun kos-kosan di Tangerang Selatan yang mengeluh iklannya boncos justru memiliki jumlah klik yang cukup banyak setiap minggu.',
+        text: 'Jika materi iklanmu buruk atau salah sasaran, gejalanya sangat mudah dikenali: hampir tidak ada orang yang mengeklik iklan tersebut. Namun, sebagian besar pemilik klinik, studio interior, katering, maupun kos-kosan di Tangerang Selatan yang mengeluh iklannya boros justru memiliki jumlah klik yang cukup banyak setiap minggu.',
       },
       {
         type: 'paragraph',
@@ -114,7 +114,7 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Kebocoran pertama terjadi pada tiga detik awal saat halaman web sedang dimuat. Pengunjung yang mengeklik iklan dari media sosial membuka halamanmu di dalam peramban internal aplikasi (in-app browser) dengan sinyal seluler; apabila halamanmu penuh gambar raksasa dan skrip berat sebagaimana kami bahas pada artikel [kenapa landing page iklan lambat di browser Instagram](/blog/kenapa-landing-page-iklan-lambat-di-hp), separuh pengunjung akan menekan tombol kembali sebelum halaman tampil utuh. Itulah sebabnya standar kecepatan muat dan kestabilan layar pada dokumentasi resmi [web.dev Core Web Vitals](https://web.dev/articles/vitals) menjadi syarat mutlak halaman tujuan iklan.',
+        text: 'Kebocoran pertama terjadi pada tiga detik awal saat halaman web sedang dimuat. Pengunjung yang mengeklik iklan dari media sosial membuka halamanmu di dalam peramban internal aplikasi (in-app browser) dengan sinyal seluler; apabila halamanmu penuh gambar raksasa dan skrip berat sebagaimana kami bahas pada artikel [kenapa landing page iklan lambat di browser Instagram](/id/blog/kenapa-landing-page-iklan-lambat-di-hp), separuh pengunjung akan menekan tombol kembali sebelum halaman tampil utuh. Itulah sebabnya standar kecepatan muat dan kestabilan layar pada dokumentasi resmi [web.dev Core Web Vitals](https://web.dev/articles/vitals) menjadi syarat mutlak halaman tujuan iklan.',
       },
       {
         type: 'paragraph',
@@ -169,7 +169,7 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Dengan membaca tabel di atas, kamu bisa langsung melihat bahwa sebagian besar keluhan "iklan boncos" berada pada baris kedua, ketiga, dan keempat. Memperbaiki halaman tujuan dan alur WhatsApp sekali saja akan langsung meningkatkan hasil dari seluruh kampanye iklan yang kamu jalankan bulan-bulan berikutnya.',
+        text: 'Dengan membaca tabel di atas, kamu bisa langsung melihat bahwa sebagian besar keluhan "iklan boros" berada pada baris kedua, ketiga, dan keempat. Memperbaiki halaman tujuan dan alur WhatsApp sekali saja akan langsung meningkatkan hasil dari seluruh kampanye iklan yang kamu jalankan bulan-bulan berikutnya.',
       },
       {
         type: 'h2',
@@ -190,7 +190,7 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Sebaliknya, ketika klik iklan diarahkan lebih dulu ke halaman landing page ringan yang dilengkapi [cara bikin form estimasi harga di web agar chat WA serius](/blog/form-estimasi-harga-di-website-bisnis), pengunjung dapat memilih spesifikasi kebutuhan mereka dan melihat rentang biaya wajar di layar ponsel. Hanya mereka yang setuju dengan kisaran harga tersebut yang akan menekan tombol WhatsApp, sehingga adminmu langsung menerima draf pesanan yang matang.',
+        text: 'Sebaliknya, ketika klik iklan diarahkan lebih dulu ke halaman landing page ringan yang dilengkapi [cara bikin form estimasi harga di web agar chat WA serius](/id/blog/form-estimasi-harga-di-website-bisnis), pengunjung dapat memilih spesifikasi kebutuhan mereka dan melihat rentang biaya wajar di layar ponsel. Hanya mereka yang setuju dengan kisaran harga tersebut yang akan menekan tombol WhatsApp, sehingga adminmu langsung menerima draf pesanan yang matang.',
       },
       {
         type: 'h2',
@@ -230,7 +230,7 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario:** Bayangkan sebuah klinik fisioterapi dan perawatan tulang di BSD, Tangerang Selatan yang rutin memasang iklan di media sosial dan pencarian Google untuk layanan terapi cedera olahraga. Setiap bulan laporan klik iklannya terlihat bagus, tetapi jadwal kedatangan pasien tetap sepi. Setelah diperiksa dari ponsel, ternyata halaman tujuan iklannya penuh gambar besar yang lambat terbuka dan tidak mencantumkan jadwal praktik akhir pekan maupun kisaran biaya sesi pertama (misalnya Rp300.000 sebagai angka ilustrasi), sementara chat yang masuk di malam hari baru dibalas admin keesokan siangnya. Begitu halaman tujuan dirapikan menjadi teks ringan yang langsung memuat patokan biaya, jadwal, dan tombol WhatsApp khusus reservasi, alur dari klik iklan ke jadwal kedatangan menjadi jauh lebih jelas.',
+        text: '**Contoh skenario:** Bayangkan sebuah klinik fisioterapi dan perawatan tulang di BSD, Tangerang Selatan yang rutin memasang iklan di media sosial dan pencarian Google untuk layanan terapi cedera olahraga. Setiap bulan laporan klik iklannya terlihat bagus, tetapi jadwal kedatangan pasien tetap sepi. Setelah diperiksa dari ponsel, ternyata halaman tujuan iklannya penuh gambar besar yang lambat terbuka dan tidak mencantumkan jadwal praktik akhir pekan maupun kisaran biaya sesi pertama (misalnya nilai terukur sebagai angka ilustrasi), sementara chat yang masuk di malam hari baru dibalas admin keesokan siangnya. Begitu halaman tujuan dirapikan menjadi teks ringan yang langsung memuat patokan biaya, jadwal, dan tombol WhatsApp khusus reservasi, alur dari klik iklan ke jadwal kedatangan menjadi jauh lebih jelas.',
       },
       {
         type: 'paragraph',
@@ -238,7 +238,7 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Cara berpikir mencari titik sumbatan utama ini juga selalu kami pegang bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM saat mengerjakan proyek-proyek nyata di lapangan (nama klien dirahasiakan sesuai kesepakatan): seperti sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, serta sistem untuk sebuah gudang logistik. Dalam operasional bisnis maupun halaman iklan, merapikan alur di titik yang paling sering macet selalu jauh lebih hemat daripada terus memompa biaya di hulu.',
+        text: 'Cara berpikir mencari titik sumbatan utama ini juga selalu kami pegang bersama Chesta Azka dan Zeeshan di chestaadotcom saat mengerjakan proyek-proyek nyata di lapangan (nama klien dirahasiakan sesuai kesepakatan): seperti sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, serta sistem untuk sebuah gudang logistik. Dalam operasional bisnis maupun halaman iklan, merapikan alur di titik yang paling sering macet selalu jauh lebih hemat daripada terus memompa biaya di hulu.',
       },
       {
         type: 'h2',
@@ -293,15 +293,15 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, pembuatan halaman landing page cepat dan website bisnis dimulai dari Rp1.200.000, sedangkan layanan AI agent WhatsApp, otomasi workflow, serta software custom memiliki harga mulai dari di halaman Harga dengan angka final yang dikunci secara transparan setelah sesi audit gratis 30 menit.',
+        text: 'Di chestaadotcom, pembuatan halaman landing page cepat dan website bisnis disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan AI agent WhatsApp, otomasi workflow, serta software custom memiliki harga mulai dari di halaman Harga dengan angka final yang dikunci secara transparan setelah sesi audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
-        text: 'Kamu tidak perlu menebak-nebak sendiri apakah bisnismu cukup memperbaiki landing page atau sudah butuh tambahan otomasi di WhatsApp. Di CHESTAADOTCOM, kamu berdiskusi langsung bersama dua co-founder yang setara: Chesta Azka yang memimpin arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success. Kami berbasis di BSD, Tangerang Selatan, dan melayani bisnis di seluruh Tangerang Selatan serta Jabodetabek lewat WhatsApp, video call, maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Kamu tidak perlu menebak-nebak sendiri apakah bisnismu cukup memperbaiki landing page atau sudah butuh tambahan otomasi di WhatsApp. Di chestaadotcom, kamu berdiskusi langsung bersama dua co-founder yang setara: Chesta Azka yang memimpin arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success. Kami berbasis di BSD, Tangerang Selatan, dan melayani bisnis di seluruh Tangerang Selatan serta Jabodetabek lewat WhatsApp, video call, maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
-        text: 'Dalam sesi audit gratis 30 menit, kami akan ikut mengecek halaman tujuan iklanmu saat ini dari layar ponsel dan memetakan titik kebocorannya secara jujur. Jika solusinya cukup dengan membangun ulang satu halaman landing page ringan yang memuat patokan harga dan alur tombol WhatsApp terstruktur, biayanya dimulai dari Rp1.200.000; apabila diperlukan integrasi AI agent atau otomasi pencatatan prospek, harga finalnya ditetapkan sesuai ruang lingkup hasil audit.',
+        text: 'Dalam sesi audit gratis 30 menit, kami akan ikut mengecek halaman tujuan iklanmu saat ini dari layar ponsel dan memetakan titik kebocorannya secara jujur. Jika solusinya cukup dengan membangun ulang satu halaman landing page ringan yang memuat patokan harga dan alur tombol WhatsApp terstruktur, biayanya disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis); apabila diperlukan integrasi AI agent atau otomasi pencatatan prospek, harga finalnya ditetapkan sesuai ruang lingkup hasil audit.',
       },
       {
         type: 'paragraph',
@@ -310,7 +310,7 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Menyembuhkan anggaran iklan Meta Ads dan Google Ads yang terus membengkak tanpa hasil penjualan yang sepadan jarang bisa diselesaikan hanya dengan mengganti warna poster atau memindahkan tombol target usia. Dengan merapikan tiga fondasi setelah klik terjadi, yaitu halaman tujuan yang cepat di ponsel, keterbukaan patokan harga awal, serta kesiapan sambutan di WhatsApp, setiap klik berbayar yang kamu beli memiliki peluang jauh lebih besar untuk berubah menjadi pelanggan nyata.',
-      'Sebelum kamu menambah saldo iklan bulan depan untuk usaha klinik, kuliner, interior, kos-kosan, atau jasa profesional di BSD, Bintaro, Alam Sutera, Pamulang, Tangerang Selatan, dan Jabodetabek, jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM untuk menambal kebocoran alur website dan WhatsApp bisnismu.',
+      'Sebelum kamu menambah saldo iklan bulan depan untuk usaha klinik, kuliner, interior, kos-kosan, atau jasa profesional di BSD, Bintaro, Alam Sutera, Pamulang, Tangerang Selatan, dan Jabodetabek, jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di chestaadotcom untuk menambal kebocoran alur website dan WhatsApp bisnismu.',
     ],
     faq: [
       {
@@ -331,7 +331,7 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya membuat landing page cepat untuk tujuan iklan di chestaadotcom?',
         answer:
-          'Pembuatan website dan halaman landing page di CHESTAADOTCOM dimulai dari Rp1.200.000, sedangkan penambahan layanan AI agent, otomasi workflow, atau software custom memiliki harga mulai dari di halaman Harga dengan biaya final yang dikunci setelah audit gratis 30 menit. Pembayaran menggunakan skema DP 50% dan pelunasan 50% sebelum handover.',
+          'Pembuatan website dan halaman landing page di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan penambahan layanan AI agent, otomasi workflow, atau software custom memiliki harga mulai dari di halaman Harga dengan biaya final yang dikunci setelah audit gratis 30 menit. Pembayaran menggunakan skema DP 50% dan pelunasan 50% sebelum handover.',
       },
       {
         question: 'Apakah saya bisa berdiskusi dulu sebelum memutuskan membuat website atau otomasi WhatsApp?',
@@ -343,9 +343,9 @@ export const BLOG_POSTS_54_ID_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Layanan Pembuatan Landing Page & Website Cepat untuk Iklan',
       description:
-        'Bangun halaman tujuan iklan yang ringan di ponsel mulai Rp1.200.000 lengkap dengan struktur penawaran jelas dan tombol WhatsApp terarah agar saldo iklanmu tidak terbuang.',
+        'Bangun halaman tujuan iklan yang ringan di ponsel sesuai skala bisnis lengkap dengan struktur penawaran jelas dan tombol WhatsApp terarah agar saldo iklanmu tidak terbuang.',
       label: 'Pelajari Layanan Pembuatan Website & Landing Page',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
     },
     relatedSlugs: [
       'kenapa-landing-page-iklan-lambat-di-hp',

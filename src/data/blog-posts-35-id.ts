@@ -37,7 +37,7 @@ export const BLOG_POSTS_35_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Mesin pencari Google dan asisten AI membutuhkan teks tertulis yang jelas di halaman website tentang jenis layanan, lokasi operasional, dan kisaran harga, bukan sekadar poster gambar di media sosial.',
           'Menulis bagian tanya-jawab jujur dan melengkapi penanda data terstruktur membantu mesin penjawab mencocokkan bisnis kamu dengan pertanyaan spesifik calon pelanggan.',
-          'Kamu bisa memulai dari website sederhana mulai Rp1.200.000 dengan domain atas nama sendiri untuk membangun sumber informasi resmi yang mudah dibaca mesin maupun manusia.',
+          'Kamu bisa memulai dari website sederhana sesuai skala bisnis dengan domain atas nama sendiri untuk membangun sumber informasi resmi yang mudah dibaca mesin maupun manusia.',
         ],
       },
       {
@@ -117,7 +117,7 @@ export const BLOG_POSTS_35_ID_RAW: RawBlogPostInput[] = [
           [
             'Informasi Harga',
             'Mengosongkan harga sama sekali dan hanya menulis "Hubungi admin untuk harga."',
-            'Mencantumkan patokan awal: "Mulai dari Rp1.200.000, harga final ditentukan setelah pengecekan ruang lingkup kebutuhan."',
+            'Mencantumkan patokan awal: "Mulai dari skala awal terukur, harga final ditentukan setelah pengecekan ruang lingkup kebutuhan."',
           ],
           [
             'Alur Kerja',
@@ -186,7 +186,7 @@ export const BLOG_POSTS_35_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jawab setiap pertanyaan tersebut dengan jujur pada kalimat pertama. Kalau memang ada kondisi yang membuat harga atau waktu pengerjaan berubah, jelaskan faktor pembedanya secara terbuka. Di chestaadotcom sendiri, kami selalu menulis secara terbuka bahwa pembuatan website dimulai dari Rp1.200.000, sedangkan layanan lain memiliki harga mulai dari di halaman Harga yang angkanya dikunci setelah sesi audit gratis 30 menit. Kejelasan seperti ini menghemat waktu kedua belah pihak.',
+        text: 'Jawab setiap pertanyaan tersebut dengan jujur pada kalimat pertama. Kalau memang ada kondisi yang membuat harga atau waktu pengerjaan berubah, jelaskan faktor pembedanya secara terbuka. Di chestaadotcom sendiri, kami selalu menulis secara terbuka bahwa pembuatan website disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan lain memiliki harga mulai dari di halaman Harga yang angkanya dikunci setelah sesi audit gratis 30 menit. Kejelasan seperti ini menghemat waktu kedua belah pihak.',
       },
       {
         type: 'h2',
@@ -229,7 +229,7 @@ export const BLOG_POSTS_35_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Dalam skenario pengandaian ini, setiap kali ada warga baru di sekitar BSD yang mencari informasi lewat Google atau bertanya ke asisten AI mengenai klinik gigi di BSD yang menjelaskan rincian biaya awal dan prosedur kunjungan pertama anak, nama klinik tersebut tidak pernah muncul. Sementara itu, admin klinik setiap hari harus mengetik ulang penjelasan yang sama tentang jam praktik dokter, kisaran biaya konsultasi (misalnya Rp250.000 sebagai angka ilustrasi), dan prosedur pendaftaran.',
+        text: 'Dalam skenario pengandaian ini, setiap kali ada warga baru di sekitar BSD yang mencari informasi lewat Google atau bertanya ke asisten AI mengenai klinik gigi di BSD yang menjelaskan rincian biaya awal dan prosedur kunjungan pertama anak, nama klinik tersebut tidak pernah muncul. Sementara itu, admin klinik setiap hari harus mengetik ulang penjelasan yang sama tentang jam praktik dokter, kisaran biaya konsultasi (misalnya nilai terukur sebagai angka ilustrasi), dan prosedur pendaftaran.',
       },
       {
         type: 'paragraph',
@@ -263,11 +263,11 @@ export const BLOG_POSTS_35_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Biaya yang masuk akal untuk membangun halaman web bisnis yang bersih, cepat, dan mudah dipindai mesin pencari dimulai dari Rp1.200.000 untuk ruang lingkup awal yang fokus pada informasi layanan inti dan konversi WhatsApp. Angka totalnya menyesuaikan jumlah halaman layanan dan kedalaman fitur yang benar-benar dibutuhkan bisnis kamu.',
+        text: 'Biaya yang masuk akal untuk membangun halaman web bisnis yang bersih, cepat, dan mudah dipindai mesin pencari disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) untuk ruang lingkup awal yang fokus pada informasi layanan inti dan konversi WhatsApp. Angka totalnya menyesuaikan jumlah halaman layanan dan kedalaman fitur yang benar-benar dibutuhkan bisnis kamu.',
       },
       {
         type: 'paragraph',
-        text: 'Banyak pemilik usaha menunda pembuatan website karena mengira mereka harus langsung mengeluarkan puluhan juta rupiah untuk sistem yang rumit. Padahal, untuk kebutuhan agar bisnis mudah ditemukan di pencarian lokal dan asisten AI, yang paling menentukan adalah struktur kode yang bersih, kecepatan muat halaman, penanda data terstruktur yang tepat, serta isi tulisan yang menjawab kebutuhan pelanggan. Kamu bisa membaca pembahasan lebih rinci mengenai komponen biaya ini di artikel kami tentang [biaya pembuatan website bisnis di Tangerang Selatan](/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
+        text: 'Banyak pemilik usaha menunda pembuatan website karena mengira mereka harus langsung mengeluarkan anggaran skala besar untuk sistem yang rumit. Padahal, untuk kebutuhan agar bisnis mudah ditemukan di pencarian lokal dan asisten AI, yang paling menentukan adalah struktur kode yang bersih, kecepatan muat halaman, penanda data terstruktur yang tepat, serta isi tulisan yang menjawab kebutuhan pelanggan. Kamu bisa membaca pembahasan lebih rinci mengenai komponen biaya ini di artikel kami tentang [biaya pembuatan website bisnis di Tangerang Selatan](/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
       },
       {
         type: 'paragraph',
@@ -298,7 +298,7 @@ export const BLOG_POSTS_35_ID_RAW: RawBlogPostInput[] = [
       title: 'Jasa Pembuatan Website & Landing Page Bisnis',
       description:
         'Bangun halaman website bisnis yang cepat di HP, berstruktur teks HTML & Schema LocalBusiness rapi, dan 100% terdaftar atas namamu sendiri.',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website',
     },
     faq: [
@@ -315,7 +315,7 @@ export const BLOG_POSTS_35_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya membuat website bisnis yang ramah mesin pencari di chestaadotcom?',
         answer:
-          'Pembuatan website di chestaadotcom dimulai dari Rp1.200.000 dengan harga final yang ditentukan setelah sesi audit gratis 30 menit. Pembayaran dilakukan dengan DP 50% sebelum pengerjaan dan pelunasan sebelum serah terima.',
+          'Pembuatan website di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) dengan harga final yang ditentukan setelah sesi audit gratis 30 menit. Pembayaran dilakukan dengan DP 50% sebelum pengerjaan dan pelunasan sebelum serah terima.',
       },
       {
         question: 'Apakah saya harus menulis artikel blog setiap hari agar bisnis lokal saya ditemukan?',

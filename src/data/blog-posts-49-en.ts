@@ -8,7 +8,7 @@ export const BLOG_POSTS_49_EN_RAW: RawBlogPostInput[] = [
     locale: 'en',
     clusterId: 'agentic-ai',
     title: 'MCP and WhatsApp AI Agents: Connecting Agents to Business Databases and CRM Without Hallucination',
-    seoTitle: 'MCP & WhatsApp AI Agent CRM Integration | CHESTAADOTCOM',
+    seoTitle: 'MCP & WhatsApp AI Agent CRM Integration | chestaadotcom',
     excerpt:
       'Technical guide to connecting WhatsApp AI agents to business databases and CRM via Model Context Protocol (MCP) without hallucination in South Tangerang.',
     metaDescription:
@@ -36,7 +36,7 @@ export const BLOG_POSTS_49_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Many business owners in South Tangerang feel frustrated after deploying a smart WhatsApp bot that ends up fabricating remaining stock counts or promising consultation slots that are already booked on the admin sheet. This failure rarely happens because the language model lacks intelligence; it happens because the system is forced to answer without a structured access path to operational records that change every minute. Before you build a [WhatsApp AI agent service](/en/services/ai-agent) to serve customers across [BSD City](/area/bsd-city) and Greater Jakarta, understand how to connect your agent to databases and CRM systems using Model Context Protocol (MCP), building on [a complete guide to how Agentic AI works for beginners](/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners).',
+        text: 'Many business owners in South Tangerang feel frustrated after deploying a smart WhatsApp bot that ends up fabricating remaining stock counts or promising consultation slots that are already booked on the admin sheet. This failure rarely happens because the language model lacks intelligence; it happens because the system is forced to answer without a structured access path to operational records that change every minute. Before you build a [WhatsApp AI agent service](/en/services/ai-agents) to serve customers across [BSD City](/en/areas/bsd-city) and Greater Jakarta, understand how to connect your agent to databases and CRM systems using Model Context Protocol (MCP), building on [a complete guide to how Agentic AI works for beginners](/en/blog/a-complete-guide-to-how-agentic-ai-works-for-beginners).',
       },
       {
         type: 'ul',
@@ -44,7 +44,7 @@ export const BLOG_POSTS_49_EN_RAW: RawBlogPostInput[] = [
         items: [
           'The primary reason a WhatsApp AI agent hallucinates stock counts, prices, or schedules is not weak language model intelligence, but the absence of a validated real-time read path to operational business databases.',
           'Model Context Protocol (MCP) separates AI conversation logic from database and CRM access bridges through strict input-output schemas, read-only permissions for general lookups, and audit logs on every action.',
-          'At CHESTAADOTCOM, designing AI agent architecture and data integration starts with a free 30-minute audit session using a 50% deposit and 50% completion payment before handover, where domains and data remain 100% client-owned.',
+          'At chestaadotcom, designing AI agent architecture and data integration starts with a free 30-minute audit session using a 50% deposit and 50% completion payment before handover, where domains and data remain 100% client-owned.',
         ],
       },
       {
@@ -79,7 +79,7 @@ export const BLOG_POSTS_49_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Before a standard like the one we broke down in [Model Context Protocol (MCP) for business owners](/blog/mcp-model-context-protocol-for-business-owners), every time a company wanted to wire a conversational assistant to a customer table, engineers had to write custom glue code tightly coupled to one AI model vendor. If the business later switched language models or added a new point-of-sale database, that entire integration layer had to be rewritten.',
+        text: 'Before a standard like the one we broke down in [Model Context Protocol (MCP) for business owners](/en/blog/mcp-model-context-protocol-for-business-owners), every time a company wanted to wire a conversational assistant to a customer table, engineers had to write custom glue code tightly coupled to one AI model vendor. If the business later switched language models or added a new point-of-sale database, that entire integration layer had to be rewritten.',
       },
       {
         type: 'paragraph',
@@ -145,7 +145,7 @@ export const BLOG_POSTS_49_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'As the comparison table shows, RAG and MCP do not replace each other; they complement each other. You can keep using document retrieval to answer questions about pre-treatment preparation guidelines while relying on structured functions as detailed in [how tool use and function calling work in business AI agents](/blog/tool-use-function-calling-ai-agents-business) managed atop an MCP server to verify live seat or stock availability at that exact second.',
+        text: 'As the comparison table shows, RAG and MCP do not replace each other; they complement each other. You can keep using document retrieval to answer questions about pre-treatment preparation guidelines while relying on structured functions as detailed in [how tool use and function calling work in business AI agents](/en/blog/tool-use-function-calling-ai-agents-business) managed atop an MCP server to verify live seat or stock availability at that exact second.',
       },
       {
         type: 'h2',
@@ -211,7 +211,7 @@ export const BLOG_POSTS_49_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, our real project experience includes building a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. From engineering those operational systems, we learned that clean underlying table structure is an absolute prerequisite before attaching any automated conversational assistant.',
+        text: 'At chestaadotcom, our real project experience includes building a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. From engineering those operational systems, we learned that clean underlying table structure is an absolute prerequisite before attaching any automated conversational assistant.',
       },
       {
         type: 'paragraph',
@@ -276,11 +276,11 @@ export const BLOG_POSTS_49_EN_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'what-are-the-implementation-stages-ownership-rules-and-ways-to-start-an-ai-agent-project-at-chestaadotcom',
-        text: 'What are the implementation stages, ownership rules, and ways to start an AI agent project at CHESTAADOTCOM?',
+        text: 'What are the implementation stages, ownership rules, and ways to start an AI agent project at chestaadotcom?',
       },
       {
         type: 'paragraph',
-        text: 'Implementing a WhatsApp AI agent at CHESTAADOTCOM begins with a free 30-minute workflow audit session to map the data tables and function authority boundaries your business requires. Every project follows a 50 percent upfront deposit and 50 percent completion payment before handover, while all domains, servers, and data remain owned by the client.',
+        text: 'Implementing a WhatsApp AI agent at chestaadotcom begins with a free 30-minute workflow audit session to map the data tables and function authority boundaries your business requires. Every project follows a 50 percent upfront deposit and 50 percent completion payment before handover, while all domains, servers, and data remain owned by the client.',
       },
       {
         type: 'h3',
@@ -289,7 +289,7 @@ export const BLOG_POSTS_49_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, Chesta Azka (who leads architecture, product, and technology and has written code since 2021) alongside Zeeshan (who leads operations and client success) always start by mapping your team real daily workflow. Website and landing page development starts from Rp1,200,000, while AI agents, custom software, and workflow automation carry "starting from" prices on our Pricing page with final figures locked after a free 30-minute audit session; we do not offer upfront discounts, so if a budget is smaller, we reduce feature scope so core security and quality remain intact.',
+        text: 'At chestaadotcom, Chesta Azka (who leads architecture, product, and technology and has written code since 2021) alongside Zeeshan (who leads operations and client success) always start by mapping your team real daily workflow. Website and landing page development is scoped transparently as Tailored to Business Scale, while AI agents, custom software, and workflow automation carry "starting from" prices on our Pricing page with final figures locked after a free 30-minute audit session; we do not offer upfront discounts, so if a budget is smaller, we reduce feature scope so core security and quality remain intact.',
       },
       {
         type: 'h3',
@@ -305,14 +305,14 @@ export const BLOG_POSTS_49_EN_RAW: RawBlogPostInput[] = [
       'Connecting a WhatsApp AI agent to your business database and CRM through Model Context Protocol (MCP) is the most disciplined way to stop bots from fabricating inventory counts, schedules, or pricing in front of customers.',
       'The first step you can take today without spending any money is opening your admin WhatsApp history and listing the top 10 customer questions that force staff to check a stock or schedule table before replying.',
       'Mark which of those 10 questions only require read-only lookup permissions and which ones require inserting a new lead draft into an admin queue table.',
-      'Once that short list is ready, you can book a free 30-minute audit session with the CHESTAADOTCOM team to map an MCP function architecture tailored to your workflow and budget.',
+      'Once that short list is ready, you can book a free 30-minute audit session with the chestaadotcom team to map an MCP function architecture tailored to your workflow and budget.',
     ],
     serviceLink: {
       slug: 'ai-agent',
       title: 'WhatsApp AI Agent Development Connected to Business Databases & CRM',
       description:
         'Build a WhatsApp AI agent securely connected to inventory, schedule, and CRM tables through Model Context Protocol (MCP) architecture with full client ownership.',
-      href: '/en/services/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'Explore AI Agent Services',
     },
     faq: [
@@ -337,7 +337,7 @@ export const BLOG_POSTS_49_EN_RAW: RawBlogPostInput[] = [
           'A properly engineered MCP server includes strict timeout thresholds and explicit error statuses. If the database fails to respond in time, the AI agent never guesses an answer; it politely informs the customer and immediately hands the chat over to a human admin.',
       },
       {
-        question: 'How do payment terms and data ownership work when building a WhatsApp AI agent with CHESTAADOTCOM?',
+        question: 'How do payment terms and data ownership work when building a WhatsApp AI agent with chestaadotcom?',
         answer:
           'We work on a 50% upfront deposit before development starts and 50% completion payment before handover. All domains and hosting are registered under the client name, and all conversation logs and CRM databases remain 100% owned by the client.',
       },

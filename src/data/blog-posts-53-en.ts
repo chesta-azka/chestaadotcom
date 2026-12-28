@@ -8,7 +8,7 @@ export const BLOG_POSTS_53_EN_RAW: RawBlogPostInput[] = [
     locale: 'en',
     clusterId: 'seo-lokal-dan-geo',
     title: 'Busy Google Maps but Few Chats? Link Your Site Properly',
-    seoTitle: 'Connect Google Business Profile to Website | CHESTAADOTCOM',
+    seoTitle: 'Connect Google Business Profile to Website | chestaadotcom',
     primaryKeyword: 'connect google business profile to your website',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
@@ -17,7 +17,7 @@ export const BLOG_POSTS_53_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Google Maps is excellent for displaying your pin location and customer reviews, but space for explaining detailed service scopes, terms, and starting prices is severely limited unless linked to an official website.',
       'Google Search and AI assistants verify the authenticity of your Google Business Profile by cross-checking it against the HTML text and structured data (LocalBusiness Schema) hosted on your own website domain.',
-      'At CHESTAADOTCOM, you do not need a massive budget; a fast, lightweight business website starting from Rp1,200,000 under your own domain name is enough to turn map viewers into high-intent WhatsApp leads.',
+      'At chestaadotcom, you do not need a massive budget; a fast, lightweight business website scoped transparently as Tailored to Business Scale under your own domain name is enough to turn map viewers into high-intent WhatsApp leads.',
     ],
     sources: [
       {
@@ -76,7 +76,7 @@ export const BLOG_POSTS_53_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'A local business owner opens their monthly Google Business Profile report and sees hundreds of people viewing their map pin this month, yet incoming WhatsApp inquiries can still be counted on one hand. A map listing without a supporting website is like a storefront with a giant roadside signboard whose front door lists zero services and zero starting prices. Learning how to **connect google business profile to your website** through [business web development services](/en/services/web-development) helps business owners in neighborhoods like [Jurang Mangu](/en/areas/jurang-mangu), Bintaro, BSD, Pamulang, Alam Sutera, and Lebak Bulus turn map browsers into customers who are ready to message you on WhatsApp.',
+        text: 'A local business owner opens their monthly Google Business Profile report and sees hundreds of people viewing their map pin this month, yet incoming WhatsApp inquiries can still be counted on one hand. A map listing without a supporting website is like a storefront with a giant roadside signboard whose front door lists zero services and zero starting prices. Learning how to **connect google business profile to your website** through [business web development services](/en/services/website-development) helps business owners in neighborhoods like [Jurang Mangu](/en/areas/jurang-mangu), Bintaro, BSD, Pamulang, Alam Sutera, and Lebak Bulus turn map browsers into customers who are ready to message you on WhatsApp.',
       },
       {
         type: 'ul',
@@ -84,7 +84,7 @@ export const BLOG_POSTS_53_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Google Maps is excellent for displaying your pin location and customer reviews, but space for explaining detailed service scopes, terms, and starting prices is severely limited unless linked to an official website.',
           'Google Search and AI assistants verify the authenticity of your Google Business Profile by cross-checking it against the HTML text and structured data (LocalBusiness Schema) hosted on your own website domain.',
-          'At CHESTAADOTCOM, you do not need a massive budget; a fast, lightweight business website starting from Rp1,200,000 under your own domain name is enough to turn map viewers into high-intent WhatsApp leads.',
+          'At chestaadotcom, you do not need a massive budget; a fast, lightweight business website scoped transparently as Tailored to Business Scale under your own domain name is enough to turn map viewers into high-intent WhatsApp leads.',
         ],
       },
       {
@@ -265,7 +265,7 @@ export const BLOG_POSTS_53_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Example scenario:** Imagine a car suspension and periodic maintenance specialist workshop in the Jurang Mangu and Bintaro area of South Tangerang that already has plenty of positive reviews on Google Maps. Every week hundreds of drivers viewed their map profile, yet very few messaged on WhatsApp because the map listing never stated which car brands were supported, whether walk-ins or scheduled bookings were required, or the starting inspection fee (for example Rp150,000 as an illustrative figure). After the workshop owner connected the "Website" button on Google Maps to a fast single-page website detailing supported services, starting price anchors, FAQs, and a dedicated WhatsApp booking button, map searchers began arriving with clear service intent.',
+        text: '**Example scenario:** Imagine a car suspension and periodic maintenance specialist workshop in the Jurang Mangu and Bintaro area of South Tangerang that already has plenty of positive reviews on Google Maps. Every week hundreds of drivers viewed their map profile, yet very few messaged on WhatsApp because the map listing never stated which car brands were supported, whether walk-ins or scheduled bookings were required, or the starting inspection fee (for example nilai terukur as an illustrative figure). After the workshop owner connected the "Website" button on Google Maps to a fast single-page website detailing supported services, starting price anchors, FAQs, and a dedicated WhatsApp booking button, map searchers began arriving with clear service intent.',
       },
       {
         type: 'paragraph',
@@ -273,7 +273,7 @@ export const BLOG_POSTS_53_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Providing crystal-clear information at the very first touchpoint mirrors our real operational project experience at CHESTAADOTCOM (client identities remain confidential by agreement): including a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. Across every field system we build, organizing information cleanly on mobile screens eliminates downstream operational friction.',
+        text: 'Providing crystal-clear information at the very first touchpoint mirrors our real operational project experience at chestaadotcom (client identities remain confidential by agreement): including a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. Across every field system we build, organizing information cleanly on mobile screens eliminates downstream operational friction.',
       },
       {
         type: 'h2',
@@ -290,7 +290,7 @@ export const BLOG_POSTS_53_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Audit your Google Business Profile and ensure your business name, street address, and active WhatsApp number are written consistently without confusing abbreviations.',
           'Check whether the "Website" button on your map profile is currently blank or pointing to an outdated link.',
-          'Prepare a fast, lightweight business website (starting from Rp1,200,000) that details your services, coverage areas across South Tangerang and Greater Jakarta, and top five FAQs.',
+          'Prepare a fast, lightweight business website (scoped transparently as Tailored to Business Scale) that details your services, coverage areas across South Tangerang and Greater Jakarta, and top five FAQs.',
           'Verify that the LocalBusiness structured data markup in your website code matches your map profile details.',
           'Test opening your website link directly from the Google Maps mobile app over a standard cellular connection.',
           'Ensure your Google Business Profile manager account, domain registration, and hosting account are all registered under the business owner official email.',
@@ -307,15 +307,15 @@ export const BLOG_POSTS_53_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, building a Google Maps companion website starts from Rp1,200,000, while additional modules such as a WhatsApp AI agent, custom software, or workflow automation have transparent starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit session.',
+        text: 'At chestaadotcom, building a Google Maps companion website is scoped transparently as Tailored to Business Scale, while additional modules such as a WhatsApp AI agent, custom software, or workflow automation have transparent starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit session.',
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, you collaborate directly with two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and myself, Zeeshan, leading operations and client success. Based in BSD, South Tangerang, we serve business owners across South Tangerang and Greater Jakarta via WhatsApp, video call, or in-person meetings in the South Tangerang area by agreement.',
+        text: 'At chestaadotcom, you collaborate directly with two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and myself, Zeeshan, leading operations and client success. Based in BSD, South Tangerang, we serve business owners across South Tangerang and Greater Jakarta via WhatsApp, video call, or in-person meetings in the South Tangerang area by agreement.',
       },
       {
         type: 'paragraph',
-        text: 'If your business already has an active Google Maps pin but lacks a proper official website, our website package starting from Rp1,200,000 gives you a fast mobile page complete with structured service details, LocalBusiness schema markup, and a clear WhatsApp booking flow. If you later want to connect that page to an automated WhatsApp assistant or internal scheduling ledger, we lock the exact final price after a free 30-minute audit.',
+        text: 'If your business already has an active Google Maps pin but lacks a proper official website, our website package scoped transparently as Tailored to Business Scale gives you a fast mobile page complete with structured service details, LocalBusiness schema markup, and a clear WhatsApp booking flow. If you later want to connect that page to an automated WhatsApp assistant or internal scheduling ledger, we lock the exact final price after a free 30-minute audit.',
       },
       {
         type: 'paragraph',
@@ -324,7 +324,7 @@ export const BLOG_POSTS_53_EN_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Earning dozens or hundreds of positive reviews on Google Maps is a valuable trust asset, but that trust will never translate into maximum revenue if local searchers hit a dead end when they tap your profile. By connecting your Google Business Profile to a fast official website that presents clear service scopes, starting price anchors, LocalBusiness structured data, and a direct WhatsApp CTA, you turn map browsers into real customer conversations.',
-      'If you want to turn your Google Maps views into qualified WhatsApp leads for your clinic, workshop, F&B business, boarding house, or professional service in Jurang Mangu, Bintaro, BSD, Pamulang, South Tangerang, or Greater Jakarta, schedule a free 30-minute audit session with Chesta Azka and Zeeshan at CHESTAADOTCOM today.',
+      'If you want to turn your Google Maps views into qualified WhatsApp leads for your clinic, workshop, F&B business, boarding house, or professional service in Jurang Mangu, Bintaro, BSD, Pamulang, South Tangerang, or Greater Jakarta, schedule a free 30-minute audit session with Chesta Azka and Zeeshan at chestaadotcom today.',
     ],
     faq: [
       {
@@ -345,7 +345,7 @@ export const BLOG_POSTS_53_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much does it cost to build a Google Maps companion website at chestaadotcom?',
         answer:
-          'Business website development at CHESTAADOTCOM starts from Rp1,200,000, while workflow automation, custom software, or AI agent services have starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit. Payment follows a 50% down payment and 50% completion structure before handover.',
+          'Business website development at chestaadotcom is scoped transparently as Tailored to Business Scale, while workflow automation, custom software, or AI agent services have starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit. Payment follows a 50% down payment and 50% completion structure before handover.',
       },
       {
         question: 'Who holds ownership of the domain and hosting when chestaadotcom builds the website?',
@@ -357,9 +357,9 @@ export const BLOG_POSTS_53_EN_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Google Maps Companion Website Development',
       description:
-        'Build an official business website starting from Rp1,200,000 with LocalBusiness schema and a structured WhatsApp conversion flow so Google Maps searchers contact you with confidence.',
+        'Build an official business website scoped transparently as Tailored to Business Scale with LocalBusiness schema and a structured WhatsApp conversion flow so Google Maps searchers contact you with confidence.',
       label: 'Explore Business Website Development Services',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
     },
     relatedSlugs: [
       'how-to-add-price-estimator-on-business-website',

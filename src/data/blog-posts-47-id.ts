@@ -36,7 +36,7 @@ export const BLOG_POSTS_47_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Setiap memasuki musim penerimaan santri atau siswa baru, meja staf tata usaha di banyak pondok pesantren dan sekolah swasta selalu penuh dengan tumpukan map kertas sementara HP panitia berdering tanpa henti menjawab pertanyaan biaya yang sama. Di bagian dalam asrama dan ruang guru, buku catatan izin keluar santri, rekap kesehatan, serta inventaris kamar tersebar di banyak meja sehingga pengurus yayasan kesulitan memeriksa data secara cepat. Memisahkan halaman informasi pendaftaran publik dari [layanan software custom](/layanan/software-custom) untuk administrasi internal adalah langkah paling masuk akal bagi lembaga pendidikan di [area Pamulang](/area/pamulang), Ciputat, BSD, dan Jabodetabek.',
+        text: 'Setiap memasuki musim penerimaan santri atau siswa baru, meja staf tata usaha di banyak pondok pesantren dan sekolah swasta selalu penuh dengan tumpukan map kertas sementara HP panitia berdering tanpa henti menjawab pertanyaan biaya yang sama. Di bagian dalam asrama dan ruang guru, buku catatan izin keluar santri, rekap kesehatan, serta inventaris kamar tersebar di banyak meja sehingga pengurus yayasan kesulitan memeriksa data secara cepat. Memisahkan halaman informasi pendaftaran publik dari [layanan software custom](/id/jasa/software-custom) untuk administrasi internal adalah langkah paling masuk akal bagi lembaga pendidikan di [area Pamulang](/id/area/pamulang), Ciputat, BSD, dan Jabodetabek.',
       },
       {
         type: 'ul',
@@ -44,7 +44,7 @@ export const BLOG_POSTS_47_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Lembaga pendidikan memiliki dua kebutuhan berbeda: halaman website depan wajib menjelaskan program, biaya, dan alur pendaftaran secara jernih bagi orang tua, sedangkan sistem internal belakang wajib sesederhana mungkin bagi ustaz dan staf tata usaha.',
           'Berdasarkan pengalaman nyata kami membangun sistem internal untuk sebuah pondok pesantren, kunci keberhasilan adopsi sistem di lingkungan pendidikan adalah menyederhanakan menu layar agar tidak kalah praktis dibandingkan buku tulis.',
-          'Yayasan tidak perlu langsung menguras anggaran besar untuk memborong semua modul; mulailah dari halaman informasi pendaftaran mulai Rp1.200.000 atau satu modul pencatatan internal yang paling mendesak terlebih dahulu.',
+          'Yayasan tidak perlu langsung menguras anggaran besar untuk memborong semua modul; mulailah dari halaman informasi pendaftaran sesuai skala bisnis atau satu modul pencatatan internal yang paling mendesak terlebih dahulu.',
         ],
       },
       {
@@ -100,7 +100,7 @@ export const BLOG_POSTS_47_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ketika kami di CHESTAADOTCOM mengerjakan proyek nyata sistem internal untuk sebuah pondok pesantren — selain pengalaman kami membangun sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman serta sistem operasional untuk sebuah gudang logistik — kami melihat langsung mengapa banyak software sekolah akhirnya ditinggalkan oleh penggunanya sendiri.',
+        text: 'Ketika kami di chestaadotcom mengerjakan proyek nyata sistem internal untuk sebuah pondok pesantren — selain pengalaman kami membangun sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman serta sistem operasional untuk sebuah gudang logistik — kami melihat langsung mengapa banyak software sekolah akhirnya ditinggalkan oleh penggunanya sendiri.',
       },
       {
         type: 'paragraph',
@@ -108,7 +108,7 @@ export const BLOG_POSTS_47_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika proses di layar HP memakan waktu lebih dari satu menit, staf lapangan pasti memilih menulis di buku tulis meja piket lalu berniat memindahkannya ke komputer nanti, yang akhirnya menumpuk di akhir bulan. Kapan sebuah lembaga atau organisasi sudah tidak lagi cukup mengandalkan lembar tabel manual juga kami bahas mendalam di artikel [tanda operasional sudah harus pindah dari spreadsheet ke software custom](/blog/pindah-dari-spreadsheet-ke-software-custom).',
+        text: 'Jika proses di layar HP memakan waktu lebih dari satu menit, staf lapangan pasti memilih menulis di buku tulis meja piket lalu berniat memindahkannya ke komputer nanti, yang akhirnya menumpuk di akhir bulan. Kapan sebuah lembaga atau organisasi sudah tidak lagi cukup mengandalkan lembar tabel manual juga kami bahas mendalam di artikel [tanda operasional sudah harus pindah dari spreadsheet ke software custom](/id/blog/pindah-dari-spreadsheet-ke-software-custom).',
       },
       {
         type: 'h2',
@@ -261,15 +261,15 @@ export const BLOG_POSTS_47_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Pengurus yayasan dapat memulai pembangunan secara bertahap dengan meluncurkan halaman informasi pendaftaran mulai dari Rp1.200.000 terlebih dahulu atau memilih satu modul pencatatan internal yang paling mendesak. Di CHESTAADOTCOM, jika anggaran awal lembaga terbatas, kami menyesuaikan ruang lingkup modul pada tahap pertama agar kualitas dan keamanan inti sistem tetap terjaga.',
+        text: 'Pengurus yayasan dapat memulai pembangunan secara bertahap dengan meluncurkan halaman informasi pendaftaran sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) terlebih dahulu atau memilih satu modul pencatatan internal yang paling mendesak. Di chestaadotcom, jika anggaran awal lembaga terbatas, kami menyesuaikan ruang lingkup modul pada tahap pertama agar kualitas dan keamanan inti sistem tetap terjaga.',
       },
       {
         type: 'paragraph',
-        text: 'Kami memahami bahwa setiap yayasan pendidikan dan sekolah swasta memiliki siklus anggaran tahunan yang harus dipertanggungjawabkan secara hati-hati. Kamu bisa membaca gambaran lengkap mengenai cara menyusun prioritas fitur sesuai dana yang tersedia di panduan [rincian biaya pembuatan website bisnis dan pengaturan ruang lingkupnya](/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
+        text: 'Kami memahami bahwa setiap yayasan pendidikan dan sekolah swasta memiliki siklus anggaran tahunan yang harus dipertanggungjawabkan secara hati-hati. Kamu bisa membaca gambaran lengkap mengenai cara menyusun prioritas fitur sesuai dana yang tersedia di panduan [rincian biaya pembuatan website bisnis dan pengaturan ruang lingkupnya](/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, pembuatan website dan halaman pendaftaran dimulai dari Rp1.200.000, sedangkan untuk layanan software custom (sistem administrasi internal pesantren/sekolah), otomasi workflow, dan AI agent, harga "mulai dari" tertera secara terbuka di halaman Harga kami. Angka biaya final ditentukan setelah sesi audit gratis 30 menit bersama kami berdua selaku co-founder setara: saya, Chesta Azka, yang menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success.',
+        text: 'Di chestaadotcom, pembuatan website dan halaman pendaftaran disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan untuk layanan software custom (sistem administrasi internal pesantren/sekolah), otomasi workflow, dan AI agent, harga "mulai dari" tertera secara terbuka di halaman Harga kami. Angka biaya final ditentukan setelah sesi audit gratis 30 menit bersama kami berdua selaku co-founder setara: saya, Chesta Azka, yang menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success.',
       },
       {
         type: 'paragraph',
@@ -284,14 +284,14 @@ export const BLOG_POSTS_47_ID_RAW: RawBlogPostInput[] = [
       'Merapikan gelombang pendaftaran santri atau siswa baru serta menertibkan administrasi internal lembaga tidak menuntut yayasan membeli sistem raksasa yang rumit sekaligus, melainkan memisahkan halaman informasi publik yang jernih dari layar pencatatan internal yang sederhana.',
       'Hari ini juga, tanpa mengeluarkan biaya sepeser pun, kumpulkan panitia pendaftaran dan staf tata usahamu selama dua puluh menit untuk mencatat lima pertanyaan yang paling sering diulang orang tua di WhatsApp serta satu buku catatan internal yang paling sering selisih datanya.',
       'Rangkum hasil temuan singkat tersebut ke dalam satu halaman catatan prioritas yayasan.',
-      'Setelah catatanmu siap, jadwalkan sesi audit 30 menit gratis bersama kami di CHESTAADOTCOM untuk memetakan langkah pembangunan halaman pendaftaran atau modul sistem internal yang paling pas bagi pesantren dan sekolahmu di Tangerang Selatan maupun Jabodetabek.',
+      'Setelah catatanmu siap, jadwalkan sesi audit 30 menit gratis bersama kami di chestaadotcom untuk memetakan langkah pembangunan halaman pendaftaran atau modul sistem internal yang paling pas bagi pesantren dan sekolahmu di Tangerang Selatan maupun Jabodetabek.',
     ],
     serviceLink: {
       slug: 'software-custom',
       title: 'Jasa Pembuatan Sistem Internal & Website Pendaftaran Pesantren/Sekolah',
       description:
-        'Bangun halaman informasi pendaftaran yang jernih bagi orang tua (mulai dari Rp1.200.000) dan sistem administrasi internal yang mudah dipakai staf tata usaha serta pengasuh asrama.',
-      href: '/layanan/software-custom',
+        'Bangun halaman informasi pendaftaran yang jernih bagi orang tua (sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis)) dan sistem administrasi internal yang mudah dipakai staf tata usaha serta pengasuh asrama.',
+      href: '/id/jasa/software-custom',
       label: 'Pelajari Layanan Software Custom',
     },
     faq: [
@@ -303,12 +303,12 @@ export const BLOG_POSTS_47_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Bisakah yayasan kami membuat halaman informasi pendaftaran santri baru terlebih dahulu sebelum membangun sistem internal?',
         answer:
-          'Sangat bisa. Banyak lembaga memulai dari halaman informasi dan alur pendaftaran mulai dari Rp1.200.000 untuk menyambut musim penerimaan murid baru, lalu menambahkan modul pencatatan internal secara bertahap pada semester berikutnya.',
+          'Sangat bisa. Banyak lembaga memulai dari halaman informasi dan alur pendaftaran sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) untuk menyambut musim penerimaan murid baru, lalu menambahkan modul pencatatan internal secara bertahap pada semester berikutnya.',
       },
       {
-        question: 'Bagaimana kebijakan harga dan tahapan pembayaran di CHESTAADOTCOM untuk lembaga pendidikan?',
+        question: 'Bagaimana kebijakan harga dan tahapan pembayaran di chestaadotcom untuk lembaga pendidikan?',
         answer:
-          'Pembuatan website dimulai dari Rp1.200.000 dan layanan software custom memiliki harga mulai dari yang tertera di halaman Harga, dengan angka final ditentukan setelah sesi audit gratis 30 menit. Pembayaran dibagi menjadi DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima; jika anggaran terbatas, ruang lingkup modul yang disesuaikan tanpa diskon di depan.',
+          'Pembuatan website disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) dan layanan software custom memiliki harga mulai dari yang tertera di halaman Harga, dengan angka final ditentukan setelah sesi audit gratis 30 menit. Pembayaran dibagi menjadi DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima; jika anggaran terbatas, ruang lingkup modul yang disesuaikan tanpa diskon di depan.',
       },
       {
         question: 'Siapa yang memegang kepemilikan atas domain, hosting, dan basis data santri atau siswa?',
@@ -316,7 +316,7 @@ export const BLOG_POSTS_47_ID_RAW: RawBlogPostInput[] = [
           'Seluruh domain, akun hosting, dan basis data didaftarkan atas nama klien atau yayasan serta menjadi milik lembaga sepenuhnya. Kami tidak mengunci data lembaga di akun milik vendor.',
       },
       {
-        question: 'Apakah kami bisa berdiskusi tatap muka langsung dengan tim CHESTAADOTCOM di area Tangerang Selatan?',
+        question: 'Apakah kami bisa berdiskusi tatap muka langsung dengan tim chestaadotcom di area Tangerang Selatan?',
         answer:
           'Bisa. Kami berbasis di BSD, Tangerang Selatan; koordinasi harian dilakukan secara praktis lewat WhatsApp dan video call, serta dapat dijadwalkan pertemuan tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },

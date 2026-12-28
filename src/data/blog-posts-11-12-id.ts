@@ -13,7 +13,7 @@ export const BLOG_POSTS_11_12_ID_RAW: RawBlogPostInput[] = [
     title:
       'Cara Memilih Jasa Pembuatan Website di Tangerang Selatan: 12 Pertanyaan yang Perlu Kamu Ajukan',
     seoTitle:
-      'Cara Memilih Jasa Pembuatan Website di Tangerang Selatan | CHESTAADOTCOM',
+      'Cara Memilih Jasa Pembuatan Website di Tangerang Selatan | chestaadotcom',
     excerpt:
       'Panduan praktis memilih vendor website untuk bisnis di Tangerang Selatan melalui 12 pertanyaan wajib seputar kepemilikan domain, kecepatan halaman, SEO lokal, dan rincian biaya.',
     metaDescription:
@@ -220,7 +220,7 @@ export const BLOG_POSTS_11_12_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Mintalah pemisahan tertulis antara biaya jasa perancangan satu kali bayar dengan biaya langganan infrastruktur tahunan seperti perpanjangan domain dan server. Kamu bisa mempelajari struktur komponen ini lebih dalam pada panduan [rincian biaya pembuatan website bisnis](/blog/berapa-biaya-bikin-website-bisnis-panduan-harga) sebelum menyetujui anggaran.',
+        text: 'Mintalah pemisahan tertulis antara biaya jasa perancangan satu kali bayar dengan biaya langganan infrastruktur tahunan seperti perpanjangan domain dan server. Kamu bisa mempelajari struktur komponen ini lebih dalam pada panduan [rincian biaya pembuatan website bisnis](/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga) sebelum menyetujui anggaran.',
       },
       {
         type: 'h3',
@@ -334,7 +334,7 @@ export const BLOG_POSTS_11_12_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario pertama (bisnis layanan kesehatan dan estetika di BSD City):** Bayangkan kamu mengelola sebuah klinik perawatan kulit atau praktik dokter gigi di deretan ruko komersial [area layanan BSD City](/area/bsd-city). Calon pasienmu sering membandingkan tiga klinik sekaligus lewat ponsel saat jam istirahat makan siang sebelum memutuskan tempat konsultasi.',
+        text: '**Contoh skenario pertama (bisnis layanan kesehatan dan estetika di BSD City):** Bayangkan kamu mengelola sebuah klinik perawatan kulit atau praktik dokter gigi di deretan ruko komersial [area layanan BSD City](/id/area/bsd-city). Calon pasienmu sering membandingkan tiga klinik sekaligus lewat ponsel saat jam istirahat makan siang sebelum memutuskan tempat konsultasi.',
       },
       {
         type: 'paragraph',
@@ -342,7 +342,7 @@ export const BLOG_POSTS_11_12_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario kedua (usaha kos eksklusif dan tempat kursus di Pamulang):** Sekarang bayangkan kamu mengelola rumah kos mahasiswa atau bimbingan belajar di sekitar kawasan kampus dan perumahan [area layanan Pamulang](/area/pamulang). Calon penyewa kamar atau orang tua siswa biasanya mencari informasi fasilitas, aturan tempat, foto kamar asli, dan patokan lokasi dari jalan utama.',
+        text: '**Contoh skenario kedua (usaha kos eksklusif dan tempat kursus di Pamulang):** Sekarang bayangkan kamu mengelola rumah kos mahasiswa atau bimbingan belajar di sekitar kawasan kampus dan perumahan [area layanan Pamulang](/id/area/pamulang). Calon penyewa kamar atau orang tua siswa biasanya mencari informasi fasilitas, aturan tempat, foto kamar asli, dan patokan lokasi dari jalan utama.',
       },
       {
         type: 'paragraph',
@@ -355,19 +355,19 @@ export const BLOG_POSTS_11_12_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kami menjawab kedua belas pertanyaan tersebut secara terbuka: layanan pembuatan website kami dimulai dari Rp1.200.000, diawali sesi audit gratis 30 menit, serta seluruh akun domain dan hosting didaftarkan langsung atas nama klien.',
+        text: 'Di chestaadotcom, kami menjawab kedua belas pertanyaan tersebut secara terbuka: layanan pembuatan website kami disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), diawali sesi audit gratis 30 menit, serta seluruh akun domain dan hosting didaftarkan langsung atas nama klien.',
       },
       {
         type: 'paragraph',
-        text: 'Untuk pertanyaan satu sampai empat mengenai bukti kerja dan struktur halaman, kamu dapat memeriksa langsung contoh proyek kami pada [studi kasus pembangunan ulang situs dua bahasa chestaa.com v2](/studi-kasus/chestaa-v2). Contoh proyek kami tersebut dibangun sebagai situs statis yang ringan, dilengkapi urutan penawaran yang jelas, serta diuji pada layar seluler 375 piksel.',
+        text: 'Untuk pertanyaan satu sampai empat mengenai bukti kerja dan struktur halaman, kamu dapat memeriksa langsung contoh proyek kami pada [studi kasus pembangunan ulang situs dua bahasa chestaa.com v2](/id/studi-kasus/chestaa-v2). Contoh proyek kami tersebut dibangun sebagai situs statis yang ringan, dilengkapi urutan penawaran yang jelas, serta diuji pada layar seluler 375 piksel.',
       },
       {
         type: 'paragraph',
-        text: 'Untuk pertanyaan lima sampai delapan mengenai kecepatan, SEO dasar, dan kepemilikan aset, setiap situs pada layanan [jasa pembuatan website dan landing page](/jasa/pembuatan-website) kami rancang dengan HTML semantik, peta situs otomatis, dan struktur data dasar. Akun domain serta layanan hosting selalu didaftarkan atas nama klien sehingga kamu memegang kendali penuh atas aset digitalmu.',
+        text: 'Untuk pertanyaan lima sampai delapan mengenai kecepatan, SEO dasar, dan kepemilikan aset, setiap situs pada layanan [jasa pembuatan website dan landing page](/id/jasa/pembuatan-website) kami rancang dengan HTML semantik, peta situs otomatis, dan struktur data dasar. Akun domain serta layanan hosting selalu didaftarkan atas nama klien sehingga kamu memegang kendali penuh atas aset digitalmu.',
       },
       {
         type: 'paragraph',
-        text: 'Untuk pertanyaan sembilan sampai dua belas mengenai harga dan alur kerja, biaya pembuatan website dimulai dari Rp1.200.000 dengan ruang lingkup halaman dan putaran revisi yang disepakati tertulis di awal. Sebelum kamu mengeluarkan biaya apa pun, kami menyediakan sesi audit gratis 30 menit untuk memetakan kebutuhan riil bisnismu.',
+        text: 'Untuk pertanyaan sembilan sampai dua belas mengenai harga dan alur kerja, biaya pembuatan website disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) dengan ruang lingkup halaman dan putaran revisi yang disepakati tertulis di awal. Sebelum kamu mengeluarkan biaya apa pun, kami menyediakan sesi audit gratis 30 menit untuk memetakan kebutuhan riil bisnismu.',
       },
       {
         type: 'h2',
@@ -395,8 +395,8 @@ export const BLOG_POSTS_11_12_ID_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Mulai dari Audit Gratis 30 Menit untuk Website Bisnismu',
       description:
-        'Diskusikan tujuan halaman, struktur penawaran, dan kebutuhan website bisnismu bersama tim kami. Pembuatan website mulai Rp1.200.000 dengan domain dan hosting atas nama kamu.',
-      href: '/jasa/pembuatan-website',
+        'Diskusikan tujuan halaman, struktur penawaran, dan kebutuhan website bisnismu bersama tim kami. Pembuatan website sesuai skala bisnis dengan domain dan hosting atas nama kamu.',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Jasa Pembuatan Website',
     },
     faq: [
@@ -432,9 +432,9 @@ export const BLOG_POSTS_11_12_ID_RAW: RawBlogPostInput[] = [
       },
       {
         question:
-          'Bagaimana cara memulai konsultasi pembuatan website di CHESTAADOTCOM?',
+          'Bagaimana cara memulai konsultasi pembuatan website di chestaadotcom?',
         answer:
-          'Kamu bisa langsung menghubungi kami melalui WhatsApp untuk menjadwalkan sesi audit gratis 30 menit. Dalam sesi singkat tersebut, kita akan membedah tujuan halamanmu dan menyusun rincian ruang lingkup kerja dengan harga mulai Rp1.200.000.',
+          'Kamu bisa langsung menghubungi kami melalui WhatsApp untuk menjadwalkan sesi audit gratis 30 menit. Dalam sesi singkat tersebut, kita akan membedah tujuan halamanmu dan menyusun rincian ruang lingkup kerja dengan harga sesuai skala bisnis.',
       },
     ],
     relatedSlugs: [
@@ -455,7 +455,7 @@ export const BLOG_POSTS_11_12_ID_RAW: RawBlogPostInput[] = [
     title:
       'Human Handoff untuk AI Agent: Kapan Agent Harus Berhenti dan Menyerahkan ke Manusia',
     seoTitle:
-      'Human Handoff AI Agent: Kapan Serahkan ke Manusia | CHESTAADOTCOM',
+      'Human Handoff AI Agent: Kapan Serahkan ke Manusia | chestaadotcom',
     excerpt:
       'Panduan merancang aturan human handoff pada AI agent bisnis: lima pemicu eskalasi wajib, format ringkasan serah untuk staf admin, dan cara membungkam balasan otomatis saat manusia masuk.',
     metaDescription:
@@ -735,15 +735,15 @@ export const BLOG_POSTS_11_12_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Contoh nyata alur ini dapat kamu pelajari pada contoh proyek kami, yaitu [studi kasus WA Concierge untuk alur booking klinik](/studi-kasus/wa-concierge-klinik). Dalam contoh proyek kami tersebut, agent dirancang untuk memeriksa slot terapis dan mencatat jadwal, namun begitu pasien melaporkan keluhan iritasi kulit setelah perawatan, agent langsung berhenti memberi saran medis dan menyerahkan kartu ringkasan ke staf klinik.',
+        text: 'Contoh nyata alur ini dapat kamu pelajari pada contoh proyek kami, yaitu [studi kasus WA Concierge untuk alur booking klinik](/id/studi-kasus/wa-concierge-klinik). Dalam contoh proyek kami tersebut, agent dirancang untuk memeriksa slot terapis dan mencatat jadwal, namun begitu pasien melaporkan keluhan iritasi kulit setelah perawatan, agent langsung berhenti memberi saran medis dan menyerahkan kartu ringkasan ke staf klinik.',
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario (klinik estetika dan gigi di kawasan BSD City):** Bayangkan sebuah klinik di [area layanan BSD City](/area/bsd-city) menerima puluhan pesan setiap sore. Sebagian besar menanyakan jadwal kosong hari Sabtu dan daftar harga pembersihan karang gigi, yang dapat dijawab tuntas oleh agent dari tabel jadwal resmi.',
+        text: '**Contoh skenario (klinik estetika dan gigi di kawasan BSD City):** Bayangkan sebuah klinik di [area layanan BSD City](/id/area/bsd-city) menerima puluhan pesan setiap sore. Sebagian besar menanyakan jadwal kosong hari Sabtu dan daftar harga pembersihan karang gigi, yang dapat dijawab tuntas oleh agent dari tabel jadwal resmi.',
       },
       {
         type: 'paragraph',
-        text: 'Dalam contoh skenario tersebut, seorang pasien lama mengirim pesan bahwa gusinya masih berdarah pasca-tindakan pencabutan gigi tadi pagi. Karena aturan handoff sudah dipasang dengan benar pada layanan [perancangan AI agent bisnis](/jasa/ai-agent), sistem langsung mengenali laporan pasca-tindakan, mengunci balasan bot, memberi tahu pasien bahwa perawat jaga segera menghubungi, dan mengirim kartu ringkasan ke telepon meja resepsionis. Kamu juga bisa membaca ulasan terkait di artikel [penerapan otomasi WhatsApp dan AI agent untuk klinik serta F&B](/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja).',
+        text: 'Dalam contoh skenario tersebut, seorang pasien lama mengirim pesan bahwa gusinya masih berdarah pasca-tindakan pencabutan gigi tadi pagi. Karena aturan handoff sudah dipasang dengan benar pada layanan [perancangan AI agent bisnis](/id/jasa/ai-agent), sistem langsung mengenali laporan pasca-tindakan, mengunci balasan bot, memberi tahu pasien bahwa perawat jaga segera menghubungi, dan mengirim kartu ringkasan ke telepon meja resepsionis. Kamu juga bisa membaca ulasan terkait di artikel [penerapan otomasi WhatsApp dan AI agent untuk klinik serta F&B](/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja).',
       },
       {
         type: 'h2',
@@ -795,7 +795,7 @@ export const BLOG_POSTS_11_12_ID_RAW: RawBlogPostInput[] = [
       title: 'Rancang AI Agent dengan Aturan Human Handoff yang Aman',
       description:
         'Kami membangun AI agent untuk WhatsApp dan web yang patuh pada SOP bisnismu, lengkap dengan ringkasan serah terima ke staf manusia. Mulai dari audit gratis 30 menit.',
-      href: '/jasa/ai-agent',
+      href: '/id/jasa/ai-agent',
       label: 'Lihat Jasa AI Agent',
     },
     faq: [

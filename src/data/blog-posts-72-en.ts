@@ -17,7 +17,7 @@ export const BLOG_POSTS_72_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Margin erosion in beverage brands, central kitchens, and cold-chain warehouses frequently comes from backfilled paper chiller logs and unstructured WhatsApp defect photos lacking server timestamps.',
       'A mobile-first (<2 second) cold-chain inventory temperature and defect tracking system with strict RBAC restores daily audit discipline without escalating per-user SaaS subscription fees as headcount grows.',
-      'Every custom operational system at CHESTAADOTCOM starts with a free 30-minute workflow audit under a Tailored to Business Scale model, backed by NDA protection and 100% client ownership of code, servers, and data.',
+      'Every custom operational system at chestaadotcom starts with a free 30-minute workflow audit under a Tailored to Business Scale model, backed by NDA protection and 100% client ownership of code, servers, and data.',
     ],
     sources: [
       {
@@ -79,7 +79,7 @@ export const BLOG_POSTS_72_EN_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Mobile-first B2B operational system diagram for cold-storage temperature logs, stock tracking, and defective-goods reporting with RBAC',
     beforeIntroSnapshot:
-      'Across F&B central kitchens, beverage brands, and cold-storage warehouses in Serpong, BSD City, and Alam Sutera, stock discrepancies and product spoilage routinely go unnoticed until month-end counts because chiller readings sit on taped paper clipboards while defect reports disappear inside busy WhatsApp groups. Closing those recurring leaks requires a dedicated **cold-chain inventory temperature and defect tracking system** engineered around real shift habits through [CHESTAADOTCOM custom operational software services](/en/services/custom-software).',
+      'Across F&B central kitchens, beverage brands, and cold-storage warehouses in Serpong, BSD City, and Alam Sutera, stock discrepancies and product spoilage routinely go unnoticed until month-end counts because chiller readings sit on taped paper clipboards while defect reports disappear inside busy WhatsApp groups. Closing those recurring leaks requires a dedicated **cold-chain inventory temperature and defect tracking system** engineered around real shift habits through [chestaadotcom custom operational software services](/en/services/custom-software).',
     content: [
       {
         type: 'ul',
@@ -87,7 +87,7 @@ export const BLOG_POSTS_72_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Silent margin loss in beverage production and cold-chain distribution stems from paper temperature sheets backfilled at shift end and uncategorized WhatsApp defect photos without server timestamps.',
           'A mobile-first (<2 second) web operational system enforces real-time threshold alerts, centralized batch stock logs, and RBAC access control with zero monthly per-user licensing fees.',
-          'CHESTAADOTCOM builds confidential operational systems under NDA starting from a free 30-minute audit, with Tailored to Business Scale scoping and 100% client ownership of domain, servers, source code, and data.',
+          'chestaadotcom builds confidential operational systems under NDA starting from a free 30-minute audit, with Tailored to Business Scale scoping and 100% client ownership of domain, servers, source code, and data.',
         ],
       },
       {
@@ -143,11 +143,11 @@ export const BLOG_POSTS_72_EN_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'comparing-manual-logs-per-user-saas-and-chestaadotcom-custom-systems',
-        text: 'Comparing paper and WhatsApp logs, per-user SaaS subscriptions, and CHESTAADOTCOM custom operational systems',
+        text: 'Comparing paper and WhatsApp logs, per-user SaaS subscriptions, and chestaadotcom custom operational systems',
       },
       {
         type: 'paragraph',
-        text: 'Comparing manual paper-and-WhatsApp logs, per-user SaaS ERP tools, and a CHESTAADOTCOM custom operational system clarifies the real trade-offs between field input speed, audit reliability, and multi-year cost predictability. Selecting the right architecture prevents both runaway seat licensing fees and floor-staff abandonment.',
+        text: 'Comparing manual paper-and-WhatsApp logs, per-user SaaS ERP tools, and a chestaadotcom custom operational system clarifies the real trade-offs between field input speed, audit reliability, and multi-year cost predictability. Selecting the right architecture prevents both runaway seat licensing fees and floor-staff abandonment.',
       },
       {
         type: 'paragraph',
@@ -161,7 +161,7 @@ export const BLOG_POSTS_72_EN_RAW: RawBlogPostInput[] = [
           'Field Operational Dimension',
           'Paper Logbooks & WhatsApp Groups',
           'Per-User Subscription SaaS / ERP',
-          'CHESTAADOTCOM Custom Operational System',
+          'chestaadotcom Custom Operational System',
         ],
         rows: [
           [
@@ -207,7 +207,7 @@ export const BLOG_POSTS_72_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'In a confidential real-world deployment for a beverage brand, CHESTAADOTCOM engineered a mobile-first web system unifying chiller temperature verification, daily batch stock movements, and photographic defect reporting. Every record enforces server-side timestamps and role-based access control without recurring per-user subscription fees.',
+        text: 'In a confidential real-world deployment for a beverage brand, chestaadotcom engineered a mobile-first web system unifying chiller temperature verification, daily batch stock movements, and photographic defect reporting. Every record enforces server-side timestamps and role-based access control without recurring per-user subscription fees.',
       },
       {
         type: 'paragraph',
@@ -271,7 +271,7 @@ export const BLOG_POSTS_72_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'In every proprietary operational system engineered by CHESTAADOTCOM, permissions are validated strictly on the server for every temperature submission, stock adjustment, and defect write-off. Sensitive edits write immutable audit trails capturing account ID, server timestamp, previous value, and updated value for clear internal accountability.',
+        text: 'In every proprietary operational system engineered by chestaadotcom, permissions are validated strictly on the server for every temperature submission, stock adjustment, and defect write-off. Sensitive edits write immutable audit trails capturing account ID, server timestamp, previous value, and updated value for clear internal accountability.',
       },
       {
         type: 'callout',
@@ -324,7 +324,7 @@ export const BLOG_POSTS_72_EN_RAW: RawBlogPostInput[] = [
           '**Map every mandatory shift checkpoint:** List every chiller, freezer, or storage zone, define minimum and maximum safe temperature bounds per unit, and set exact daily check times so automated validation matches floor SOPs.',
           '**Standardize SKU codes and root-cause defect categories:** Unify product naming across kitchen, warehouse, and admin teams alongside fixed defect reasons—such as leaking seal, temperature excursion, expiry, or production flaw—so monthly analytics remain clean.',
           '**Define role-based access control (RBAC) across job titles:** Separate privileges clearly among floor operators (submit active shift logs only), warehouse supervisors (verify and approve adjustments), office admins (export reports), and operations directors (multi-site visibility).',
-          '**Specify critical alert and approval triggers:** Identify threshold violations—like out-of-range chiller temperatures or unusual defect spikes—that must escalate automatically to supervisors via [CHESTAADOTCOM workflow automation services](/en/services/workflow-automation).',
+          '**Specify critical alert and approval triggers:** Identify threshold violations—like out-of-range chiller temperatures or unusual defect spikes—that must escalate automatically to supervisors via [chestaadotcom workflow automation services](/en/services/workflow-automation).',
           '**Trim mobile forms to essential fields only:** Keep accounting or executive fields out of the floor screen so operators complete a temperature check, stock entry, or defect report in seconds even during rush hours.',
           '**Establish client-owned infrastructure and NDA terms from day one:** Register the domain, production server, and database directly under your company name with a signed NDA so complete historical ownership never leaves your control.',
         ],
@@ -332,11 +332,11 @@ export const BLOG_POSTS_72_EN_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'designing-a-measurable-nda-protected-operational-system-with-chestaadotcom',
-        text: 'How to design a measurable, NDA-protected custom operational system with CHESTAADOTCOM',
+        text: 'How to design a measurable, NDA-protected custom operational system with chestaadotcom',
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, every custom operational software build starts with a free 30-minute workflow audit led directly by Co-Founders Chesta Azka and Zeeshan in BSD, South Tangerang. We work under a Tailored to Business Scale model with written scoping, 50% DP and 50% pre-handover milestones, NDA confidentiality, and 100% client asset ownership.',
+        text: 'At chestaadotcom, every custom operational software build starts with a free 30-minute workflow audit led directly by Co-Founders Chesta Azka and Zeeshan in BSD, South Tangerang. We work under a Tailored to Business Scale model with written scoping, 50% DP and 50% pre-handover milestones, NDA confidentiality, and 100% client asset ownership.',
       },
       {
         type: 'paragraph',
@@ -356,11 +356,11 @@ export const BLOG_POSTS_72_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ready to eliminate stock discrepancies, enforce verifiable chiller logs, and organize defect tracking under NDA? Book your free 30-minute workflow audit directly via [CHESTAADOTCOM official WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232) or email `chestacode@gmail.com`, and follow our engineering notes on our sole official Instagram [@chestaadotcom](https://instagram.com/chestaadotcom).',
+        text: 'Ready to eliminate stock discrepancies, enforce verifiable chiller logs, and organize defect tracking under NDA? Book your free 30-minute workflow audit directly via [chestaadotcom official WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232) or email `chestacode@gmail.com`, and follow our engineering notes on our sole official Instagram [@chestaadotcom](https://instagram.com/chestaadotcom).',
       },
     ],
     conclusion: [
-      'Relying on paper chiller clipboards and WhatsApp chat threads for temperature checks, stock movement, and defective-goods reporting quietly drains F&B and cold-chain distribution margins without giving leadership verifiable audit data. Moving to a mobile-first (<2 second) custom web system with server-side timestamps, categorized defect photos, and RBAC eliminates per-user SaaS fee inflation while handing 100% asset ownership back to your company. Schedule a free 30-minute workflow audit with Chesta Azka and Zeeshan at CHESTAADOTCOM via WhatsApp +62 821-2544-7232 to map a scoped rollout tailored to your business scale.',
+      'Relying on paper chiller clipboards and WhatsApp chat threads for temperature checks, stock movement, and defective-goods reporting quietly drains F&B and cold-chain distribution margins without giving leadership verifiable audit data. Moving to a mobile-first (<2 second) custom web system with server-side timestamps, categorized defect photos, and RBAC eliminates per-user SaaS fee inflation while handing 100% asset ownership back to your company. Schedule a free 30-minute workflow audit with Chesta Azka and Zeeshan at chestaadotcom via WhatsApp +62 821-2544-7232 to map a scoped rollout tailored to your business scale.',
     ],
     serviceLink: {
       slug: 'software-custom',
@@ -381,17 +381,17 @@ export const BLOG_POSTS_72_EN_RAW: RawBlogPostInput[] = [
         question:
           'Will our company pay monthly per-user subscription fees when warehouse staff or outlet locations expand?',
         answer:
-          'No. Custom operational systems engineered by CHESTAADOTCOM carry zero monthly per-user licensing fees and zero per-branch seat penalties. Your company only covers its own cloud server hosting scaled to actual usage, allowing you to onboard new shift operators, warehouse leads, and outlets without inflating recurring software bills.',
+          'No. Custom operational systems engineered by chestaadotcom carry zero monthly per-user licensing fees and zero per-branch seat penalties. Your company only covers its own cloud server hosting scaled to actual usage, allowing you to onboard new shift operators, warehouse leads, and outlets without inflating recurring software bills.',
       },
       {
         question:
-          'Does CHESTAADOTCOM sign an NDA to protect our brand identity and confidential operational data?',
+          'Does chestaadotcom sign an NDA to protect our brand identity and confidential operational data?',
         answer:
           'Yes, we routinely sign non-disclosure agreements (NDA) before auditing workflows or viewing operational records. Just as with our real confidential projects for a beverage brand, an Islamic boarding school, and a logistics warehouse, your brand name, batch recipes, stock figures, and production screenshots are never disclosed publicly.',
       },
       {
         question:
-          'How are project scope and delivery timelines determined for custom operational software at CHESTAADOTCOM?',
+          'How are project scope and delivery timelines determined for custom operational software at chestaadotcom?',
         answer:
           'Every engagement follows our Tailored to Business Scale approach and is scoped strictly after a free 30-minute workflow audit with Chesta Azka and Zeeshan. Deliverables and timelines are locked in writing based on priority modules, RBAC roles, and alert integrations, billed 50% upfront and 50% prior to handover.',
       },

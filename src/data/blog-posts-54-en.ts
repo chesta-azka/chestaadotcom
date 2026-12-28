@@ -8,7 +8,7 @@ export const BLOG_POSTS_54_EN_RAW: RawBlogPostInput[] = [
     locale: 'en',
     clusterId: 'website-dan-performa',
     title: 'Meta & Google Ads Not Converting? Fix Your Web & WA Flow',
-    seoTitle: 'Meta & Google Ads Not Converting? Fix Flow | CHESTAADOTCOM',
+    seoTitle: 'Meta & Google Ads Not Converting? Fix Flow | chestaadotcom',
     primaryKeyword: 'meta and google ads not converting',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
@@ -17,7 +17,7 @@ export const BLOG_POSTS_54_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Many business owners rush to blame ad creatives or audience targeting when paid ads fail to convert, even though the biggest leak usually happens after the click: the landing page loads too slowly on mobile or hides baseline pricing.',
       'Routing paid ads straight into WhatsApp without a qualifying landing page burns both ad budget and admin hours on casual window shoppers, causing your team to reply late to genuinely serious buyers.',
-      'At CHESTAADOTCOM, fixing your post-click foundation can start with a fast landing page starting from Rp1,200,000 or by diagnosing your current funnel during a free 30-minute audit with 100% client ownership of domain, hosting, and data.',
+      'At chestaadotcom, fixing your post-click foundation can start with a fast landing page scoped transparently as Tailored to Business Scale or by diagnosing your current funnel during a free 30-minute audit with 100% client ownership of domain, hosting, and data.',
     ],
     sources: [
       {
@@ -71,7 +71,7 @@ export const BLOG_POSTS_54_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Many business owners have replaced their promotional videos, tweaked age targeting, and even switched ad managers multiple times, yet their monthly ad balance still disappears without matching sales. Paid advertising only has one job: bringing prospective buyers to your front door; if your web page door takes too long to open on a smartphone and your WhatsApp admin is overwhelmed, even the most creative ad campaign will leak money. Diagnosing why **meta and google ads not converting** happens after the click through [business web development services](/en/services/web-development) helps business owners in areas like [BSD](/en/areas/bsd), Alam Sutera, Bintaro, Pamulang, and Jurang Mangu stop burning their marketing budget.',
+        text: 'Many business owners have replaced their promotional videos, tweaked age targeting, and even switched ad managers multiple times, yet their monthly ad balance still disappears without matching sales. Paid advertising only has one job: bringing prospective buyers to your front door; if your web page door takes too long to open on a smartphone and your WhatsApp admin is overwhelmed, even the most creative ad campaign will leak money. Diagnosing why **meta and google ads not converting** happens after the click through [business web development services](/en/services/website-development) helps business owners in areas like [BSD](/en/areas/bsd-city), Alam Sutera, Bintaro, Pamulang, and Jurang Mangu stop burning their marketing budget.',
       },
       {
         type: 'ul',
@@ -79,7 +79,7 @@ export const BLOG_POSTS_54_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Many business owners rush to blame ad creatives or audience targeting when paid ads fail to convert, even though the biggest leak usually happens after the click: the landing page loads too slowly on mobile or hides baseline pricing.',
           'Routing paid ads straight into WhatsApp without a qualifying landing page burns both ad budget and admin hours on casual window shoppers, causing your team to reply late to genuinely serious buyers.',
-          'At CHESTAADOTCOM, fixing your post-click foundation can start with a fast landing page starting from Rp1,200,000 or by diagnosing your current funnel during a free 30-minute audit with 100% client ownership of domain, hosting, and data.',
+          'At chestaadotcom, fixing your post-click foundation can start with a fast landing page scoped transparently as Tailored to Business Scale or by diagnosing your current funnel during a free 30-minute audit with 100% client ownership of domain, hosting, and data.',
         ],
       },
       {
@@ -230,7 +230,7 @@ export const BLOG_POSTS_54_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Example scenario:** Imagine a physiotherapy and bone care clinic in BSD, South Tangerang that regularly runs social media and Google search ads for sports injury therapy. Every month their click reports looked healthy, yet patient appointment slots remained quiet. After testing the ad link on a smartphone, the owner realized the destination page was packed with oversized images that loaded slowly and failed to mention weekend clinic hours or the starting first-session fee (for example Rp300,000 as an illustrative figure), while evening WhatsApp inquiries were only answered the next afternoon. Once the destination page was rebuilt into a fast mobile page stating baseline fees, clinic hours, and a pre-filled WhatsApp booking button, the path from ad click to confirmed appointment became clear.',
+        text: '**Example scenario:** Imagine a physiotherapy and bone care clinic in BSD, South Tangerang that regularly runs social media and Google search ads for sports injury therapy. Every month their click reports looked healthy, yet patient appointment slots remained quiet. After testing the ad link on a smartphone, the owner realized the destination page was packed with oversized images that loaded slowly and failed to mention weekend clinic hours or the starting first-session fee (for example nilai terukur as an illustrative figure), while evening WhatsApp inquiries were only answered the next afternoon. Once the destination page was rebuilt into a fast mobile page stating baseline fees, clinic hours, and a pre-filled WhatsApp booking button, the path from ad click to confirmed appointment became clear.',
       },
       {
         type: 'paragraph',
@@ -238,7 +238,7 @@ export const BLOG_POSTS_54_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'This diagnostic mindset of isolating the primary operational bottleneck mirrors how Chesta Azka and Zeeshan approach real field projects at CHESTAADOTCOM (client names are kept confidential by agreement): including a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. Whether in field software or paid ad funnels, removing friction at the narrowest choke point always outperforms pouring more money into the top.',
+        text: 'This diagnostic mindset of isolating the primary operational bottleneck mirrors how Chesta Azka and Zeeshan approach real field projects at chestaadotcom (client names are kept confidential by agreement): including a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. Whether in field software or paid ad funnels, removing friction at the narrowest choke point always outperforms pouring more money into the top.',
       },
       {
         type: 'h2',
@@ -293,15 +293,15 @@ export const BLOG_POSTS_54_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, building a fast ad landing page and business website starts from Rp1,200,000, while WhatsApp AI agents, workflow automation, and custom software modules have transparent starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit session.',
+        text: 'At chestaadotcom, building a fast ad landing page and business website is scoped transparently as Tailored to Business Scale, while WhatsApp AI agents, workflow automation, and custom software modules have transparent starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit session.',
       },
       {
         type: 'paragraph',
-        text: 'You do not have to guess on your own whether your campaign needs a faster landing page or an automated WhatsApp intake flow. At CHESTAADOTCOM, you speak directly with two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success. Based in BSD, South Tangerang, we serve businesses across South Tangerang and Greater Jakarta via WhatsApp, video call, or in-person meetings in the South Tangerang area by agreement.',
+        text: 'You do not have to guess on your own whether your campaign needs a faster landing page or an automated WhatsApp intake flow. At chestaadotcom, you speak directly with two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success. Based in BSD, South Tangerang, we serve businesses across South Tangerang and Greater Jakarta via WhatsApp, video call, or in-person meetings in the South Tangerang area by agreement.',
       },
       {
         type: 'paragraph',
-        text: 'During your free 30-minute audit session, we test your current ad destination on mobile together and pinpoint the exact conversion leaks honestly. If the fix only requires rebuilding a lightweight landing page with clear price anchors and a structured WhatsApp button, development starts from Rp1,200,000; if you need an AI agent or lead-tracking automation, the final quote is locked transparently based on the audited scope.',
+        text: 'During your free 30-minute audit session, we test your current ad destination on mobile together and pinpoint the exact conversion leaks honestly. If the fix only requires rebuilding a lightweight landing page with clear price anchors and a structured WhatsApp button, development is scoped transparently as Tailored to Business Scale; if you need an AI agent or lead-tracking automation, the final quote is locked transparently based on the audited scope.',
       },
       {
         type: 'paragraph',
@@ -310,7 +310,7 @@ export const BLOG_POSTS_54_EN_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Stopping Meta Ads and Google Ads from burning through your monthly budget rarely comes down to swapping banner colors or tweaking audience age sliders alone. By repairing the three post-click foundations, namely fast mobile page loading, honest starting price anchors, and responsive WhatsApp intake, every paid click you buy has a far higher chance of turning into revenue.',
-      'Before you top up next month ad balance for your clinic, F&B brand, interior studio, boarding house, or professional service in BSD, Bintaro, Alam Sutera, Pamulang, South Tangerang, or Greater Jakarta, book a free 30-minute audit session with Chesta Azka and Zeeshan at CHESTAADOTCOM to seal the leaks in your website and WhatsApp funnel.',
+      'Before you top up next month ad balance for your clinic, F&B brand, interior studio, boarding house, or professional service in BSD, Bintaro, Alam Sutera, Pamulang, South Tangerang, or Greater Jakarta, book a free 30-minute audit session with Chesta Azka and Zeeshan at chestaadotcom to seal the leaks in your website and WhatsApp funnel.',
     ],
     faq: [
       {
@@ -331,7 +331,7 @@ export const BLOG_POSTS_54_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much does it cost to build a fast ad landing page at chestaadotcom?',
         answer:
-          'Website and landing page development at CHESTAADOTCOM starts from Rp1,200,000, while WhatsApp AI agents, workflow automation, and custom software have starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit. Payment follows a 50% down payment and 50% completion structure before handover.',
+          'Website and landing page development at chestaadotcom is scoped transparently as Tailored to Business Scale, while WhatsApp AI agents, workflow automation, and custom software have starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit. Payment follows a 50% down payment and 50% completion structure before handover.',
       },
       {
         question: 'Can I discuss my current ad flow first before deciding to build a website or WhatsApp automation?',
@@ -343,9 +343,9 @@ export const BLOG_POSTS_54_EN_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Fast Ad Landing Page & Business Website Development',
       description:
-        'Build a mobile-fast ad landing page starting from Rp1,200,000 with clear offer alignment and a structured WhatsApp flow so your paid clicks stop going to waste.',
+        'Build a mobile-fast ad landing page scoped transparently as Tailored to Business Scale with clear offer alignment and a structured WhatsApp flow so your paid clicks stop going to waste.',
       label: 'Explore Website & Landing Page Development Services',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
     },
     relatedSlugs: [
       'why-ad-landing-pages-load-slowly-on-mobile',

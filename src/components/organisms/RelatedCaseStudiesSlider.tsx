@@ -38,7 +38,7 @@ export default function RelatedCaseStudiesSlider({ relatedStudies }: { relatedSt
     <div className="mt-8 pt-16 border-t border-slate-200/80 animate-in fade-in slide-in-from-bottom-12 duration-1000 delay-500 fill-mode-both w-full relative">
       <div className="flex items-center justify-between mb-8">
         <h3 className="text-2xl font-display font-black tracking-tight text-slate-900">Related Implementations</h3>
-        <Link to="/case-studies" className="text-xs font-mono font-bold uppercase tracking-wider text-purple-900 hover:text-purple-700 hover:underline">
+        <Link to="/id/studi-kasus" className="text-xs font-mono font-bold uppercase tracking-wider text-purple-900 hover:text-purple-700 hover:underline">
           Lihat Semua &rarr;
         </Link>
       </div>
@@ -51,7 +51,7 @@ export default function RelatedCaseStudiesSlider({ relatedStudies }: { relatedSt
         {relatedStudies.map((related) => (
           <Link
             key={related.id}
-            to={`/case-studies/${related.slug}`}
+            to={`/id/studi-kasus/${related.slug}`}
             className="flex-shrink-0 w-[85%] md:w-[400px] snap-center bg-white/90 backdrop-blur-3xl border border-slate-200/80 rounded-xl p-8 hover:shadow-xl hover:border-purple-200 hover:-translate-y-1 transition-all duration-300 group relative flex flex-col justify-between h-[18rem]"
           >
             <div>

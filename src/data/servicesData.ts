@@ -80,7 +80,7 @@ export const SERVICES_DATA: Record<string, ServiceDetailData> = {
     ],
     guarantee: 'Website dijamin cepat dibuka dan langsung bisa muncul di Google dalam waktu singkat.',
     investment: {
-      price: 'Investasi Mulai dari Rp 6.000.000',
+      price: 'Solusi Terukur Sesuai Skala Bisnis (Audit Gratis 30 Menit)',
       duration: 'Siklus Pengerjaan 2 Minggu',
       features: [
         'Website Khusus Biar Gampang Dicari (SEO Lokal)',
@@ -143,7 +143,7 @@ export const SERVICES_DATA: Record<string, ServiceDetailData> = {
     ],
     guarantee: 'Jaminan website super cepat. Kalo ga sesuai target kecepatan, kami kerjain sampe dapet tanpa biaya tambahan.',
     investment: {
-      price: 'Investasi Mulai dari Rp 12.000.000',
+      price: 'Solusi Terukur Sesuai Skala Bisnis (Audit Gratis 30 Menit)',
       duration: 'Siklus Pengerjaan 4 Minggu',
       features: [
         'Website Custom (Bukan Template Murahan)',
@@ -209,7 +209,7 @@ export const SERVICES_DATA: Record<string, ServiceDetailData> = {
     ],
     guarantee: 'Tim menghemat waktu pada pekerjaan berulang tanpa kehilangan kontrol atas kualitas.',
     investment: {
-      price: 'Mulai dari Rp 10.000.000',
+      price: 'Solusi Terukur Sesuai Skala Bisnis (Audit Gratis 30 Menit)',
       duration: '3-4 Minggu',
       features: [
         'Chatbot Customer Service',
@@ -285,7 +285,7 @@ export const SERVICES_DATA: Record<string, ServiceDetailData> = {
     ],
     guarantee: 'Jaminan toko online super cepat dan tanpa biaya komisi tiap jualan.',
     investment: {
-      price: 'Investasi Mulai dari Rp 15.000.000',
+      price: 'Solusi Terukur Sesuai Skala Bisnis (Audit Gratis 30 Menit)',
       duration: 'Siklus Pengerjaan 4-6 Minggu',
       features: [
         'Website Toko Online Custom Premium',
@@ -348,7 +348,7 @@ export const SERVICES_DATA: Record<string, ServiceDetailData> = {
     ],
     guarantee: 'Jaminan halaman super cepat dan struktur yang emang fokus buat jualan.',
     investment: {
-      price: 'Investasi Mulai dari Rp 5.000.000',
+      price: 'Solusi Terukur Sesuai Skala Bisnis (Audit Gratis 30 Menit)',
       duration: 'Siklus Pengerjaan 7 Hari Kerja',
       features: [
         'Desain Landing Page yang Fokus Jualan',
@@ -411,7 +411,7 @@ export const SERVICES_DATA: Record<string, ServiceDetailData> = {
     ],
     guarantee: 'Jaminan sistem yang selalu aktif dan dapet panduan lengkap buat tim Anda.',
     investment: {
-      price: 'Investasi Mulai dari Rp 25.000.000',
+      price: 'Solusi Terukur Sesuai Skala Bisnis (Audit Gratis 30 Menit)',
       duration: 'Siklus Pengerjaan 8-12 Minggu',
       features: [
         'Sistem Perusahaan Custom (Bukan Rakitan)',
@@ -450,7 +450,7 @@ export const SERVICES_DATA: Record<string, ServiceDetailData> = {
     problemStatement: {
       title: 'Bahaya Kalo Server Anda Murahan',
       points: [
-        'Tiba-tiba Down: Pengunjung lagi rame eh server malah mati, rugi jutaan rupiah.',
+        'Tiba-tiba Down: Saat lalu lintas pengunjung tinggi, server tidak boleh gagal sehingga prospek tetap terjaga.',
         'Akses Lemot: Website berasa berat dibuka karena servernya jauh atau speknya rendah.',
         'Data Hilang: Ga ada sistem cadangan yang bener, data bisnis bisa ilang selamanya.',
         'Biaya Mahal tapi Ga Guna: Bayar server mahal tapi kinerjanya tetep jelek karena ga diatur bener.'
@@ -474,7 +474,7 @@ export const SERVICES_DATA: Record<string, ServiceDetailData> = {
     ],
     guarantee: 'Jaminan website hampir ga pernah mati dan data ga bakal ilang.',
     investment: {
-      price: 'Investasi Mulai dari Rp 18.000.000',
+      price: 'Solusi Terukur Sesuai Skala Bisnis (Audit Gratis 30 Menit)',
       duration: 'Siklus Pengerjaan 3-5 Minggu',
       features: [
         'Sistem Server Cloud Banyak Wilayah',
@@ -537,7 +537,7 @@ export const SERVICES_DATA: Record<string, ServiceDetailData> = {
     ],
     guarantee: 'Jaminan celah bahaya hilang dan dapet sertifikat bukti keamanan sistem.',
     investment: {
-      price: 'Investasi Mulai dari Rp 15.000.000',
+      price: 'Solusi Terukur Sesuai Skala Bisnis (Audit Gratis 30 Menit)',
       duration: 'Siklus Audit 2-3 Minggu',
       features: [
         'Tes Jebol Sistem (Penetration Test) Manual',
@@ -600,7 +600,7 @@ export const SERVICES_DATA: Record<string, ServiceDetailData> = {
     ],
     guarantee: 'Perfect technical SEO scores (100/100) and guaranteed indexing for core authority pillars.',
     investment: {
-      price: 'Investasi Mulai dari Rp 12.000.000',
+      price: 'Solusi Terukur Sesuai Skala Bisnis (Audit Gratis 30 Menit)',
       duration: 'Siklus Optimasi 4-6 Minggu',
       features: [
         'Complete Semantic SEO Strategy',
@@ -629,42 +629,42 @@ export const SERVICES_DATA: Record<string, ServiceDetailData> = {
     category: 'Strategi Maju',
     badge: 'Iklan Fokus Jualan',
     heroHeadline: 'Iklan Yang Terukur. Hasil Nyata. Ga Pake Omong Kosong.',
-    heroDescription: 'Iklan itu harusnya jadi investasi, bukan buang uang. Kami gabungin data pembeli sama halaman promosi yang canggih supaya tiap rupiah yang Anda keluarin buat iklan berubah jadi untung yang jelas—dan bisa dilacak asalnya.',
+    heroDescription: 'Iklan harus terukur sebagai investasi bisnis yang jelas hasilnya. Kami menggabungkan pelacakan konversi yang akurat dan halaman promosi berkecepatan <2 detik agar anggaran iklan Anda menghasilkan prospek berkualitas.',
     coreMetrics: [
-      { label: 'Akurasi Data', value: '100%', desc: 'Tahu persis dari mana asal tiap pembeli atau calon klien' },
-      { label: 'Biaya Cari Pelanggan', value: '-35%', desc: 'Lebih hemat dapet pelanggan baru dibanding cara lama' },
-      { label: 'Untung Iklan (ROAS)', value: '4.0x+', desc: 'Target balik modal 4 kali lipat dari biaya iklan' },
-      { label: 'Kecepatan Jualan', value: 'Tinggi', desc: 'Bikin proses orang dari liat iklan sampe beli jadi lebih cepet' }
+      { label: 'Akurasi Data', value: '100%', desc: 'Ketahui sumber setiap calon klien secara akurat' },
+      { label: 'Efisiensi Akuisisi', value: '-35%', desc: 'Lebih hemat memperoleh prospek berkualitas' },
+      { label: 'Efektivitas Iklan (ROAS)', value: 'Terukur', desc: 'Setiap kampanye terpantau konversinya' },
+      { label: 'Kecepatan Halaman', value: '<2 Detik', desc: 'Mengurangi pengunjung yang keluar sebelum halaman terbuka' }
     ],
     problemStatement: {
-      title: 'Kenapa Iklan Anda Masih Boncos?',
+      title: 'Mengapa Kampanye Iklan Sering Tidak Efektif?',
       points: [
-        'Cuma Dapet Like: Bayar agensi mahal-mahal tapi cuma dapet "jempol" bukan dapet duit.',
-        'Data Ga Jelas: Ga tau iklan yang mana yang sebenernya bikin orang beli.',
-        'Salah Sasaran: Iklan tayang ke orang yang ga butuh produk Anda, jadi buang uang.',
-        'Alat Lacak Rusak: Data iklan ga akurat bikin Anda salah ambil keputusan.'
+        'Metrik Permukaan Saja: Fokus hanya pada jumlah klik tanpa memantau konversi prospek ke WhatsApp.',
+        'Data Tidak Terhubung: Sulit melacak kampanye mana yang benar-benar menghasilkan permintaan klien.',
+        'Target Kurang Presisi: Iklan tayang ke audiens yang tidak sesuai kebutuhan produk B2B Anda.',
+        'Pelacakan Terputus: Data konversi tidak lengkap sehingga optimasi kampanye kurang akurat.'
       ]
     },
     solutionOverview: {
-      title: 'Iklan Pake Cara "Teknik"',
-      description: 'Kami ngurus iklan kayak ngurus mesin. Dengan alat pelacak yang kuat dan halaman jualan yang bagus, kita ubah budget iklan Anda jadi mesin pencetak untung yang bisa ditebak.',
+      title: 'Iklan Terukur Berbasis Arsitektur Cepat',
+      description: 'Kami memadukan pelacakan konversi sisi server dan halaman tujuan berkecepatan <2 detik agar anggaran iklan Anda terarah ke prospek yang tepat.',
       benefits: [
-        'Lacak Untung Rugi: Liat secara langsung berapa untung Anda dari tiap iklan.',
-        'Incer Orang Yang Tepat: Jangkau orang yang emang lagi niat beli berdasarkan data.',
-        'Bahasa Jualan Yang Pas: Tulisan iklan yang bikin orang pengen langsung klik.',
-        'Alat Lacak Canggih: Tetap bisa baca data biarpun browser sekarang makin ketat penjagaannya.'
+        'Lacak Konversi Nyata: Pantau asal setiap permintaan konsultasi secara transparan.',
+        'Penargetan Tepat Sasaran: Jangkau pengambil keputusan yang sesuai profil bisnis Anda.',
+        'Struktur Penawaran Jelas: Copywriting ringkas yang memudahkan prospek menghubungi tim Anda.',
+        'Pelacakan Akurat: Pengukuran konversi tetap rapi meski pembatasan cookie browser meningkat.'
       ]
     },
     processSteps: [
-      { step: '01', title: 'Cek Data & Rencana', desc: 'Bersihin data lama and cari tau di mana iklan Anda bocor selama ini.' },
-      { step: '02', title: 'Bikin Jalur Jualan', desc: 'Siapkan halaman promosi and gambar iklan yang paling bikin orang mau beli.' },
-      { step: '03', title: 'Jalanin Iklan', desc: 'Pasang iklan di Facebook, Instagram, Google, sampe TikTok.' },
-      { step: '04', title: 'Pilih Yang Untung', desc: 'Terus pantau, matiin iklan yang rugi and gedein iklan yang paling untung.' }
+      { step: '01', title: 'Audit Data & Jalur', desc: 'Evaluasi data kampanye berjalan dan identifikasi titik kebocoran konversi.' },
+      { step: '02', title: 'Siapkan Halaman Tujuan', desc: 'Bangun landing page <2 detik yang terhubung langsung ke WhatsApp resmi.' },
+      { step: '03', title: 'Jalankan Kampanye', desc: 'Pengelolaan kampanye di Google Search dan kanal digital yang relevan.' },
+      { step: '04', title: 'Optimasi Berkelanjutan', desc: 'Evaluasi berkala berdasarkan kualitas prospek masuk.' }
     ],
-    guarantee: 'Laporan jujur apa adanya and jaminan data pelacakan pembeli 100% akurat.',
+    guarantee: 'Pelaporan transparan dan pelacakan konversi prospek yang terukur.',
     investment: {
-      price: 'Investasi Mulai dari Rp 10.000.000/bln',
-      duration: 'Minimal Kerjasama 3 Bulan',
+      price: 'Solusi Terukur Sesuai Skala Bisnis (Audit Gratis 30 Menit)',
+      duration: 'Sesuai Ruang Lingkup Kampanye',
       features: [
         'Strategi Iklan Lengkap di Berbagai Medsos',
         'Setting Alat Lacak Pembeli Paling Canggih',
@@ -726,8 +726,8 @@ export const SERVICES_DATA: Record<string, ServiceDetailData> = {
     ],
     guarantee: 'Jaminan website selalu aktif and dapet prioritas utama pas butuh bantuan.',
     investment: {
-      price: 'Mulai dari Rp 3.000.000/bln',
-      duration: 'Bantuan Terus Menerus',
+      price: 'Solusi Terukur Sesuai Skala Bisnis (Audit Gratis 30 Menit)',
+      duration: 'Pemeliharaan Terjadwal',
       features: [
         'Update Keamanan & Perbaikan Rutin',
         'Jam Konsultasi Langsung sama Ahli Teknik',

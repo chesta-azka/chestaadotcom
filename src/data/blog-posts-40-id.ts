@@ -41,7 +41,7 @@ export const BLOG_POSTS_40_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Pukul sepuluh pagi di kantor distributor, toko ritel, atau klinik kamu di [BSD](/area/bsd) dan Tangerang Selatan, kamu baru saja membuka laptop untuk menyusun rencana ekspansi bulanan. Belum sempat mengetik satu paragraf, tiga staf baru silih berganti mengetuk pintu atau mengirim pesan WhatsApp menanyakan batas diskon grosir, syarat klaim barang rusak, dan aturan pengiriman luar kota. Menerapkan [layanan AI agent](/layanan/ai-agent) sebagai sistem AI internal untuk operasional bisnis memungkinkan timmu mencari aturan SOP, mengecek skema harga paket, dan merangkum laporan harian secara mandiri dalam hitungan detik.',
+        text: 'Pukul sepuluh pagi di kantor distributor, toko ritel, atau klinik kamu di [BSD](/id/area/bsd-city) dan Tangerang Selatan, kamu baru saja membuka laptop untuk menyusun rencana ekspansi bulanan. Belum sempat mengetik satu paragraf, tiga staf baru silih berganti mengetuk pintu atau mengirim pesan WhatsApp menanyakan batas diskon grosir, syarat klaim barang rusak, dan aturan pengiriman luar kota. Menerapkan [layanan AI agent](/id/jasa/ai-agent) sebagai sistem AI internal untuk operasional bisnis memungkinkan timmu mencari aturan SOP, mengecek skema harga paket, dan merangkum laporan harian secara mandiri dalam hitungan detik.',
       },
       {
         type: 'ul',
@@ -177,7 +177,7 @@ export const BLOG_POSTS_40_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Asisten AI internal akan langsung menampilkan tiga langkah wajib sesuai SOP perusahaan—mulai dari memotret resi bersama kurir, menimbang ulang barang, hingga mengisi formulir klaim kerusakan—lengkap dengan tautan ke formulir yang harus diisi. Sementara itu, jika bisnis kamu juga ingin mengotomasi balasan untuk pembeli di luar, kamu dapat memadukan kesiapan tim ini dengan panduan kami tentang [cara balas chat WhatsApp pelanggan otomatis tanpa terasa kaku](/blog/cara-balas-chat-whatsapp-pelanggan-otomatis) agar pelayanan di depan dan ketertiban di dalam berjalan seimbang.',
+        text: 'Asisten AI internal akan langsung menampilkan tiga langkah wajib sesuai SOP perusahaan—mulai dari memotret resi bersama kurir, menimbang ulang barang, hingga mengisi formulir klaim kerusakan—lengkap dengan tautan ke formulir yang harus diisi. Sementara itu, jika bisnis kamu juga ingin mengotomasi balasan untuk pembeli di luar, kamu dapat memadukan kesiapan tim ini dengan panduan kami tentang [cara balas chat WhatsApp pelanggan otomatis tanpa terasa kaku](/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis) agar pelayanan di depan dan ketertiban di dalam berjalan seimbang.',
       },
       {
         type: 'h2',
@@ -202,7 +202,7 @@ export const BLOG_POSTS_40_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Tentu saja, asisten AI perangkum laporan hanya bisa bekerja akurat apabila data dasarnya tidak lagi berantakan di chat bebas. Jika staf lapanganmu saat ini masih menginput stok dan laporan harian secara manual di lembar kerja yang sering rusak rumusnya, pelajari dulu fondasi pencatatannya di artikel kami tentang [tanda operasional bisnis sudah harus pindah dari spreadsheet ke software custom](/blog/pindah-dari-spreadsheet-ke-software-custom).',
+        text: 'Tentu saja, asisten AI perangkum laporan hanya bisa bekerja akurat apabila data dasarnya tidak lagi berantakan di chat bebas. Jika staf lapanganmu saat ini masih menginput stok dan laporan harian secara manual di lembar kerja yang sering rusak rumusnya, pelajari dulu fondasi pencatatannya di artikel kami tentang [tanda operasional bisnis sudah harus pindah dari spreadsheet ke software custom](/id/blog/pindah-dari-spreadsheet-ke-software-custom).',
       },
       {
         type: 'h2',
@@ -288,7 +288,7 @@ export const BLOG_POSTS_40_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, struktur harga kami dirancang transparan untuk pemilik bisnis di BSD, Tangerang Selatan, dan Jabodetabek: pembuatan website dimulai dari Rp1.200.000, sedangkan layanan AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" yang tertera di halaman Harga kami. Angka finalnya selalu dikunci setelah sesi audit gratis 30 menit bersama kedua co-founder kami, yaitu Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) dan Zeeshan (yang menangani operasional dan client success)—baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Di chestaadotcom, struktur harga kami dirancang transparan untuk pemilik bisnis di BSD, Tangerang Selatan, dan Jabodetabek: pembuatan website disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" yang tertera di halaman Harga kami. Angka finalnya selalu dikunci setelah sesi audit gratis 30 menit bersama kedua co-founder kami, yaitu Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) dan Zeeshan (yang menangani operasional dan client success)—baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
@@ -339,7 +339,7 @@ export const BLOG_POSTS_40_ID_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'ai-agent',
       title: 'Jasa Pembuatan AI Agent Bisnis & Asisten SOP Internal',
-      href: '/layanan/ai-agent',
+      href: '/id/jasa/ai-agent',
       label: 'Lihat Layanan AI Agent',
       description:
         'Bangun asisten AI internal yang dikunci aman pada dokumen SOP, aturan harga grosir, dan rekap laporan harian agar staf bekerja mandiri tanpa membebani manajer.',

@@ -36,7 +36,7 @@ export const BLOG_POSTS_46_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Setiap akhir bulan saat merekap buku kas dapur, banyak pemilik toko kue, katering harian, dan usaha makanan beku kaget melihat angka penjualan kotornya tinggi tetapi sisa uang tunai di rekening sangat tipis. Di sisi lain, ketika mencoba membuka pesanan pre-order secara manual lewat chat, admin justru kewalahan merekap puluhan pesan yang formatnya berantakan hingga kurir salah kirim varian. Menyiapkan kanal pesan langsung lewat [layanan pembuatan website](/layanan/pembuatan-website) yang terhubung ke WhatsApp adalah langkah paling masuk akal bagi usaha kuliner di [area Bintaro](/area/bintaro) dan Tangerang Selatan untuk mengamankan margin.',
+        text: 'Setiap akhir bulan saat merekap buku kas dapur, banyak pemilik toko kue, katering harian, dan usaha makanan beku kaget melihat angka penjualan kotornya tinggi tetapi sisa uang tunai di rekening sangat tipis. Di sisi lain, ketika mencoba membuka pesanan pre-order secara manual lewat chat, admin justru kewalahan merekap puluhan pesan yang formatnya berantakan hingga kurir salah kirim varian. Menyiapkan kanal pesan langsung lewat [layanan pembuatan website](/id/jasa/pembuatan-website) yang terhubung ke WhatsApp adalah langkah paling masuk akal bagi usaha kuliner di [area Bintaro](/id/area/bintaro) dan Tangerang Selatan untuk mengamankan margin.',
       },
       {
         type: 'ul',
@@ -62,7 +62,7 @@ export const BLOG_POSTS_46_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Mari kita gunakan angka ilustrasi sederhana untuk melihat dampaknya pada pesanan partai atau pelanggan rutin. Misalnya sebuah usaha paket nasi kotak dan kudapan kantor di Tangerang Selatan menerima pesanan senilai Rp2.500.000; apabila transaksi tersebut terpotong biaya layanan platform sebesar 20% sebagai angka ilustrasi, maka Rp500.000 langsung hilang dari satu pesanan saja.',
+        text: 'Mari kita gunakan angka ilustrasi sederhana untuk melihat dampaknya pada pesanan partai atau pelanggan rutin. Misalnya sebuah usaha paket nasi kotak dan kudapan kantor di Tangerang Selatan menerima pesanan senilai anggaran iklan mingguan; apabila transaksi tersebut terpotong biaya layanan platform sebesar 20% sebagai angka ilustrasi, maka nilai terukur langsung hilang dari satu pesanan saja.',
       },
       {
         type: 'paragraph',
@@ -129,7 +129,7 @@ export const BLOG_POSTS_46_ID_RAW: RawBlogPostInput[] = [
             'Biaya & Waktu Pembuatan',
             'Tanpa biaya sistem, tetapi memakan jam kerja admin setiap hari dan rawan salah rekap.',
             'Tinggi; membutuhkan integrasi gerbang pembayaran dan perawatan sistem yang lebih rumit.',
-            'Terjangkau (mulai dari Rp1.200.000) dan cepat disiapkan sesuai daftar menu yang sudah ada.',
+            'Terjangkau (sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis)) dan cepat disiapkan sesuai daftar menu yang sudah ada.',
           ],
           [
             'Kesesuaian untuk Pre-Order & Katering',
@@ -158,7 +158,7 @@ export const BLOG_POSTS_46_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Setelah pembeli selesai memilih menu dan menekan tombol konfirmasi, website memanfaatkan format tautan pesan resmi untuk meneruskan rincian pesanan ke nomor admin. Untuk memahami ketentuan teknis dan aturan integrasi komunikasi bisnis di platform ini, kamu dapat mengacu pada [dokumentasi resmi Meta for Developers mengenai WhatsApp](https://developers.facebook.com/docs/whatsapp/) (cek dokumentasi resmi untuk angka dan ketentuan terbaru); sedangkan cara mengatur balasan awal yang sopan saat jam sibuk juga kami bahas di artikel [cara balas chat WhatsApp pelanggan otomatis tanpa kaku](/blog/cara-balas-chat-whatsapp-pelanggan-otomatis).',
+        text: 'Setelah pembeli selesai memilih menu dan menekan tombol konfirmasi, website memanfaatkan format tautan pesan resmi untuk meneruskan rincian pesanan ke nomor admin. Untuk memahami ketentuan teknis dan aturan integrasi komunikasi bisnis di platform ini, kamu dapat mengacu pada [dokumentasi resmi Meta for Developers mengenai WhatsApp](https://developers.facebook.com/docs/whatsapp/) (cek dokumentasi resmi untuk angka dan ketentuan terbaru); sedangkan cara mengatur balasan awal yang sopan saat jam sibuk juga kami bahas di artikel [cara balas chat WhatsApp pelanggan otomatis tanpa kaku](/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis).',
       },
       {
         type: 'paragraph',
@@ -179,11 +179,11 @@ export const BLOG_POSTS_46_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Pelajaran ini sangat terasa dari pengalaman proyek nyata kami di CHESTAADOTCOM saat membangun sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, serta ketika kami mengerjakan sistem operasional untuk sebuah gudang logistik. Di proyek brand minuman tersebut, ketertiban pencatatan suhu mesin pendingin dan pemisahan produk yang gagal kemas setiap shift menjadi kunci agar stok siap jual yang dijanjikan ke pembeli benar-benar akurat.',
+        text: 'Pelajaran ini sangat terasa dari pengalaman proyek nyata kami di chestaadotcom saat membangun sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, serta ketika kami mengerjakan sistem operasional untuk sebuah gudang logistik. Di proyek brand minuman tersebut, ketertiban pencatatan suhu mesin pendingin dan pemisahan produk yang gagal kemas setiap shift menjadi kunci agar stok siap jual yang dijanjikan ke pembeli benar-benar akurat.',
       },
       {
         type: 'paragraph',
-        text: 'Begitu pula pada sistem untuk gudang logistik, kejelasan serah terima barang keluar-masuk memastikan tidak ada selisih antara angka di layar admin dan jumlah barang fisik yang naik ke kendaraan kurir. Rincian teknis bagaimana staf produksi mencatat stok harian, suhu penyimpanan, dan barang rusak langsung dari layar HP dapat kamu pelajari lebih lanjut di panduan [sistem pencatatan stok, suhu, dan barang gagal via HP](/blog/sistem-pencatatan-stok-dan-barang-rusak).',
+        text: 'Begitu pula pada sistem untuk gudang logistik, kejelasan serah terima barang keluar-masuk memastikan tidak ada selisih antara angka di layar admin dan jumlah barang fisik yang naik ke kendaraan kurir. Rincian teknis bagaimana staf produksi mencatat stok harian, suhu penyimpanan, dan barang rusak langsung dari layar HP dapat kamu pelajari lebih lanjut di panduan [sistem pencatatan stok, suhu, dan barang gagal via HP](/id/blog/sistem-pencatatan-stok-dan-barang-rusak).',
       },
       {
         type: 'h2',
@@ -256,20 +256,20 @@ export const BLOG_POSTS_46_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'bagaimana-memulai-dari-halaman-katalog-mulai-rp1200000-lalu-berkembang-sesuai-kebutuhan',
-        text: 'Bagaimana memulai dari halaman katalog mulai Rp1.200.000 lalu berkembang sesuai kebutuhan?',
+        id: 'bagaimana-memulai-dari-halaman-katalog-mulai-nilai terukur-lalu-berkembang-sesuai-kebutuhan',
+        text: 'Bagaimana memulai dari halaman katalog sesuai skala bisnis lalu berkembang sesuai kebutuhan?',
       },
       {
         type: 'paragraph',
-        text: 'Kamu bisa memulai langkah pertama dengan membangun halaman website katalog menu dan alur pemesanan WhatsApp mulai dari Rp1.200.000 di CHESTAADOTCOM tanpa harus membeli sistem kasir atau e-commerce mahal. Setelah pesanan langsung berjalan stabil, fitur otomasi dan pencatatan dapur dapat ditambahkan bertahap.',
+        text: 'Kamu bisa memulai langkah pertama dengan membangun halaman website katalog menu dan alur pemesanan WhatsApp sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) di chestaadotcom tanpa harus membeli sistem kasir atau e-commerce mahal. Setelah pesanan langsung berjalan stabil, fitur otomasi dan pencatatan dapur dapat ditambahkan bertahap.',
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kami selalu menyarankan pemilik bisnis F&B untuk menyesuaikan investasi teknologi dengan tahap pertumbuhan usahanya. Untuk bisnis yang baru ingin memindahkan pelanggan tetap dari aplikasi pesan-antar ke jalur langsung, satu halaman katalog yang bersih dan cepat sudah lebih dari cukup untuk mengembalikan modal dari penghematan komisi bulanan.',
+        text: 'Di chestaadotcom, kami selalu menyarankan pemilik bisnis F&B untuk menyesuaikan investasi teknologi dengan tahap pertumbuhan usahanya. Untuk bisnis yang baru ingin memindahkan pelanggan tetap dari aplikasi pesan-antar ke jalur langsung, satu halaman katalog yang bersih dan cepat sudah lebih dari cukup untuk mengembalikan modal dari penghematan komisi bulanan.',
       },
       {
         type: 'paragraph',
-        text: 'Pembuatan website dan landing page di CHESTAADOTCOM dimulai dari Rp1.200.000, sedangkan untuk layanan otomasi workflow, software custom (seperti modul rekap dapur dan stok bahan baku), serta AI agent, harga "mulai dari" tertera secara transparan di halaman Harga kami. Angka biaya final ditentukan setelah sesi audit gratis 30 menit bersama kedua co-founder setara kami: Chesta Azka yang menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta saya, Zeeshan, yang menangani operasional dan client success.',
+        text: 'Pembuatan website dan landing page di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan untuk layanan otomasi workflow, software custom (seperti modul rekap dapur dan stok bahan baku), serta AI agent, harga "mulai dari" tertera secara transparan di halaman Harga kami. Angka biaya final ditentukan setelah sesi audit gratis 30 menit bersama kedua co-founder setara kami: Chesta Azka yang menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta saya, Zeeshan, yang menangani operasional dan client success.',
       },
       {
         type: 'paragraph',
@@ -284,14 +284,14 @@ export const BLOG_POSTS_46_ID_RAW: RawBlogPostInput[] = [
       'Menyelamatkan margin usaha kuliner dari potongan komisi platform pihak ketiga tidak berarti kamu harus menutup toko di aplikasi pesan-antar, melainkan menyediakan jalur rumah sendiri bagi pelanggan yang sudah siap memesan ulang atau memesan dalam jumlah banyak.',
       'Hari ini juga, tanpa mengeluarkan biaya apa pun, buka sepuluh ruang chat pesanan pre-order terakhir di HP adminmu dan hitung berapa kali admin harus bertanya ulang soal jam kirim, varian rasa, atau alamat karena pelanggan mengetik pesanan tanpa format.',
       'Kumpulkan sepuluh menu terlarismu beserta aturan jam tutup pesanan harian di satu lembar catatan sederhana.',
-      'Setelah catatanmu siap, jadwalkan sesi audit 30 menit gratis bersama kami di CHESTAADOTCOM untuk menyusun halaman katalog menu yang ringan di HP dan langsung merapikan rekap pesanan WhatsApp dapurmu di Tangerang Selatan maupun Jabodetabek.',
+      'Setelah catatanmu siap, jadwalkan sesi audit 30 menit gratis bersama kami di chestaadotcom untuk menyusun halaman katalog menu yang ringan di HP dan langsung merapikan rekap pesanan WhatsApp dapurmu di Tangerang Selatan maupun Jabodetabek.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Jasa Pembuatan Website Katalog Menu & Alur Pre-Order F&B',
       description:
-        'Bangun halaman katalog menu yang cepat di layar HP dan otomatis mengirim ringkasan pesanan rapi ke WhatsApp admin tanpa potongan komisi mulai dari Rp1.200.000.',
-      href: '/layanan/pembuatan-website',
+        'Bangun halaman katalog menu yang cepat di layar HP dan otomatis mengirim ringkasan pesanan rapi ke WhatsApp admin tanpa potongan komisi sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
+      href: '/id/jasa/pembuatan-website',
       label: 'Pelajari Layanan Pembuatan Website',
     },
     faq: [
@@ -306,9 +306,9 @@ export const BLOG_POSTS_46_ID_RAW: RawBlogPostInput[] = [
           'Daftar menu, harga, dan status ketersediaan kuota pre-order dirancang agar mudah diperbarui kapan saja tanpa harus membongkar ulang halaman website. Saat serah terima (handover), kami memastikan timmu bisa mengelola perubahan menu dengan mudah.',
       },
       {
-        question: 'Berapa biaya pembuatan website katalog kuliner di CHESTAADOTCOM dan bagaimana tahapan pembayarannya?',
+        question: 'Berapa biaya pembuatan website katalog kuliner di chestaadotcom dan bagaimana tahapan pembayarannya?',
         answer:
-          'Pembuatan website di CHESTAADOTCOM dimulai dari Rp1.200.000, dan angka biaya finalnya disepakati setelah sesi audit gratis 30 menit sesuai ruang lingkup fitur yang dibutuhkan. Pembayaran dilakukan dengan DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima.',
+          'Pembuatan website di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), dan angka biaya finalnya disepakati setelah sesi audit gratis 30 menit sesuai ruang lingkup fitur yang dibutuhkan. Pembayaran dilakukan dengan DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima.',
       },
       {
         question: 'Apakah nantinya halaman katalog ini bisa disambungkan ke rekap dapur atau pencatatan stok bahan baku?',

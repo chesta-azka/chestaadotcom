@@ -8,14 +8,14 @@ export const BLOG_POSTS_58_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'agentic-ai',
     title: 'AI Agent untuk Bisnis Lokal: Mana yang Benar-Benar Berguna?',
-    seoTitle: 'AI Agent untuk Bisnis Lokal yang Berguna | CHESTAADOTCOM',
+    seoTitle: 'AI Agent untuk Bisnis Lokal yang Berguna | chestaadotcom',
     primaryKeyword: 'ai agent untuk bisnis lokal',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
     coverIdea:
-      'Diagram matriks keputusan yang memisahkan tugas WhatsApp untuk AI agent berbasis dokumen SOP, otomasi workflow terjadwal, website konversi mulai Rp1,2 juta, dan serah terima ke admin manusia untuk komplain serta negosiasi.',
+      'Diagram matriks keputusan yang memisahkan tugas WhatsApp untuk AI agent berbasis dokumen SOP, otomasi workflow terjadwal, website konversi mulai ruang lingkup awal, dan serah terima ke admin manusia untuk komplain serta negosiasi.',
     keyPoints: [
-      'Tidak semua masalah usaha butuh AI agent; jika pesan masuk masih sedikit atau halaman websitemu lambat dan belum mencantumkan harga awal, perbaiki dulu websitenya mulai Rp1.200.000 daripada terburu-buru membayar sistem AI.',
+      'Tidak semua masalah usaha butuh AI agent; jika pesan masuk masih sedikit atau halaman websitemu lambat dan belum mencantumkan harga awal, perbaiki dulu websitenya sesuai skala bisnis daripada terburu-buru membayar sistem AI.',
       'Penerapan AI agent hanya benar-benar menguntungkan pada tiga titik kerja nyata: menjawab pertanyaan berulang di WhatsApp di luar jam kerja dari dokumen SOP, menyaring data awal calon pembeli sebelum dioper ke admin, dan membantu staf mencari aturan internal.',
       'Memasang AI agent saat daftar harga dan aturan operasional internal masih berubah-ubah tanpa catatan tertulis adalah cara tercepat membuang anggaran karena mesin akan memberikan jawaban yang membingungkan pelanggan.',
     ],
@@ -71,13 +71,13 @@ export const BLOG_POSTS_58_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Banyak pemilik usaha tergiur memasang AI di bisnisnya karena takut ketinggalan zaman, lalu dua bulan kemudian sistem itu dimatikan karena jawabannya sering melenceng atau stafnya lebih memilih kembali mengetik manual. Memahami penerapan **ai agent untuk bisnis lokal** secara jujur sangat penting karena sistem cerdas hanya menghasilkan uang bila dipasang pada pekerjaan yang datanya sudah tertib, bukan untuk menambal alur kerja yang memang berantakan. Dalam panduan ini, kami membedah cara merancang [layanan AI agent bisnis](/layanan/ai-agent) bagi pemilik usaha di [BSD](/area/bsd), Tangerang Selatan, dan Jabodetabek agar investasi teknologimu benar-benar terpakai setiap hari.',
+        text: 'Banyak pemilik usaha tergiur memasang AI di bisnisnya karena takut ketinggalan zaman, lalu dua bulan kemudian sistem itu dimatikan karena jawabannya sering melenceng atau stafnya lebih memilih kembali mengetik manual. Memahami penerapan **ai agent untuk bisnis lokal** secara jujur sangat penting karena sistem cerdas hanya menghasilkan uang bila dipasang pada pekerjaan yang datanya sudah tertib, bukan untuk menambal alur kerja yang memang berantakan. Dalam panduan ini, kami membedah cara merancang [layanan AI agent bisnis](/id/jasa/ai-agent) bagi pemilik usaha di [BSD](/id/area/bsd-city), Tangerang Selatan, dan Jabodetabek agar investasi teknologimu benar-benar terpakai setiap hari.',
       },
       {
         type: 'ul',
         title: 'Poin utama',
         items: [
-          'Tidak semua masalah usaha butuh AI agent; jika pesan masuk masih sedikit atau halaman websitemu lambat dan belum mencantumkan harga awal, perbaiki dulu websitenya mulai Rp1.200.000 daripada terburu-buru membayar sistem AI.',
+          'Tidak semua masalah usaha butuh AI agent; jika pesan masuk masih sedikit atau halaman websitemu lambat dan belum mencantumkan harga awal, perbaiki dulu websitenya sesuai skala bisnis daripada terburu-buru membayar sistem AI.',
           'Penerapan AI agent hanya benar-benar menguntungkan pada tiga titik kerja nyata: menjawab pertanyaan berulang di WhatsApp di luar jam kerja dari dokumen SOP, menyaring data awal calon pembeli sebelum dioper ke admin, dan membantu staf mencari aturan internal.',
           'Memasang AI agent saat daftar harga dan aturan operasional internal masih berubah-ubah tanpa catatan tertulis adalah cara tercepat membuang anggaran karena mesin akan memberikan jawaban yang membingungkan pelanggan.',
         ],
@@ -118,7 +118,7 @@ export const BLOG_POSTS_58_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Kondisi kedua di mana kamu belum butuh AI adalah ketika akar masalahmu sebenarnya terletak pada halaman depan pemasaran yang belum rapi. Banyak pemilik usaha mengeluh adminnya lelah menjawab pertanyaan dasar, padahal penyebabnya adalah bisnis mereka belum punya website resmi atau halaman webnya lambat dan menyembunyikan harga. Dalam situasi ini, langkah yang jauh lebih hemat adalah memulai dari website ringan mulai Rp1.200.000 sebagaimana kami bahas dalam [bedah harga website bisnis Rp1 jutaan vs belasan juta](/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta).',
+        text: 'Kondisi kedua di mana kamu belum butuh AI adalah ketika akar masalahmu sebenarnya terletak pada halaman depan pemasaran yang belum rapi. Banyak pemilik usaha mengeluh adminnya lelah menjawab pertanyaan dasar, padahal penyebabnya adalah bisnis mereka belum punya website resmi atau halaman webnya lambat dan menyembunyikan harga. Dalam situasi ini, langkah yang jauh lebih hemat adalah memulai dari website ringan sesuai skala bisnis sebagaimana kami bahas dalam [bedah harga website bisnis paket awal vs skala kustom](/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta).',
       },
       {
         type: 'paragraph',
@@ -135,7 +135,7 @@ export const BLOG_POSTS_58_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Titik kerja pertama yang paling cepat terasa manfaatnya adalah menjaga gawang WhatsApp pada malam hari, jam istirahat, dan akhir pekan. Warga di kawasan BSD, Alam Sutera, atau Lebak Bulus sering mencari informasi klinik, katering acara, atau jasa perbaikan rumah pada pukul sembilan malam sepulang kerja. Dengan merancang alur seperti pada panduan [cara balas chat WhatsApp pelanggan otomatis](/blog/cara-balas-chat-whatsapp-pelanggan-otomatis), AI agent dapat langsung menjawab jam buka, alamat cabang, dan kisaran harga mulai dari berdasarkan dokumen SOP resmimu tanpa membuat calon pembeli menunggu sampai besok pagi.',
+        text: 'Titik kerja pertama yang paling cepat terasa manfaatnya adalah menjaga gawang WhatsApp pada malam hari, jam istirahat, dan akhir pekan. Warga di kawasan BSD, Alam Sutera, atau Lebak Bulus sering mencari informasi klinik, katering acara, atau jasa perbaikan rumah pada pukul sembilan malam sepulang kerja. Dengan merancang alur seperti pada panduan [cara balas chat WhatsApp pelanggan otomatis](/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis), AI agent dapat langsung menjawab jam buka, alamat cabang, dan kisaran harga mulai dari berdasarkan dokumen SOP resmimu tanpa membuat calon pembeli menunggu sampai besok pagi.',
       },
       {
         type: 'paragraph',
@@ -187,7 +187,7 @@ export const BLOG_POSTS_58_ID_RAW: RawBlogPostInput[] = [
           ],
           [
             'Menampilkan katalog layanan, foto proyek, & harga awal',
-            'Website Ringan mulai Rp1,2 Juta',
+            'Website Ringan mulai nilai terukur',
             'Jauh lebih cepat dibaca di HP dan terbaca Google/AI',
             'Admin capek jadi brosur hidup di WhatsApp',
           ],
@@ -216,7 +216,7 @@ export const BLOG_POSTS_58_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kedua co-founder setara kami, yaitu Chesta Azka (yang menangani arsitektur, produk, serta teknologi dan menulis kode sejak 2021) bersama Zeeshan (yang menangani operasional dan client success), selalu memulai setiap proyek dengan memeriksa kebersihan alur data sumbernya. Banyak pemilik usaha mengira masalah laporan mereka berantakan karena belum punya AI, padahal masalah sebenarnya adalah cara staf mencatat data di lapangan yang masih lewat pesan bebas di grup chat.',
+        text: 'Di chestaadotcom, kedua co-founder setara kami, yaitu Chesta Azka (yang menangani arsitektur, produk, serta teknologi dan menulis kode sejak 2021) bersama Zeeshan (yang menangani operasional dan client success), selalu memulai setiap proyek dengan memeriksa kebersihan alur data sumbernya. Banyak pemilik usaha mengira masalah laporan mereka berantakan karena belum punya AI, padahal masalah sebenarnya adalah cara staf mencatat data di lapangan yang masih lewat pesan bebas di grup chat.',
       },
       {
         type: 'paragraph',
@@ -268,7 +268,7 @@ export const BLOG_POSTS_58_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Sebelum menulis satu baris kode pun, kami membedah pola riwayat chat WhatsApp klinik tersebut selama tiga puluh hari terakhir dalam sesi audit gratis 30 menit. Dari bedah data lapangan itu, terlihat fakta yang jauh lebih sederhana: mayoritas pesan yang tidak sempat terbalas oleh admin justru masuk antara pukul delapan malam hingga sepuluh malam, dan isinya hampir selalu menanyakan tiga hal dasar, yaitu jadwal praktik dokter di cabang BSD atau Bintaro, alamat titik parkir terdekat, serta kisaran biaya tindakan awal (misalnya pembersihan karang gigi mulai Rp250.000 sebagai angka ilustrasi).',
+        text: 'Sebelum menulis satu baris kode pun, kami membedah pola riwayat chat WhatsApp klinik tersebut selama tiga puluh hari terakhir dalam sesi audit gratis 30 menit. Dari bedah data lapangan itu, terlihat fakta yang jauh lebih sederhana: mayoritas pesan yang tidak sempat terbalas oleh admin justru masuk antara pukul delapan malam hingga sepuluh malam, dan isinya hampir selalu menanyakan tiga hal dasar, yaitu jadwal praktik dokter di cabang BSD atau Bintaro, alamat titik parkir terdekat, serta kisaran biaya tindakan awal (misalnya pembersihan karang gigi mulai nilai terukur sebagai angka ilustrasi).',
       },
       {
         type: 'paragraph',
@@ -306,11 +306,11 @@ export const BLOG_POSTS_58_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Memetakan kebutuhan AI agent yang pas dengan anggaran di CHESTAADOTCOM selalu dimulai dari sesi audit gratis selama 30 menit bersama Chesta Azka dan Zeeshan untuk memastikan apakah masalahmu cukup diselesaikan dengan website ringan, otomasi workflow, atau memang membutuhkan AI agent.',
+        text: 'Memetakan kebutuhan AI agent yang pas dengan anggaran di chestaadotcom selalu dimulai dari sesi audit gratis selama 30 menit bersama Chesta Azka dan Zeeshan untuk memastikan apakah masalahmu cukup diselesaikan dengan website ringan, otomasi workflow, atau memang membutuhkan AI agent.',
       },
       {
         type: 'paragraph',
-        text: 'Kami berbasis di BSD, Tangerang Selatan, dan melayani pemilik bisnis di seluruh Tangerang Selatan maupun Jabodetabek. Kolaborasi sehari-hari dilakukan secara praktis lewat WhatsApp dan video call, serta bisa dijadwalkan tatap muka di area Tangerang Selatan sesuai kesepakatan. Dalam sesi audit gratis 30 menit tersebut, kami tidak akan memaksakan penjualan AI agent jika setelah dibedah ternyata bisnismu jauh lebih diuntungkan dengan merapikan halaman website mulai dari Rp1.200.000 terlebih dahulu.',
+        text: 'Kami berbasis di BSD, Tangerang Selatan, dan melayani pemilik bisnis di seluruh Tangerang Selatan maupun Jabodetabek. Kolaborasi sehari-hari dilakukan secara praktis lewat WhatsApp dan video call, serta bisa dijadwalkan tatap muka di area Tangerang Selatan sesuai kesepakatan. Dalam sesi audit gratis 30 menit tersebut, kami tidak akan memaksakan penjualan AI agent jika setelah dibedah ternyata bisnismu jauh lebih diuntungkan dengan merapikan halaman website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) terlebih dahulu.',
       },
       {
         type: 'paragraph',
@@ -323,21 +323,21 @@ export const BLOG_POSTS_58_ID_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Menimbang penggunaan **ai agent untuk bisnis lokal** dengan kepala dingin akan menyelamatkan anggaranmu dari proyek kosmetik yang hanya keren di presentasi namun ditinggalkan staf dalam dua bulan. Langkah pertama yang bisa langsung kamu lakukan hari ini tanpa mengeluarkan biaya sepeser pun adalah membuka lima puluh chat WhatsApp terakhir di ponsel adminmu, lalu menandai berapa banyak calon pembeli yang batal bertransaksi hanya karena pesan mereka di malam hari baru dibalas keesokan siangnya.',
-      'Jika kamu ingin membedah apakah tumpukan chat dan pekerjaan berulang di tempat usahamu lebih cocok ditangani dengan halaman website cepat, otomasi workflow, atau AI agent berbasis SOP, jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM lewat WhatsApp hari ini.',
+      'Jika kamu ingin membedah apakah tumpukan chat dan pekerjaan berulang di tempat usahamu lebih cocok ditangani dengan halaman website cepat, otomasi workflow, atau AI agent berbasis SOP, jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di chestaadotcom lewat WhatsApp hari ini.',
     ],
     serviceLink: {
       slug: 'ai-agent',
       title: 'Layanan AI Agent WhatsApp & Asisten SOP Bisnis',
       description:
         'Bangun AI agent WhatsApp berbasis dokumen SOP resmi dengan aturan serah terima ke admin manusia yang aman dan transparan.',
-      href: '/layanan/ai-agent',
+      href: '/id/jasa/ai-agent',
       label: 'Pelajari Layanan AI Agent',
     },
     faq: [
       {
         question: 'Apakah semua bisnis skala kecil atau menengah wajib memakai AI agent sekarang?',
         answer:
-          'Tidak wajib. Jika jumlah chat WhatsApp yang masuk setiap hari masih sedikit atau kendala utamamu adalah calon pembeli belum memahami rincian layanan dan harga awalmu, memperbaiki halaman website bisnis (mulai Rp1.200.000) jauh lebih mendesak dan hemat biaya dibandingkan langsung memasang AI agent.',
+          'Tidak wajib. Jika jumlah chat WhatsApp yang masuk setiap hari masih sedikit atau kendala utamamu adalah calon pembeli belum memahami rincian layanan dan harga awalmu, memperbaiki halaman website bisnis (sesuai skala bisnis) jauh lebih mendesak dan hemat biaya dibandingkan langsung memasang AI agent.',
       },
       {
         question: 'Bagaimana cara mencegah AI agent mengarang harga atau janji layanan yang salah ke pelanggan?',

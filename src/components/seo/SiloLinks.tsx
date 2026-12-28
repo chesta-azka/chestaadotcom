@@ -9,12 +9,12 @@ interface SiloLinksProps {
 
 export default function SiloLinks({ currentService = 'agency-ai', currentLocation = 'cikarang-dry-port' }: SiloLinksProps) {
   const siloLinks = [
-    { title: 'Konsultan IT & AI Enterprise di Kawasan Industri MM2100', href: '/services/ai-integration' },
-    { title: 'Jasa Pembuatan ERP Kustom di Jababeka Cikarang', href: '/services/infrastruktur-digital-enterprise' },
-    { title: 'Agency AI & Otomatisasi Workflow di KIIC Karawang', href: '/services/karyawan-digital-ai' },
-    { title: 'Headless E-Commerce B2B di EJIP Cikarang', href: '/services/toko-online-otonom' },
-    { title: 'Dominasi SEO & AEO Korporat di GIIC Kota Deltamas', href: '/services/dominasi-pencarian-seo-aeo' },
-    { title: 'Audit Keamanan Siber Pabrik di Suryacipta Karawang', href: '/services/security-audit' },
+    { title: 'Konsultan IT & AI Enterprise di Kawasan Industri MM2100', href: '/id/jasa/ai-agent' },
+    { title: 'Jasa Pembuatan ERP Kustom di Jababeka Cikarang', href: '/id/jasa/software-custom' },
+    { title: 'Agency AI & Otomatisasi Workflow di KIIC Karawang', href: '/id/jasa/otomasi-workflow' },
+    { title: 'Headless E-Commerce B2B di EJIP Cikarang', href: '/id/jasa/pembuatan-website' },
+    { title: 'Dominasi SEO & AEO Korporat di GIIC Kota Deltamas', href: '/id/jasa/pembuatan-website' },
+    { title: 'Audit Keamanan Siber Pabrik di Suryacipta Karawang', href: '/id/jasa/software-custom' },
   ];
 
   return (
@@ -22,7 +22,7 @@ export default function SiloLinks({ currentService = 'agency-ai', currentLocatio
       <div className="space-y-3 mb-8">
         <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-purple-900/60 border border-purple-500/40 text-purple-300 text-xs font-mono uppercase tracking-wider">
           <Globe size={14} className="text-purple-400" />
-          <span>PROGRAMMATIC SEO SILO • CHESTAADOTCOM</span>
+          <span>PROGRAMMATIC SEO SILO • chestaadotcom</span>
         </div>
         <h3 className="text-2xl sm:text-3xl font-display font-extrabold text-white tracking-tight">
           Jaringan Infrastruktur &amp; Solusi Terkait Koridor Industri

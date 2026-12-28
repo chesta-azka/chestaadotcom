@@ -12,7 +12,7 @@ const indexHtmlPath = path.join(rootDir, 'index.html');
 const htmlTemplate = fs.readFileSync(indexHtmlPath, 'utf8');
 
 console.log('='.repeat(78));
-console.log('  CHESTAADOTCOM — LIVE CURL SSR COMPLETENESS & NO-JS READABILITY AUDIT');
+console.log('  chestaadotcom — LIVE CURL SSR COMPLETENESS & NO-JS READABILITY AUDIT');
 console.log('='.repeat(78));
 
 const SERVER_HOST = process.env.SERVER_URL || 'http://localhost:3000';
@@ -89,37 +89,29 @@ function validateJsonLd(html, url) {
   return { valid: true };
 }
 
-// Expected H2 lists matching the exact task specifications
+// Expected H2 lists matching the 9-H2 homepage structure (<= 10 H2 cap enforced by check-cls.ts)
 const EXPECTED_H2_HOME_ID = [
   'Kerjaan berulang yang pelan-pelan menguras energimu',
   'Simulasi Live: Coba kirim pesan ke agent kami',
-  'Chatbot menjawab. Agent menyelesaikan.',
   'Yang kami bangun untuk bisnismu',
   'AI yang bertindak harus punya batas.',
-  'Dibangun dengan tool yang kami kuasai',
   'Cara kerja dengan kepastian tertulis',
   'Contoh proyek yang kami bangun',
   'Harga yang jelas dari awal',
   'Dua engineer yang membangun sistemmu langsung',
-  'Catatan teknis dan artikel terbaru',
   'Pertanyaan yang Sering Diajukan',
-  'Mulai dari audit gratis 30 menit',
 ];
 
 const EXPECTED_H2_HOME_EN = [
   'The repetitive tasks draining your business',
   'Live Interactive Demo: Test an agent yourself',
-  'Chatbots reply. Agents finish the job.',
   'What we build for your business',
   'AI that takes action must have clear boundaries.',
-  'Built with tools we know inside out',
   'How we work without guesswork',
   'Sample projects we have built',
   'Clear pricing from day one',
   'Two engineers who build your system directly',
-  'Technical notes and recent articles',
   'Frequently Asked Questions',
-  'Start with a free 30-minute audit',
 ];
 
 const EXPECTED_H2_AI_AGENT_ID = [

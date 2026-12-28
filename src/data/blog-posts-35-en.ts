@@ -29,7 +29,7 @@ export const BLOG_POSTS_35_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Pick up your phone right now and type a question into an AI assistant or Google just like a customer looking for the exact service you sell around BSD or Bintaro. Many business owners are surprised to find their business name is not mentioned at all, even though they post on social media every single week. How people look for goods and services in the [South Tangerang area](/en/area/tangerang-selatan) and Greater Jakarta has shifted from typing two short words to asking full sentences that demand direct answers. If your business information is locked inside image posters or short videos without a structured page built through a proper [website development service](/en/services/website-development), search engines simply do not have enough written material to recommend your place of business.',
+        text: 'Pick up your phone right now and type a question into an AI assistant or Google just like a customer looking for the exact service you sell around BSD or Bintaro. Many business owners are surprised to find their business name is not mentioned at all, even though they post on social media every single week. How people look for goods and services in the [South Tangerang area](/en/areas/tangerang-selatan) and Greater Jakarta has shifted from typing two short words to asking full sentences that demand direct answers. If your business information is locked inside image posters or short videos without a structured page built through a proper [website development service](/en/services/website-development), search engines simply do not have enough written material to recommend your place of business.',
       },
       {
         type: 'ul',
@@ -37,7 +37,7 @@ export const BLOG_POSTS_35_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Google search and AI assistants need clear written text on a website explaining your services, operating locations, and starting prices, rather than image posters on social media.',
           'Writing an honest question-and-answer section and adding structured data markup helps answer engines match your business with specific customer questions.',
-          'You can start with a clean website from Rp1,200,000 under your own domain name to build an official information source that both machines and humans can read easily.',
+          'You can start with a clean website from a tailored starter scope under your own domain name to build an official information source that both machines and humans can read easily.',
         ],
       },
       {
@@ -117,7 +117,7 @@ export const BLOG_POSTS_35_EN_RAW: RawBlogPostInput[] = [
           [
             'Pricing Details',
             'Leaving prices completely blank and writing "Contact admin for price."',
-            'Giving an honest baseline: "Starting from Rp1,200,000, with final pricing set after reviewing the scope of work."',
+            'Giving an honest baseline: "Starting from a tailored starter scope, with final pricing set after reviewing the scope of work."',
           ],
           [
             'Working Process',
@@ -186,7 +186,7 @@ export const BLOG_POSTS_35_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Answer each question honestly in the very first sentence. If certain conditions cause the price or turnaround time to change, explain those factors openly. At chestaadotcom, we state upfront that website creation starts from Rp1,200,000, while our other services list starting prices on the Pricing page with the final figure locked in after a free 30-minute audit session. That level of clarity saves time for everyone involved.',
+        text: 'Answer each question honestly in the very first sentence. If certain conditions cause the price or turnaround time to change, explain those factors openly. At chestaadotcom, we state upfront that website creation is scoped transparently as Tailored to Business Scale, while our other services list starting prices on the Pricing page with the final figure locked in after a free 30-minute audit session. That level of clarity saves time for everyone involved.',
       },
       {
         type: 'h2',
@@ -229,7 +229,7 @@ export const BLOG_POSTS_35_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'In this hypothetical scenario, whenever families around BSD searched on Google or asked an AI assistant for a dental clinic in BSD that explains starting consultation costs and first-visit procedures for kids, the clinic never came up. Meanwhile, the clinic’s admin spent hours every day typing out the exact same explanations about doctor schedules, baseline consultation fees (for example, Rp250,000 as an illustrative figure), and booking rules.',
+        text: 'In this hypothetical scenario, whenever families around BSD searched on Google or asked an AI assistant for a dental clinic in BSD that explains starting consultation costs and first-visit procedures for kids, the clinic never came up. Meanwhile, the clinic’s admin spent hours every day typing out the exact same explanations about doctor schedules, baseline consultation fees (for example, nilai terukur as an illustrative figure), and booking rules.',
       },
       {
         type: 'paragraph',
@@ -263,7 +263,7 @@ export const BLOG_POSTS_35_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'A reasonable budget to build a clean, fast business webpage that search engines and AI assistants can easily scan starts from Rp1,200,000 for an initial scope focused on core service information and WhatsApp conversion. The final total depends on the number of service pages and the depth of custom features your business actually needs.',
+        text: 'A reasonable budget to build a clean, fast business webpage that search engines and AI assistants can easily scan is scoped transparently as Tailored to Business Scale for an initial scope focused on core service information and WhatsApp conversion. The final total depends on the number of service pages and the depth of custom features your business actually needs.',
       },
       {
         type: 'paragraph',
@@ -315,7 +315,7 @@ export const BLOG_POSTS_35_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much does it cost to build a search-friendly business website at chestaadotcom?',
         answer:
-          'Website development at chestaadotcom starts from Rp1,200,000, with the final price set after a free 30-minute audit session. Payment works on a 50% down payment before work begins and final settlement before handover.',
+          'Website development at chestaadotcom is scoped transparently as Tailored to Business Scale, with the final price set after a free 30-minute audit session. Payment works on a 50% down payment before work begins and final settlement before handover.',
       },
       {
         question: 'Do I have to write blog posts every day for my local business to be found?',

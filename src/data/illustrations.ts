@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * DATA-DRIVEN ILLUSTRATION SYSTEM DATASET — CHESTAADOTCOM
+ * DATA-DRIVEN ILLUSTRATION SYSTEM DATASET — chestaadotcom
  * ============================================================================
  * Single source of truth for all FlowIllustration diagrams across the site.
  * Supports Indonesian (source) and faithful English 1:1 translations.

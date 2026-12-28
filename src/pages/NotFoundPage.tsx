@@ -77,8 +77,8 @@ export default function NotFoundPage() {
     <PageShell>
       <SEO
         title={t(
-          '404 Halaman Tidak Ditemukan — Navigasi Utama | CHESTAADOTCOM',
-          '404 Page Not Found — Main Directory & Audit | CHESTAADOTCOM'
+          '404 Halaman Tidak Ditemukan — Navigasi Utama | chestaadotcom',
+          '404 Page Not Found — Main Directory & Audit | chestaadotcom'
         )}
         description={t(
           'Halaman yang kamu cari tidak ditemukan atau sudah dipindahkan. Kembali ke beranda, layanan, studi kasus, blog, atau jadwalkan audit gratis.',

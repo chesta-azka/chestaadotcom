@@ -92,7 +92,7 @@ export default function SolutionsDirectory() {
                 transition={{ duration: 0.2 }}
               >
                 <Link 
-                  href={`/services/${service.id}`}
+                  href={`/id/jasa/${service.id}`}
                   className="group block p-6 h-full bg-white border border-slate-100 rounded-[32px] hover:border-purple-200 hover:shadow-xl hover:shadow-purple-600/5 transition-all relative overflow-hidden"
                 >
                   <div className="flex flex-col h-full space-y-4">
@@ -119,7 +119,7 @@ export default function SolutionsDirectory() {
             <div className="col-span-full mt-12 text-center">
               <p className="text-slate-400 text-sm mb-6 font-medium">Menampilkan 15 dari {filteredServices.length} solusi tersedia.</p>
               <Link 
-                href="/services"
+                href="/id#layanan"
                 className="inline-flex items-center gap-3 px-8 py-4 bg-slate-900 hover:bg-slate-800 text-white rounded-2xl font-bold text-sm transition-all"
               >
                 Lihat Semua Solusi

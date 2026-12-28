@@ -44,7 +44,7 @@ export const BLOG_POSTS_47_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Educational institutions have two distinct needs: the public front-end website must clearly explain programs, tuition fees, and enrollment steps for parents, while the back-end internal system must stay as simple as possible for teachers and staff.',
           'From our real project experience building an internal system for an Islamic boarding school, the key to daily staff adoption is keeping screen menus simpler and faster than writing in a paper ledger.',
-          'Foundations do not need a massive upfront budget to buy every module at once; start with a public admissions website from Rp1,200,000 or the single most urgent internal tracking module first.',
+          'Foundations do not need a massive upfront budget to buy every module at once; start with a public admissions website from a tailored starter scope or the single most urgent internal tracking module first.',
         ],
       },
       {
@@ -100,7 +100,7 @@ export const BLOG_POSTS_47_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'When our team at CHESTAADOTCOM built an internal system for an Islamic boarding school — alongside our real projects building a temperature, inventory, and defective goods tracking system for a beverage brand and an operational system for a logistics warehouse — we saw firsthand why many school software packages end up abandoned by staff.',
+        text: 'When our team at chestaadotcom built an internal system for an Islamic boarding school — alongside our real projects building a temperature, inventory, and defective goods tracking system for a beverage brand and an operational system for a logistics warehouse — we saw firsthand why many school software packages end up abandoned by staff.',
       },
       {
         type: 'paragraph',
@@ -261,7 +261,7 @@ export const BLOG_POSTS_47_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Foundation boards can build in phases by launching a clear admissions information website starting from Rp1,200,000 first or picking the single most urgent internal administrative module. At CHESTAADOTCOM, when an institution’s initial budget is tight, we adjust the module scope for phase one so core quality and security remain intact.',
+        text: 'Foundation boards can build in phases by launching a clear admissions information website scoped transparently as Tailored to Business Scale first or picking the single most urgent internal administrative module. At chestaadotcom, when an institution’s initial budget is tight, we adjust the module scope for phase one so core quality and security remain intact.',
       },
       {
         type: 'paragraph',
@@ -269,7 +269,7 @@ export const BLOG_POSTS_47_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, website and admissions landing page development starts from Rp1,200,000, while our custom software (internal school/boarding school administrative systems), workflow automation, and AI agent services list transparent "starting from" prices on our Pricing page. Your final price is determined after a free 30-minute audit session with our two equal co-founders: me, Chesta Azka, leading architecture, product, and technology (writing code since 2021), and Zeeshan, leading operations and client success.',
+        text: 'At chestaadotcom, website and admissions landing page development is scoped transparently as Tailored to Business Scale, while our custom software (internal school/boarding school administrative systems), workflow automation, and AI agent services list transparent "starting from" prices on our Pricing page. Your final price is determined after a free 30-minute audit session with our two equal co-founders: me, Chesta Azka, leading architecture, product, and technology (writing code since 2021), and Zeeshan, leading operations and client success.',
       },
       {
         type: 'paragraph',
@@ -284,13 +284,13 @@ export const BLOG_POSTS_47_EN_RAW: RawBlogPostInput[] = [
       'Streamlining seasonal student admissions and organizing internal school administration does not require buying a bloated, expensive software suite all at once; it starts by separating a clear public admissions page from a focused, mobile-friendly internal logging tool.',
       'Today, without spending any money, gather your admissions committee and administrative staff for twenty minutes to list the five questions parents repeat most on WhatsApp and the single paper ledger that causes the most monthly recap errors.',
       'Summarize those findings onto a one-page priority note for your foundation board.',
-      'Once your note is ready, schedule a free 30-minute audit with us at CHESTAADOTCOM to map out a phased admissions website or internal system tailored to your boarding school or academy in South Tangerang and Greater Jakarta.',
+      'Once your note is ready, schedule a free 30-minute audit with us at chestaadotcom to map out a phased admissions website or internal system tailored to your boarding school or academy in South Tangerang and Greater Jakarta.',
     ],
     serviceLink: {
       slug: 'software-custom',
       title: 'Custom Internal Systems & Admissions Websites for Boarding Schools and Academies',
       description:
-        'Build a clear mobile admissions page for parents (starting from Rp1,200,000) and a simple internal administrative system that teachers, dorm supervisors, and office staff actually enjoy using.',
+        'Build a clear mobile admissions page for parents (scoped transparently as Tailored to Business Scale) and a simple internal administrative system that teachers, dorm supervisors, and office staff actually enjoy using.',
       href: '/en/services/custom-software',
       label: 'Explore Custom Software Services',
     },
@@ -303,12 +303,12 @@ export const BLOG_POSTS_47_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'Can our foundation build the public student admissions website first before building the internal administrative system?',
         answer:
-          'Absolutely. Many institutions start with a clean admissions information page starting from Rp1,200,000 ahead of enrollment season, and then add internal tracking modules in phases during the following semester.',
+          'Absolutely. Many institutions start with a clean admissions information page scoped transparently as Tailored to Business Scale ahead of enrollment season, and then add internal tracking modules in phases during the following semester.',
       },
       {
-        question: 'How do pricing and payment terms work at CHESTAADOTCOM for educational institutions?',
+        question: 'How do pricing and payment terms work at chestaadotcom for educational institutions?',
         answer:
-          'Website development starts from Rp1,200,000 and custom software services have "starting from" prices on our Pricing page, with the final price set after a free 30-minute audit. Payment is 50% down before work starts and 50% before handover; if your budget is smaller, we adjust module scope rather than offering upfront discounts.',
+          'Website development is scoped transparently as Tailored to Business Scale and custom software services have "starting from" prices on our Pricing page, with the final price set after a free 30-minute audit. Payment is 50% down before work starts and 50% before handover; if your budget is smaller, we adjust module scope rather than offering upfront discounts.',
       },
       {
         question: 'Who owns the school domain, hosting account, and student database?',
@@ -316,7 +316,7 @@ export const BLOG_POSTS_47_EN_RAW: RawBlogPostInput[] = [
           'All domains, hosting accounts, and student databases are registered under the client’s or foundation’s name and belong 100% to your institution. We never lock institutional records inside vendor-owned accounts.',
       },
       {
-        question: 'Can our foundation board meet the CHESTAADOTCOM team in person in South Tangerang?',
+        question: 'Can our foundation board meet the chestaadotcom team in person in South Tangerang?',
         answer:
           'Yes. We are based in BSD, South Tangerang; day-to-day coordination runs via WhatsApp and video calls, and we can schedule in-person meetings across South Tangerang by agreement.',
       },

@@ -107,7 +107,7 @@ export default function QuizEngine({ title, description, questions, onComplete }
         )}
         
         <div className="mt-6 text-center border-t border-slate-100 pt-6">
-          <Link to="/academy" className="text-sm font-semibold text-purple-700 hover:underline">
+          <Link to="/id/academy" className="text-sm font-semibold text-purple-700 hover:underline">
             Kembali ke Academy Hub &rarr;
           </Link>
         </div>

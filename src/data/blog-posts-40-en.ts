@@ -41,7 +41,7 @@ export const BLOG_POSTS_40_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'At ten in the morning at your distributor office, retail store, or clinic in [BSD](/area/bsd) and South Tangerang, you just opened your laptop to plan next month’s expansion. Before you can type a single paragraph, three new staff members knock on your door or send WhatsApp messages asking about wholesale discount limits, damaged-goods return rules, and out-of-town shipping terms. Deploying our [AI agent service](/en/services/ai-agent) as an internal AI system for business operations lets your team look up SOP rules, verify package pricing tiers, and summarize daily field reports on their own in seconds.',
+        text: 'At ten in the morning at your distributor office, retail store, or clinic in [BSD](/en/areas/bsd-city) and South Tangerang, you just opened your laptop to plan next month’s expansion. Before you can type a single paragraph, three new staff members knock on your door or send WhatsApp messages asking about wholesale discount limits, damaged-goods return rules, and out-of-town shipping terms. Deploying our [AI agent service](/en/services/ai-agents) as an internal AI system for business operations lets your team look up SOP rules, verify package pricing tiers, and summarize daily field reports on their own in seconds.',
       },
       {
         type: 'ul',
@@ -288,7 +288,7 @@ export const BLOG_POSTS_40_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, our commercial structure is transparent for business owners in BSD, South Tangerang, and Greater Jakarta: website development starts from Rp1,200,000, while our AI agent, custom software, and workflow automation services each have clear "starting from" prices listed on our Pricing page. The final investment figure is locked in after a free 30-minute audit session with our two equal co-founders, Chesta Azka (who leads architecture, product, and technology and has been writing code since 2021) and Zeeshan (who leads operations and client success)—conducted online via WhatsApp and video call or in person across South Tangerang by agreement.',
+        text: 'At chestaadotcom, our commercial structure is transparent for business owners in BSD, South Tangerang, and Greater Jakarta: website development is scoped transparently as Tailored to Business Scale, while our AI agent, custom software, and workflow automation services each have clear "starting from" prices listed on our Pricing page. The final investment figure is locked in after a free 30-minute audit session with our two equal co-founders, Chesta Azka (who leads architecture, product, and technology and has been writing code since 2021) and Zeeshan (who leads operations and client success)—conducted online via WhatsApp and video call or in person across South Tangerang by agreement.',
       },
       {
         type: 'paragraph',
@@ -339,7 +339,7 @@ export const BLOG_POSTS_40_EN_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'ai-agent',
       title: 'Business AI Agent Development & Internal SOP Assistant',
-      href: '/en/services/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'Explore AI Agent Service',
       description:
         'Build an internal AI assistant locked securely to your official SOP documents, wholesale pricing rules, and daily report summaries so staff work independently.',

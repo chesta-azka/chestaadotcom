@@ -15,7 +15,7 @@ export function generateServiceSchema(input: ServiceSchemaInput) {
     "provider": {
       "@type": "ProfessionalService",
       "@id": "https://www.chestaa.com/#organization",
-      "name": input.providerName || "CHESTAADOTCOM",
+      "name": input.providerName || "chestaadotcom",
       "url": "https://www.chestaa.com",
       "email": "chestacode@gmail.com",
       "telephone": "+62-821-2544-7232",

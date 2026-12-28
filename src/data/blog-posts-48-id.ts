@@ -36,7 +36,7 @@ export const BLOG_POSTS_48_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Hampir setiap minggu saat berdiskusi dengan pemilik usaha di BSD, Bintaro, atau Alam Sutera, kami mendengar keluhan tentang website lama yang tidak bisa diperbarui karena pembuat sebelumnya menghilang membawa kata sandi domain. Ada pula pemilik bisnis yang sudah membayar lunas di depan, tetapi proyek sistem internalnya mangkrak berbulan-bulan karena batas pekerjaannya tidak pernah ditulis jelas. Sebelum kamu memutuskan memakai [layanan pembuatan website](/layanan/pembuatan-website) atau membangun sistem baru di wilayah [Tangerang Selatan](/area/tangerang-selatan) dan Jabodetabek, pahami aturan praktis memilih partner teknis agar aset bisnismu tidak pernah tersandera.',
+        text: 'Hampir setiap minggu saat berdiskusi dengan pemilik usaha di BSD, Bintaro, atau Alam Sutera, kami mendengar keluhan tentang website lama yang tidak bisa diperbarui karena pembuat sebelumnya menghilang membawa kata sandi domain. Ada pula pemilik bisnis yang sudah membayar lunas di depan, tetapi proyek sistem internalnya mangkrak berbulan-bulan karena batas pekerjaannya tidak pernah ditulis jelas. Sebelum kamu memutuskan memakai [layanan pembuatan website](/id/jasa/pembuatan-website) atau membangun sistem baru di wilayah [Tangerang Selatan](/id/area/tangerang-selatan) dan Jabodetabek, pahami aturan praktis memilih partner teknis agar aset bisnismu tidak pernah tersandera.',
       },
       {
         type: 'ul',
@@ -44,7 +44,7 @@ export const BLOG_POSTS_48_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Pertanyaan pertama saat menyeleksi vendor bukanlah seberapa besar diskon yang bisa diberikan, melainkan siapa yang memegang akun resmi domain, hosting, dan basis data setelah proyek selesai.',
           'Vendor yang langsung mengiyakan semua permintaan fitur tanpa membedah alur kerja di awal justru berbahaya, karena ruang lingkup yang kabur pasti memicu tagihan tambahan atau sengketa di akhir pengerjaan.',
-          'Di CHESTAADOTCOM, kami mengunci ruang lingkup lewat sesi audit gratis 30 menit, menggunakan skema DP 50% dan pelunasan sebelum serah terima, mendaftarkan domain serta hosting atas nama klien sendiri, dan menyesuaikan ruang lingkup fitur (bukan memberi diskon di depan) bila anggaran lebih terbatas.',
+          'Di chestaadotcom, kami mengunci ruang lingkup lewat sesi audit gratis 30 menit, menggunakan skema DP 50% dan pelunasan sebelum serah terima, mendaftarkan domain serta hosting atas nama klien sendiri, dan menyesuaikan ruang lingkup fitur (bukan memberi diskon di depan) bila anggaran lebih terbatas.',
         ],
       },
       {
@@ -66,7 +66,7 @@ export const BLOG_POSTS_48_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Akibatnya, pengerjaan berhenti di tengah jalan sambil menunggu negosiasi biaya tambahan, atau dipaksakan selesai dengan kualitas seadanya. Bahkan setelah halaman tayang, banyak pemilik bisnis mengeluh halamannya tidak menghasilkan prospek sama sekali, sebuah masalah struktural yang kami bedah tuntas di artikel [kenapa website bisnis sepi pembeli dan cara membenahinya](/blog/kenapa-website-bisnis-sepi-pembeli).',
+        text: 'Akibatnya, pengerjaan berhenti di tengah jalan sambil menunggu negosiasi biaya tambahan, atau dipaksakan selesai dengan kualitas seadanya. Bahkan setelah halaman tayang, banyak pemilik bisnis mengeluh halamannya tidak menghasilkan prospek sama sekali, sebuah masalah struktural yang kami bedah tuntas di artikel [kenapa website bisnis sepi pembeli dan cara membenahinya](/id/blog/kenapa-website-bisnis-sepi-pembeli).',
       },
       {
         type: 'h2',
@@ -110,7 +110,7 @@ export const BLOG_POSTS_48_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Selain urusan kepemilikan alamat domain, pemisahan akses akun server dan basis data juga merupakan prinsip dasar keamanan aplikasi sebagaimana ditekankan dalam [dokumentasi resmi OWASP Top 10 mengenai risiko keamanan aplikasi web](https://owasp.org/www-project-top-ten/) (cek dokumentasi resmi untuk angka dan ketentuan terbaru). Di CHESTAADOTCOM, seluruh domain dan hosting didaftarkan atas nama klien sendiri, dan seluruh data bisnis tetap menjadi milik klien 100% sejak hari pertama.',
+        text: 'Selain urusan kepemilikan alamat domain, pemisahan akses akun server dan basis data juga merupakan prinsip dasar keamanan aplikasi sebagaimana ditekankan dalam [dokumentasi resmi OWASP Top 10 mengenai risiko keamanan aplikasi web](https://owasp.org/www-project-top-ten/) (cek dokumentasi resmi untuk angka dan ketentuan terbaru). Di chestaadotcom, seluruh domain dan hosting didaftarkan atas nama klien sendiri, dan seluruh data bisnis tetap menjadi milik klien 100% sejak hari pertama.',
       },
       {
         type: 'h2',
@@ -133,7 +133,7 @@ export const BLOG_POSTS_48_ID_RAW: RawBlogPostInput[] = [
           'Aspek Kerja Sama',
           'Pekerja Lepas Tunggal Tanpa Sistem',
           'Agensi Perantara Berjenjang Besar',
-          'Partner Praktisi Langsung (CHESTAADOTCOM)',
+          'Partner Praktisi Langsung (chestaadotcom)',
         ],
         rows: [
           [
@@ -181,11 +181,11 @@ export const BLOG_POSTS_48_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Melalui sesi audit singkat tersebut, kamu justru sering dihematkan dari pengeluaran puluhan juta rupiah untuk fitur yang belum tentu dipakai oleh timmu. Kami memetakan mana pekerjaan yang cukup diselesaikan dengan satu halaman website cepat, mana yang membutuhkan otomasi workflow, dan mana yang memang harus dibangun menjadi modul software custom.',
+        text: 'Melalui sesi audit singkat tersebut, kamu justru sering dihematkan dari pengeluaran anggaran skala besar untuk fitur yang belum tentu dipakai oleh timmu. Kami memetakan mana pekerjaan yang cukup diselesaikan dengan satu halaman website cepat, mana yang membutuhkan otomasi workflow, dan mana yang memang harus dibangun menjadi modul software custom.',
       },
       {
         type: 'paragraph',
-        text: 'Hasil dari sesi audit 30 menit ini adalah kepastian ruang lingkup: daftar halaman atau modul apa saja yang akan dibangun, data apa yang disiapkan klien, dan berapa angka biaya finalnya. Rincian komponen apa saja yang membentuk harga pembuatan website secara wajar juga dapat kamu pelajari di panduan [rincian biaya pembuatan website bisnis di Tangerang Selatan](/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
+        text: 'Hasil dari sesi audit 30 menit ini adalah kepastian ruang lingkup: daftar halaman atau modul apa saja yang akan dibangun, data apa yang disiapkan klien, dan berapa angka biaya finalnya. Rincian komponen apa saja yang membentuk harga pembuatan website secara wajar juga dapat kamu pelajari di panduan [rincian biaya pembuatan website bisnis di Tangerang Selatan](/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
       },
       {
         type: 'h2',
@@ -206,7 +206,7 @@ export const BLOG_POSTS_48_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kami memegang prinsip komersial yang tegas: tidak ada diskon di depan. Jika anggaran yang kamu siapkan saat ini lebih kecil dari rancangan penuh, kita duduk bersama untuk memilih tiga fitur paling krusial agar dikerjakan lebih dulu dengan kualitas prima, sementara fitur pelengkapnya menyusul di tahap berikutnya setelah bisnis merasakan manfaatnya.',
+        text: 'Di chestaadotcom, kami memegang prinsip komersial yang tegas: tidak ada diskon di depan. Jika anggaran yang kamu siapkan saat ini lebih kecil dari rancangan penuh, kita duduk bersama untuk memilih tiga fitur paling krusial agar dikerjakan lebih dulu dengan kualitas prima, sementara fitur pelengkapnya menyusul di tahap berikutnya setelah bisnis merasakan manfaatnya.',
       },
       {
         type: 'h2',
@@ -219,7 +219,7 @@ export const BLOG_POSTS_48_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kamu berkolaborasi langsung dengan dua co-founder setara yang berbagi tanggung jawab secara spesifik. Chesta Azka menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), memastikan struktur kode, keamanan, dan kecepatan sistem dibangun dengan benar tanpa perantara.',
+        text: 'Di chestaadotcom, kamu berkolaborasi langsung dengan dua co-founder setara yang berbagi tanggung jawab secara spesifik. Chesta Azka menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), memastikan struktur kode, keamanan, dan kecepatan sistem dibangun dengan benar tanpa perantara.',
       },
       {
         type: 'paragraph',
@@ -256,16 +256,16 @@ export const BLOG_POSTS_48_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'bagaimana-langkah-aman-memulai-proyek-website-mulai-rp1200000-atau-sistem-custom-pertama',
-        text: 'Bagaimana langkah aman memulai proyek website mulai Rp1.200.000 atau sistem custom pertama?',
+        id: 'bagaimana-langkah-aman-memulai-proyek-website-mulai-nilai terukur-atau-sistem-custom-pertama',
+        text: 'Bagaimana langkah aman memulai proyek website sesuai skala bisnis atau sistem custom pertama?',
       },
       {
         type: 'paragraph',
-        text: 'Langkah paling aman memulai proyek teknologi pertamamu adalah menguji kerja sama lewat cakupan yang terukur, seperti pembuatan website mulai dari Rp1.200.000 atau satu modul software custom yang paling mendesak. Dengan tahapan DP 50% di awal dan pelunasan 50% sebelum serah terima, risiko finansial dan operasional bisnismu tetap terkendali sejak hari pertama.',
+        text: 'Langkah paling aman memulai proyek teknologi pertamamu adalah menguji kerja sama lewat cakupan yang terukur, seperti pembuatan website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) atau satu modul software custom yang paling mendesak. Dengan tahapan DP 50% di awal dan pelunasan 50% sebelum serah terima, risiko finansial dan operasional bisnismu tetap terkendali sejak hari pertama.',
       },
       {
         type: 'paragraph',
-        text: 'Kamu tidak perlu langsung mengikat kontrak ratusan juta rupiah untuk membuktikan apakah sebuah tim teknis cocok dengan ritme kerja perusahaanmu. Di CHESTAADOTCOM, kami melayani empat layanan utama yang bisa diambil secara bertahap: pembuatan website dan landing page (mulai dari Rp1.200.000), AI agent, software custom, serta otomasi workflow.',
+        text: 'Kamu tidak perlu langsung mengikat kontrak ratusan juta rupiah untuk membuktikan apakah sebuah tim teknis cocok dengan ritme kerja perusahaanmu. Di chestaadotcom, kami melayani empat layanan utama yang bisa diambil secara bertahap: pembuatan website dan landing page (sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis)), AI agent, software custom, serta otomasi workflow.',
       },
       {
         type: 'paragraph',
@@ -280,14 +280,14 @@ export const BLOG_POSTS_48_ID_RAW: RawBlogPostInput[] = [
       'Memilih partner pembuatan website, AI agent, atau software custom yang tepat di Tangerang Selatan dan Jabodetabek berawal dari keberanian menanyakan kepemilikan aset dan kejelasan ruang lingkup sebelum uang muka ditransfer.',
       'Hari ini juga, tanpa mengeluarkan biaya apa pun, periksa kembali siapa yang saat ini memegang kata sandi akun pendaftaran domain bisnismu (jika kamu sudah punya website), atau tulis tiga masalah operasional yang paling ingin kamu selesaikan lewat website maupun sistem baru.',
       'Susun catatan singkat tersebut beserta perkiraan anggaran tahap pertama yang nyaman bagi arus kas usahamu.',
-      'Setelah catatanmu siap, jadwalkan sesi audit 30 menit gratis bersama kami di CHESTAADOTCOM untuk menyusun ruang lingkup kerja yang jujur, terukur, dan 100% mengamankan kepemilikan data bisnismu.',
+      'Setelah catatanmu siap, jadwalkan sesi audit 30 menit gratis bersama kami di chestaadotcom untuk menyusun ruang lingkup kerja yang jujur, terukur, dan 100% mengamankan kepemilikan data bisnismu.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Jasa Pembuatan Website & Sistem Bisnis dengan Kepemilikan Penuh Klien',
       description:
-        'Bangun website bisnis mulai dari Rp1.200.000 atau sistem custom dengan ruang lingkup transparan, skema DP 50%, serta kepemilikan domain dan data 100% atas nama bisnismu sendiri.',
-      href: '/layanan/pembuatan-website',
+        'Bangun website bisnis sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) atau sistem custom dengan ruang lingkup transparan, skema DP 50%, serta kepemilikan domain dan data 100% atas nama bisnismu sendiri.',
+      href: '/id/jasa/pembuatan-website',
       label: 'Pelajari Layanan Pembuatan Website',
     },
     faq: [
@@ -297,17 +297,17 @@ export const BLOG_POSTS_48_ID_RAW: RawBlogPostInput[] = [
           'Saat sesi audit gratis 30 menit, kami bisa membantu memeriksa status pendaftaran domainmu dan memandu langkah-langkah komunikasi yang tepat untuk meminta kode transfer (EPP code) atau pemindahan akses ke akun email resmi bisnismu.',
       },
       {
-        question: 'Apakah sesi audit 30 menit di CHESTAADOTCOM benar-benar gratis dan tanpa ikatan wajib beli?',
+        question: 'Apakah sesi audit 30 menit di chestaadotcom benar-benar gratis dan tanpa ikatan wajib beli?',
         answer:
           'Ya, sesi audit 30 menit tersebut sepenuhnya gratis. Tujuannya adalah membedah kebutuhan bisnismu, menyepakati ruang lingkup fitur yang masuk akal, dan memberikan angka biaya final yang jelas sebelum kamu memutuskan untuk memulai.',
       },
       {
-        question: 'Mengapa CHESTAADOTCOM tidak memberikan diskon harga di depan jika anggaran kami sedang terbatas?',
+        question: 'Mengapa chestaadotcom tidak memberikan diskon harga di depan jika anggaran kami sedang terbatas?',
         answer:
           'Karena memotong harga tanpa mengurangi beban pekerjaan hanya akan mengorbankan kualitas kode, kecepatan halaman, dan pengujian keamanan. Jika anggaranmu lebih kecil, kami menyesuaikan ruang lingkup fitur pada tahap pertama agar fondasi utamanya tetap berkualitas tinggi.',
       },
       {
-        question: 'Bagaimana tahapan pembayaran proyek di CHESTAADOTCOM?',
+        question: 'Bagaimana tahapan pembayaran proyek di chestaadotcom?',
         answer:
           'Kami menerapkan skema pembayaran dua tahap yang adil: DP 50% dibayarkan sebelum pengerjaan dimulai setelah ruang lingkup disepakati, dan pelunasan 50% dibayarkan sebelum serah terima penuh (handover) dilakukan.',
       },

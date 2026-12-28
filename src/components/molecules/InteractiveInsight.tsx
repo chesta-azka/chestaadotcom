@@ -84,20 +84,19 @@ export default function InteractiveInsight({ title: propTitle, options: propOpti
       setVoted(true);
       localStorage.setItem(`voted-${pollId}`, 'true');
 
-      toast.success('Mantap! Suara lo udah masuk 🗳️', {
-        icon: '🔥',
+      toast.success('Terima kasih, suara Anda telah tercatat.', {
         style: { borderRadius: '12px', background: '#1e293b', color: '#fff' }
       });
     } catch (error) {
       console.error('Error voting:', error);
-      toast.error('Duh, gagal ngevote nih. Coba lagi entar ya! 😅');
+      toast.error('Gagal mencatat suara. Silakan coba beberapa saat lagi.');
     }
   };
 
   if (loading) {
     return (
       <div className="my-12 p-10 rounded-3xl bg-slate-900 border border-slate-800 animate-pulse flex items-center justify-center">
-        <p className="text-slate-500 font-mono text-xs uppercase tracking-widest">Lagi loading insight gokil... 🚀</p>
+        <p className="text-slate-500 font-mono text-xs uppercase tracking-widest">Memuat ringkasan data jajak pendapat...</p>
       </div>
     );
   }
@@ -118,7 +117,7 @@ export default function InteractiveInsight({ title: propTitle, options: propOpti
         </div>
 
         <p className="text-slate-400 text-sm mb-8 font-sans">
-          Gimana pendapat lo soal tren ini? Spill opini lo sekarang dan liat apa kata dunia engineering 🌍
+          Bagaimana pandangan Anda mengenai tren ini? Bagikan pilihan Anda dan lihat hasil dari responden lainnya.
         </p>
 
         <div className="space-y-4">
@@ -181,7 +180,7 @@ export default function InteractiveInsight({ title: propTitle, options: propOpti
           >
             <div className="flex items-center gap-2 text-slate-500 text-xs font-medium">
               <Zap size={14} className="text-yellow-500" />
-              <span>{totalVotes} total votes so far. Gaskeun! 🚀</span>
+              <span>{totalVotes} total suara terkumpul.</span>
             </div>
             <div className="flex items-center gap-1 text-purple-400 text-xs font-bold uppercase tracking-widest">
               <BarChart3 size={14} />

@@ -8,7 +8,7 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'seo-lokal-dan-geo',
     title: 'Google Maps Ramai tapi Sepi Chat? Hubungkan ke Website',
-    seoTitle: 'Menghubungkan Google Maps ke Website Bisnis | CHESTAADOTCOM',
+    seoTitle: 'Menghubungkan Google Maps ke Website Bisnis | chestaadotcom',
     primaryKeyword: 'menghubungkan google maps dengan website bisnis',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
@@ -17,7 +17,7 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Google Maps sangat efektif untuk menunjukkan titik lokasi dan ulasan pelanggan, tetapi ruang untuk menjelaskan rincian layanan, syarat pengerjaan, serta patokan harga awal sangat terbatas jika tidak ditautkan ke website resmi.',
       'Mesin pencari Google dan asisten AI memverifikasi keabsahan profil Google Business Profile bisnismu dengan mencocokkannya terhadap teks HTML dan data terstruktur (Schema LocalBusiness) di website milikmu sendiri.',
-      'Di CHESTAADOTCOM, kamu tidak perlu menunggu anggaran puluhan juta; satu halaman website ringan mulai dari Rp1.200.000 atas nama domainmu sendiri sudah cukup mengubah pencari peta menjadi chat WhatsApp yang siap bertransaksi.',
+      'Di chestaadotcom, kamu tidak perlu menunggu anggaran anggaran besar; satu halaman website ringan sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) atas nama domainmu sendiri sudah cukup mengubah pencari peta menjadi chat WhatsApp yang siap bertransaksi.',
     ],
     sources: [
       {
@@ -76,7 +76,7 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Seorang pemilik usaha baru saja membuka laporan bulanan Google Business Profile dan melihat ratusan orang mengetuk titik lokasi usahanya bulan ini, tetapi pesan WhatsApp yang benar-benar masuk ke admin hanya bisa dihitung jari. Titik peta tanpa halaman website pendukung ibarat toko dengan papan nama besar di pinggir jalan raya, namun pintunya tertutup rapat tanpa mencantumkan daftar layanan maupun kisaran harga. Memahami cara **menghubungkan google maps dengan website bisnis** melalui [layanan pembuatan website](/layanan/pembuatan-website) membantu pemilik usaha di kawasan seperti [Jurang Mangu](/area/jurang-mangu), Bintaro, BSD, Pamulang, Alam Sutera, dan Lebak Bulus mengubah pencari lokasi menjadi pelanggan yang siap menghubungi WhatsApp.',
+        text: 'Seorang pemilik usaha baru saja membuka laporan bulanan Google Business Profile dan melihat ratusan orang mengetuk titik lokasi usahanya bulan ini, tetapi pesan WhatsApp yang benar-benar masuk ke admin hanya bisa dihitung jari. Titik peta tanpa halaman website pendukung ibarat toko dengan papan nama besar di pinggir jalan raya, namun pintunya tertutup rapat tanpa mencantumkan daftar layanan maupun kisaran harga. Memahami cara **menghubungkan google maps dengan website bisnis** melalui [layanan pembuatan website](/id/jasa/pembuatan-website) membantu pemilik usaha di kawasan seperti [Jurang Mangu](/id/area/jurang-mangu), Bintaro, BSD, Pamulang, Alam Sutera, dan Lebak Bulus mengubah pencari lokasi menjadi pelanggan yang siap menghubungi WhatsApp.',
       },
       {
         type: 'ul',
@@ -84,7 +84,7 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Google Maps sangat efektif untuk menunjukkan titik lokasi dan ulasan pelanggan, tetapi ruang untuk menjelaskan rincian layanan, syarat pengerjaan, serta patokan harga awal sangat terbatas jika tidak ditautkan ke website resmi.',
           'Mesin pencari Google dan asisten AI memverifikasi keabsahan profil Google Business Profile bisnismu dengan mencocokkannya terhadap teks HTML dan data terstruktur (Schema LocalBusiness) di website milikmu sendiri.',
-          'Di CHESTAADOTCOM, kamu tidak perlu menunggu anggaran puluhan juta; satu halaman website ringan mulai dari Rp1.200.000 atas nama domainmu sendiri sudah cukup mengubah pencari peta menjadi chat WhatsApp yang siap bertransaksi.',
+          'Di chestaadotcom, kamu tidak perlu menunggu anggaran anggaran besar; satu halaman website ringan sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) atas nama domainmu sendiri sudah cukup mengubah pencari peta menjadi chat WhatsApp yang siap bertransaksi.',
         ],
       },
       {
@@ -221,7 +221,7 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Apabila halaman webmu dipenuhi animasi berat yang butuh waktu lebih dari lima detik untuk menampilkan teks utama, pengunjung akan langsung menutupnya. Masalah ini serupa dengan yang kami bedah pada artikel [kenapa landing page iklan lambat di browser Instagram](/blog/kenapa-landing-page-iklan-lambat-di-hp), sehingga website pendamping Google Maps wajib memenuhi standar kecepatan muat dan kelancaran interaksi pada dokumentasi resmi [web.dev Core Web Vitals](https://web.dev/articles/vitals).',
+        text: 'Apabila halaman webmu dipenuhi animasi berat yang butuh waktu lebih dari lima detik untuk menampilkan teks utama, pengunjung akan langsung menutupnya. Masalah ini serupa dengan yang kami bedah pada artikel [kenapa landing page iklan lambat di browser Instagram](/id/blog/kenapa-landing-page-iklan-lambat-di-hp), sehingga website pendamping Google Maps wajib memenuhi standar kecepatan muat dan kelancaran interaksi pada dokumentasi resmi [web.dev Core Web Vitals](https://web.dev/articles/vitals).',
       },
       {
         type: 'callout',
@@ -252,7 +252,7 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika harga layananmu bergantung pada ukuran atau pilihan spesifikasi pelanggan, kamu bahkan bisa menerapkan panduan pada artikel [cara bikin form estimasi harga di web agar chat WA serius](/blog/form-estimasi-harga-di-website-bisnis). Dengan begitu, pengunjung dari Google Maps dapat menghitung kisaran anggaran mereka sendiri di layar HP lalu menekan tombol WhatsApp yang sudah membawa ringkasan pilihan mereka ke admin.',
+        text: 'Jika harga layananmu bergantung pada ukuran atau pilihan spesifikasi pelanggan, kamu bahkan bisa menerapkan panduan pada artikel [cara bikin form estimasi harga di web agar chat WA serius](/id/blog/form-estimasi-harga-di-website-bisnis). Dengan begitu, pengunjung dari Google Maps dapat menghitung kisaran anggaran mereka sendiri di layar HP lalu menekan tombol WhatsApp yang sudah membawa ringkasan pilihan mereka ke admin.',
       },
       {
         type: 'h2',
@@ -265,7 +265,7 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario:** Bayangkan sebuah bengkel spesialis kaki-kaki dan perawatan berkala mobil di area Jurang Mangu dan Bintaro, Tangerang Selatan yang sudah memiliki banyak ulasan bagus di Google Maps. Setiap minggu profil petanya dilihat ratusan pengendara, tetapi hanya sedikit yang menghubungi WhatsApp karena di profil peta tidak tertulis jenis mobil apa saja yang ditangani, apakah harus antre atau bisa booking jam, serta kisaran biaya pengecekan awal (misalnya Rp150.000 sebagai angka ilustrasi). Setelah pemilik bengkel menghubungkan tombol "Situs Web" di Google Maps ke satu halaman website ringan yang merinci daftar layanan, patokan harga awal, FAQ, dan tombol WhatsApp khusus booking jadwal, pencari dari peta langsung datang dengan niat servis yang jelas.',
+        text: '**Contoh skenario:** Bayangkan sebuah bengkel spesialis kaki-kaki dan perawatan berkala mobil di area Jurang Mangu dan Bintaro, Tangerang Selatan yang sudah memiliki banyak ulasan bagus di Google Maps. Setiap minggu profil petanya dilihat ratusan pengendara, tetapi hanya sedikit yang menghubungi WhatsApp karena di profil peta tidak tertulis jenis mobil apa saja yang ditangani, apakah harus antre atau bisa booking jam, serta kisaran biaya pengecekan awal (misalnya nilai terukur sebagai angka ilustrasi). Setelah pemilik bengkel menghubungkan tombol "Situs Web" di Google Maps ke satu halaman website ringan yang merinci daftar layanan, patokan harga awal, FAQ, dan tombol WhatsApp khusus booking jadwal, pencari dari peta langsung datang dengan niat servis yang jelas.',
       },
       {
         type: 'paragraph',
@@ -273,7 +273,7 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Kejelasan alur informasi dari titik kontak pertama ini sejalan dengan pengalaman nyata kami di CHESTAADOTCOM ketika merancang berbagai sistem operasional lapangan (nama klien dirahasiakan sesuai kesepakatan): mulai dari sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, hingga sistem operasional untuk sebuah gudang logistik. Dalam setiap proyek nyata tersebut, merapikan pintu masuk informasi di layar ponsel selalu memangkas kebingungan operasional di tahap berikutnya.',
+        text: 'Kejelasan alur informasi dari titik kontak pertama ini sejalan dengan pengalaman nyata kami di chestaadotcom ketika merancang berbagai sistem operasional lapangan (nama klien dirahasiakan sesuai kesepakatan): mulai dari sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, hingga sistem operasional untuk sebuah gudang logistik. Dalam setiap proyek nyata tersebut, merapikan pintu masuk informasi di layar ponsel selalu memangkas kebingungan operasional di tahap berikutnya.',
       },
       {
         type: 'h2',
@@ -290,7 +290,7 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Periksa profil Google Business Profile bisnismu dan pastikan nama usaha, alamat, serta nomor WhatsApp sudah seragam tanpa singkatan yang membingungkan.',
           'Cek apakah tombol "Situs Web" di profil peta sudah terisi atau masih kosong.',
-          'Siapkan satu halaman website ringan (mulai Rp1.200.000) yang memuat rincian layanan, area cakupan di Tangerang Selatan dan Jabodetabek, serta lima FAQ paling sering ditanyakan.',
+          'Siapkan satu halaman website ringan (sesuai skala bisnis) yang memuat rincian layanan, area cakupan di Tangerang Selatan dan Jabodetabek, serta lima FAQ paling sering ditanyakan.',
           'Pastikan penanda data terstruktur LocalBusiness di kode halaman web sesuai dengan data di profil petamu.',
           'Uji buka tautan website langsung dari aplikasi Google Maps di ponsel menggunakan jaringan seluler biasa.',
           'Pastikan akun pengelolaan Google Business Profile, domain, dan hosting semuanya berada di bawah email resmi milik pemilik bisnis sendiri.',
@@ -307,15 +307,15 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, pembuatan website pendamping Google Maps dimulai dari Rp1.200.000, sedangkan penambahan fitur seperti AI agent WhatsApp, software custom, atau otomasi workflow memiliki harga mulai dari di halaman Harga dengan biaya final yang ditetapkan secara transparan setelah sesi audit gratis 30 menit.',
+        text: 'Di chestaadotcom, pembuatan website pendamping Google Maps disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan penambahan fitur seperti AI agent WhatsApp, software custom, atau otomasi workflow memiliki harga mulai dari di halaman Harga dengan biaya final yang ditetapkan secara transparan setelah sesi audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kamu berdiskusi dan bekerja langsung bersama dua co-founder yang setara: Chesta Azka yang menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta saya, Zeeshan, yang menangani operasional dan client success. Kami berbasis di BSD, Tangerang Selatan, dan melayani bisnis di seluruh Tangerang Selatan serta Jabodetabek lewat WhatsApp, video call, maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Di chestaadotcom, kamu berdiskusi dan bekerja langsung bersama dua co-founder yang setara: Chesta Azka yang menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta saya, Zeeshan, yang menangani operasional dan client success. Kami berbasis di BSD, Tangerang Selatan, dan melayani bisnis di seluruh Tangerang Selatan serta Jabodetabek lewat WhatsApp, video call, maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
-        text: 'Jika bisnismu saat ini sudah punya titik Google Maps yang aktif tetapi belum memiliki halaman web resmi, paket pembuatan website mulai dari Rp1.200.000 sudah dirancang cepat di ponsel, memuat struktur informasi layanan yang rapi, penanda LocalBusiness, serta tombol terusan ke WhatsApp. Apabila ke depannya kamu ingin menyambungkan halaman tersebut dengan asisten penjawab otomatis atau sistem jadwal internal, kami menetapkan harga finalnya setelah sesi audit gratis 30 menit.',
+        text: 'Jika bisnismu saat ini sudah punya titik Google Maps yang aktif tetapi belum memiliki halaman web resmi, paket pembuatan website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) sudah dirancang cepat di ponsel, memuat struktur informasi layanan yang rapi, penanda LocalBusiness, serta tombol terusan ke WhatsApp. Apabila ke depannya kamu ingin menyambungkan halaman tersebut dengan asisten penjawab otomatis atau sistem jadwal internal, kami menetapkan harga finalnya setelah sesi audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
@@ -324,7 +324,7 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Memiliki puluhan atau ratusan ulasan bagus di Google Maps adalah modal kepercayaan yang sangat berharga, tetapi modal tersebut tidak akan berubah menjadi omzet maksimal apabila pencari lokal tidak menemukan halaman website resmi saat mengetuk profilmu. Dengan menghubungkan Google Business Profile ke website ringan yang menyajikan rincian layanan, patokan harga mulai dari, data terstruktur LocalBusiness, dan tombol WhatsApp yang jelas, kamu menjembatani rasa penasaran pencari peta langsung menjadi percakapan transaksi.',
-      'Jika kamu ingin memaksimalkan titik Google Maps untuk usaha klinik, bengkel, kuliner, kos-kosan, atau jasa profesional di Jurang Mangu, Bintaro, BSD, Pamulang, Tangerang Selatan, dan Jabodetabek, jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM hari ini.',
+      'Jika kamu ingin memaksimalkan titik Google Maps untuk usaha klinik, bengkel, kuliner, kos-kosan, atau jasa profesional di Jurang Mangu, Bintaro, BSD, Pamulang, Tangerang Selatan, dan Jabodetabek, jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di chestaadotcom hari ini.',
     ],
     faq: [
       {
@@ -345,7 +345,7 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya membuat website pendamping Google Maps di chestaadotcom?',
         answer:
-          'Pembuatan website bisnis di CHESTAADOTCOM dimulai dari Rp1.200.000, sedangkan penambahan layanan otomasi workflow, software custom, atau AI agent memiliki harga mulai dari di halaman Harga dengan biaya final yang dikunci setelah sesi audit gratis 30 menit. Pembayaran menggunakan skema DP 50% di awal dan pelunasan 50% sebelum handover.',
+          'Pembuatan website bisnis di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan penambahan layanan otomasi workflow, software custom, atau AI agent memiliki harga mulai dari di halaman Harga dengan biaya final yang dikunci setelah sesi audit gratis 30 menit. Pembayaran menggunakan skema DP 50% di awal dan pelunasan 50% sebelum handover.',
       },
       {
         question: 'Siapa yang memegang akses domain dan hosting jika website dibuatkan oleh chestaadotcom?',
@@ -357,9 +357,9 @@ export const BLOG_POSTS_53_ID_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Layanan Pembuatan Website Pendamping Google Maps',
       description:
-        'Bangun halaman website resmi mulai Rp1.200.000 dengan struktur LocalBusiness dan alur konversi WhatsApp agar pengunjung dari Google Maps langsung yakin menghubungi bisnismu.',
+        'Bangun halaman website resmi sesuai skala bisnis dengan struktur LocalBusiness dan alur konversi WhatsApp agar pengunjung dari Google Maps langsung yakin menghubungi bisnismu.',
       label: 'Pelajari Layanan Pembuatan Website Bisnis',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
     },
     relatedSlugs: [
       'form-estimasi-harga-di-website-bisnis',

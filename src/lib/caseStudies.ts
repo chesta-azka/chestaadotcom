@@ -18,7 +18,7 @@ export const caseStudyDB: CaseStudy[] = [
     client: 'PT Nusanta Graha Megatama (Fictional Showcase)', 
     impact: '4x User Engagement', 
     desc: 'Transformasi digital high-ticket website untuk perusahaan konstruksi. Menghilangkan kesan "asal ada", beralih ke identitas visual korporat elit yang memenangkan tender miliaran.', 
-    roi: '3 leads korporat kelas atas langsung masuk dalam minggu pertama peluncuran; kontrak gudang logistik senilai Rp 45 miliar dimenangkan.', 
+    roi: '3 leads korporat kelas atas langsung masuk dalam minggu pertama peluncuran; kontrak pengelolaan gudang logistik skala korporasi berhasil dimenangkan.', 
     image: 'https://images.unsplash.com/photo-1541888946425-d0fbb18f15d2?q=80&w=1200&auto=format&fit=crop' 
   },
   { id: 1, slug: 'nexus-bank', title: 'Fintech Scaling', client: 'Nexus Bank', impact: '+340% Conversions', desc: 'Rewriting a fragile legacy SPA into a robust Next.js App Router architecture, eliminating hydration errors and drastically improving SEO.', roi: 'Saved $2.4M in annual server operational costs by transitioning to Edge caching.', image: 'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&q=80&w=1200' },

@@ -94,6 +94,19 @@ export default function OptimizedImage({
   const srcSet = props.srcSet || generateSrcSet(src);
   const placeholderSrc = blurSrc || getOptimizedSrc(src, 40, 10); // Very low quality for blur
 
+  const resolvedWidth =
+    typeof width === 'number'
+      ? width
+      : typeof width === 'string' && /^\d+$/.test(width.trim())
+        ? Number(width.trim())
+        : 1200;
+  const resolvedHeight =
+    typeof height === 'number'
+      ? height
+      : typeof height === 'string' && /^\d+$/.test(height.trim())
+        ? Number(height.trim())
+        : Math.round((resolvedWidth * 9) / 16);
+
   const containerStyle: React.CSSProperties = {
     position: 'relative',
     overflow: 'hidden',
@@ -113,6 +126,9 @@ export default function OptimizedImage({
         src={placeholderSrc}
         alt=""
         aria-hidden="true"
+        width={resolvedWidth}
+        height={resolvedHeight}
+        decoding="async"
         className={`absolute inset-0 w-full h-full object-${objectFit} blur-2xl scale-110 transition-opacity duration-700 ease-in-out ${isLoaded ? 'opacity-0' : 'opacity-60'}`}
         referrerPolicy="no-referrer"
       />
@@ -125,6 +141,8 @@ export default function OptimizedImage({
           srcSet={srcSet}
           sizes={props.sizes || '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw'}
           alt={alt}
+          width={resolvedWidth}
+          height={resolvedHeight}
           onLoad={() => setIsLoaded(true)}
           loading={priority ? 'eager' : 'lazy'}
           decoding={priority ? 'sync' : 'async'}
@@ -139,7 +157,10 @@ export default function OptimizedImage({
           {...props}
           src={src}
           alt={alt}
+          width={resolvedWidth}
+          height={resolvedHeight}
           loading="lazy"
+          decoding="async"
           referrerPolicy="no-referrer"
           className={`absolute inset-0 w-full h-full object-${objectFit} ${className}`}
         />

@@ -355,7 +355,7 @@ function sha256Short(content: string): string {
 
 async function main() {
   console.log('======================================================================');
-  console.log(' CHESTAADOTCOM — BLOG COVER & OPENGRAPH UNIQUENESS GATE (covers:check)');
+  console.log(' chestaadotcom — BLOG COVER & OPENGRAPH UNIQUENESS GATE (covers:check)');
   console.log('======================================================================\n');
 
   // Ensure all covers and OG PNGs are generated and fresh
@@ -682,7 +682,7 @@ async function main() {
 
   // 7. Write Markdown report to docs/cover-audit-report.md
   const reportLines: string[] = [
-    '# Blog Cover & OpenGraph Uniqueness Audit Report — CHESTAADOTCOM',
+    '# Blog Cover & OpenGraph Uniqueness Audit Report — chestaadotcom',
     '',
     'Laporan ini mendokumentasikan akar masalah duplikasi gambar sampul (*cover image*) sebelumnya serta memverifikasi bahwa seluruh 35 pasang artikel blog dwibahasa (70 halaman total: 35 Bahasa Indonesia + 35 Bahasa Inggris) kini memiliki sampul SVG `1600×900` (`16:9`) dan kartu OpenGraph `1200×630` yang 100% unik.',
     '',

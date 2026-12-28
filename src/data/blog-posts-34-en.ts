@@ -35,7 +35,7 @@ export const BLOG_POSTS_34_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Prospective customers looking for a home renovation contractor in [Bintaro](/en/area/bintaro), an aesthetic clinic in BSD, or a specialist auto workshop in Alam Sutera rarely open dozens of social media profiles one by one. When they type a detailed question into Google search or ask an AI assistant like ChatGPT for a recommendation, the businesses cited are almost always competitors with clear written service pages rather than accounts that only upload image posters. Building a clean text foundation through a structured [website development service](/en/services/website-development) that search engines can easily scan will help your business capture local buyers who are ready to transact.',
+        text: 'Prospective customers looking for a home renovation contractor in [Bintaro](/en/areas/bintaro), an aesthetic clinic in BSD, or a specialist auto workshop in Alam Sutera rarely open dozens of social media profiles one by one. When they type a detailed question into Google search or ask an AI assistant like ChatGPT for a recommendation, the businesses cited are almost always competitors with clear written service pages rather than accounts that only upload image posters. Building a clean text foundation through a structured [website development service](/en/services/website-development) that search engines can easily scan will help your business capture local buyers who are ready to transact.',
       },
       {
         type: 'ul',
@@ -43,7 +43,7 @@ export const BLOG_POSTS_34_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Prospective customers now search using long sentences that demand clear answers on location, weekend hours, and starting costs—facts that search engines and AI assistants can only extract from HTML text on an official website.',
           'Stuffing lists of subdistrict or neighborhood names into the bottom of a website without real operational explanations is treated as spam by search engines and hurts visitor trust.',
-          'A fast mobile website starting from Rp1,200,000 that states honest starting prices, includes a factual FAQ section, and embeds LocalBusiness and FAQPage Schema markup is far more effective at generating qualified customer chats than an expensive site overloaded with heavy animations.',
+          'A fast mobile website scoped transparently as Tailored to Business Scale that states honest starting prices, includes a factual FAQ section, and embeds LocalBusiness and FAQPage Schema markup is far more effective at generating qualified customer chats than an expensive site overloaded with heavy animations.',
         ],
       },
       {
@@ -144,7 +144,7 @@ export const BLOG_POSTS_34_EN_RAW: RawBlogPostInput[] = [
           [
             'Starting Price Baseline',
             'Hiding all cost figures and writing only "Contact our admin for a price quote."',
-            'Publishing an honest baseline: "Website development starting from Rp1,200,000; final price determined after a free 30-minute scope audit."',
+            'Publishing an honest baseline: "Website development scoped transparently as Tailored to Business Scale; final price determined after a free 30-minute scope audit."',
           ],
           [
             'Booking & Survey Workflow',
@@ -229,7 +229,7 @@ export const BLOG_POSTS_34_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'In this hypothetical scenario, the studio owners restructured their website into a clear text-based service page complete with explicit coverage details spanning Bintaro, Jurang Mangu, and Lebak Bulus. They documented the real operational conditions they handle in the field—such as coordinating contractor working hours with residential cluster regulations in Bintaro, Saturday on-site room measurement schedules, honest starting cost ranges (for example, starting from Rp3,500,000 per linear meter of custom cabinetry as an illustrative figure), and a direct FAQ section explaining site-survey steps and workmanship warranties. Once those facts were published in clean HTML text, prospective clients searching via Google or AI assistants could immediately evaluate service fit and budget alignment before messaging the admin on WhatsApp.',
+        text: 'In this hypothetical scenario, the studio owners restructured their website into a clear text-based service page complete with explicit coverage details spanning Bintaro, Jurang Mangu, and Lebak Bulus. They documented the real operational conditions they handle in the field—such as coordinating contractor working hours with residential cluster regulations in Bintaro, Saturday on-site room measurement schedules, honest starting cost ranges (for example, starting from nilai terukur per linear meter of custom cabinetry as an illustrative figure), and a direct FAQ section explaining site-survey steps and workmanship warranties. Once those facts were published in clean HTML text, prospective clients searching via Google or AI assistants could immediately evaluate service fit and budget alignment before messaging the admin on WhatsApp.',
       },
       {
         type: 'h2',
@@ -259,7 +259,7 @@ export const BLOG_POSTS_34_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Starting a search-friendly business website on a measured budget is done by focusing on a single fast mobile service page with clean HTML structure, transparent starting prices, and a clear FAQ section. At chestaadotcom, website development starts from Rp1,200,000 with the domain and hosting registered under your own name.',
+        text: 'Starting a search-friendly business website on a measured budget is done by focusing on a single fast mobile service page with clean HTML structure, transparent starting prices, and a clear FAQ section. At chestaadotcom, website development is scoped transparently as Tailored to Business Scale with the domain and hosting registered under your own name.',
       },
       {
         type: 'paragraph',
@@ -293,7 +293,7 @@ export const BLOG_POSTS_34_EN_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Business Website & Landing Page Development Service',
       description:
-        'Build a fast mobile local business website starting from Rp1,200,000 with clean HTML text, LocalBusiness Schema markup, and 100% client-owned domain and hosting.',
+        'Build a fast mobile local business website scoped transparently as Tailored to Business Scale with clean HTML text, LocalBusiness Schema markup, and 100% client-owned domain and hosting.',
       href: '/en/services/website-development',
       label: 'Explore Website Development Service',
     },
@@ -316,7 +316,7 @@ export const BLOG_POSTS_34_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much does it cost to build a local-search-ready business website at chestaadotcom?',
         answer:
-          'Website development at chestaadotcom starts from Rp1,200,000, with the final price determined after a free 30-minute audit session based on the page scope required. Payment works on a 50% down payment before work begins and 50% settlement before handover, with no upfront discounts—if your budget is smaller, we adjust the feature scope instead.',
+          'Website development at chestaadotcom is scoped transparently as Tailored to Business Scale, with the final price determined after a free 30-minute audit session based on the page scope required. Payment works on a 50% down payment before work begins and 50% settlement before handover, with no upfront discounts—if your budget is smaller, we adjust the feature scope instead.',
       },
       {
         question: 'Who holds ownership of the domain, hosting, and data if chestaadotcom builds my website?',

@@ -39,6 +39,10 @@ export default function ProjectQuickViewModal({ project, isOpen, onClose }: Proj
                 <img 
                   src={project.imageUrl} 
                   alt={project.title} 
+                  width={800}
+                  height={450}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-white via-white/20 to-transparent" />

@@ -8,7 +8,7 @@ export const BLOG_POSTS_51_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'otomasi-dan-software',
     title: 'Sistem Tagihan dan Pengingat Sewa Kos Otomatis via WA',
-    seoTitle: 'Sistem Tagihan & Pengingat Sewa Kos Otomatis | CHESTAADOTCOM',
+    seoTitle: 'Sistem Tagihan & Pengingat Sewa Kos Otomatis | chestaadotcom',
     primaryKeyword: 'sistem tagihan dan pengingat sewa kos otomatis',
     datePublished: '2026-11-28',
     dateModified: '2026-11-28',
@@ -17,7 +17,7 @@ export const BLOG_POSTS_51_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Masalah terbesar pemilik kos-kosan dengan belasan hingga puluhan kamar bukan hanya merespons calon penyewa baru, melainkan menagih sewa bulanan tepat waktu tanpa rasa sungkan dan mencocokkan bukti transfer yang tertumpuk di chat pribadi.',
       'Buku tulis dan spreadsheet manual mulai bocor ketika tanggal masuk tiap penghuni berbeda-beda, terdapat tagihan tambahan seperti listrik atau laundry, dan pengelolaan lapangan dibagi bersama penjaga kos.',
-      'Di CHESTAADOTCOM, pemilik kos dapat memulai dari halaman katalog kamar (website mulai Rp1.200.000) atau modul otomasi pengingat tagihan dan pencatatan kamar yang dikunci lewat audit gratis 30 menit dengan kepemilikan data penuh di tangan klien.',
+      'Di chestaadotcom, pemilik kos dapat memulai dari halaman katalog kamar (website sesuai skala bisnis) atau modul otomasi pengingat tagihan dan pencatatan kamar yang dikunci lewat audit gratis 30 menit dengan kepemilikan data penuh di tangan klien.',
     ],
     sources: [
       {
@@ -71,7 +71,7 @@ export const BLOG_POSTS_51_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Bagi pemilik kos-kosan dan kontrakan dengan 15 hingga lebih dari 100 kamar di sekitar kawasan kampus serta perkantoran Tangerang Selatan, awal bulan sering berubah menjadi minggu paling melelahkan. Kamu harus membuka buku catatan, memeriksa rekening mutasi, lalu menagih sewa satu per satu lewat WhatsApp sambil menyortir foto bukti transfer yang terselip di antara keluhan AC bocor. Menerapkan **sistem tagihan dan pengingat sewa kos otomatis** melalui [layanan otomasi workflow](/layanan/otomasi-workflow) membantu pemilik properti di kawasan seperti [Pamulang](/area/pamulang), BSD, Bintaro, Alam Sutera, dan Jurang Mangu menertibkan arus kas bulanan tanpa harus menghabiskan waktu berjam-jam mengecek tumpukan chat.',
+        text: 'Bagi pemilik kos-kosan dan kontrakan dengan 15 hingga lebih dari 100 kamar di sekitar kawasan kampus serta perkantoran Tangerang Selatan, awal bulan sering berubah menjadi minggu paling melelahkan. Kamu harus membuka buku catatan, memeriksa rekening mutasi, lalu menagih sewa satu per satu lewat WhatsApp sambil menyortir foto bukti transfer yang terselip di antara keluhan AC bocor. Menerapkan **sistem tagihan dan pengingat sewa kos otomatis** melalui [layanan otomasi workflow](/id/jasa/otomasi-workflow) membantu pemilik properti di kawasan seperti [Pamulang](/id/area/pamulang), BSD, Bintaro, Alam Sutera, dan Jurang Mangu menertibkan arus kas bulanan tanpa harus menghabiskan waktu berjam-jam mengecek tumpukan chat.',
       },
       {
         type: 'ul',
@@ -79,7 +79,7 @@ export const BLOG_POSTS_51_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Masalah terbesar pemilik kos-kosan dengan belasan hingga puluhan kamar bukan hanya merespons calon penyewa baru, melainkan menagih sewa bulanan tepat waktu tanpa rasa sungkan dan mencocokkan bukti transfer yang tertumpuk di chat pribadi.',
           'Buku tulis dan spreadsheet manual mulai bocor ketika tanggal masuk tiap penghuni berbeda-beda, terdapat tagihan tambahan seperti listrik atau laundry, dan pengelolaan lapangan dibagi bersama penjaga kos.',
-          'Di CHESTAADOTCOM, pemilik kos dapat memulai dari halaman katalog kamar (website mulai Rp1.200.000) atau modul otomasi pengingat tagihan dan pencatatan kamar yang dikunci lewat audit gratis 30 menit dengan kepemilikan data penuh di tangan klien.',
+          'Di chestaadotcom, pemilik kos dapat memulai dari halaman katalog kamar (website sesuai skala bisnis) atau modul otomasi pengingat tagihan dan pencatatan kamar yang dikunci lewat audit gratis 30 menit dengan kepemilikan data penuh di tangan klien.',
         ],
       },
       {
@@ -203,7 +203,7 @@ export const BLOG_POSTS_51_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di dalam sistem, jadwal pengingat dapat diatur secara bertahap sesuai kebijakan rumah kosmu, misalnya pengingat ramah pada H-3 sebelum jatuh tempo, pemberitahuan tepat pada hari H, dan pesan tindak lanjut apabila melewati batas tenggang sebagai ilustrasi. Karena pesan dikirim oleh sistem atas nama manajemen kos, penghuni tidak merasa sedang ditegur secara personal oleh pemilik, sementara kamu juga bisa mempelajari [cara balas chat WhatsApp pelanggan otomatis](/blog/cara-balas-chat-whatsapp-pelanggan-otomatis) agar respons balasan penghuni tetap tertangani dengan rapi.',
+        text: 'Di dalam sistem, jadwal pengingat dapat diatur secara bertahap sesuai kebijakan rumah kosmu, misalnya pengingat ramah pada H-3 sebelum jatuh tempo, pemberitahuan tepat pada hari H, dan pesan tindak lanjut apabila melewati batas tenggang sebagai ilustrasi. Karena pesan dikirim oleh sistem atas nama manajemen kos, penghuni tidak merasa sedang ditegur secara personal oleh pemilik, sementara kamu juga bisa mempelajari [cara balas chat WhatsApp pelanggan otomatis](/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis) agar respons balasan penghuni tetap tertangani dengan rapi.',
       },
       {
         type: 'h2',
@@ -216,7 +216,7 @@ export const BLOG_POSTS_51_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Sebelumnya kami telah membahas bagaimana [AI Agent untuk Kos-kosan & Properti Sewa](/blog/ai-untuk-kos-kosan-dan-properti-sewa) membantu menjawab pertanyaan calon penghuni seputar harga kamar, aturan jam bertamu, fasilitas AC atau kamar mandi dalam, hingga penjadwalan survei lokasi. Namun, manfaat sesungguhnya baru terasa utuh apabila alur penerimaan penghuni baru tersebut tersambung langsung ke operasional bulanan.',
+        text: 'Sebelumnya kami telah membahas bagaimana [AI Agent untuk Kos-kosan & Properti Sewa](/id/blog/ai-untuk-kos-kosan-dan-properti-sewa) membantu menjawab pertanyaan calon penghuni seputar harga kamar, aturan jam bertamu, fasilitas AC atau kamar mandi dalam, hingga penjadwalan survei lokasi. Namun, manfaat sesungguhnya baru terasa utuh apabila alur penerimaan penghuni baru tersebut tersambung langsung ke operasional bulanan.',
       },
       {
         type: 'paragraph',
@@ -272,7 +272,7 @@ export const BLOG_POSTS_51_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Prinsip kesederhanaan antarmuka lapangan ini selaras dengan pengalaman nyata kami di CHESTAADOTCOM saat membangun sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, serta sistem untuk sebuah gudang logistik (nama klien dirahasiakan sesuai kesepakatan). Dalam ketiga proyek tersebut, kunci keberhasilan adopsi di lapangan bukan pada grafik yang rumit, melainkan pada tombol input di ponsel yang jelas, cepat dimuat, dan mustahil salah ketik oleh staf operasional.',
+        text: 'Prinsip kesederhanaan antarmuka lapangan ini selaras dengan pengalaman nyata kami di chestaadotcom saat membangun sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, serta sistem untuk sebuah gudang logistik (nama klien dirahasiakan sesuai kesepakatan). Dalam ketiga proyek tersebut, kunci keberhasilan adopsi di lapangan bukan pada grafik yang rumit, melainkan pada tombol input di ponsel yang jelas, cepat dimuat, dan mustahil salah ketik oleh staf operasional.',
       },
       {
         type: 'h2',
@@ -291,7 +291,7 @@ export const BLOG_POSTS_51_ID_RAW: RawBlogPostInput[] = [
           'Pisahkan nomor WhatsApp pribadi pemilik dengan nomor khusus operasional kos-kosan.',
           'Tentukan aturan jadwal pengingat yang sopan (misalnya H-3 sebelum jatuh tempo dan pengingat ulang di hari H sebagai ilustrasi).',
           'Buat kesepakatan format laporan sederhana bagi penjaga kos untuk mencatat kamar kosong dan keluhan perawatan fasilitas.',
-          'Siapkan satu halaman website info kamar (mulai Rp1.200.000) agar calon penyewa baru bisa melihat fasilitas dan lokasi sebelum chat.',
+          'Siapkan satu halaman website info kamar (sesuai skala bisnis) agar calon penyewa baru bisa melihat fasilitas dan lokasi sebelum chat.',
           'Pastikan seluruh data penyewa, domain, dan akses sistem berada di bawah kendali pemilik properti sendiri.',
         ],
       },
@@ -306,15 +306,15 @@ export const BLOG_POSTS_51_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, kamu bisa memulai secara bertahap dari kebutuhan yang paling mendesak, mulai dari halaman katalog kamar seharga mulai Rp1.200.000 hingga modul otomasi workflow dan software pencatatan kamar custom. Seluruh harga final ditentukan secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup yang kamu butuhkan.',
+        text: 'Di chestaadotcom, kamu bisa memulai secara bertahap dari kebutuhan yang paling mendesak, mulai dari halaman katalog kamar dengan ruang lingkup fase pertama hingga modul otomasi workflow dan software pencatatan kamar custom. Seluruh harga final ditentukan secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup yang kamu butuhkan.',
       },
       {
         type: 'paragraph',
-        text: 'Kami memahami bahwa kebutuhan pemilik kos lima belas kamar di Pamulang tentu berbeda dengan pengelola delapan puluh kamar eksklusif di BSD atau Bintaro. Di CHESTAADOTCOM, kamu berdiskusi langsung dengan dua co-founder yang setara: Chesta Azka yang menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success agar sistem mudah dijalankan oleh penjaga kosmu.',
+        text: 'Kami memahami bahwa kebutuhan pemilik kos lima belas kamar di Pamulang tentu berbeda dengan pengelola delapan puluh kamar eksklusif di BSD atau Bintaro. Di chestaadotcom, kamu berdiskusi langsung dengan dua co-founder yang setara: Chesta Azka yang menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success agar sistem mudah dijalankan oleh penjaga kosmu.',
       },
       {
         type: 'paragraph',
-        text: 'Jika saat ini prioritas utamamu adalah mempermudah calon penyewa melihat foto kamar, rincian fasilitas, dan lokasi tanpa bertanya berulang-ulang, kamu cukup memulai dari pembuatan website katalog kamar yang harganya mulai dari Rp1.200.000. Apabila kamu ingin langsung menertibkan penagihan bulanan dan laporan perawatan, layanan otomasi workflow, AI agent, dan software custom memiliki harga mulai dari yang tertera jelas di halaman Harga, dan angka finalnya dikunci setelah sesi audit gratis 30 menit.',
+        text: 'Jika saat ini prioritas utamamu adalah mempermudah calon penyewa melihat foto kamar, rincian fasilitas, dan lokasi tanpa bertanya berulang-ulang, kamu cukup memulai dari pembuatan website katalog kamar yang harganya sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Apabila kamu ingin langsung menertibkan penagihan bulanan dan laporan perawatan, layanan otomasi workflow, AI agent, dan software custom memiliki harga mulai dari yang tertera jelas di halaman Harga, dan angka finalnya dikunci setelah sesi audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
@@ -323,7 +323,7 @@ export const BLOG_POSTS_51_ID_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Menertibkan penagihan sewa kos dan rekap biaya perawatan bulanan tidak mengharuskan kamu menyewa software perhotelan yang mahal atau terus-menerus merasa sungkan mengetik chat tagihan satu per satu setiap awal bulan. Dengan memisahkan pencatatan kamar dari obrolan WhatsApp pribadi dan mengotomatisasi pengingat jatuh tempo sesuai tanggal masuk tiap penghuni, arus kas propertimu menjadi jauh lebih terprediksi.',
-      'Berbasis di BSD, Tangerang Selatan, CHESTAADOTCOM melayani pemilik kos-kosan dan pengelola properti sewa di seluruh Tangerang Selatan serta Jabodetabek melalui WhatsApp, video call, maupun tatap muka di area Tangerang Selatan sesuai kesepakatan. Jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan untuk memetakan alur tagihan dan pencatatan kamar yang paling pas bagi propertimu.',
+      'Berbasis di BSD, Tangerang Selatan, chestaadotcom melayani pemilik kos-kosan dan pengelola properti sewa di seluruh Tangerang Selatan serta Jabodetabek melalui WhatsApp, video call, maupun tatap muka di area Tangerang Selatan sesuai kesepakatan. Jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan untuk memetakan alur tagihan dan pencatatan kamar yang paling pas bagi propertimu.',
     ],
     faq: [
       {
@@ -344,7 +344,7 @@ export const BLOG_POSTS_51_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya membuat halaman katalog kamar atau sistem pengingat tagihan kos di chestaadotcom?',
         answer:
-          'Pembuatan website katalog info kamar dimulai dari Rp1.200.000, sedangkan layanan otomasi workflow, software custom, dan AI agent memiliki harga mulai dari di halaman Harga dengan biaya final yang ditetapkan setelah audit gratis 30 menit. Pembayaran menggunakan skema DP 50% dan pelunasan sebelum handover.',
+          'Pembuatan website katalog info kamar disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan otomasi workflow, software custom, dan AI agent memiliki harga mulai dari di halaman Harga dengan biaya final yang ditetapkan setelah audit gratis 30 menit. Pembayaran menggunakan skema DP 50% dan pelunasan sebelum handover.',
       },
       {
         question: 'Siapa yang memegang kepemilikan data KTP penyewa, riwayat pembayaran, dan domain website kos?',
@@ -358,7 +358,7 @@ export const BLOG_POSTS_51_ID_RAW: RawBlogPostInput[] = [
       description:
         'Otomatiskan pengingat jatuh tempo sewa, pencatatan pembayaran kamar, dan rekap perawatan properti tanpa menagih manual satu per satu.',
       label: 'Pelajari Layanan Otomasi Workflow & Pengingat Tagihan',
-      href: '/layanan/otomasi-workflow',
+      href: '/id/jasa/otomasi-workflow',
     },
     relatedSlugs: [
       'ai-untuk-kos-kosan-dan-properti-sewa',

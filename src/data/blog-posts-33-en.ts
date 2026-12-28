@@ -54,7 +54,7 @@ export const BLOG_POSTS_33_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'This exact dilemma hits owners of clinics, course centers, workshops, and professional services across [Alam Sutera](/area/alam-sutera), BSD, and Greater Jakarta. Through our [AI agent development service](/en/services/ai-agents), we build messaging assistants that read your official operating documents accurately without making customers feel trapped inside a rigid number-menu bot.',
+        text: 'This exact dilemma hits owners of clinics, course centers, workshops, and professional services across [Alam Sutera](/en/areas/alam-sutera), BSD, and Greater Jakarta. Through our [AI agent development service](/en/services/ai-agents), we build messaging assistants that read your official operating documents accurately without making customers feel trapped inside a rigid number-menu bot.',
       },
       {
         type: 'h2',
@@ -197,7 +197,7 @@ export const BLOG_POSTS_33_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Our practical rule at CHESTAADOTCOM is strict: if your service SOPs and price lists still change every week without written documentation, do not install an AI agent yet. Spend a few days consolidating your core facts into one clean, agreed-upon document first.',
+        text: 'Our practical rule at chestaadotcom is strict: if your service SOPs and price lists still change every week without written documentation, do not install an AI agent yet. Spend a few days consolidating your core facts into one clean, agreed-upon document first.',
       },
       {
         type: 'callout',
@@ -266,7 +266,7 @@ export const BLOG_POSTS_33_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, full client ownership applies without exception: all accounts, domains, hosting, and databases are registered under the client name, and all data remains 100% yours. We also design system permission boundaries referencing the security risk principles in the [official OWASP Top Ten documentation](https://owasp.org/www-project-top-ten/) so chat instructions cannot be easily manipulated by outside parties; check official documentation for the latest figures and terms.',
+        text: 'At chestaadotcom, full client ownership applies without exception: all accounts, domains, hosting, and databases are registered under the client name, and all data remains 100% yours. We also design system permission boundaries referencing the security risk principles in the [official OWASP Top Ten documentation](https://owasp.org/www-project-top-ten/) so chat instructions cannot be easily manipulated by outside parties; check official documentation for the latest figures and terms.',
       },
       {
         type: 'paragraph',
@@ -291,7 +291,7 @@ export const BLOG_POSTS_33_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, our AI agent service has transparent starting-from pricing listed on our Pricing page, with the final figure locked in after a free 30-minute audit session using a 50% down payment and 50% upon handover. If your budget is tight, we never cut system reliability through upfront discounts; instead, we narrow the initial scope to the most urgent question-answering flow first.',
+        text: 'At chestaadotcom, our AI agent service has transparent starting-from pricing listed on our Pricing page, with the final figure locked in after a free 30-minute audit session using a 50% down payment and 50% upon handover. If your budget is tight, we never cut system reliability through upfront discounts; instead, we narrow the initial scope to the most urgent question-answering flow first.',
       },
       {
         type: 'ul',
@@ -317,7 +317,7 @@ export const BLOG_POSTS_33_EN_RAW: RawBlogPostInput[] = [
           'Our systems enforce strict handover boundaries. The moment a customer raises a complaint or asks something outside your official documents, the AI agent will not invent an answer; it politely transfers the chat and a concise summary straight to your human admin.',
       },
       {
-        question: 'How much does it cost to build a business WhatsApp AI agent at CHESTAADOTCOM?',
+        question: 'How much does it cost to build a business WhatsApp AI agent at chestaadotcom?',
         answer:
           'Our AI agent service has starting-from pricing listed on our Pricing page, and the final cost is determined transparently after a free 30-minute audit session based on document scope and integrations. Payment follows a 50% down payment before work begins and 50% prior to handover.',
       },

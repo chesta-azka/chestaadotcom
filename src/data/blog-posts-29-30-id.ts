@@ -12,7 +12,7 @@ export const BLOG_POSTS_29_30_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'otomasi-dan-software',
     title: 'Webhook dan API: Cara Menghubungkan Aplikasi Bisnis Tanpa Salin Data Manual',
-    seoTitle: 'Webhook dan API: Otomasi Aplikasi Bisnis | CHESTAADOTCOM',
+    seoTitle: 'Webhook dan API: Otomasi Aplikasi Bisnis | chestaadotcom',
     excerpt:
       'Pahami perbedaan webhook dan API untuk otomasi bisnis: cara kerja push vs pull, anatomi payload JSON, keamanan HMAC & idempotency, serta skenario distributor di Tangerang Selatan.',
     metaDescription:
@@ -175,7 +175,7 @@ export const BLOG_POSTS_29_30_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Karena alamat URL penerima webhook harus dapat diakses melalui internet publik agar aplikasi pihak ketiga bisa mengirim data, muncul pertanyaan keamanan penting: bagaimana jika ada pihak tidak bertanggung jawab yang menembakkan data JSON palsu ke URL tersebut seolah-olah sebuah pesanan senilai puluhan juta rupiah sudah lunas?',
+        text: 'Karena alamat URL penerima webhook harus dapat diakses melalui internet publik agar aplikasi pihak ketiga bisa mengirim data, muncul pertanyaan keamanan penting: bagaimana jika ada pihak tidak bertanggung jawab yang menembakkan data JSON palsu ke URL tersebut seolah-olah sebuah pesanan senilai anggaran skala besar sudah lunas?',
       },
       {
         type: 'paragraph',
@@ -220,7 +220,7 @@ export const BLOG_POSTS_29_30_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Kamu dapat melihat contoh perancangan sistem operasional terpadu serupa pada [studi kasus dashboard operasional kafe](/id/studi-kasus/dashboard-operasional-kafe) serta layanan [jasa otomasi workflow bisnis](/id/jasa/otomasi-workflow) kami.',
+        text: 'Kamu dapat melihat contoh perancangan sistem operasional terpadu serupa pada [studi kasus dashboard operasional kafe](/id/studi-kasus/dashboard-kafe) serta layanan [jasa otomasi workflow bisnis](/id/jasa/otomasi-workflow) kami.',
       },
       {
         type: 'h2',
@@ -323,7 +323,7 @@ export const BLOG_POSTS_29_30_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'website-dan-performa',
     title: 'Keamanan Website Bisnis Lokal: 12 Langkah Wajib agar Tidak Mudah Diretas',
-    seoTitle: 'Keamanan Website Bisnis Lokal: 12 Langkah | CHESTAADOTCOM',
+    seoTitle: 'Keamanan Website Bisnis Lokal: 12 Langkah | chestaadotcom',
     excerpt:
       'Checklist 12 langkah pengamanan website bisnis lokal dari peretasan, penyisipan halaman judi online (slot/deface), kebocoran kredensial, hingga cadangan pemulihan bencana di Pamulang dan Tangerang Selatan.',
     metaDescription:
@@ -369,11 +369,11 @@ export const BLOG_POSTS_29_30_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Insiden perusakan tampilan dan penyisipan halaman tersembunyi (SEO poisoning dan web defacement) seperti ini menimpa banyak sekali website bisnis lokal, sekolah, klinik, hingga kantor jasa di Indonesia. Sebagaimana telah kami bahas pada panduan pilar mengenai [kenapa landing page lambat bisa bikin iklan boncos](/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos), gangguan teknis pada halaman web langsung menghentikan aliran prospek masuk dan merusak kepercayaan yang sudah dibangun bertahun-tahun.',
+        text: 'Insiden perusakan tampilan dan penyisipan halaman tersembunyi (SEO poisoning dan web defacement) seperti ini menimpa banyak sekali website bisnis lokal, sekolah, klinik, hingga kantor jasa di Indonesia. Sebagaimana telah kami bahas pada panduan pilar mengenai [kenapa landing page lambat bisa menguras anggaran iklan](/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos), gangguan teknis pada halaman web langsung menghentikan aliran prospek masuk dan merusak kepercayaan yang sudah dibangun bertahun-tahun.',
       },
       {
         type: 'paragraph',
-        text: 'Kabar baiknya, kamu tidak perlu menyewa tim keamanan siber berbiaya puluhan juta rupiah per bulan untuk menangkal sembilan puluh sembilan persen serangan bot otomatis tersebut. Dengan menerapkan disiplin dua belas langkah pengamanan dasar di bawah ini, website bisnismu akan jauh lebih tangguh dan aman.',
+        text: 'Kabar baiknya, kamu tidak perlu menyewa tim keamanan siber berbiaya anggaran skala besar per bulan untuk menangkal sembilan puluh sembilan persen serangan bot otomatis tersebut. Dengan menerapkan disiplin dua belas langkah pengamanan dasar di bawah ini, website bisnismu akan jauh lebih tangguh dan aman.',
       },
       {
         type: 'h2',

@@ -68,7 +68,7 @@ export const BLOG_POSTS_67_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram sistem absensi dan laporan shift staf lapangan via HP yang mengunci waktu, lokasi, dan rekap lembur otomatis',
     beforeIntroSnapshot:
-      'Setiap menjelang tanggal gajian, admin keuanganmu harus menggulir ratusan foto selfie kehadiran di grup WhatsApp untuk menghitung keterlambatan dan jam lembur staf lapangan, namun tetap saja muncul perdebatan soal jam kerja yang terlewat dicatat. Merapikan sistem absensi dan laporan shift staf lapangan lengkap dengan batasan radius lokasi (geo-fencing) tidak mengharuskanmu memasang mesin sidik jari di setiap titik atau membayar sewa aplikasi HRIS per kepala karyawan setiap bulan; kamu cukup menyiapkan modul web ringan di HP melalui [layanan pembuatan software custom bisnis](/layanan/software-custom) untuk tim operasionalmu di [area Pamulang dan Tangerang Selatan](/area/pamulang).',
+      'Setiap menjelang tanggal gajian, admin keuanganmu harus menggulir ratusan foto selfie kehadiran di grup WhatsApp untuk menghitung keterlambatan dan jam lembur staf lapangan, namun tetap saja muncul perdebatan soal jam kerja yang terlewat dicatat. Merapikan sistem absensi dan laporan shift staf lapangan lengkap dengan batasan radius lokasi (geo-fencing) tidak mengharuskanmu memasang mesin sidik jari di setiap titik atau membayar sewa aplikasi HRIS per kepala karyawan setiap bulan; kamu cukup menyiapkan modul web ringan di HP melalui [layanan pembuatan software custom bisnis](/id/jasa/software-custom) untuk tim operasionalmu di [area Pamulang dan Tangerang Selatan](/id/area/pamulang).',
     content: [
       {
         type: 'ul',
@@ -211,7 +211,7 @@ export const BLOG_POSTS_67_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Begitu staf menekan kirim, data jam pulang, posisi radius lokasi saat menutup shift, dan laporan operasionalnya langsung menyatu ke dalam satu tampilan seperti yang kami ulas pada panduan [cara pantau operasional dan laporan bisnis harian dari HP](/blog/dashboard-pantau-operasional-bisnis-dari-hp). Pemilik bisnis tidak perlu lagi bertanya di grup chat apakah cabang Pamulang atau Jurang Mangu sudah tutup dengan rapi.',
+        text: 'Begitu staf menekan kirim, data jam pulang, posisi radius lokasi saat menutup shift, dan laporan operasionalnya langsung menyatu ke dalam satu tampilan seperti yang kami ulas pada panduan [cara pantau operasional dan laporan bisnis harian dari HP](/id/blog/dashboard-pantau-operasional-bisnis-dari-hp). Pemilik bisnis tidak perlu lagi bertanya di grup chat apakah cabang Pamulang atau Jurang Mangu sudah tutup dengan rapi.',
       },
       {
         type: 'paragraph',
@@ -265,7 +265,7 @@ export const BLOG_POSTS_67_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Selain mengunci waktu server, radius geo-fencing, dan kamera langsung, sistem absensi menyimpan data sensitif karyawan seperti nomor telepon dan komponen upah. Pembagian wewenang akun wajib mengikuti standar pengendalian akses pada [panduan sepuluh risiko keamanan aplikasi web OWASP Top 10](https://owasp.org/www-project-top-ten/), serta selaras dengan tata kelola pencabutan akses cepat saat staf resign yang kami bahas pada [cara kelola banyak admin WhatsApp bisnis tanpa berantakan](/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan).',
+        text: 'Selain mengunci waktu server, radius geo-fencing, dan kamera langsung, sistem absensi menyimpan data sensitif karyawan seperti nomor telepon dan komponen upah. Pembagian wewenang akun wajib mengikuti standar pengendalian akses pada [panduan sepuluh risiko keamanan aplikasi web OWASP Top 10](https://owasp.org/www-project-top-ten/), serta selaras dengan tata kelola pencabutan akses cepat saat staf resign yang kami bahas pada [cara kelola banyak admin WhatsApp bisnis tanpa berantakan](/id/blog/cara-kelola-banyak-admin-whatsapp-bisnis-tanpa-berantakan).',
       },
       {
         type: 'callout',
@@ -329,7 +329,7 @@ export const BLOG_POSTS_67_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Biaya membangun modul absensi berfitur geo-fencing dan laporan shift di chestaadotcom ditetapkan berdasarkan ruang lingkup fitur tanpa biaya sewa bulanan per kepala karyawan: layanan software custom dan otomasi workflow memiliki harga mulai dari yang tertera di halaman Harga (sedangkan pembuatan website mulai dari Rp1.200.000), dengan angka final setelah audit gratis 30 menit.',
+        text: 'Biaya membangun modul absensi berfitur geo-fencing dan laporan shift di chestaadotcom ditetapkan berdasarkan ruang lingkup fitur tanpa biaya sewa bulanan per kepala karyawan: layanan software custom dan otomasi workflow memiliki harga mulai dari yang tertera di halaman Harga (sedangkan pembuatan website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis)), dengan angka final setelah audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
@@ -337,7 +337,7 @@ export const BLOG_POSTS_67_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Untuk informasi profil perusahaan dan halaman depan bisnis, layanan pembuatan website kami dimulai dari Rp1.200.000. Sedangkan untuk modul software custom absensi lapangan, otomasi workflow pengingat shift ke WhatsApp, maupun AI agent pembaca SOP internal, harga mulai dari untuk masing-masing layanan tercantum secara terbuka di halaman Harga kami.',
+        text: 'Untuk informasi profil perusahaan dan halaman depan bisnis, layanan pembuatan website kami disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Sedangkan untuk modul software custom absensi lapangan, otomasi workflow pengingat shift ke WhatsApp, maupun AI agent pembaca SOP internal, harga mulai dari untuk masing-masing layanan tercantum secara terbuka di halaman Harga kami.',
       },
       {
         type: 'paragraph',
@@ -360,7 +360,7 @@ export const BLOG_POSTS_67_ID_RAW: RawBlogPostInput[] = [
       title: 'Software Custom Absensi Geo-Fencing, Laporan Shift & Rekap Lembur',
       description:
         'Bangun modul absensi staf lapangan berbasis web di HP dengan validasi waktu server, radius lokasi (geo-fencing), status Tugas Luar berfoto, dan rekap lembur otomatis tanpa biaya sewa per karyawan.',
-      href: '/layanan/software-custom',
+      href: '/id/jasa/software-custom',
       label: 'Lihat Layanan Software Custom',
     },
     faq: [
@@ -386,7 +386,7 @@ export const BLOG_POSTS_67_ID_RAW: RawBlogPostInput[] = [
         question:
           'Berapa biaya membangun modul absensi dan laporan shift di chestaadotcom?',
         answer:
-          'Layanan software custom dan otomasi workflow memiliki harga mulai dari yang tertera jelas di halaman Harga kami (sementara pembuatan website dimulai dari Rp1.200.000). Angka final ditentukan setelah sesi audit gratis 30 menit sesuai ruang lingkup modul yang kamu butuhkan, dengan skema pembayaran DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover.',
+          'Layanan software custom dan otomasi workflow memiliki harga mulai dari yang tertera jelas di halaman Harga kami (sementara pembuatan website disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis)). Angka final ditentukan setelah sesi audit gratis 30 menit sesuai ruang lingkup modul yang kamu butuhkan, dengan skema pembayaran DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover.',
       },
       {
         question:

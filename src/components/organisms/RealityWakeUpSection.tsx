@@ -115,7 +115,7 @@ export default function RealityWakeUpSection() {
                   </div>
                   <div>
                     <span className="text-[11px] font-mono font-medium uppercase tracking-wider text-purple-200 block mb-0.5">
-                      STANDAR OTONOM CHESTAADOTCOM
+                      STANDAR OTONOM chestaadotcom
                     </span>
                     <h3 className="text-xl font-medium text-white tracking-tight">
                       Autonomous Business Engine

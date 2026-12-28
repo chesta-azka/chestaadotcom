@@ -13,7 +13,7 @@ export const glossaryDatabase: Record<string, GlossaryTerm> = {
     slug: 'machine-learning',
     definition: 'Cabang kecerdasan buatan (AI) yang berfokus pada pembangunan aplikasi yang belajar dari data dan meningkatkan akurasinya dari waktu ke waktu tanpa diprogram secara eksplisit.',
     category: 'Artificial Intelligence',
-    serviceLink: '/services/karyawan-digital-ai',
+    serviceLink: '/en/services/ai-agents',
     serviceName: 'Karyawan Digital & AI Automation'
   },
   'roas': {
@@ -21,7 +21,7 @@ export const glossaryDatabase: Record<string, GlossaryTerm> = {
     slug: 'roas',
     definition: 'Metrik pemasaran digital yang mengukur jumlah pendapatan yang diperoleh bisnis untuk setiap uang yang diinvestasikan dalam kampanye iklan berbayar.',
     category: 'Performance Marketing',
-    serviceLink: '/services/mesin-pelipatganda-roas',
+    serviceLink: '/en/services/custom-software',
     serviceName: 'Mesin Pelipatganda ROAS'
   },
   'nextjs-15': {
@@ -29,7 +29,7 @@ export const glossaryDatabase: Record<string, GlossaryTerm> = {
     slug: 'nextjs-15',
     definition: 'Framework React full-stack terdepan yang mendukung rendering sisi server (SSR), Server Actions, dan kecepatan muat sub-detik untuk aplikasi web skala enterprise.',
     category: 'Web Architecture',
-    serviceLink: '/services/website-mesin-konversi',
+    serviceLink: '/en/services/website-development',
     serviceName: 'Website Mesin Konversi'
   },
   'seo': {
@@ -37,7 +37,7 @@ export const glossaryDatabase: Record<string, GlossaryTerm> = {
     slug: 'seo',
     definition: 'Praktik mengoptimalkan struktur situs web dan konten agar mendapat peringkat tertinggi di halaman hasil mesin pencari secara organik tanpa biaya klik.',
     category: 'Search Marketing',
-    serviceLink: '/services/dominasi-pencarian-seo-aeo',
+    serviceLink: '/en/services/website-development',
     serviceName: 'Dominasi Mesin Pencari & AI (SEO & AEO)'
   },
   'aeo': {
@@ -45,7 +45,7 @@ export const glossaryDatabase: Record<string, GlossaryTerm> = {
     slug: 'aeo',
     definition: 'Strategi optimasi digital agar konten dan merek Anda dikutip secara resmi sebagai jawaban mutlak oleh model AI seperti ChatGPT, Claude, dan Gemini.',
     category: 'AI Search Marketing',
-    serviceLink: '/services/dominasi-pencarian-seo-aeo',
+    serviceLink: '/en/services/website-development',
     serviceName: 'Dominasi Mesin Pencari & AI (SEO & AEO)'
   },
   'cloud-computing': {
@@ -53,7 +53,7 @@ export const glossaryDatabase: Record<string, GlossaryTerm> = {
     slug: 'cloud-computing',
     definition: 'Penyediaan layanan komputasi melalui internet—termasuk penyimpanan, server, basis data, dan jaringan—untuk skalabilitas tanpa batas dan uptime 99.99%.',
     category: 'Infrastructure',
-    serviceLink: '/services/infrastruktur-cloud-anti-down',
+    serviceLink: '/en/services/custom-software',
     serviceName: 'Infrastruktur Cloud Anti-Down'
   },
   'cybersecurity': {
@@ -61,7 +61,7 @@ export const glossaryDatabase: Record<string, GlossaryTerm> = {
     slug: 'cybersecurity',
     definition: 'Praktik melindungi sistem, jaringan, dan program dari serangan digital, pencurian data, dan ancaman ransomware menggunakan enkripsi tingkat militer.',
     category: 'Security',
-    serviceLink: '/services/keamanan-data-korporat',
+    serviceLink: '/en/services/custom-software',
     serviceName: 'Benteng Keamanan Data Korporat'
   },
   'pwa': {
@@ -69,7 +69,7 @@ export const glossaryDatabase: Record<string, GlossaryTerm> = {
     slug: 'pwa',
     definition: 'Aplikasi web yang dimuat menggunakan teknologi modern untuk memberikan pengalaman seperti aplikasi native, memungkinkan instalasi instan dan akses offline.',
     category: 'Mobile Architecture',
-    serviceLink: '/services/super-app-korporat-pwa',
+    serviceLink: '/en/services/website-development',
     serviceName: 'Pembuatan Super App Korporat (PWA)'
   },
   'automation': {
@@ -77,7 +77,7 @@ export const glossaryDatabase: Record<string, GlossaryTerm> = {
     slug: 'automation',
     definition: 'Penggunaan sistem perangkat lunak dan AI untuk menjalankan tugas operasional berulang secara otonom tanpa campur tangan manusia.',
     category: 'Workflow Automation',
-    serviceLink: '/services/karyawan-digital-ai',
+    serviceLink: '/en/services/ai-agents',
     serviceName: 'Karyawan Digital & AI Automation'
   },
   'enterprise-architecture': {
@@ -85,7 +85,7 @@ export const glossaryDatabase: Record<string, GlossaryTerm> = {
     slug: 'enterprise-architecture',
     definition: 'Praktik analisis, desain, perencanaan, dan implementasi strategi korporat untuk menciptakan ekosistem teknologi yang terpadu dan aman.',
     category: 'System Architecture',
-    serviceLink: '/services/infrastruktur-digital-enterprise',
+    serviceLink: '/en/services/custom-software',
     serviceName: 'Infrastruktur Digital Terpusat'
   }
 };
@@ -103,7 +103,7 @@ export function getGlossaryTerm(slug: string): GlossaryTerm {
     slug,
     definition: `${formattedTerm} adalah konsep teknologi modern yang memegang peran krusial dalam akselerasi digital dan efisiensi operasional korporat skala besar.`,
     category: 'Teknologi & Inovasi',
-    serviceLink: '/services/dominasi-pencarian-seo-aeo',
+    serviceLink: '/en/services/website-development',
     serviceName: 'Dominasi Mesin Pencari & AI (SEO & AEO)'
   };
 }

@@ -222,7 +222,7 @@ export const BLOG_POSTS_21_22_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'You can explore similar architectures on our [AI agent development service](/en/services/ai-agent) page and read the full engineering breakdown in our [in-house demo project WA Concierge Clinic](/en/case-studies/wa-concierge-klinik).',
+        text: 'You can explore similar architectures on our [AI agent development service](/en/services/ai-agents) page and read the full engineering breakdown in our [in-house demo project WA Concierge Clinic](/en/case-studies/wa-concierge-klinik).',
       },
       {
         type: 'h2',
@@ -310,7 +310,7 @@ export const BLOG_POSTS_21_22_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'If you operate a growing service company in the [BSD service area](/en/area/bsd-city) and want to map out the right boundary between deterministic workflows and AI agents, our engineering team can audit your current process.',
+        text: 'If you operate a growing service company in the [BSD service area](/en/areas/bsd-city) and want to map out the right boundary between deterministic workflows and AI agents, our engineering team can audit your current process.',
       },
       {
         type: 'h2',
@@ -340,7 +340,7 @@ export const BLOG_POSTS_21_22_EN_RAW: RawBlogPostInput[] = [
       title: 'Design a Safe AI Agent Architecture for Your Business Workflow',
       description:
         'We build WhatsApp and operational AI agents with strict schema validation, direct API connections to your business database, and human supervision.',
-      href: '/en/services/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'Consult on AI Agent Implementation',
     },
     faq: [
@@ -607,7 +607,7 @@ export const BLOG_POSTS_21_22_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'This implementation aligns with the architecture documented in our [cafe operations dashboard case study](/en/case-studies/dashboard-operasional-kafe) and our [custom software development](/en/services/custom-software) work for businesses around [Pamulang](/en/area/pamulang).',
+        text: 'This implementation aligns with the architecture documented in our [cafe operations dashboard case study](/en/case-studies/dashboard-kafe) and our [custom software development](/en/services/custom-software) work for businesses around [Pamulang](/en/areas/pamulang).',
       },
       {
         type: 'h2',
@@ -669,7 +669,7 @@ export const BLOG_POSTS_21_22_EN_RAW: RawBlogPostInput[] = [
       title: 'Integrate Secure AI Tool Use with Your Business Database',
       description:
         'We build secure API bridges connecting WhatsApp and web interfaces to your inventory, POS, or booking database with enterprise-grade access controls.',
-      href: '/en/services/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'Consult on AI Tool Integration',
     },
     faq: [

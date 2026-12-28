@@ -36,7 +36,7 @@ export const BLOG_POSTS_44_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Pukul enam pagi di dapur pusat atau gudang penyimpanan dingin, staf shift pagi membuka pintu chiller dan mendapati puluhan liter bahan baku sudah asam karena kompresor sempat mati tengah malam. Di papan jalan yang tergantung di pintu besi, kolom suhu jam sebelas malam ternyata sudah dicentang aman oleh petugas sebelumnya yang baru menulis angka tebakan lima menit sebelum pulang. Kebocoran seperti ini jarang selesai hanya dengan menambah teguran di grup chat, melainkan harus ditutup lewat [layanan pembuatan software custom](/layanan/software-custom) yang mengunci jam input langsung dari layar HP staf di [area Pamulang](/area/pamulang) dan Tangerang Selatan.',
+        text: 'Pukul enam pagi di dapur pusat atau gudang penyimpanan dingin, staf shift pagi membuka pintu chiller dan mendapati puluhan liter bahan baku sudah asam karena kompresor sempat mati tengah malam. Di papan jalan yang tergantung di pintu besi, kolom suhu jam sebelas malam ternyata sudah dicentang aman oleh petugas sebelumnya yang baru menulis angka tebakan lima menit sebelum pulang. Kebocoran seperti ini jarang selesai hanya dengan menambah teguran di grup chat, melainkan harus ditutup lewat [layanan pembuatan software custom](/id/jasa/software-custom) yang mengunci jam input langsung dari layar HP staf di [area Pamulang](/id/area/pamulang) dan Tangerang Selatan.',
       },
       {
         type: 'ul',
@@ -83,7 +83,7 @@ export const BLOG_POSTS_44_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Mari kita hitung dengan angka ilustrasi sederhana untuk melihat beban biaya tersembunyinya. Misalnya sebuah dapur produksi minuman di Tangerang Selatan menghasilkan barang gagal kemas atau basi sebanyak 15 botol per shift dengan harga pokok produksi Rp12.000 per botol; dalam tiga shift sehari selama 30 hari, angka ilustrasi kerugian bahan bakunya saja sudah menyentuh Rp16.200.000 per bulan.',
+        text: 'Mari kita hitung dengan angka ilustrasi sederhana untuk melihat beban biaya tersembunyinya. Misalnya sebuah dapur produksi minuman di Tangerang Selatan menghasilkan barang gagal kemas atau basi sebanyak 15 botol per shift dengan harga pokok produksi nilai terukur per botol; dalam tiga shift sehari selama 30 hari, angka ilustrasi kerugian bahan bakunya saja sudah menyentuh nilai terukur per bulan.',
       },
       {
         type: 'paragraph',
@@ -100,7 +100,7 @@ export const BLOG_POSTS_44_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Saat kami di CHESTAADOTCOM mengerjakan sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, tantangan utamanya bukan pada rumus hitung stok, melainkan pada kondisi kerja operator di ruang produksi. Operator harus mencatat suhu mesin pendingin secara berkala sekaligus memisahkan produk yang gagal lolos pemeriksaan visual tanpa membuat antrean produksi melambat.',
+        text: 'Saat kami di chestaadotcom mengerjakan sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, tantangan utamanya bukan pada rumus hitung stok, melainkan pada kondisi kerja operator di ruang produksi. Operator harus mencatat suhu mesin pendingin secara berkala sekaligus memisahkan produk yang gagal lolos pemeriksaan visual tanpa membuat antrean produksi melambat.',
       },
       {
         type: 'paragraph',
@@ -125,7 +125,7 @@ export const BLOG_POSTS_44_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Banyak bisnis mencoba beralih dari kertas ke aplikasi tabel spreadsheet gratis di HP sebagai langkah awal. Namun ketika puluhan staf membuka satu file tabel yang memiliki ribuan baris di layar ponsel kecil, mereka harus menggeser layar ke kanan dan ke bawah hingga sering salah menimpa baris milik shift sebelumnya; tanda-tanda batas kemampuan tabel ini juga kami bahas di panduan [tanda operasional bisnis sudah harus pindah dari spreadsheet ke software custom](/blog/pindah-dari-spreadsheet-ke-software-custom).',
+        text: 'Banyak bisnis mencoba beralih dari kertas ke aplikasi tabel spreadsheet gratis di HP sebagai langkah awal. Namun ketika puluhan staf membuka satu file tabel yang memiliki ribuan baris di layar ponsel kecil, mereka harus menggeser layar ke kanan dan ke bawah hingga sering salah menimpa baris milik shift sebelumnya; tanda-tanda batas kemampuan tabel ini juga kami bahas di panduan [tanda operasional bisnis sudah harus pindah dari spreadsheet ke software custom](/id/blog/pindah-dari-spreadsheet-ke-software-custom).',
       },
       {
         type: 'table',
@@ -265,15 +265,15 @@ export const BLOG_POSTS_44_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Cara paling aman membangun modul pencatatan pertama tanpa mengganggu jam operasional adalah memulai dari ruang lingkup terkecil yang menutup titik kerugian utama, seperti form input suhu dan barang gagal per shift. Di CHESTAADOTCOM, ruang lingkup dan anggaran disepakati lewat audit 30 menit gratis sebelum pengerjaan dimulai.',
+        text: 'Cara paling aman membangun modul pencatatan pertama tanpa mengganggu jam operasional adalah memulai dari ruang lingkup terkecil yang menutup titik kerugian utama, seperti form input suhu dan barang gagal per shift. Di chestaadotcom, ruang lingkup dan anggaran disepakati lewat audit 30 menit gratis sebelum pengerjaan dimulai.',
       },
       {
         type: 'paragraph',
-        text: 'Banyak pemilik usaha F&B dan gudang menunda digitalisasi karena membayangkan harus langsung membeli software ERP pabrik berskala raksasa yang butuh pelatihan berbulan-bulan. Padahal, kalau bisnis kamu juga sedang menata ulang anggaran digital secara bertahap seperti yang kami bahas pada artikel [rincian biaya pembuatan website bisnis di Tangerang Selatan](/blog/biaya-pembuatan-website-bisnis-tangerang-selatan), pendekatan bertahap per modul jauh lebih masuk akal bagi arus kas.',
+        text: 'Banyak pemilik usaha F&B dan gudang menunda digitalisasi karena membayangkan harus langsung membeli software ERP pabrik berskala raksasa yang butuh pelatihan berbulan-bulan. Padahal, kalau bisnis kamu juga sedang menata ulang anggaran digital secara bertahap seperti yang kami bahas pada artikel [rincian biaya pembuatan website bisnis di Tangerang Selatan](/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan), pendekatan bertahap per modul jauh lebih masuk akal bagi arus kas.',
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, layanan pembuatan website dimulai dari Rp1.200.000, sedangkan untuk layanan software custom, otomasi workflow, dan AI agent, kami mencantumkan patokan harga "mulai dari" secara terbuka di halaman Harga. Angka biaya final selalu ditentukan setelah sesi audit gratis 30 menit bersama kedua co-founder kami: Chesta Azka yang menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success.',
+        text: 'Di chestaadotcom, layanan pembuatan website disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan untuk layanan software custom, otomasi workflow, dan AI agent, kami mencantumkan patokan harga "mulai dari" secara terbuka di halaman Harga. Angka biaya final selalu ditentukan setelah sesi audit gratis 30 menit bersama kedua co-founder kami: Chesta Azka yang menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success.',
       },
       {
         type: 'paragraph',
@@ -288,14 +288,14 @@ export const BLOG_POSTS_44_ID_RAW: RawBlogPostInput[] = [
       'Menghentikan kebocoran bahan baku dan selisih barang gagal di dapur produksi maupun gudang tidak dimulai dari pembelian perangkat mahal, melainkan dari memangkas kerumitan cara staf lapangan mencatat angka di setiap pergantian shift.',
       'Hari ini juga tanpa keluar biaya sepeser pun, ambil lembar catatan suhu chiller dan rekap barang rusak dari minggu lalu, lalu hitung berapa jam jeda antara waktu kejadian di lapangan dan waktu kamu sebagai pemilik bisnis baru mengetahui angkanya.',
       'Jika jeda informasinya masih berhari-hari atau banyak kolom yang diisi serentak dengan tulisan tangan yang seragam di akhir minggu, tandai tiga titik pencatatan paling kritis tersebut sebagai prioritas modul pertamamu.',
-      'Setelah daftarnya siap, kamu bisa menjadwalkan sesi audit 30 menit gratis bersama tim CHESTAADOTCOM untuk memetakan alur layar input HP yang paling pas dengan ritme kerja stafmu di Tangerang Selatan maupun Jabodetabek.',
+      'Setelah daftarnya siap, kamu bisa menjadwalkan sesi audit 30 menit gratis bersama tim chestaadotcom untuk memetakan alur layar input HP yang paling pas dengan ritme kerja stafmu di Tangerang Selatan maupun Jabodetabek.',
     ],
     serviceLink: {
       slug: 'software-custom',
       title: 'Jasa Pembuatan Software Custom & Sistem Operasional via HP',
       description:
         'Bangun modul pencatatan stok harian, suhu penyimpanan dingin, dan barang gagal dengan penguncian waktu otomatis serta peringatan instan untuk tim dapur pusat dan gudang.',
-      href: '/layanan/software-custom',
+      href: '/id/jasa/software-custom',
       label: 'Pelajari Layanan Software Custom',
     },
     faq: [
@@ -312,7 +312,7 @@ export const BLOG_POSTS_44_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Apakah sistem pencatatan ini bisa dibuat bertahap kalau anggaran awal kami terbatas?',
         answer:
-          'Sangat bisa. Di CHESTAADOTCOM kami tidak memberikan diskon di depan, tetapi menyesuaikan ruang lingkup fitur agar masuk ke anggaranmu, misalnya membangun modul pencatatan suhu dan barang gagal terlebih dahulu sebelum menambah modul stok bahan baku lengkap di tahap berikutnya.',
+          'Sangat bisa. Di chestaadotcom kami tidak memberikan diskon di depan, tetapi menyesuaikan ruang lingkup fitur agar masuk ke anggaranmu, misalnya membangun modul pencatatan suhu dan barang gagal terlebih dahulu sebelum menambah modul stok bahan baku lengkap di tahap berikutnya.',
       },
       {
         question: 'Siapa yang memegang kepemilikan data stok dan laporan operasional bisnis kami?',

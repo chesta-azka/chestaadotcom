@@ -10,7 +10,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     alternateSlug: 'kenapa-landing-page-lambat-bikin-iklan-boncos',
     locale: 'en',
     title: 'Why Slow Landing Pages Waste Your Ad Spend (and How to Fix It)',
-    seoTitle: 'Slow Landing Pages Waste Ad Spend | CHESTAADOTCOM',
+    seoTitle: 'Slow Landing Pages Waste Ad Spend | chestaadotcom',
     excerpt:
       'Your Meta Ads and Google Ads balance is deducted the moment a user taps your link, not when the page finishes loading. Learn how to stop click leaks in the first 3 seconds.',
     metaDescription:
@@ -66,11 +66,11 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'To see the direct impact on your lead acquisition cost, let us run a simple simulation. Suppose you run an ad campaign with a daily budget of IDR 400,000 and an average cost per click of IDR 2,000, giving you 200 clicks per day.',
+        text: 'To see the direct impact on your lead acquisition cost, let us run a simple simulation. Suppose you run an ad campaign with a daily ad budget calibrated to generate 200 clicks per day.',
       },
       {
         type: 'table',
-        caption: 'Illustrative comparison of daily ad budget efficiency (assuming IDR 400,000/day budget for 200 clicks)',
+        caption: 'Illustrative comparison of daily ad budget efficiency (calibrated for 200 clicks/day)',
         headers: [
           'Funnel Stage Indicator',
           'Slow Page (5.8s Load Time)',
@@ -79,9 +79,9 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
         rows: [
           ['Total Link Clicks (Paid)', '200 clicks', '200 clicks'],
           ['Full Page Load Ratio (Landing Page View)', 'e.g., 45% (90 visitors)', 'e.g., 88% (176 visitors)'],
-          ['Click Budget Lost on Blank Screen', 'IDR 220,000 / day', 'IDR 48,000 / day'],
+          ['Click Budget Lost on Blank Screen', '55% budget lost', '12% normal drop-off'],
           ['Conversion to WhatsApp Chat (e.g., 10% of LPV)', '9 incoming leads', '17–18 incoming leads'],
-          ['Cost Per WhatsApp Lead (CPL)', 'IDR 44,444 / chat', 'IDR 22,857 / chat'],
+          ['Cost Per WhatsApp Lead (CPL)', '~2x cost per lead', 'Optimal cost per lead'],
         ],
       },
       {
@@ -137,7 +137,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Whenever we dissect client campaign pages during audits for our [website development service](/eng/jasa/pembuatan-website), slow mobile load times almost always trace back to the same five recurring bottlenecks below.',
+        text: 'Whenever we dissect client campaign pages during audits for our [website development service](/en/services/website-development), slow mobile load times almost always trace back to the same five recurring bottlenecks below.',
       },
       {
         type: 'ol',
@@ -220,7 +220,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'You should also ensure that once visitors tap the WhatsApp button on your fast landing page, their messages do not sit unanswered for hours on an admin phone. In our [aesthetic clinic reservation case study](/eng/case-studies/otomasi-reservasi-klinik-estetika), landing page speed improvements were paired directly with our [AI agent service](/eng/jasa/ai-agent) so leads arriving at 9:00 PM receive doctor schedule availability within seconds.',
+        text: 'You should also ensure that once visitors tap the WhatsApp button on your fast landing page, their messages do not sit unanswered for hours on an admin phone. In our [aesthetic clinic reservation case study](/en/case-studies/wa-concierge-klinik), landing page speed improvements were paired directly with our [AI agent service](/en/services/ai-agents) so leads arriving at 9:00 PM receive doctor schedule availability within seconds.',
       },
       {
         type: 'h2',
@@ -290,7 +290,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
         type: 'blockquote',
         quote:
           'Cutting landing page load time from 5 seconds to under 2 seconds is the most measurable way to lower your cost per lead without adding a single rupiah to your ad budget.',
-        attribution: 'Chesta Azka · Co-Founder CHESTAADOTCOM',
+        attribution: 'Chesta Azka · Co-Founder chestaadotcom',
       },
       {
         type: 'h2',
@@ -316,10 +316,10 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     ],
     serviceLink: {
       slug: 'pembuatan-website',
-      title: 'Build a Fast, Conversion-Ready Landing Page Starting from IDR 1,200,000',
+      title: 'Build a Fast, Conversion-Ready Landing Page Tailored to Your Scale',
       description:
         'We design and engineer lightweight landing pages with LCP under 2.5 seconds, clean 375px mobile layouts, and direct WhatsApp conversion flows.',
-      href: '/eng/jasa/pembuatan-website',
+      href: '/en/services/website-development',
       label: 'Explore Website Development Services',
     },
     faq: [
@@ -339,7 +339,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
           'Installing one Meta Pixel and one Google Tag will not slow down your page as long as they load asynchronously (async/defer). Pages become slow when businesses stack multiple unused legacy tags, heavy chat widgets, and third-party screen recorders all at once.',
       },
       {
-        question: 'How can I request a landing page speed audit from the CHESTAADOTCOM team?',
+        question: 'How can I request a landing page speed audit from the chestaadotcom team?',
         answer:
           'Simply tap the WhatsApp consultation button on this page and send us the URL you are currently advertising. We will inspect the speed bottlenecks and give you an honest breakdown of what to fix.',
       },
@@ -362,9 +362,9 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     title: 'How to Calculate Business Website Development Costs Reasonably Without Getting Trapped by a Vendor',
     seoTitle: 'How to Calculate Business Website Development Costs Fairly',
     excerpt:
-      'Learn how to calculate business website development costs from Rp1,200,000, understand price drivers, avoid domain lock-in, and trim features to fit budget.',
+      'Learn how to evaluate business website development scope, understand cost drivers, avoid domain lock-in, and prioritize Phase 1 features to fit your budget.',
     metaDescription:
-      'Learn how to calculate business website development costs from Rp1,200,000, understand price drivers, avoid domain lock-in, and trim features to fit budget.',
+      'Learn how to evaluate business website development scope, understand cost drivers, avoid domain lock-in, and prioritize Phase 1 features to fit your budget.',
     category: 'Web Strategy & Software Investment',
     categorySlug: 'investasi-web',
     tags: [
@@ -383,20 +383,20 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     cover: SITE_IMAGES.blogWebsiteCost.src,
     coverAlt: SITE_IMAGES.blogWebsiteCost.alt,
     beforeIntroSnapshot:
-      'Open five website development quotes on your desk today, and you will likely see numbers that make you frown: one provider advertises a Rp350,000 all-in package, while another agency submits a Rp25,000,000 proposal for requirements that sound nearly identical on the surface.',
+      'Open five website development quotes on your desk today, and you will likely see numbers that make you frown: one provider advertises a ultra-low template all-in package, while another agency submits a full enterprise proposal for requirements that sound nearly identical on the surface.',
     content: [
       {
         type: 'ul',
         title: 'Key takeaways',
         items: [
           'A reasonable business website development cost is determined by behind-the-scenes workflow complexity and data integration, not by the number of cosmetic pages or heavy animations.',
-          'When your budget is tight, the safest move is trimming the feature scope down to the page that brings in paying customers fastest starting at Rp1,200,000, rather than asking for upfront discounts that sacrifice build quality.',
+          'When your budget is tight, the safest move is trimming the feature scope down to the page that brings in paying customers fastest scoped transparently as Tailored to Business Scale, rather than asking for upfront discounts that sacrifice build quality.',
           'Your domain and hosting accounts must be officially registered under your own name from day one so your business is never held hostage when switching providers later.',
         ],
       },
       {
         type: 'paragraph',
-        text: 'Open five website development quotes on your desk today, and you will likely see numbers that make you frown: one provider advertises a Rp350,000 all-in package, while another agency submits a Rp25,000,000 proposal for requirements that sound nearly identical on the surface. This confusion over [business website development cost](/en/services/pembuatan-website) happens to almost every business owner across [BSD](/en/areas/bsd), Bintaro, Alam Sutera, and Greater Jakarta when preparing to establish a credible online presence. Before you transfer a down payment or debate whether to build a [landing page for business ads](/en/blog/landing-pages-meta-google-ads-high-conversion), you need a clear way to evaluate what work you are actually paying for.',
+        text: 'Open five website development quotes on your desk today, and you will likely see numbers that make you frown: one provider advertises a ultra-low template all-in package, while another agency submits a full enterprise proposal for requirements that sound nearly identical on the surface. This confusion over [business website development cost](/en/services/website-development) happens to almost every business owner across [BSD](/en/areas/bsd-city), Bintaro, Alam Sutera, and Greater Jakarta when preparing to establish a credible online presence. Before you transfer a down payment or debate whether to build a [landing page for business ads](/en/blog/landing-pages-meta-google-ads-high-conversion), you need a clear way to evaluate what work you are actually paying for.',
       },
       {
         type: 'h2',
@@ -409,11 +409,11 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'When you see an ad offering a website for a few hundred thousand rupiah, that provider is typically reusing one identical page layout across hundreds of buyers. They swap in your logo, paste uncompressed photos sent over WhatsApp, and host the site on a crowded shared server. The job finishes in two hours, but zero thought goes into how the page convinces your customers to buy.',
+        text: 'When you see an ad offering a website for a ultra-low template fee, that provider is typically reusing one identical page layout across hundreds of buyers. They swap in your logo, paste uncompressed photos sent over WhatsApp, and host the site on a crowded shared server. The job finishes in two hours, but zero thought goes into how the page convinces your customers to buy.',
       },
       {
         type: 'paragraph',
-        text: 'By contrast, when you speak with a technical partner who examines your operations first, the estimate reflects engineering hours and customer journey mapping. At CHESTAADOTCOM, Zeeshan on operations and client success alongside Chesta Azka, who leads architecture, product, and technology and has been writing code since 2021, always start with one practical question: what job must this page do for your cash flow?',
+        text: 'By contrast, when you speak with a technical partner who examines your operations first, the estimate reflects engineering hours and customer journey mapping. At chestaadotcom, Zeeshan on operations and client success alongside Chesta Azka, who leads architecture, product, and technology and has been writing code since 2021, always start with one practical question: what job must this page do for your cash flow?',
       },
       {
         type: 'paragraph',
@@ -451,7 +451,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
         rows: [
           [
             'Static Information Page (Landing Page / Profile)',
-            'Low (starting at Rp1,200,000)',
+            'Low (scoped transparently as Tailored to Business Scale)',
             'When you need a clean offer storefront that loads fast on mobile phones and routes leads directly to WhatsApp.',
           ],
           [
@@ -522,7 +522,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, asset ownership is non-negotiable: domains and hosting accounts are registered under the client name, and 100% of client data remains the client property. Because third-party domain registrar and server subscription rates vary by provider and extension, check official documentation for the latest figures and terms.',
+        text: 'At chestaadotcom, asset ownership is non-negotiable: domains and hosting accounts are registered under the client name, and 100% of client data remains the client property. Because third-party domain registrar and server subscription rates vary by provider and extension, check official documentation for the latest figures and terms.',
       },
       {
         type: 'h2',
@@ -543,7 +543,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
         headers: [
           'Evaluation Criteria',
           'All-in-One Rental Scheme (Vendor Locked)',
-          'Full Client Ownership (CHESTAADOTCOM Standard)',
+          'Full Client Ownership (chestaadotcom Standard)',
         ],
         rows: [
           [
@@ -588,11 +588,11 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Many business owners hesitate to speak openly about budget limits and instead ask for a flat discount off the proposal total. At CHESTAADOTCOM, we never give upfront discounts. The reason is practical: if the price is cut while the feature list stays identical, the only thing a developer can sacrifice is code quality, mobile screen testing, and security discipline.',
+        text: 'Many business owners hesitate to speak openly about budget limits and instead ask for a flat discount off the proposal total. At chestaadotcom, we never give upfront discounts. The reason is practical: if the price is cut while the feature list stays identical, the only thing a developer can sacrifice is code quality, mobile screen testing, and security discipline.',
       },
       {
         type: 'paragraph',
-        text: 'Our rule is simple: if your budget is smaller, we reduce the feature scope or workload, never the build quality. By trimming non-urgent features, you still get a fast, well-structured, and technically sound website starting from Rp1,200,000.',
+        text: 'Our rule is simple: if your budget is smaller, we reduce the feature scope or workload, never the build quality. By trimming non-urgent features, you still get a fast, well-structured, and technically sound website scoped transparently as Tailored to Business Scale.',
       },
       {
         type: 'ol',
@@ -628,7 +628,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'As an illustrative calculation: suppose the owner had an initial budget of Rp1,500,000; instead of forcing a half-baked automated payment system, that budget was focused entirely on a corporate package catalog page and a quick order form that sends the buyer name, event date, box count, and selected menu package straight to the admin WhatsApp. As a result, the page launched within days at full quality and mobile speed, keeping cash available for kitchen operations.',
+        text: 'As an illustrative calculation: suppose the owner had an initial budget of a lean Phase 1 budget; instead of forcing a half-baked automated payment system, that budget was focused entirely on a corporate package catalog page and a quick order form that sends the buyer name, event date, box count, and selected menu package straight to the admin WhatsApp. As a result, the page launched within days at full quality and mobile speed, keeping cash available for kitchen operations.',
       },
       {
         type: 'h2',
@@ -641,7 +641,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, we apply the exact same engineering discipline whether we are building a website starting at Rp1,200,000, a custom software platform, or a workflow automation pipeline. All three of our real-world projects (with client identities kept confidential) started by solving concrete operational bottlenecks rather than adding decorative bells and whistles.',
+        text: 'At chestaadotcom, we apply the exact same engineering discipline whether we are building a website scoped transparently as Tailored to Business Scale, a custom software platform, or a workflow automation pipeline. All three of our real-world projects (with client identities kept confidential) started by solving concrete operational bottlenecks rather than adding decorative bells and whistles.',
       },
       {
         type: 'paragraph',
@@ -681,24 +681,24 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Calculating your business website development cost does not have to be a frustrating guessing game once you separate real operational workflow needs from unnecessary cosmetic extras. Focus your initial budget on mobile load speed, clear offer copywriting, and complete certainty that your domain and hosting accounts are registered 100% under your own name.',
-      'If your current budget is tight, trim the feature scope down to the page that brings in customers fastest starting from Rp1,200,000 rather than sacrificing engineering quality. The most practical first step you can take today is writing down your top three revenue-generating services on a sheet of paper, then scheduling a free 30-minute audit over WhatsApp so you have a clear written scope and exact cost before spending a single rupiah.',
+      'If your current budget is tight, trim the feature scope down to the page that brings in customers fastest scoped transparently as Tailored to Business Scale rather than sacrificing engineering quality. The most practical first step you can take today is writing down your top three revenue-generating services on a sheet of paper, then scheduling a free 30-minute audit over WhatsApp so you have a clear written scope and exact cost before spending a single rupiah.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Discuss Your Website Scope & Cost Estimate',
       description:
-        'Share your target goals in a free 30-minute audit. We will recommend the most practical scope starting from Rp1,200,000.',
-      href: '/eng/jasa/pembuatan-website',
+        'Share your target goals in a free 30-minute audit. We will recommend the most practical scope scoped transparently as Tailored to Business Scale.',
+      href: '/en/services/website-development',
       label: 'Explore Website Packages & Pricing',
     },
     faq: [
       {
-        question: 'How much does an initial business website cost at CHESTAADOTCOM?',
+        question: 'How much does an initial business website cost at chestaadotcom?',
         answer:
-          'Website and landing page development with us starts at Rp1,200,000. Other services such as AI agents, custom software, and workflow automation list starting-from prices on our Pricing page, and the final figure is determined after a free 30-minute audit based on the agreed scope of work.',
+          'Website and landing page development with us is scoped transparently as Tailored to Business Scale. Other services such as AI agents, custom software, and workflow automation list starting-from prices on our Pricing page, and the final figure is determined after a free 30-minute audit based on the agreed scope of work.',
       },
       {
-        question: 'What is the payment structure for website development projects at CHESTAADOTCOM?',
+        question: 'What is the payment structure for website development projects at chestaadotcom?',
         answer:
           'We use a transparent two-stage payment structure: a 50% down payment before work begins and the remaining 50% settlement before final handover. We do not offer upfront discounts; if your budget is smaller, we reduce the feature scope rather than cutting engineering quality.',
       },
@@ -708,7 +708,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
           'The domain and hosting accounts are always registered officially under your name as the client, and 100% of your business data remains yours. You hold direct access to both the domain registrar and server accounts so you are never locked in by a vendor.',
       },
       {
-        question: 'Can we meet the CHESTAADOTCOM team in person around South Tangerang?',
+        question: 'Can we meet the chestaadotcom team in person around South Tangerang?',
         answer:
           'Yes. We are based in BSD, South Tangerang, and serve business owners across South Tangerang and Greater Jakarta. Day to day we work online via WhatsApp and video calls, and we are available for in-person meetings in the South Tangerang area by agreement.',
       },
@@ -719,9 +719,9 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
     ],
     relatedSlugs: [
-      'landing-pages-meta-google-ads-high-conversion',
-      'ai-agent-vs-chatbot-difference-for-business',
       'how-to-choose-web-development-service-south-tangerang',
+      'business-website-pricing-1-million-vs-10-million-rupiah',
+      'how-to-choose-a-web-and-software-vendor',
     ],
   },
 
@@ -773,7 +773,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Nearly every service business, clinic, specialist workshop, and food business across South Tangerang and Greater Jakarta relies on WhatsApp as its main revenue front door. Yet when messages pile up after hours or during peak daytime rushes, many owners struggle to decide whether they actually need a [WhatsApp business AI agent](/en/services/ai-agent) or simply better quick-reply habits inside their existing app. Across busy commercial hubs like [Alam Sutera](/en/services/website-development/tangerang-selatan), BSD, and Bintaro, many business owners already spend money bringing visitors to a [landing page for business ads](/en/blog/why-slow-landing-pages-waste-ad-spend), only to lose those prospects inside WhatsApp because an admin replied too late or got buried retyping the same basic answers all afternoon.',
+        text: 'Nearly every service business, clinic, specialist workshop, and food business across South Tangerang and Greater Jakarta relies on WhatsApp as its main revenue front door. Yet when messages pile up after hours or during peak daytime rushes, many owners struggle to decide whether they actually need a [WhatsApp business AI agent](/en/services/ai-agents) or simply better quick-reply habits inside their existing app. Across busy commercial hubs like [Alam Sutera](/en/services/website-development/tangerang-selatan), BSD, and Bintaro, many business owners already spend money bringing visitors to a [landing page for business ads](/en/blog/why-slow-landing-pages-waste-ad-spend), only to lose those prospects inside WhatsApp because an admin replied too late or got buried retyping the same basic answers all afternoon.',
       },
       {
         type: 'h2',
@@ -883,7 +883,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'This is the most important rule we share with business owners at CHESTAADOTCOM: no matter how capable software looks in a demo, it cannot fix operational rules that your own team has not agreed upon yet. If Admin A and Admin B at your company still quote different prices for the exact same service, or if warranty terms exist only inside the owner head, connecting an AI agent will simply broadcast that confusion faster.',
+        text: 'This is the most important rule we share with business owners at chestaadotcom: no matter how capable software looks in a demo, it cannot fix operational rules that your own team has not agreed upon yet. If Admin A and Admin B at your company still quote different prices for the exact same service, or if warranty terms exist only inside the owner head, connecting an AI agent will simply broadcast that confusion faster.',
       },
       {
         type: 'paragraph',
@@ -897,7 +897,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, Chesta Azka, who leads architecture, product, and technology and has been writing code since 2021, alongside Zeeshan, who leads operations and client success, always refuse to rush an AI deployment before a client foundational documents are organized. Just as we emphasize when helping owners calculate [business website development cost](/en/blog/how-much-does-a-business-website-cost-pricing-guide), an honest, well-structured workflow matters far more than chasing technology hype.',
+        text: 'At chestaadotcom, Chesta Azka, who leads architecture, product, and technology and has been writing code since 2021, alongside Zeeshan, who leads operations and client success, always refuse to rush an AI deployment before a client foundational documents are organized. Just as we emphasize when helping owners calculate [business website development cost](/en/blog/how-much-does-a-business-website-cost-pricing-guide), an honest, well-structured workflow matters far more than chasing technology hype.',
       },
       {
         type: 'h2',
@@ -920,7 +920,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
           'Standardize your service catalog and starting-from price table: Create a structured table listing each service name, what is included, average completion duration, and official starting prices so the system never guesses numbers.',
           'Define the mandatory intake details the agent must collect: Decide on the three or four pieces of information the system should gather before handing off to staff, such as customer name, location or item type, symptom description, and preferred visit date.',
           'Write strict escalation rules for when the AI must stop and hand over to a human: List explicit handover triggers, such as when a buyer asks for a custom discount, reports a complaint about past work, asks a technical question outside standard scope, or asks to speak with a person.',
-          'Keep 100% ownership of your documents and conversation logs: Store your knowledge base sheets and chat records inside accounts registered under your own business name. At CHESTAADOTCOM, domain names, hosting accounts, and client data remain 100% owned by the client.',
+          'Keep 100% ownership of your documents and conversation logs: Store your knowledge base sheets and chat records inside accounts registered under your own business name. At chestaadotcom, domain names, hosting accounts, and client data remain 100% owned by the client.',
         ],
       },
       {
@@ -1025,7 +1025,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, we have seen firsthand that the success of any AI agent or custom software project is never determined by flashy technical buzzwords, but by how faithfully the system reflects real daily operations. That lesson comes directly from three real projects we have built (with client identities kept confidential).',
+        text: 'At chestaadotcom, we have seen firsthand that the success of any AI agent or custom software project is never determined by flashy technical buzzwords, but by how faithfully the system reflects real daily operations. That lesson comes directly from three real projects we have built (with client identities kept confidential).',
       },
       {
         type: 'paragraph',
@@ -1040,7 +1040,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
         title: 'Three core principles we uphold when building a WhatsApp business AI agent:',
         items: [
           '100% client asset ownership: Your domain, hosting, supporting accounts, conversation logs, and SOP documents remain 100% owned by you as the client. You are never locked into a proprietary vendor account.',
-          'Transparent scope and pricing: While our website development starts at Rp1,200,000, our AI agent, custom software, and workflow automation services list starting-from prices on our Pricing page, with the final price set transparently after a free 30-minute audit.',
+          'Transparent scope and pricing: While our website development is scoped transparently as Tailored to Business Scale, our AI agent, custom software, and workflow automation services list starting-from prices on our Pricing page, with the final price set transparently after a free 30-minute audit.',
           'Fair payment milestones without quality-cutting discounts: We work on a 50% down payment before work begins and 50% settlement before final handover. We do not offer upfront discounts; if your budget is tighter, we reduce the initial feature scope together rather than compromising system reliability.',
         ],
       },
@@ -1095,7 +1095,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       title: 'Design a WhatsApp AI Agent & Schedule Automation for Your Business',
       description:
         'We build AI agents with strict SOP guardrails connected directly to your calendar and business documents. Book a free 30-minute workflow audit.',
-      href: '/en/services/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'Explore AI Agent & Automation Services',
     },
     faq: [
@@ -1110,7 +1110,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
           'Yes, at any moment. The system is configured with clear escalation rules: as soon as a customer asks something outside your SOPs, requests a custom price negotiation, or when a human admin steps into the chat thread manually, the AI agent pauses automated replies on that thread and hands full control to your staff.',
       },
       {
-        question: 'How much does a WhatsApp business AI agent cost at CHESTAADOTCOM?',
+        question: 'How much does a WhatsApp business AI agent cost at chestaadotcom?',
         answer:
           'Our AI agent service has a starting-from price listed on our Pricing page, and the exact final cost is determined after a free 30-minute audit session. Every business has different integration needs, ranging from catalog Q&A to live schedule slot checks. Payment follows a clear two-step structure: 50% down payment before work begins and 50% upon handover.',
       },
@@ -1126,9 +1126,9 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
     ],
     relatedSlugs: [
-      'why-slow-landing-pages-waste-ad-spend',
-      'how-much-does-a-business-website-cost-pricing-guide',
-      'human-handoff-ai-agent-when-to-escalate-to-humans',
+      'online-booking-system-via-web-and-whatsapp-without-apps',
+      'how-to-organize-whatsapp-follow-ups-without-expensive-crms',
+      'workflow-automation-for-business-admins',
     ],
   },
 
@@ -1140,7 +1140,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
     alternateSlug: 'checklist-landing-page-konversi-tinggi-bisnis-jasa',
     locale: 'en',
     title: 'High-Converting Landing Page Checklist for Service Businesses',
-    seoTitle: 'Service Business Landing Page Checklist | CHESTAADOTCOM',
+    seoTitle: 'Service Business Landing Page Checklist | chestaadotcom',
     excerpt:
       'A visually tidy design will not generate WhatsApp chats if the information order leaves prospects hesitant. Use this practical checklist before sending paid ad traffic to your page.',
     metaDescription:
@@ -1165,7 +1165,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'For service businesses—such as healthcare clinics, architecture and interior studios, tax consultants, specialist workshops, and B2B vendors—the decision to message your admin depends heavily on information clarity. Below is the anatomical section order and checklist we apply in our [website development service](/eng/jasa/pembuatan-website) at CHESTAADOTCOM.',
+        text: 'For service businesses—such as healthcare clinics, architecture and interior studios, tax consultants, specialist workshops, and B2B vendors—the decision to message your admin depends heavily on information clarity. Below is the anatomical section order and checklist we apply in our [website development service](/en/services/website-development) at chestaadotcom.',
       },
       {
         type: 'h2',
@@ -1243,7 +1243,7 @@ export const EARLIER_BLOG_POSTS_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'The solution is stating a **transparent starting price** alongside a clear explanation of what factors influence final scope. For example, at CHESTAADOTCOM we state clearly that website development starts from IDR 1,200,000, while custom systems like our [logistics fleet dashboard case study](/eng/case-studies/sentralisasi-operasional-armada-logistik) are scoped based on modules after a free 30-minute audit.',
+        text: 'The solution is stating a **transparent starting price** alongside a clear explanation of what factors influence final scope. For example, at chestaadotcom we state clearly that website development is scoped transparently as Tailored to Business Scale, while custom systems like our [logistics fleet dashboard case study](/en/case-studies/pemroses-dokumen) are scoped based on modules after a free 30-minute audit.',
       },
       {
         type: 'h2',
@@ -1301,8 +1301,8 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
       slug: 'pembuatan-website',
       title: 'Want Your Business Page Engineered with This Conversion Structure?',
       description:
-        'We design and build landing pages complete with offer copywriting, 375px mobile layouts, and WhatsApp integration starting from IDR 1,200,000.',
-      href: '/eng/jasa/pembuatan-website',
+        'We design and build landing pages complete with offer copywriting, 375px mobile layouts, and WhatsApp integration tailored to business scale.',
+      href: '/en/services/website-development',
       label: 'Consult on Your Landing Page Now',
     },
     faq: [
@@ -1337,7 +1337,7 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
     alternateSlug: 'seo-lokal-bisnis-bsd-tangerang-selatan-google-maps',
     locale: 'en',
     title: 'Local SEO for Businesses in BSD & South Tangerang: How to Rank on Google Maps and Search',
-    seoTitle: 'Local SEO for BSD & South Tangerang Business | CHESTAADOTCOM',
+    seoTitle: 'Local SEO for BSD & South Tangerang Business | chestaadotcom',
     excerpt:
       'When residents in BSD City, Bintaro, or Gading Serpong search for a nearby clinic, restaurant, or service on Google, make sure your business shows up in the top three local map pack and page one.',
     metaDescription:
@@ -1460,7 +1460,7 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
       },
       {
         type: 'paragraph',
-        text: 'Every website we build through our [website development service](/en/services/pembuatan-website) comes pre-configured with a complete `LocalBusiness` or `ProfessionalService` JSON-LD schema block like the one below:',
+        text: 'Every website we build through our [website development service](/en/services/website-development) comes pre-configured with a complete `LocalBusiness` or `ProfessionalService` JSON-LD schema block like the one below:',
       },
       {
         type: 'code',
@@ -1473,7 +1473,7 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
   "name": "Your Professional Business Name",
   "url": "https://yourbusinessname.com",
   "telephone": "+6282125447232",
-  "priceRange": "Starting from IDR 1,200,000",
+  "priceRange": "Tailored to Business Scale",
   "image": "https://yourbusinessname.com/shophouse-exterior-bsd.webp",
   "address": {
     "@type": "PostalAddress",
@@ -1527,7 +1527,7 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
       },
       {
         type: 'paragraph',
-        text: 'To gather reviews consistently without straining admin staff, deploy an automated follow-up sequence through an [AI agent service](/en/services/ai-agent) or a lightweight webhook trigger:',
+        text: 'To gather reviews consistently without straining admin staff, deploy an automated follow-up sequence through an [AI agent service](/en/services/ai-agents) or a lightweight webhook trigger:',
       },
       {
         type: 'ol',
@@ -1636,8 +1636,8 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
       slug: 'pembuatan-website',
       title: 'Build a Business Website with Complete Local SEO & AEO Foundations',
       description:
-        'Every website we engineer includes semantic HTML structure, LocalBusiness JSON-LD, dynamic sitemaps, and sub-second mobile speed starting from IDR 1,200,000.',
-      href: '/en/services/pembuatan-website',
+        'Every website we engineer includes semantic HTML structure, LocalBusiness JSON-LD, dynamic sitemaps, and sub-second mobile speed tailored to business scale.',
+      href: '/en/services/website-development',
       label: 'Consult on Website & Local SEO',
     },
     faq: [
@@ -1652,7 +1652,7 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
           'Yes. Google Business Profile supports Service-Area Business settings for providers who visit client homes or offices, and your website can still rank for coverage area keywords like BSD, Bintaro, or South Tangerang.',
       },
       {
-        question: 'Do websites built by CHESTAADOTCOM already include LocalBusiness schema and sitemaps?',
+        question: 'Do websites built by chestaadotcom already include LocalBusiness schema and sitemaps?',
         answer:
           'Yes. Every website page we build comes pre-configured with meta titles, meta descriptions, OpenGraph tags, LocalBusiness/ProfessionalService JSON-LD, and automatic registration in sitemap XML and AI llms.txt files.',
       },
@@ -1670,6 +1670,7 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
     relatedSlugs: [
       'schema-markup-for-local-businesses-practical-guide',
       'geo-and-aeo-how-local-businesses-rank-in-ai-answers',
+      'local-seo-for-businesses-in-south-tangerang',
     ],
   },
 ];

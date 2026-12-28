@@ -17,10 +17,9 @@ import {
 } from 'lucide-react';
 import type { SupportedLocale } from '../../lib/i18n';
 import { trackAuditFormCompose, trackWaClick } from '../../lib/analytics';
-import {
-  DesktopWhatsAppBridge,
+import WhatsAppDesktopBridge, {
   isDesktopViewport,
-} from '../molecules/DesktopWhatsAppBridge';
+} from '../molecules/WhatsAppDesktopBridge';
 
 export type AuditNeedKey = 'website' | 'internal-ai' | 'automation' | 'custom-software';
 export type MeetingPreferenceKey = 'online' | 'in-person';
@@ -178,7 +177,7 @@ export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps>
 
     if (isEn) {
       const lines: string[] = [
-        'Hello CHESTAADOTCOM team, our company would like to schedule a Free 30-Minute Workflow Audit.',
+        'Hello chestaadotcom team, our company would like to schedule a Free 30-Minute Workflow Audit.',
         `Primary Need: ${needLabel}`,
       ];
       if (companyClean) {
@@ -198,7 +197,7 @@ export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps>
     }
 
     const lines: string[] = [
-      'Halo tim CHESTAADOTCOM, perusahaan kami ingin menjadwalkan Audit Gratis 30 Menit.',
+      'Halo tim chestaadotcom, perusahaan kami ingin menjadwalkan Audit Gratis 30 Menit.',
       `Kebutuhan Utama: ${needLabel}`,
     ];
     if (companyClean) {
@@ -586,13 +585,13 @@ export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps>
       </div>
 
       {/* Desktop Bridge Modal */}
-      <DesktopWhatsAppBridge
+      <WhatsAppDesktopBridge
         isOpen={bridgeOpen}
         onClose={() => setBridgeOpen(false)}
         waUrl={waUrl}
-        summaryText={previewMessage}
+        briefSummary={previewMessage}
         locale={locale}
-        onLaunchWeb={() =>
+        onOpenWhatsApp={() =>
           trackWaClick({
             page: resolvedContextPage,
             locale,

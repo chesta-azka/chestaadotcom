@@ -41,7 +41,7 @@ export const BLOG_POSTS_42_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'On Saturday afternoon on the road between [Bintaro](/area/bintaro), BSD, and Lebak Bulus, you or your site supervisor just spent three hours measuring rooms at the home of a prospect who requested a free survey via social media. Three days later, when you send the preliminary cost estimate, the homeowner stops replying completely because they assumed custom cabinetry cost the same as mass-produced retail shelves. Structuring your project case studies and lead qualification form through a focused [web development service](/en/services/web-development) ensures your team only drives out to survey clients whose budgets and locations genuinely match.',
+        text: 'On Saturday afternoon on the road between [Bintaro](/en/areas/bintaro), BSD, and Lebak Bulus, you or your site supervisor just spent three hours measuring rooms at the home of a prospect who requested a free survey via social media. Three days later, when you send the preliminary cost estimate, the homeowner stops replying completely because they assumed custom cabinetry cost the same as mass-produced retail shelves. Structuring your project case studies and lead qualification form through a focused [web development service](/en/services/website-development) ensures your team only drives out to survey clients whose budgets and locations genuinely match.',
       },
       {
         type: 'ul',
@@ -49,7 +49,7 @@ export const BLOG_POSTS_42_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Posting 3D renders or project photos on Instagram brings plenty of "how much per meter?" comments, whereas a portfolio website equipped with scope explanations, survey coverage areas, and baseline pricing benchmarks filters for homeowners who are genuinely ready to build.',
           'The most common mistake on architect and contractor websites is uploading dozens of multi-megabyte raw photos paired with heavy animations so the page fails to load when prospective clients open it on mobile data.',
-          'You can start with a clean, fast portfolio website from Rp1,200,000 featuring a brief pre-WhatsApp filter form (asking for project location, estimated area, and target timeline) so initial discussions are productive immediately.',
+          'You can start with a clean, fast portfolio website from a tailored starter scope featuring a brief pre-WhatsApp filter form (asking for project location, estimated area, and target timeline) so initial discussions are productive immediately.',
         ],
       },
       {
@@ -268,7 +268,7 @@ export const BLOG_POSTS_42_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Starting a portfolio website within your budget is done by launching a clean main page plus three to five flagship project case studies first, starting from Rp1,200,000. Once that initial site starts filtering serious homeowner inquiries into WhatsApp, you can expand with additional project galleries later.',
+        text: 'Starting a portfolio website within your budget is done by launching a clean main page plus three to five flagship project case studies first, scoped transparently as Tailored to Business Scale. Once that initial site starts filtering serious homeowner inquiries into WhatsApp, you can expand with additional project galleries later.',
       },
       {
         type: 'paragraph',
@@ -276,7 +276,7 @@ export const BLOG_POSTS_42_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, website and landing page development starts from Rp1,200,000, while our AI agent, custom software, and workflow automation services have clear "starting from" prices listed on our Pricing page. The final figure is always locked in after a free 30-minute audit session with our two equal co-founders: me, Chesta Azka (who leads architecture, product, and technology and has been writing code since 2021) and Zeeshan (who leads operations and client success)—online via WhatsApp and video call or in person across South Tangerang by agreement.',
+        text: 'At chestaadotcom, website and landing page development is scoped transparently as Tailored to Business Scale, while our AI agent, custom software, and workflow automation services have clear "starting from" prices listed on our Pricing page. The final figure is always locked in after a free 30-minute audit session with our two equal co-founders: me, Chesta Azka (who leads architecture, product, and technology and has been writing code since 2021) and Zeeshan (who leads operations and client success)—online via WhatsApp and video call or in person across South Tangerang by agreement.',
       },
       {
         type: 'paragraph',
@@ -312,7 +312,7 @@ export const BLOG_POSTS_42_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much does a contractor or architecture portfolio website cost at chestaadotcom?',
         answer:
-          'Website and landing page development at chestaadotcom starts from Rp1,200,000, with the final investment set transparently after a free 30-minute audit session based on the number of project pages and filter features needed. Payment follows a 50% down payment before work starts and 50% settlement before handover.',
+          'Website and landing page development at chestaadotcom is scoped transparently as Tailored to Business Scale, with the final investment set transparently after a free 30-minute audit session based on the number of project pages and filter features needed. Payment follows a 50% down payment before work starts and 50% settlement before handover.',
       },
       {
         question: 'What if our studio recently launched and only has three completed projects so far—can we still build a website?',
@@ -328,7 +328,7 @@ export const BLOG_POSTS_42_EN_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Portfolio Website Development for Contractors, Architects & Interior Studios',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
       label: 'Explore Website Development Service',
       description:
         'Build a fast mobile portfolio website for your contractor firm or interior studio that ranks in South Tangerang local search and qualifies leads before site surveys.',

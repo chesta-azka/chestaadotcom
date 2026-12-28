@@ -1,7 +1,7 @@
 {
   "default": {
-    "title": "CHESTAADOTCOM | Arsitek Web & AI Automation di BSD & Cisauk",
-    "titleTemplate": "%s | CHESTAADOTCOM",
+    "title": "chestaadotcom | Arsitek Web & AI Automation di BSD & Cisauk",
+    "titleTemplate": "%s | chestaadotcom",
     "description": "Solusi B2B Software House elit & Agentic AI Automation di BSD City & Cisauk. Tingkatkan skala bisnis Enterprise dan Tech Startup Anda bersama Chesta Azka Sofyan.",
     "keywords": "Jasa Web Cisauk, Jasa Web BSD, Gading Serpong, UMKM Indonesia, Chestaa.com, Jasa Pembuatan Website, Jasa Website Tangerang, Chesta Azka Sofyan, Agentic AI",
     "author": "Chesta Azka Sofyan",
@@ -14,7 +14,7 @@
       "type": "website",
       "locale": "id_ID",
       "url": "https://www.chestaa.com/",
-      "site_name": "CHESTAADOTCOM",
+      "site_name": "chestaadotcom",
       "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
       "imageWidth": "1200",
       "imageHeight": "630"

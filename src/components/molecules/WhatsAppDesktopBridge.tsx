@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowUpRight,
   Check,
@@ -8,6 +8,7 @@ import {
   X,
 } from 'lucide-react';
 import { buildQrSvgData } from '../../lib/qrSvg';
+import type { SupportedLocale } from '../../lib/i18n';
 
 const WHATSAPP_DISPLAY = '+62 821-2544-7232';
 
@@ -15,10 +16,13 @@ export interface WhatsAppDesktopBridgeProps {
   isOpen: boolean;
   onClose: () => void;
   waUrl: string;
-  briefSummary: string;
-  locale: 'id' | 'en';
+  briefSummary?: string;
+  summaryText?: string;
+  locale: SupportedLocale;
   contextTitle?: string;
+  heading?: string;
   onOpenWhatsApp?: () => void;
+  onLaunchWeb?: () => void;
 }
 
 /**
@@ -33,7 +37,10 @@ export function isDesktopViewport(): boolean {
 /**
  * Extracts a readable consultation brief from a wa.me?text=... URL if no explicit brief is provided.
  */
-export function extractBriefFromWaUrl(waUrl: string): string {
+export function extractBriefFromWaUrl(
+  waUrl: string,
+  locale: SupportedLocale = 'id'
+): string {
   try {
     const parsed = new URL(waUrl);
     const textParam = parsed.searchParams.get('text');
@@ -50,7 +57,9 @@ export function extractBriefFromWaUrl(waUrl: string): string {
       }
     }
   }
-  return 'Halo tim CHESTAADOTCOM, saya ingin menjadwalkan Audit Gratis 30 Menit untuk mendiskusikan kebutuhan sistem B2B perusahaan kami.';
+  return locale === 'en'
+    ? 'Hello chestaadotcom team, our company would like to schedule a Free 30-Minute Audit (Tailored to Business Scale).'
+    : 'Halo tim chestaadotcom, perusahaan kami ingin menjadwalkan Audit Gratis 30 Menit untuk mendiskusikan kebutuhan sistem B2B (Solusi Terukur Sesuai Skala Bisnis).';
 }
 
 export const WhatsAppDesktopBridge: React.FC<WhatsAppDesktopBridgeProps> = ({
@@ -58,17 +67,31 @@ export const WhatsAppDesktopBridge: React.FC<WhatsAppDesktopBridgeProps> = ({
   onClose,
   waUrl,
   briefSummary,
+  summaryText,
   locale,
   contextTitle,
+  heading,
   onOpenWhatsApp,
+  onLaunchWeb,
 }) => {
   const isEn = locale === 'en';
   const [copied, setCopied] = useState(false);
+  const copyTimerRef = useRef<number | null>(null);
 
-  const effectiveBrief = useMemo(
-    () => (briefSummary && briefSummary.trim() ? briefSummary.trim() : extractBriefFromWaUrl(waUrl)),
-    [briefSummary, waUrl]
-  );
+  const effectiveBrief = useMemo(() => {
+    const explicit = briefSummary ?? summaryText;
+    if (explicit && explicit.trim().length > 0) {
+      return explicit.trim();
+    }
+    return extractBriefFromWaUrl(waUrl, locale);
+  }, [briefSummary, summaryText, waUrl, locale]);
+
+  const resolvedTitle =
+    contextTitle ||
+    heading ||
+    (isEn
+      ? 'Continue via WhatsApp Web or Scan from Phone'
+      : 'Lanjutkan via WhatsApp Web atau Pindai dari Ponsel');
 
   const qrData = useMemo(() => buildQrSvgData(waUrl, 4), [waUrl]);
 
@@ -87,16 +110,34 @@ export const WhatsAppDesktopBridge: React.FC<WhatsAppDesktopBridgeProps> = ({
   }, [isOpen, onClose]);
 
   useEffect(() => {
-    if (!isOpen) setCopied(false);
+    if (!isOpen) {
+      setCopied(false);
+      if (copyTimerRef.current !== null && typeof window !== 'undefined') {
+        window.clearTimeout(copyTimerRef.current);
+        copyTimerRef.current = null;
+      }
+    }
   }, [isOpen]);
+
+  useEffect(() => {
+    return () => {
+      if (copyTimerRef.current !== null && typeof window !== 'undefined') {
+        window.clearTimeout(copyTimerRef.current);
+      }
+    };
+  }, []);
 
   if (!isOpen) return null;
 
   const handleCopyBrief = async () => {
     try {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
+      if (
+        typeof navigator !== 'undefined' &&
+        navigator.clipboard &&
+        navigator.clipboard.writeText
+      ) {
         await navigator.clipboard.writeText(effectiveBrief);
-      } else {
+      } else if (typeof document !== 'undefined') {
         const ta = document.createElement('textarea');
         ta.value = effectiveBrief;
         ta.setAttribute('readonly', '');
@@ -108,7 +149,15 @@ export const WhatsAppDesktopBridge: React.FC<WhatsAppDesktopBridgeProps> = ({
         document.body.removeChild(ta);
       }
       setCopied(true);
-      window.setTimeout(() => setCopied(false), 2600);
+      if (typeof window !== 'undefined') {
+        if (copyTimerRef.current !== null) {
+          window.clearTimeout(copyTimerRef.current);
+        }
+        copyTimerRef.current = window.setTimeout(() => {
+          setCopied(false);
+          copyTimerRef.current = null;
+        }, 3000);
+      }
     } catch {
       setCopied(false);
     }
@@ -123,24 +172,22 @@ export const WhatsAppDesktopBridge: React.FC<WhatsAppDesktopBridgeProps> = ({
       onClick={onClose}
     >
       <div
-        className="w-full max-w-[740px] rounded-[24px] bg-[#FFFFFF] border border-[rgba(91,60,196,0.16)] shadow-[0_24px_64px_rgba(23,18,43,0.22)] overflow-hidden"
+        className="w-full max-w-[760px] rounded-[24px] bg-[#FFFFFF] border border-[rgba(91,60,196,0.16)] shadow-[0_24px_64px_rgba(23,18,43,0.22)] overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
         <div className="flex items-start justify-between gap-4 px-6 py-5 bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)]">
           <div className="space-y-1">
             <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
-              {isEn ? 'B2B WHATSAPP CONSULTATION BRIDGE' : 'JEMBATAN KONSULTASI WHATSAPP B2B'}
+              {isEn
+                ? `B2B WHATSAPP CONSULTATION BRIDGE · ${WHATSAPP_DISPLAY}`
+                : `JEMBATAN KONSULTASI WHATSAPP B2B · ${WHATSAPP_DISPLAY}`}
             </p>
             <h2
               id="wa-desktop-bridge-title"
               className="text-[20px] md:text-[22px] font-bold text-[#17122B] leading-[1.3]"
             >
-              {contextTitle
-                ? contextTitle
-                : isEn
-                  ? 'Continue via WhatsApp Web or Scan from Phone'
-                  : 'Lanjutkan via WhatsApp Web atau Pindai dari Ponsel'}
+              {resolvedTitle}
             </h2>
           </div>
 
@@ -154,7 +201,7 @@ export const WhatsAppDesktopBridge: React.FC<WhatsAppDesktopBridgeProps> = ({
           </button>
         </div>
 
-        {/* Body */}
+        {/* Body: Summary Preview + WhatsApp Web + Pure-SVG QR Code */}
         <div className="p-6 md:p-7 grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
           {/* Left Column: Brief Preview & Action Buttons */}
           <div className="md:col-span-7 space-y-4">
@@ -168,15 +215,15 @@ export const WhatsAppDesktopBridge: React.FC<WhatsAppDesktopBridgeProps> = ({
                 </span>
               </div>
 
-              <div className="rounded-[14px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)] p-4 text-[13.5px] text-[#17122B] leading-[1.65] whitespace-pre-line max-h-[180px] overflow-y-auto">
+              <div className="rounded-[16px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)] p-4 text-[13.5px] text-[#17122B] leading-[1.65] whitespace-pre-line max-h-[190px] overflow-y-auto">
                 {effectiveBrief}
               </div>
             </div>
 
             <p className="text-[13px] text-[#5B5675] leading-[1.6]">
               {isEn
-                ? 'Tailored to Business Scale — scope and timeline are scoped after a free 30-minute audit directly with Chesta Azka and Zeeshan.'
-                : 'Solusi Terukur Sesuai Skala Bisnis — ruang lingkup dan estimasi disusun setelah audit gratis 30 menit langsung bersama Chesta Azka dan Zeeshan.'}
+                ? 'Directly connected to Co-Founders Chesta Azka & Zeeshan · No sales team · Scope set after a Free 30-Minute Audit (Tailored to Business Scale).'
+                : 'Langsung terhubung dengan Co-Founder Chesta Azka & Zeeshan · Tanpa tenaga sales · Ruang lingkup disusun setelah Audit Gratis 30 Menit (Solusi Terukur Sesuai Skala Bisnis).'}
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
@@ -186,6 +233,7 @@ export const WhatsAppDesktopBridge: React.FC<WhatsAppDesktopBridgeProps> = ({
                 rel="noopener noreferrer"
                 onClick={() => {
                   onOpenWhatsApp?.();
+                  onLaunchWeb?.();
                 }}
                 className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full bg-[#6A3FD0] hover:bg-[#5230B0] text-[#FFFFFF] text-[14px] font-medium shadow-[0_4px_14px_rgba(106,63,208,0.18)] transition-colors"
               >
@@ -237,8 +285,8 @@ export const WhatsAppDesktopBridge: React.FC<WhatsAppDesktopBridgeProps> = ({
                 role="img"
                 aria-label={
                   isEn
-                    ? `QR Code to start official CHESTAADOTCOM WhatsApp consultation (${WHATSAPP_DISPLAY})`
-                    : `Kode QR untuk membuka konsultasi WhatsApp resmi CHESTAADOTCOM (${WHATSAPP_DISPLAY})`
+                    ? `QR Code to start official chestaadotcom WhatsApp consultation (${WHATSAPP_DISPLAY})`
+                    : `Kode QR untuk membuka konsultasi WhatsApp resmi chestaadotcom (${WHATSAPP_DISPLAY})`
                 }
                 className="block w-[176px] h-[176px]"
               >

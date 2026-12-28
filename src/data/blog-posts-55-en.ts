@@ -8,7 +8,7 @@ export const BLOG_POSTS_55_EN_RAW: RawBlogPostInput[] = [
     locale: 'en',
     clusterId: 'otomasi-dan-software',
     title: 'How to Organize WhatsApp Follow-Ups Without Expensive CRMs',
-    seoTitle: 'Organize WhatsApp Follow-Ups Without CRM | CHESTAADOTCOM',
+    seoTitle: 'Organize WhatsApp Follow-Ups Without CRM | chestaadotcom',
     primaryKeyword: 'how to organize whatsapp follow ups without expensive crms',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
@@ -235,7 +235,7 @@ export const BLOG_POSTS_55_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Example scenario:** Imagine a language course and tutoring center in the Lebak Bulus and Bintaro area that receives dozens of weekly WhatsApp messages from parents asking about class schedules and monthly tuition fees (for example Rp650,000 as an illustrative figure). Because the admin previously relied only on memory and WhatsApp pinned chats, many parents who asked for a couple of days to discuss the schedule with their spouse were accidentally forgotten three days later. Once the center deployed a simple workflow automation that logged every trial-class inquiry into one centralized tracking table and sent a daily morning follow-up reminder to the admin, prospective students stopped slipping through the cracks.',
+        text: '**Example scenario:** Imagine a language course and tutoring center in the Lebak Bulus and Bintaro area that receives dozens of weekly WhatsApp messages from parents asking about class schedules and monthly tuition fees (for example nilai terukur as an illustrative figure). Because the admin previously relied only on memory and WhatsApp pinned chats, many parents who asked for a couple of days to discuss the schedule with their spouse were accidentally forgotten three days later. Once the center deployed a simple workflow automation that logged every trial-class inquiry into one centralized tracking table and sent a daily morning follow-up reminder to the admin, prospective students stopped slipping through the cracks.',
       },
       {
         type: 'paragraph',
@@ -243,7 +243,7 @@ export const BLOG_POSTS_55_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'This principle of building lightweight operational tools that frontline staff actually enjoy using comes directly from the real field projects built by Chesta Azka and Zeeshan at CHESTAADOTCOM (client names are kept confidential by agreement): including a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. Whether on a warehouse floor or at a WhatsApp admin desk, simple workflows consistently beat bloated software.',
+        text: 'This principle of building lightweight operational tools that frontline staff actually enjoy using comes directly from the real field projects built by Chesta Azka and Zeeshan at chestaadotcom (client names are kept confidential by agreement): including a temperature, inventory, and defective goods logging system for a beverage brand, an internal system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse. Whether on a warehouse floor or at a WhatsApp admin desk, simple workflows consistently beat bloated software.',
       },
       {
         type: 'h2',
@@ -298,15 +298,15 @@ export const BLOG_POSTS_55_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, building a lead-filtering business website starts from Rp1,200,000, while workflow automation for lead recaps and follow-up reminders, WhatsApp AI agents, and custom software modules have transparent starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit session.',
+        text: 'At chestaadotcom, building a lead-filtering business website is scoped transparently as Tailored to Business Scale, while workflow automation for lead recaps and follow-up reminders, WhatsApp AI agents, and custom software modules have transparent starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit session.',
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, you work directly with two equal co-founders rather than middleman account executives: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success. Based in BSD, South Tangerang, we serve businesses across South Tangerang and Greater Jakarta via WhatsApp, video call, or in-person meetings in the South Tangerang area by agreement.',
+        text: 'At chestaadotcom, you work directly with two equal co-founders rather than middleman account executives: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success. Based in BSD, South Tangerang, we serve businesses across South Tangerang and Greater Jakarta via WhatsApp, video call, or in-person meetings in the South Tangerang area by agreement.',
       },
       {
         type: 'paragraph',
-        text: 'During a free 30-minute audit session, we map how prospect inquiries currently enter your WhatsApp and identify where follow-ups fall through the cracks. If your business only needs a fast qualifying website page with an estimator form that formats incoming WhatsApp chats cleanly, development starts from Rp1,200,000; if you need an automated workflow pipeline that logs leads and sends daily morning follow-up reminders, final pricing is locked transparently from our Pricing page baseline after auditing your scope.',
+        text: 'During a free 30-minute audit session, we map how prospect inquiries currently enter your WhatsApp and identify where follow-ups fall through the cracks. If your business only needs a fast qualifying website page with an estimator form that formats incoming WhatsApp chats cleanly, development is scoped transparently as Tailored to Business Scale; if you need an automated workflow pipeline that logs leads and sends daily morning follow-up reminders, final pricing is locked transparently from our Pricing page baseline after auditing your scope.',
       },
       {
         type: 'paragraph',
@@ -315,7 +315,7 @@ export const BLOG_POSTS_55_EN_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Growing sales from WhatsApp does not always require pouring more money into paid ads or paying recurring monthly fees for a complicated corporate CRM. By capturing prospect details the moment they inquire and sending your admin a structured morning follow-up reminder list, your business can convert far more warm conversations into confirmed bookings.',
-      'If you run a clinic, tutoring center, interior studio, catering business, boarding house, or professional service in Lebak Bulus, Bintaro, BSD, Alam Sutera, Pamulang, South Tangerang, or Greater Jakarta and want to organize your WhatsApp follow-up workflow, book a free 30-minute audit session with Chesta Azka and Zeeshan at CHESTAADOTCOM.',
+      'If you run a clinic, tutoring center, interior studio, catering business, boarding house, or professional service in Lebak Bulus, Bintaro, BSD, Alam Sutera, Pamulang, South Tangerang, or Greater Jakarta and want to organize your WhatsApp follow-up workflow, book a free 30-minute audit session with Chesta Azka and Zeeshan at chestaadotcom.',
     ],
     faq: [
       {
@@ -336,7 +336,7 @@ export const BLOG_POSTS_55_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much does it cost to build a lead recap workflow automation at chestaadotcom?',
         answer:
-          'Lead-filtering website development at CHESTAADOTCOM starts from Rp1,200,000, while workflow automation, AI agents, and custom software have starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit. Payment follows a 50% down payment before work begins and 50% completion before handover.',
+          'Lead-filtering website development at chestaadotcom is scoped transparently as Tailored to Business Scale, while workflow automation, AI agents, and custom software have starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit. Payment follows a 50% down payment before work begins and 50% completion before handover.',
       },
       {
         question: 'Can I consult first to map out my business admin workflow?',

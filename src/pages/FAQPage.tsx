@@ -13,6 +13,12 @@ import {
 } from 'lucide-react';
 import SEOMetadata from '../components/atoms/SEOMetadata';
 import TrustStrip from '../components/atoms/TrustStrip';
+import CommercialProofAndDiagram from '../components/seo/CommercialProofAndDiagram';
+import TechnicalFactSheet from '../components/molecules/TechnicalFactSheet';
+import WhatsAppDesktopBridge, {
+  extractBriefFromWaUrl,
+  isDesktopViewport,
+} from '../components/molecules/WhatsAppDesktopBridge';
 import { FAQ_CATEGORIES, FAQ_THREADS, FAQThread } from '../data/faq';
 import {
   Container,
@@ -37,10 +43,24 @@ export default function FAQPage() {
   const [allExpanded, setAllExpanded] = useState<boolean>(false);
   const [openThreadIds, setOpenThreadIds] = useState<Record<string, boolean>>({});
   const [customQuestion, setCustomQuestion] = useState('');
+  const [waBridgeState, setWaBridgeState] = useState<{
+    isOpen: boolean;
+    waUrl: string;
+    briefSummary: string;
+    contextTitle: string;
+    source: string;
+  }>({
+    isOpen: false,
+    waUrl: '',
+    briefSummary: '',
+    contextTitle: '',
+    source: 'faq_bottom_cta',
+  });
 
   const homeHref = toLocalizedHref('/', locale, prefixMode);
   const auditHref = toLocalizedHref('/audit-gratis', locale, prefixMode);
   const waCtaLabel = getWhatsAppCtaLabel(locale);
+  const defaultWaUrl = buildWhatsAppLink({ type: 'default', url: location.pathname }, locale);
 
   // Auto-expand and scroll to thread on hash change / load
   useEffect(() => {
@@ -95,17 +115,31 @@ export default function FAQPage() {
     e.preventDefault();
     if (!customQuestion.trim()) return;
 
+    const messageText = isEn
+      ? `Hello Chesta & Zeeshan, I have a question:\n"${customQuestion.trim()}"`
+      : `Halo Chesta & Zeeshan, saya punya pertanyaan:\n"${customQuestion.trim()}"`;
+
     const waUrl = buildWhatsAppLink(
       {
         type: 'custom',
-        message: isEn
-          ? `Halo Chesta & Zeeshan, saya punya pertanyaan:\n"${customQuestion.trim()}"`
-          : `Halo Chesta & Zeeshan, saya punya pertanyaan:\n"${customQuestion.trim()}"`,
+        message: messageText,
       },
       locale
     );
 
     trackWaClick('custom', 'faq_composer', locale);
+    if (isDesktopViewport()) {
+      setWaBridgeState({
+        isOpen: true,
+        waUrl,
+        briefSummary: messageText,
+        contextTitle: isEn
+          ? 'Send Your Question via WhatsApp'
+          : 'Kirim Pertanyaan via WhatsApp',
+        source: 'faq_composer',
+      });
+      return;
+    }
     window.open(waUrl, '_blank', 'noopener,noreferrer');
   };
 
@@ -127,16 +161,22 @@ export default function FAQPage() {
         '@id': `https://www.chestaa.com${location.pathname}#webpage`,
         url: `https://www.chestaa.com${location.pathname}`,
         name: isEn
-          ? 'FAQ: Scope, Process, and Business AI Agents | CHESTAADOTCOM'
-          : 'FAQ: Ruang Lingkup, Proses, dan AI Agent Bisnis | CHESTAADOTCOM',
+          ? 'FAQ: Scope, Process, and Business AI Agents | chestaadotcom'
+          : 'FAQ: Ruang Lingkup, Proses, dan AI Agent Bisnis | chestaadotcom',
         description: isEn
-          ? 'Candid answers on project scoping, deposit, delivery time, AI agents, data privacy, and working with CHESTAADOTCOM.'
-          : 'Jawaban jujur soal estimasi ruang lingkup, DP, waktu pengerjaan, AI agent, data, dan kerja sama dengan CHESTAADOTCOM. Tanya langsung kalau belum ketemu.',
-        inLanguage: isEn ? 'en-US' : 'id-ID',
+          ? 'Candid answers on project scoping, deposit, delivery time, AI agents, data privacy, and working with chestaadotcom.'
+          : 'Jawaban jujur soal estimasi ruang lingkup, DP, waktu pengerjaan, AI agent, data, dan kerja sama dengan chestaadotcom. Tanya langsung kalau belum ketemu.',
+        inLanguage: isEn ? 'en' : 'id-ID',
+        dateModified: '2026-12-24',
+        publisher: { '@id': 'https://www.chestaa.com/#organization' },
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['.aeo-answer-capsule', 'h1'],
+        },
         isPartOf: {
           '@type': 'WebSite',
           '@id': 'https://www.chestaa.com/#website',
-          name: 'CHESTAADOTCOM',
+          name: 'chestaadotcom',
           url: 'https://www.chestaa.com',
         },
       },
@@ -178,13 +218,13 @@ export default function FAQPage() {
       <SEOMetadata
         title={
           isEn
-            ? 'FAQ: Pricing, Process, and Business AI Agents | CHESTAADOTCOM'
-            : 'FAQ: Harga, Proses, dan AI Agent untuk Bisnis | CHESTAADOTCOM'
+            ? 'FAQ: Scope, Ownership, and Business AI Agents | chestaadotcom'
+            : 'FAQ B2B: Kepemilikan Kode, DP & AI Agent | chestaadotcom'
         }
         description={
           isEn
-            ? 'Candid answers on pricing, deposit, delivery time, AI agents, data privacy, and working with CHESTAADOTCOM.'
-            : 'Jawaban jujur soal harga, DP, waktu pengerjaan, AI agent, data, dan kerja sama dengan CHESTAADOTCOM. Tanya langsung kalau belum ketemu.'
+            ? 'Candid answers on project scoping, 50%/50% deposit, delivery time, AI agents, UU PDP privacy, and working with chestaadotcom.'
+            : 'Jawaban resmi 23 pertanyaan B2B: 100% kepemilikan kode, termin DP 50%/50%, tanpa biaya per-user, guardrails Internal AI, serta jadwal Audit Gratis 30 Menit.'
         }
         path={location.pathname}
         jsonLd={jsonLd}
@@ -215,6 +255,19 @@ export default function FAQPage() {
                 : 'Dijawab langsung oleh Chesta dan Zeeshan. Kalau pertanyaanmu belum ada, tanya langsung di bawah.'}
             </p>
           </Reveal>
+
+          <CommercialProofAndDiagram
+            variant="faq-governance"
+            locale={locale}
+            className="mt-8"
+            answerCapsule={
+              isEn
+                ? 'All B2B inquiries are answered directly by chestaadotcom Co-Founders in BSD, South Tangerang. Projects follow our Tailored to Business Scale model with 50% deposit and 50% handover settlement, 100% client ownership of code and data, zero per-user fees, and human-in-the-loop guardrails. Book a Free 30-Minute Audit via official WhatsApp.'
+                : 'Semua pertanyaan B2B dijawab langsung oleh Co-Founder chestaadotcom di BSD, Tangerang Selatan. Proyek menerapkan skema Solusi Terukur Sesuai Skala Bisnis dengan termin DP 50% plus pelunasan 50% sebelum handover, 100% kepemilikan kode dan data di klien, tanpa biaya per-user, serta guardrails human-in-the-loop. Jadwalkan Audit Gratis 30 Menit melalui WhatsApp resmi kami.'
+            }
+          />
+
+          <TechnicalFactSheet locale={locale} className="mt-8" />
         </section>
       </Container>
 
@@ -361,12 +414,14 @@ export default function FAQPage() {
                       const authorMonogram =
                         thread.author === 'chesta' ? 'CA' : 'Z';
 
+                      const threadMessage = isEn
+                        ? `Hello Chesta & Zeeshan, I would like to ask about FAQ: "${questionText}"`
+                        : `Halo Chesta & Zeeshan, saya ingin bertanya tentang FAQ: "${questionText}"`;
+
                       const threadWaUrl = buildWhatsAppLink(
                         {
                           type: 'custom',
-                          message: isEn
-                            ? `Halo Chesta & Zeeshan, saya ingin bertanya tentang FAQ: "${questionText}"`
-                            : `Halo Chesta & Zeeshan, saya ingin bertanya tentang FAQ: "${questionText}"`,
+                          message: threadMessage,
                         },
                         locale
                       );
@@ -432,7 +487,7 @@ export default function FAQPage() {
                                     {authorName}
                                   </span>
                                   <span className="text-[11px] font-mono font-medium text-[#6A3FD0] bg-[#EFEAFB] px-2 py-0.5 rounded-md border border-[rgba(91,60,196,0.15)]">
-                                    Tim CHESTAADOTCOM
+                                    Tim chestaadotcom
                                   </span>
                                 </div>
                               </div>
@@ -473,9 +528,21 @@ export default function FAQPage() {
                                 href={threadWaUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                onClick={() =>
-                                  trackWaClick('custom', 'faq_thread', locale)
-                                }
+                                onClick={(e) => {
+                                  trackWaClick('custom', 'faq_thread', locale);
+                                  if (isDesktopViewport()) {
+                                    e.preventDefault();
+                                    setWaBridgeState({
+                                      isOpen: true,
+                                      waUrl: threadWaUrl,
+                                      briefSummary: threadMessage,
+                                      contextTitle: isEn
+                                        ? 'Continue FAQ Question on WhatsApp'
+                                        : 'Lanjutkan Pertanyaan FAQ via WhatsApp',
+                                      source: `faq_thread_${thread.id}`,
+                                    });
+                                  }
+                                }}
                                 className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#6A3FD0] hover:text-[#5230B0] transition-colors py-1 px-2"
                               >
                                 <MessageCircle size={14} />
@@ -567,8 +634,22 @@ export default function FAQPage() {
                 </Button>
 
                 <Button
-                  href={buildWhatsAppLink({ type: 'default' }, locale)}
-                  onClick={() => trackWaClick('default', 'faq_bottom_cta', locale)}
+                  href={defaultWaUrl}
+                  onClick={(e: React.MouseEvent<HTMLElement>) => {
+                    trackWaClick('default', 'faq_bottom_cta', locale);
+                    if (isDesktopViewport()) {
+                      e.preventDefault();
+                      setWaBridgeState({
+                        isOpen: true,
+                        waUrl: defaultWaUrl,
+                        briefSummary: extractBriefFromWaUrl(defaultWaUrl, locale),
+                        contextTitle: isEn
+                          ? 'Discuss Your Business Questions on WhatsApp'
+                          : 'Diskusikan Pertanyaan Bisnis Anda via WhatsApp',
+                        source: 'faq_bottom_cta',
+                      });
+                    }
+                  }}
                   variant="secondary"
                   size="lg"
                 >
@@ -576,10 +657,28 @@ export default function FAQPage() {
                   <span>{waCtaLabel}</span>
                 </Button>
               </div>
+
+              <p className="text-[12.5px] text-[#5B5675] font-medium pt-1">
+                {isEn
+                  ? 'Directly connected to Co-Founders Chesta Azka & Zeeshan · No sales team · No contract obligation'
+                  : 'Langsung terhubung dengan Co-Founder Chesta Azka & Zeeshan · Tanpa tenaga sales · Tanpa ikatan kontrak'}
+              </p>
             </div>
           </section>
         </div>
       </Container>
+
+      <WhatsAppDesktopBridge
+        isOpen={waBridgeState.isOpen}
+        onClose={() => setWaBridgeState((prev) => ({ ...prev, isOpen: false }))}
+        waUrl={waBridgeState.waUrl || defaultWaUrl}
+        briefSummary={waBridgeState.briefSummary}
+        locale={locale}
+        contextTitle={waBridgeState.contextTitle}
+        onOpenWhatsApp={() =>
+          trackWaClick('faq', `${waBridgeState.source}_desktop_web`, locale)
+        }
+      />
     </div>
   );
 }

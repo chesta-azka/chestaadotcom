@@ -205,7 +205,7 @@ export const BLOG_POSTS_23_24_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'To see how we engineer custom memory-backed assistants, explore our [AI agent development services](/en/services/ai-agent), review our [custom software case study](/en/case-studies/dashboard-operasional-kafe), and check our local support coverage in [Pamulang](/en/area/pamulang).',
+        text: 'To see how we engineer custom memory-backed assistants, explore our [AI agent development services](/en/services/ai-agents), review our [custom software case study](/en/case-studies/dashboard-kafe), and check our local support coverage in [Pamulang](/en/areas/pamulang).',
       },
       {
         type: 'h2',
@@ -294,7 +294,7 @@ export const BLOG_POSTS_23_24_EN_RAW: RawBlogPostInput[] = [
       title: 'Build an AI Agent with Smart Memory & Full Privacy Compliance',
       description:
         'We engineer conversational AI assistants that remember key customer context without violating privacy, optimized for low token costs and database accuracy.',
-      href: '/en/services/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'Consult on AI Memory Architecture',
     },
     faq: [
@@ -536,7 +536,7 @@ export const BLOG_POSTS_23_24_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'You can see similar automated lead qualification pipelines on our [workflow automation service](/en/services/workflow-automation) page, read our [property lead automation case study](/en/case-studies/alur-lead-properti), and explore our support for businesses in [BSD](/en/area/bsd).',
+        text: 'You can see similar automated lead qualification pipelines on our [workflow automation service](/en/services/workflow-automation) page, read our [property lead automation case study](/en/case-studies/lead-properti), and explore our support for businesses in [BSD](/en/areas/bsd-city).',
       },
       {
         type: 'h2',
@@ -609,7 +609,7 @@ export const BLOG_POSTS_23_24_EN_RAW: RawBlogPostInput[] = [
       title: 'Consult on the Right AI Agent Architecture for Your Workflow',
       description:
         'We help businesses design fast, cost-effective AI agent architectures without unnecessary complexity, starting with a free 30-minute workflow audit.',
-      href: '/en/services/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'Consult on AI Agent Architecture',
     },
     faq: [

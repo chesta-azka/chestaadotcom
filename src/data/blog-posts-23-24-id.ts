@@ -12,7 +12,7 @@ export const BLOG_POSTS_23_24_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'agentic-ai',
     title: 'Memori AI Agent: Perbedaan Memori Sesi, Memori Jangka Panjang, dan Privasi Data Bisnis',
-    seoTitle: 'Memori AI Agent Bisnis & Kepatuhan Privasi | CHESTAADOTCOM',
+    seoTitle: 'Memori AI Agent Bisnis & Kepatuhan Privasi | chestaadotcom',
     excerpt:
       'Kupas tuntas arsitektur memori AI agent: batasan context window, memori sesi vs jangka panjang, retrieval database vektor, kepatuhan UU PDP, dan skenario bimbel di Pamulang.',
     metaDescription:
@@ -204,7 +204,7 @@ export const BLOG_POSTS_23_24_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Untuk mempelajari bagaimana kami membangun integrasi sistem cerdas serupa, kamu dapat meninjau layanan [jasa AI agent](/id/jasa/ai-agent) dan implementasi operasional kami di wilayah [Pamulang](/area/pamulang).',
+        text: 'Untuk mempelajari bagaimana kami membangun integrasi sistem cerdas serupa, kamu dapat meninjau layanan [jasa AI agent](/id/jasa/ai-agent) dan implementasi operasional kami di wilayah [Pamulang](/id/area/pamulang).',
       },
       {
         type: 'h2',
@@ -241,7 +241,7 @@ export const BLOG_POSTS_23_24_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Pelajari pula panduan mendalam kami mengenai kepatuhan aturan pesan instan di [panduan UU PDP untuk WhatsApp bisnis](/id/blog/uu-pdp-whatsapp-ai-bisnis) serta pengamanan kode di [mitigasi prompt injection](/id/blog/keamanan-ai-agent-prompt-injection).',
+        text: 'Pelajari pula panduan mendalam kami mengenai kepatuhan aturan pesan instan di [panduan UU PDP untuk WhatsApp bisnis](/id/blog/uu-pdp-whatsapp-ai-bisnis) serta pengamanan kode di [mitigasi prompt injection](/id/blog/keamanan-ai-agent-prompt-injection-data-pelanggan).',
       },
       {
         type: 'h2',
@@ -345,7 +345,7 @@ export const BLOG_POSTS_23_24_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'agentic-ai',
     title: 'Multi-Agent vs Single-Agent: Kapan Bisnis Butuh Banyak AI yang Saling Bicara?',
-    seoTitle: 'Multi-Agent vs Single-Agent Arsitektur Bisnis | CHESTAADOTCOM',
+    seoTitle: 'Multi-Agent vs Single-Agent Arsitektur Bisnis | chestaadotcom',
     excerpt:
       'Bandingkan arsitektur single-agent vs multi-agent untuk bisnis: pembagian spesialisasi, protokol orkestrasi, perangkap biaya token & latensi, serta skenario kontraktor di BSD.',
     metaDescription:
@@ -534,7 +534,7 @@ export const BLOG_POSTS_23_24_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Kamu dapat mengamati penerapan alur kerja prospek terintegrasi serupa pada layanan [jasa otomasi workflow](/id/jasa/otomasi-workflow) dan telaah di [studi kasus alur lead properti](/studi-kasus/alur-lead-properti) untuk wilayah [layanan BSD](/area/bsd).',
+        text: 'Kamu dapat mengamati penerapan alur kerja prospek terintegrasi serupa pada layanan [jasa otomasi workflow](/id/jasa/otomasi-workflow) dan telaah di [studi kasus alur lead properti](/id/studi-kasus/lead-properti) untuk wilayah [layanan BSD](/id/area/bsd-city).',
       },
       {
         type: 'h2',

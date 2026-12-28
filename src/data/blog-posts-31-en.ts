@@ -41,7 +41,7 @@ export const BLOG_POSTS_31_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Your ad dashboard shows hundreds of clicks this week, yet the admin phone at your business in [Alam Sutera](/area/alam-sutera), BSD, or Bintaro is filled only with short "How much is it?" chats that go quiet the moment your staff replies. Directing paid traffic straight to a chat button without an intermediary page forces your staff to act as a living brochure for people who may not fit your service at all. Through our [website and landing page development service](/en/services/website-development), a single fast page that lays out service details and starting price ranges will filter serious prospects before they tap the WhatsApp button.',
+        text: 'Your ad dashboard shows hundreds of clicks this week, yet the admin phone at your business in [Alam Sutera](/en/areas/alam-sutera), BSD, or Bintaro is filled only with short "How much is it?" chats that go quiet the moment your staff replies. Directing paid traffic straight to a chat button without an intermediary page forces your staff to act as a living brochure for people who may not fit your service at all. Through our [website and landing page development service](/en/services/website-development), a single fast page that lays out service details and starting price ranges will filter serious prospects before they tap the WhatsApp button.',
       },
       {
         type: 'ul',
@@ -49,7 +49,7 @@ export const BLOG_POSTS_31_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Directing ads straight to a WhatsApp button forces your admin to act as a living brochure, repeating basic explanations to people who may not match your service price range.',
           'The main reason visitors close a landing page before reading the offer is slow loading speed on mobile networks caused by heavy animation effects and unoptimized image sizes.',
-          'To test ad effectiveness, you do not need to build a massive corporate website right away; a single focused landing page starting from Rp1,200,000 on your own domain is enough to filter serious prospects.',
+          'To test ad effectiveness, you do not need to build a massive corporate website right away; a single focused landing page scoped transparently as Tailored to Business Scale on your own domain is enough to filter serious prospects.',
         ],
       },
       {
@@ -203,7 +203,7 @@ export const BLOG_POSTS_31_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'The fairest approach for custom services—such as medical clinic procedures, interior design, specialist workshops, or software development—is publishing a "starting from" figure paired with the factors that influence the final quote. At chestaadotcom, we openly state that website and landing page development starts from Rp1,200,000, and explain how scope adjustments work in our guide on [business website development cost breakdown and how to manage its scope](/en/blog/business-website-development-cost-south-tangerang).',
+        text: 'The fairest approach for custom services—such as medical clinic procedures, interior design, specialist workshops, or software development—is publishing a "starting from" figure paired with the factors that influence the final quote. At chestaadotcom, we openly state that website and landing page development is scoped transparently as Tailored to Business Scale, and explain how scope adjustments work in our guide on [business website development cost breakdown and how to manage its scope](/en/blog/business-website-development-cost-south-tangerang).',
       },
       {
         type: 'h2',
@@ -264,7 +264,7 @@ export const BLOG_POSTS_31_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Starting a landing page build with a small scope that fits your budget means focusing the page on one flagship service that is ready to sell, trimming non-urgent extra features, and launching one fast page starting from Rp1,200,000 on an official domain registered under your own business name.',
+        text: 'Starting a landing page build with a small scope that fits your budget means focusing the page on one flagship service that is ready to sell, trimming non-urgent extra features, and launching one fast page scoped transparently as Tailored to Business Scale on an official domain registered under your own business name.',
       },
       {
         type: 'paragraph',
@@ -272,7 +272,7 @@ export const BLOG_POSTS_31_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, website and landing page development starts from Rp1,200,000, while our other services—AI agents, custom software, and workflow automation—have "starting from" prices listed on our Pricing page. Every project begins with a free 30-minute audit session with Chesta Azka (who leads architecture, product, and technology and has been writing code since 2021) and Zeeshan (who leads operations and client success) to inspect your current page or ad flow—conducted online via WhatsApp and video call or in person across South Tangerang by agreement.',
+        text: 'At chestaadotcom, website and landing page development is scoped transparently as Tailored to Business Scale, while our other services—AI agents, custom software, and workflow automation—have "starting from" prices listed on our Pricing page. Every project begins with a free 30-minute audit session with Chesta Azka (who leads architecture, product, and technology and has been writing code since 2021) and Zeeshan (who leads operations and client success) to inspect your current page or ad flow—conducted online via WhatsApp and video call or in person across South Tangerang by agreement.',
       },
       {
         type: 'paragraph',
@@ -298,7 +298,7 @@ export const BLOG_POSTS_31_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much does it cost to build a landing page for business ads at chestaadotcom?',
         answer:
-          'Website and landing page development at chestaadotcom starts from Rp1,200,000, with the final figure determined transparently after a free 30-minute audit session based on the exact content and feature scope your business needs. Payment follows a 50% down payment before work starts and 50% settlement before handover.',
+          'Website and landing page development at chestaadotcom is scoped transparently as Tailored to Business Scale, with the final figure determined transparently after a free 30-minute audit session based on the exact content and feature scope your business needs. Payment follows a 50% down payment before work starts and 50% settlement before handover.',
       },
       {
         question: 'Will the landing page domain and hosting be 100% owned by my business?',
@@ -327,7 +327,7 @@ export const BLOG_POSTS_31_EN_RAW: RawBlogPostInput[] = [
       href: '/en/services/website-development',
       label: 'View Website Development Service',
       description:
-        'Build ad campaign landing pages and business websites starting from Rp1,200,000 that load fast on mobile networks, filter qualified prospects to WhatsApp, and run 100% on your own domain.',
+        'Build ad campaign landing pages and business websites scoped transparently as Tailored to Business Scale that load fast on mobile networks, filter qualified prospects to WhatsApp, and run 100% on your own domain.',
     },
     relatedSlugs: [
       'business-website-development-cost-south-tangerang',

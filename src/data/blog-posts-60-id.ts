@@ -72,7 +72,7 @@ export const BLOG_POSTS_60_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram sistem booking jadwal online via website dan pengingat WhatsApp tanpa aplikasi untuk bisnis jasa',
     beforeIntroSnapshot:
-      'Admin dan calon pelanggan sering saling balas lima belas pesan chat hanya untuk mencocokkan satu jam kosong, lalu di hari kedatangan pelanggan justru lupa datang atau jadwalnya malah bentrok dengan tamu lain. Mengotomatisasi sistem booking jadwal online via whatsapp tidak perlu memaksa pelanggan mengunduh aplikasi berat, melainkan cukup memakai satu halaman web ringan yang terhubung dengan [layanan otomasi workflow bisnis](/layanan/otomasi-workflow) untuk mendukung operasional usahamu di [area bisnis Bintaro dan Tangerang Selatan](/area/bintaro).',
+      'Admin dan calon pelanggan sering saling balas lima belas pesan chat hanya untuk mencocokkan satu jam kosong, lalu di hari kedatangan pelanggan justru lupa datang atau jadwalnya malah bentrok dengan tamu lain. Mengotomatisasi sistem booking jadwal online via whatsapp tidak perlu memaksa pelanggan mengunduh aplikasi berat, melainkan cukup memakai satu halaman web ringan yang terhubung dengan [layanan otomasi workflow bisnis](/id/jasa/otomasi-workflow) untuk mendukung operasional usahamu di [area bisnis Bintaro dan Tangerang Selatan](/id/area/bintaro).',
     content: [
       {
         type: 'ul',
@@ -215,7 +215,7 @@ export const BLOG_POSTS_60_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika jenis layananmu memiliki beberapa variabel biaya seperti ukuran kendaraan di bengkel detailing atau jumlah ruangan untuk jasa pembersihan, kamu bisa menerapkan panduan [cara bikin form estimasi harga di web agar chat WA serius](/blog/form-estimasi-harga-di-website-bisnis) tepat di bagian atas halaman sebelum kalender muncul. Dengan begitu, pelanggan sudah tahu perkiraan biaya sebelum mengunci slot waktu.',
+        text: 'Jika jenis layananmu memiliki beberapa variabel biaya seperti ukuran kendaraan di bengkel detailing atau jumlah ruangan untuk jasa pembersihan, kamu bisa menerapkan panduan [cara bikin form estimasi harga di web agar chat WA serius](/id/blog/form-estimasi-harga-di-website-bisnis) tepat di bagian atas halaman sebelum kalender muncul. Dengan begitu, pelanggan sudah tahu perkiraan biaya sebelum mengunci slot waktu.',
       },
       {
         type: 'paragraph',
@@ -248,7 +248,7 @@ export const BLOG_POSTS_60_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ketika halaman pemesanan web sudah terhubung langsung ke tabel operasional pusat, setiap slot jam yang dipilih pelanggan otomatis memperbarui papan antrean harian di layar meja kasir maupun di ponsel pemilik. Kamu dapat memadukan alur jadwal ini dengan panduan [cara pantau operasional dan laporan bisnis harian dari HP](/blog/dashboard-pantau-operasional-bisnis-dari-hp) agar data jadwal, pemakaian bahan habis pakai, dan laporan tutup toko berkumpul di satu tempat.',
+        text: 'Ketika halaman pemesanan web sudah terhubung langsung ke tabel operasional pusat, setiap slot jam yang dipilih pelanggan otomatis memperbarui papan antrean harian di layar meja kasir maupun di ponsel pemilik. Kamu dapat memadukan alur jadwal ini dengan panduan [cara pantau operasional dan laporan bisnis harian dari HP](/id/blog/dashboard-pantau-operasional-bisnis-dari-hp) agar data jadwal, pemakaian bahan habis pakai, dan laporan tutup toko berkumpul di satu tempat.',
       },
       {
         type: 'paragraph',
@@ -312,7 +312,7 @@ export const BLOG_POSTS_60_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Setelah membedah alur kerja meja depan dalam sesi audit gratis 30 menit, pemilik studio memilih untuk tidak membuat aplikasi mobile yang rumit, melainkan memasang halaman booking ringan di website milik sendiri. Di halaman tersebut, klien langsung memilih cabang (Bintaro atau BSD), jenis sesi terapi, melihat kisaran biaya awal secara transparan (misalnya Rp350.000 per sesi sebagai angka ilustrasi), lalu mengetuk kotak jam kosong tanpa perlu membuat akun atau kata sandi.',
+        text: 'Setelah membedah alur kerja meja depan dalam sesi audit gratis 30 menit, pemilik studio memilih untuk tidak membuat aplikasi mobile yang rumit, melainkan memasang halaman booking ringan di website milik sendiri. Di halaman tersebut, klien langsung memilih cabang (Bintaro atau BSD), jenis sesi terapi, melihat kisaran biaya awal secara transparan (misalnya paket template super murah per sesi sebagai angka ilustrasi), lalu mengetuk kotak jam kosong tanpa perlu membuat akun atau kata sandi.',
       },
       {
         type: 'paragraph',
@@ -353,7 +353,7 @@ export const BLOG_POSTS_60_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Biaya membangun alur booking di chestaadotcom dapat disesuaikan secara bertahap: mulai dari Rp1.200.000 untuk website bisnis ringan dengan formulir pemilihan jadwal terarah ke WhatsApp, hingga layanan otomasi workflow dan software custom yang harga mulai darinya tertera di halaman Harga kami dan angka finalnya ditetapkan setelah audit gratis 30 menit.',
+        text: 'Biaya membangun alur booking di chestaadotcom dapat disesuaikan secara bertahap: sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) untuk website bisnis ringan dengan formulir pemilihan jadwal terarah ke WhatsApp, hingga layanan otomasi workflow dan software custom yang harga mulai darinya tertera di halaman Harga kami dan angka finalnya ditetapkan setelah audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
@@ -361,7 +361,7 @@ export const BLOG_POSTS_60_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika saat ini jumlah tamu harianmu masih moderat dan kamu hanya ingin menghentikan chat tanya-jawab layanan yang bertele-tele, kamu bisa memulai dari pembuatan website mulai dari Rp1.200.000. Di dalamnya sudah bisa dipasang daftar layanan jelas, harga mulai dari, serta formulir pemilih hari dan sesi yang langsung merangkum pesan rapi ke WhatsApp adminmu.',
+        text: 'Jika saat ini jumlah tamu harianmu masih moderat dan kamu hanya ingin menghentikan chat tanya-jawab layanan yang bertele-tele, kamu bisa memulai dari pembuatan website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Di dalamnya sudah bisa dipasang daftar layanan jelas, harga mulai dari, serta formulir pemilih hari dan sesi yang langsung merangkum pesan rapi ke WhatsApp adminmu.',
       },
       {
         type: 'paragraph',
@@ -388,7 +388,7 @@ export const BLOG_POSTS_60_ID_RAW: RawBlogPostInput[] = [
       title: 'Otomasi Workflow & Sistem Penjadwalan Bisnis',
       description:
         'Otomatisasi penguncian slot jadwal, rekap reservasi harian, dan pengiriman pengingat H-1 ke WhatsApp pelanggan tanpa memaksa pelanggan mengunduh aplikasi.',
-      href: '/layanan/otomasi-workflow',
+      href: '/id/jasa/otomasi-workflow',
       label: 'Lihat Layanan Otomasi Workflow',
     },
     faq: [
@@ -414,7 +414,7 @@ export const BLOG_POSTS_60_ID_RAW: RawBlogPostInput[] = [
         question:
           'Berapa biaya membuat halaman booking jadwal online di chestaadotcom?',
         answer:
-          'Untuk halaman website bisnis dengan formulir pemilihan jadwal terstruktur ke WhatsApp, biaya dimulai dari Rp1.200.000. Sedangkan untuk sistem penguncian slot kalender otomatis, pengingat H-1, atau software custom multi-cabang, harga mulai dari tertera di halaman Harga kami dan angka finalnya ditentukan setelah sesi audit gratis 30 menit dengan skema DP 50% dan pelunasan 50% sebelum handover.',
+          'Untuk halaman website bisnis dengan formulir pemilihan jadwal terstruktur ke WhatsApp, biaya disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Sedangkan untuk sistem penguncian slot kalender otomatis, pengingat H-1, atau software custom multi-cabang, harga mulai dari tertera di halaman Harga kami dan angka finalnya ditentukan setelah sesi audit gratis 30 menit dengan skema DP 50% dan pelunasan 50% sebelum handover.',
       },
       {
         question:

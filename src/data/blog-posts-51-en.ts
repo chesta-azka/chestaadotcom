@@ -8,7 +8,7 @@ export const BLOG_POSTS_51_EN_RAW: RawBlogPostInput[] = [
     locale: 'en',
     clusterId: 'otomasi-dan-software',
     title: 'Automated Boarding House Billing and Rent Reminders',
-    seoTitle: 'Automated Boarding House Billing & Reminders | CHESTAADOTCOM',
+    seoTitle: 'Automated Boarding House Billing & Reminders | chestaadotcom',
     primaryKeyword: 'automated boarding house billing and rent reminders',
     datePublished: '2026-11-28',
     dateModified: '2026-11-28',
@@ -17,7 +17,7 @@ export const BLOG_POSTS_51_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'The biggest monthly drain for boarding house owners managing 15 to 100+ rooms is not just answering new inquiries, but collecting rent on time without awkwardness and matching transfer receipts buried inside personal WhatsApp chats.',
       'Paper notebooks and manual spreadsheets start failing once tenants have staggered move-in dates, variable utility or laundry add-ons, and on-site caretakers sharing record-keeping duties.',
-      'At CHESTAADOTCOM, property owners can start with a fast room catalog website (starting from Rp1,200,000) or a custom billing reminder and room ledger workflow scoped during a free 30-minute audit with 100% client data ownership.',
+      'At chestaadotcom, property owners can start with a fast room catalog website (scoped transparently as Tailored to Business Scale) or a custom billing reminder and room ledger workflow scoped during a free 30-minute audit with 100% client data ownership.',
     ],
     sources: [
       {
@@ -79,7 +79,7 @@ export const BLOG_POSTS_51_EN_RAW: RawBlogPostInput[] = [
         items: [
           'The biggest monthly drain for boarding house owners managing 15 to 100+ rooms is not just answering new inquiries, but collecting rent on time without awkwardness and matching transfer receipts buried inside personal WhatsApp chats.',
           'Paper notebooks and manual spreadsheets start failing once tenants have staggered move-in dates, variable utility or laundry add-ons, and on-site caretakers sharing record-keeping duties.',
-          'At CHESTAADOTCOM, property owners can start with a fast room catalog website (starting from Rp1,200,000) or a custom billing reminder and room ledger workflow scoped during a free 30-minute audit with 100% client data ownership.',
+          'At chestaadotcom, property owners can start with a fast room catalog website (scoped transparently as Tailored to Business Scale) or a custom billing reminder and room ledger workflow scoped during a free 30-minute audit with 100% client data ownership.',
         ],
       },
       {
@@ -272,7 +272,7 @@ export const BLOG_POSTS_51_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'This focus on field-ready mobile simplicity mirrors our real project experience at CHESTAADOTCOM building a temperature, inventory, and defective goods logging system for a beverage brand, an internal management system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse (client identities are kept confidential). Across all three field systems, daily staff adoption succeeded because mobile input screens were fast, unambiguous, and resistant to typing mistakes.',
+        text: 'This focus on field-ready mobile simplicity mirrors our real project experience at chestaadotcom building a temperature, inventory, and defective goods logging system for a beverage brand, an internal management system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse (client identities are kept confidential). Across all three field systems, daily staff adoption succeeded because mobile input screens were fast, unambiguous, and resistant to typing mistakes.',
       },
       {
         type: 'h2',
@@ -291,7 +291,7 @@ export const BLOG_POSTS_51_EN_RAW: RawBlogPostInput[] = [
           'Separate the property owner personal WhatsApp number from a dedicated boarding house operational WhatsApp number.',
           'Define a polite reminder schedule rule (for example, a friendly notice at D-3 before the due date and a due-date reminder on day D as an illustration).',
           'Agree on a simple reporting format for your on-site caretaker to log vacant rooms and facility maintenance complaints.',
-          'Prepare a single room information website page (starting from Rp1,200,000) so prospective tenants can review facilities and location before chatting.',
+          'Prepare a single room information website page (scoped transparently as Tailored to Business Scale) so prospective tenants can review facilities and location before chatting.',
           'Ensure all tenant records, domain registrations, and system access credentials remain directly under the property owner control.',
         ],
       },
@@ -306,15 +306,15 @@ export const BLOG_POSTS_51_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, you can start incrementally with your most urgent priority, whether that is a room catalog website starting from Rp1,200,000 or a custom workflow automation and room billing ledger. Final pricing is locked transparently after a free 30-minute audit session tailored to your exact operational scope.',
+        text: 'At chestaadotcom, you can start incrementally with your most urgent priority, whether that is a room catalog website scoped transparently as Tailored to Business Scale or a custom workflow automation and room billing ledger. Final pricing is locked transparently after a free 30-minute audit session tailored to your exact operational scope.',
       },
       {
         type: 'paragraph',
-        text: 'We recognize that the operational needs of a fifteen-room student boarding house in Pamulang differ from an eighty-room executive rental property in BSD or Bintaro. At CHESTAADOTCOM, you work directly with two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success so your caretaker actually enjoys using the system.',
+        text: 'We recognize that the operational needs of a fifteen-room student boarding house in Pamulang differ from an eighty-room executive rental property in BSD or Bintaro. At chestaadotcom, you work directly with two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success so your caretaker actually enjoys using the system.',
       },
       {
         type: 'paragraph',
-        text: 'If your immediate goal is helping prospective tenants check room photos, facility rules, and map locations without repetitive chatting, you can start with a room catalog website starting from Rp1,200,000. If you are ready to automate monthly rent reminders, payment reconciliation, and maintenance expense logs, our workflow automation, AI agent, and custom software services have clear starting-from prices on our Pricing page, with the exact final quote determined after a free 30-minute audit.',
+        text: 'If your immediate goal is helping prospective tenants check room photos, facility rules, and map locations without repetitive chatting, you can start with a room catalog website scoped transparently as Tailored to Business Scale. If you are ready to automate monthly rent reminders, payment reconciliation, and maintenance expense logs, our workflow automation, AI agent, and custom software services have clear starting-from prices on our Pricing page, with the exact final quote determined after a free 30-minute audit.',
       },
       {
         type: 'paragraph',
@@ -323,7 +323,7 @@ export const BLOG_POSTS_51_EN_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Bringing order to monthly boarding house rent collection and maintenance expense tracking does not require paying for complicated hotel software or feeling awkward sending manual payment reminders every week. By separating your room billing ledger from personal WhatsApp chats and automating due-date reminders around each resident check-in cycle, your rental cash flow becomes clean and predictable.',
-      'Based in BSD, South Tangerang, CHESTAADOTCOM serves boarding house and rental property owners across South Tangerang and Greater Jakarta via WhatsApp, video call, or in-person meetings in the South Tangerang area by agreement. Book a free 30-minute audit session with Chesta Azka and Zeeshan to map out a practical billing and room tracking workflow for your property.',
+      'Based in BSD, South Tangerang, chestaadotcom serves boarding house and rental property owners across South Tangerang and Greater Jakarta via WhatsApp, video call, or in-person meetings in the South Tangerang area by agreement. Book a free 30-minute audit session with Chesta Azka and Zeeshan to map out a practical billing and room tracking workflow for your property.',
     ],
     faq: [
       {
@@ -344,7 +344,7 @@ export const BLOG_POSTS_51_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much does it cost to build a room catalog website or automated billing system at chestaadotcom?',
         answer:
-          'A room information catalog website starts from Rp1,200,000, while workflow automation, custom software, and AI agent modules have starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit. Payment follows a 50% down payment and 50% completion terms before handover.',
+          'A room information catalog website is scoped transparently as Tailored to Business Scale, while workflow automation, custom software, and AI agent modules have starting-from prices on our Pricing page with final pricing locked after a free 30-minute audit. Payment follows a 50% down payment and 50% completion terms before handover.',
       },
       {
         question: 'Who owns the tenant ID records, payment history database, and property website domain?',

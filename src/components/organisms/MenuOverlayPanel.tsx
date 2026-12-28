@@ -385,7 +385,7 @@ export default function MenuOverlayPanel({
             >
               <span className="w-2 h-2 rounded-full bg-[#6A3FD0]" />
               <span className="font-display text-[14px] md:text-[15px] font-semibold tracking-tight text-[#17122B] whitespace-nowrap">
-                CHESTAADOTCOM
+                chestaadotcom
               </span>
             </Link>
 

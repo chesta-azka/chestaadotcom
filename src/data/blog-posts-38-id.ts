@@ -36,12 +36,12 @@ export const BLOG_POSTS_38_ID_RAW: RawBlogPostInput[] = [
     founderNote: {
       author: 'zeeshan',
       title: 'Catatan Praktisi · Jangan Bangun Rumah di Atas Tanah Sewaan Semata',
-      text: 'Saat berdiskusi dengan pemilik usaha F&B, brand lokal, dan klinik di Tangerang Selatan dalam sesi audit gratis 30 menit bersama saya dan Chesta Azka, keluhan yang paling sering muncul adalah margin yang makin terhimpit potongan platform. Mempunyai website sendiri mulai dari Rp1.200.000 bukan berarti menutup akun marketplace, melainkan menyiapkan rumah resmi agar pelanggan tetapmu bisa memesan ulang secara langsung tanpa potongan per transaksi.',
+      text: 'Saat berdiskusi dengan pemilik usaha F&B, brand lokal, dan klinik di Tangerang Selatan dalam sesi audit gratis 30 menit bersama saya dan Chesta Azka, keluhan yang paling sering muncul adalah margin yang makin terhimpit potongan platform. Mempunyai website sendiri sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) bukan berarti menutup akun marketplace, melainkan menyiapkan rumah resmi agar pelanggan tetapmu bisa memesan ulang secara langsung tanpa potongan per transaksi.',
     },
     content: [
       {
         type: 'paragraph',
-        text: 'Setiap akhir bulan saat merekap laporan keuangan usaha F&B, klinik, atau jasa milikmu di [Jurang Mangu](/area/jurang-mangu), Bintaro, maupun BSD, kamu mungkin menyadari satu kenyataan pahit: omzet kotor terlihat besar, tetapi laba bersih tergerus oleh potongan komisi platform dan biaya promosi agar unggahan media sosialmu tetap muncul di layar pelanggan. Menggantungkan seratus persen transaksi di kanal milik pihak ketiga membuat bisnismu selalu tunduk pada perubahan algoritma dan kenaikan tarif sepihak. Melalui layanan [pembuatan website dan landing page](/layanan/pembuatan-website), kamu bisa membangun kanal pemesanan langsung di atas domain milik sendiri sehingga pelanggan tetap dapat bertransaksi ulang tanpa potongan komisi.',
+        text: 'Setiap akhir bulan saat merekap laporan keuangan usaha F&B, klinik, atau jasa milikmu di [Jurang Mangu](/id/area/jurang-mangu), Bintaro, maupun BSD, kamu mungkin menyadari satu kenyataan pahit: omzet kotor terlihat besar, tetapi laba bersih tergerus oleh potongan komisi platform dan biaya promosi agar unggahan media sosialmu tetap muncul di layar pelanggan. Menggantungkan seratus persen transaksi di kanal milik pihak ketiga membuat bisnismu selalu tunduk pada perubahan algoritma dan kenaikan tarif sepihak. Melalui layanan [pembuatan website dan landing page](/id/jasa/pembuatan-website), kamu bisa membangun kanal pemesanan langsung di atas domain milik sendiri sehingga pelanggan tetap dapat bertransaksi ulang tanpa potongan komisi.',
       },
       {
         type: 'ul',
@@ -49,7 +49,7 @@ export const BLOG_POSTS_38_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Media sosial dan marketplace tetap bagus untuk mengenalkan brand ke orang baru, tetapi berbahaya jika dijadikan satu-satunya rumah karena aturan main, tampilan, dan datanya dikendalikan penuh oleh platform.',
           'Di halaman marketplace, produk atau jasa kamu disandingkan langsung bersebelahan dengan perang harga kompetitor; sedangkan di website sendiri, pengunjung fokus penuh membaca penawaran dan keunggulan bisnis kamu tanpa gangguan.',
-          'Membangun rumah digital sendiri tidak harus mahal sejak hari pertama; kamu bisa memulai dari halaman website yang bersih dan cepat mulai Rp1.200.000 dengan domain resmi atas nama kamu sendiri untuk menampung pelanggan tetap.',
+          'Membangun rumah digital sendiri tidak harus mahal sejak hari pertama; kamu bisa memulai dari halaman website yang bersih dan cepat sesuai skala bisnis dengan domain resmi atas nama kamu sendiri untuk menampung pelanggan tetap.',
         ],
       },
       {
@@ -200,7 +200,7 @@ export const BLOG_POSTS_38_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Dalam skenario pengandaian tersebut, pelanggan baru yang melihat video paket hantaran di media sosial maupun pelanggan yang menemukan bisnis lewat penerapan [cara praktis agar bisnis lokal di Tangerang Selatan mudah ditemukan di Google dan AI](/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan) langsung diarahkan ke halaman katalog resmi itu. Bagi pelanggan lama yang sudah pernah mencicipi makanannya, stiker alamat website di kotak kemasan memudahkan mereka memesan ulang langsung ke WhatsApp admin tanpa potongan biaya per transaksi. Bahkan ketika bisnis sedang memasang iklan berbayar, halaman yang sama berfungsi sebagai penyaring ekspektasi sebagaimana kami bedah pada artikel [perbandingan jalur WhatsApp vs landing page untuk iklan bisnis](/blog/landing-page-untuk-iklan-bisnis).',
+        text: 'Dalam skenario pengandaian tersebut, pelanggan baru yang melihat video paket hantaran di media sosial maupun pelanggan yang menemukan bisnis lewat penerapan [cara praktis agar bisnis lokal di Tangerang Selatan mudah ditemukan di Google dan AI](/id/blog/seo-lokal-untuk-bisnis-di-tangerang-selatan) langsung diarahkan ke halaman katalog resmi itu. Bagi pelanggan lama yang sudah pernah mencicipi makanannya, stiker alamat website di kotak kemasan memudahkan mereka memesan ulang langsung ke WhatsApp admin tanpa potongan biaya per transaksi. Bahkan ketika bisnis sedang memasang iklan berbayar, halaman yang sama berfungsi sebagai penyaring ekspektasi sebagaimana kami bedah pada artikel [perbandingan jalur WhatsApp vs landing page untuk iklan bisnis](/id/blog/landing-page-untuk-iklan-bisnis).',
       },
       {
         type: 'h2',
@@ -255,15 +255,15 @@ export const BLOG_POSTS_38_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Biaya awal membangun website bisnis pertama tidak harus menguras kas karena di chestaadotcom pembuatan website dan landing page dimulai dari Rp1.200.000. Kamu cukup memulai dari satu halaman katalog atau profil layanan yang bersih, cepat dibuka di HP, dan terdaftar resmi atas nama domainmu sendiri.',
+        text: 'Biaya awal membangun website bisnis pertama tidak harus menguras kas karena di chestaadotcom pembuatan website dan landing page disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Kamu cukup memulai dari satu halaman katalog atau profil layanan yang bersih, cepat dibuka di HP, dan terdaftar resmi atas nama domainmu sendiri.',
       },
       {
         type: 'paragraph',
-        text: 'Banyak pemilik usaha menunda pembuatan website karena membayangkan biaya puluhan juta rupiah di depan. Padahal, untuk mulai menampung pesanan langsung dari pelanggan tetap dan menyaring pengunjung dari media sosial, satu halaman website yang terstruktur rapi sudah sangat memadai sebagai fondasi awal.',
+        text: 'Banyak pemilik usaha menunda pembuatan website karena membayangkan biaya anggaran skala besar di depan. Padahal, untuk mulai menampung pesanan langsung dari pelanggan tetap dan menyaring pengunjung dari media sosial, satu halaman website yang terstruktur rapi sudah sangat memadai sebagai fondasi awal.',
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, pembuatan website dan landing page dimulai dari Rp1.200.000, sedangkan layanan lain seperti AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" yang tertera di halaman Harga kami. Sebelum pengerjaan dimulai, kamu selalu mendapatkan sesi audit gratis 30 menit bersama Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) dan Zeeshan (yang menangani operasional dan client success)—baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Di chestaadotcom, pembuatan website dan landing page disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan lain seperti AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" yang tertera di halaman Harga kami. Sebelum pengerjaan dimulai, kamu selalu mendapatkan sesi audit gratis 30 menit bersama Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) dan Zeeshan (yang menangani operasional dan client success)—baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
@@ -294,7 +294,7 @@ export const BLOG_POSTS_38_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya membuat website bisnis pertama di chestaadotcom dan bagaimana cara pembayarannya?',
         answer:
-          'Pembuatan website dan landing page di chestaadotcom dimulai dari Rp1.200.000, sedangkan angka finalnya ditentukan secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup halaman yang kamu butuhkan. Pembayaran dilakukan dengan DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum handover (serah terima).',
+          'Pembuatan website dan landing page di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan angka finalnya ditentukan secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup halaman yang kamu butuhkan. Pembayaran dilakukan dengan DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum handover (serah terima).',
       },
       {
         question: 'Apakah nama domain dan akun hosting website tersebut didaftarkan atas nama saya sendiri?',
@@ -307,7 +307,7 @@ export const BLOG_POSTS_38_ID_RAW: RawBlogPostInput[] = [
           'Kami tidak memberikan diskon di depan agar kecepatan muat halaman di HP dan kualitas inti sistem tidak dikorbankan. Jika anggaranmu lebih kecil, yang kita kurangi bersama adalah ruang lingkup fitur atau jumlah halamannya terlebih dahulu agar tetap pas dengan kas usahamu.',
       },
       {
-        question: 'Apakah website katalog sederhana mulai Rp1.200.000 ini nantinya bisa ditambah fitur baru saat bisnis berkembang?',
+        question: 'Apakah website katalog sederhana sesuai skala bisnis ini nantinya bisa ditambah fitur baru saat bisnis berkembang?',
         answer:
           'Sangat bisa, karena sejak hari pertama fondasi kodenya dibangun rapi di atas domain resmi milikmu sendiri. Saat bisnismu tumbuh, kamu bisa menambahkan halaman cabang baru, sistem pencatatan pesanan custom, atau integrasi AI agent WhatsApp tanpa membongkar alamat website yang sudah dikenal pelanggan.',
       },
@@ -315,10 +315,10 @@ export const BLOG_POSTS_38_ID_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Jasa Pembuatan Website & Katalog Pemesanan Langsung di Tangerang Selatan',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website',
       description:
-        'Bangun website bisnis dan halaman katalog pemesanan langsung mulai dari Rp1.200.000 yang cepat dibuka di HP, bebas gangguan kompetitor, dan 100% atas nama domainmu sendiri.',
+        'Bangun website bisnis dan halaman katalog pemesanan langsung sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) yang cepat dibuka di HP, bebas gangguan kompetitor, dan 100% atas nama domainmu sendiri.',
     },
     relatedSlugs: [
       'landing-page-untuk-iklan-bisnis',

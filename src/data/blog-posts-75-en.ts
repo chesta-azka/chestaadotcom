@@ -79,7 +79,7 @@ export const BLOG_POSTS_75_EN_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Private enterprise Internal AI architecture diagram with server-side RBAC, data isolation, and human-in-the-loop',
     beforeIntroSnapshot:
-      'Across mid-sized SMEs, clinics, consulting firms, and B2B distributors in BSD City, Alam Sutera, Bintaro, and South Jakarta, finance and administrative staff quietly paste client contracts, wholesale cost sheets, and customer personal data into free public AI apps using personal accounts just to finish daily recaps faster. This unsupervised practice—known as *Shadow AI*—exposes companies to trade-secret leakage and compliance violations under Indonesia Personal Data Protection Law (UU PDP). This guide breaks down **shadow ai risks and private internal ai solutions for b2b** through [CHESTAADOTCOM AI Agent and workflow automation services](/en/services/ai-agents) so your team stays fast inside private infrastructure fully controlled by your company.',
+      'Across mid-sized SMEs, clinics, consulting firms, and B2B distributors in BSD City, Alam Sutera, Bintaro, and South Jakarta, finance and administrative staff quietly paste client contracts, wholesale cost sheets, and customer personal data into free public AI apps using personal accounts just to finish daily recaps faster. This unsupervised practice—known as *Shadow AI*—exposes companies to trade-secret leakage and compliance violations under Indonesia Personal Data Protection Law (UU PDP). This guide breaks down **shadow ai risks and private internal ai solutions for b2b** through [chestaadotcom AI Agent and workflow automation services](/en/services/ai-agents) so your team stays fast inside private infrastructure fully controlled by your company.',
     content: [
       {
         type: 'ul',
@@ -172,7 +172,7 @@ export const BLOG_POSTS_75_EN_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'comparing-free-ai-team-saas-and-private-internal-ai',
-        text: 'Comparing free public AI, generic per-user AI team plans, and CHESTAADOTCOM Private Internal AI',
+        text: 'Comparing free public AI, generic per-user AI team plans, and chestaadotcom Private Internal AI',
       },
       {
         type: 'paragraph',
@@ -188,7 +188,7 @@ export const BLOG_POSTS_75_EN_RAW: RawBlogPostInput[] = [
           'Security & Operational Dimension',
           'Free Public AI (Shadow AI)',
           'Generic Team AI Plan (Per-User SaaS)',
-          'CHESTAADOTCOM Private Internal AI',
+          'chestaadotcom Private Internal AI',
         ],
         rows: [
           [
@@ -289,7 +289,7 @@ export const BLOG_POSTS_75_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'A technology vendor’s commitment to data protection cannot be judged from sales brochures—it is proven by real production systems built with role-based access control and strict client confidentiality. At CHESTAADOTCOM, data privacy discipline and NDA compliance are standard practice across every operational build.',
+        text: 'A technology vendor’s commitment to data protection cannot be judged from sales brochures—it is proven by real production systems built with role-based access control and strict client confidentiality. At chestaadotcom, data privacy discipline and NDA compliance are standard practice across every operational build.',
       },
       {
         type: 'paragraph',
@@ -346,11 +346,11 @@ export const BLOG_POSTS_75_EN_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'building-uupdp-safe-private-internal-ai-with-chestaadotcom',
-        text: 'How to architect UU PDP-ready Private Internal AI under NDA with CHESTAADOTCOM',
+        text: 'How to architect UU PDP-ready Private Internal AI under NDA with chestaadotcom',
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM (`https://www.chestaa.com`), every Private Internal AI and workflow automation build starts with a free 30-minute workflow audit with Co-Founders Chesta Azka and Zeeshan in BSD, South Tangerang. We engineer RBAC-gated, *human-in-the-loop* systems with zero per-user subscription fees and 100% client ownership of code, servers, and data.',
+        text: 'At chestaadotcom (`https://www.chestaa.com`), every Private Internal AI and workflow automation build starts with a free 30-minute workflow audit with Co-Founders Chesta Azka and Zeeshan in BSD, South Tangerang. We engineer RBAC-gated, *human-in-the-loop* systems with zero per-user subscription fees and 100% client ownership of code, servers, and data.',
       },
       {
         type: 'paragraph',
@@ -367,7 +367,7 @@ export const BLOG_POSTS_75_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'If your organization in South Tangerang, BSD City, Alam Sutera, Bintaro, Serpong, Lebak Bulus, or Greater Jakarta wants to eliminate *Shadow AI* risks and deploy Private Internal AI that protects client data and trade secrets, schedule your free 30-minute audit via [official CHESTAADOTCOM WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232) or follow our engineering breakdowns on Instagram [@chestaadotcom](https://instagram.com/chestaadotcom).',
+        text: 'If your organization in South Tangerang, BSD City, Alam Sutera, Bintaro, Serpong, Lebak Bulus, or Greater Jakarta wants to eliminate *Shadow AI* risks and deploy Private Internal AI that protects client data and trade secrets, schedule your free 30-minute audit via [official chestaadotcom WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232) or follow our engineering breakdowns on Instagram [@chestaadotcom](https://instagram.com/chestaadotcom).',
       },
     ],
     conclusion: [
@@ -398,13 +398,13 @@ export const BLOG_POSTS_75_EN_RAW: RawBlogPostInput[] = [
         question:
           'Can our company sign an NDA before reviewing sample documents during the workflow audit?',
         answer:
-          'Yes. CHESTAADOTCOM respects client confidentiality strictly and gladly signs a Non-Disclosure Agreement (NDA) before inspecting sample invoices, SOP manuals, or operational workflows. You are also welcome to bring redacted sample documents to the initial free 30-minute audit.',
+          'Yes. chestaadotcom respects client confidentiality strictly and gladly signs a Non-Disclosure Agreement (NDA) before inspecting sample invoices, SOP manuals, or operational workflows. You are also welcome to bring redacted sample documents to the initial free 30-minute audit.',
       },
       {
         question:
           'Will our Internal AI costs keep rising every time we hire more employees?',
         answer:
-          'No. Custom Internal AI and operational software built by CHESTAADOTCOM carry zero per-user SaaS subscription fees. Scope and investment are calculated transparently as a solution tailored to business scale after your free 30-minute audit.',
+          'No. Custom Internal AI and operational software built by chestaadotcom carry zero per-user SaaS subscription fees. Scope and investment are calculated transparently as a solution tailored to business scale after your free 30-minute audit.',
       },
       {
         question:

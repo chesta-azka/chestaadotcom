@@ -13,7 +13,7 @@ export const BLOG_POSTS_19_20_EN_RAW: RawBlogPostInput[] = [
     title:
       'AI for Boarding Houses and Rental Properties: From Vacancy Inquiries to Payment Reminders',
     seoTitle:
-      'AI Agent for Boarding Houses & Rental Properties | CHESTAADOTCOM',
+      'AI Agent for Boarding Houses & Rental Properties | chestaadotcom',
     excerpt:
       'A practical guide to using AI agents and simple automation for boarding house and rental property operations: answering room vacancy questions, scheduling viewings, and sending polite rent reminders.',
     metaDescription:
@@ -113,7 +113,7 @@ export const BLOG_POSTS_19_20_EN_RAW: RawBlogPostInput[] = [
           ],
           [
             'Monthly Rate & Electricity Setup',
-            'IDR 1,650,000/month (Prepaid Electricity Token)',
+            'fixed monthly rate (Prepaid Electricity Token)',
             'Answers monthly rent questions and clarifies excluded utility items.',
           ],
           [
@@ -214,7 +214,7 @@ export const BLOG_POSTS_19_20_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'If a prospective tenant asks, "If I pay six months upfront right now, can I get an IDR 200,000 monthly discount?", the agent must not make a deal. It records the offer and forwards it to the property owner to decide directly.',
+        text: 'If a prospective tenant asks, "If I pay six months upfront right now, can I get an upfront multi-month discount?", the agent must not make a deal. It records the offer and forwards it to the property owner to decide directly.',
       },
       {
         type: 'h2',
@@ -298,7 +298,7 @@ export const BLOG_POSTS_19_20_EN_RAW: RawBlogPostInput[] = [
       title: 'Set Up an Automated WhatsApp Assistant for Your Boarding House & Rentals',
       description:
         'We help boarding house and rental property owners connect room availability tables, viewing schedules, and monthly rent reminders to WhatsApp. Start with a free 30-minute audit.',
-      href: '/jasa/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'View AI Agent Service',
     },
     faq: [
@@ -553,7 +553,7 @@ export const BLOG_POSTS_19_20_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Prioritizing scope around measurable business impact follows the exact same philosophy we explain in our breakdown of [business website development costs in South Tangerang](/en/blog/website-pricing-south-tangerang-cost-breakdown). At CHESTAADOTCOM, every engagement starts with a free 30-minute audit session to dissect your workflow and lock in a practical module boundary. Payment terms are straightforward—50% deposit before development begins and 50% upon completion before handover—with all official domains and server accounts registered directly under the client own name.',
+        text: 'Prioritizing scope around measurable business impact follows the exact same philosophy we explain in our breakdown of [business website development costs in South Tangerang](/en/blog/business-website-development-cost-south-tangerang). At chestaadotcom, every engagement starts with a free 30-minute audit session to dissect your workflow and lock in a practical module boundary. Payment terms are straightforward—50% deposit before development begins and 50% upon completion before handover—with all official domains and server accounts registered directly under the client own name.',
       },
       {
         type: 'table',

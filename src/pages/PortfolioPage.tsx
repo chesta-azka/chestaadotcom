@@ -102,11 +102,11 @@ export default function PortfolioPage() {
           '@id': `https://www.chestaa.com${portfolioHref}#collection`,
           url: `https://www.chestaa.com${portfolioHref}`,
           name: isEn
-            ? 'Real & Sample Projects — Software & AI | CHESTAADOTCOM'
-            : 'Proyek Nyata & Contoh Proyek Sistem | CHESTAADOTCOM',
+            ? 'Real & Sample Projects — Software & AI | chestaadotcom'
+            : 'Proyek Nyata & Contoh Proyek Sistem | chestaadotcom',
           description: isEn
-            ? 'Real projects (client kept confidential) and sample projects built by CHESTAADOTCOM: beverage recording systems, boarding school operations, warehouse systems, and AI agents in BSD, South Tangerang.'
-            : 'Daftar proyek nyata (klien dirahasiakan) dan contoh proyek CHESTAADOTCOM: sistem brand minuman, sistem pondok pesantren, gudang logistik, dan AI agent di BSD, Tangerang Selatan.',
+            ? 'Real projects (client kept confidential) and sample projects built by chestaadotcom: beverage recording systems, boarding school operations, warehouse systems, and AI agents in BSD, South Tangerang.'
+            : 'Daftar proyek nyata (klien dirahasiakan) dan contoh proyek chestaadotcom: sistem brand minuman, sistem pondok pesantren, gudang logistik, dan AI agent di BSD, Tangerang Selatan.',
           inLanguage: isEn ? 'en' : 'id-ID',
           mainEntity: {
             '@type': 'ItemList',
@@ -156,13 +156,13 @@ export default function PortfolioPage() {
       <SEOMetadata
         title={
           isEn
-            ? 'Real & Sample Projects — Software & AI | CHESTAADOTCOM'
-            : 'Proyek Nyata & Contoh Proyek Sistem | CHESTAADOTCOM'
+            ? 'Real & Sample Projects — Software & AI | chestaadotcom'
+            : 'Proyek Nyata & Contoh Proyek Sistem | chestaadotcom'
         }
         description={
           isEn
-            ? 'Real projects (client kept confidential) and sample projects built by CHESTAADOTCOM: beverage recording systems, boarding school operations, warehouse systems, and AI agents in BSD, South Tangerang.'
-            : 'Daftar proyek nyata (klien dirahasiakan) dan contoh proyek CHESTAADOTCOM: sistem brand minuman, sistem pondok pesantren, gudang logistik, dan AI agent di BSD, Tangerang Selatan.'
+            ? 'Real projects (client kept confidential) and sample projects built by chestaadotcom: beverage recording systems, boarding school operations, warehouse systems, and AI agents in BSD, South Tangerang.'
+            : 'Daftar proyek nyata (klien dirahasiakan) dan contoh proyek chestaadotcom: sistem brand minuman, sistem pondok pesantren, gudang logistik, dan AI agent di BSD, Tangerang Selatan.'
         }
         path={portfolioHref}
         jsonLd={jsonLdGraph}
@@ -180,8 +180,8 @@ export default function PortfolioPage() {
               <span className="w-1.5 h-1.5 rounded-full bg-[#6A3FD0]" />
               <span>
                 {isEn
-                  ? 'PROJECTS · CHESTAADOTCOM'
-                  : 'PROYEK · CHESTAADOTCOM'}
+                  ? 'PROJECTS · chestaadotcom'
+                  : 'PROYEK · chestaadotcom'}
               </span>
             </Badge>
 

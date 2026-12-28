@@ -36,12 +36,12 @@ export const BLOG_POSTS_38_EN_RAW: RawBlogPostInput[] = [
     founderNote: {
       author: 'zeeshan',
       title: 'Practitioner Note · Never Build Your Entire Business on Rented Land',
-      text: 'When speaking with F&B owners, local brands, and clinics across South Tangerang during our free 30-minute audit sessions with Chesta Azka and me, the most common frustration is watching net margins get squeezed by platform fees. Launching your own website starting from Rp1,200,000 does not mean shutting down your marketplace store; it means building an official home where repeat customers can reorder directly without per-transaction cuts.',
+      text: 'When speaking with F&B owners, local brands, and clinics across South Tangerang during our free 30-minute audit sessions with Chesta Azka and me, the most common frustration is watching net margins get squeezed by platform fees. Launching your own website scoped transparently as Tailored to Business Scale does not mean shutting down your marketplace store; it means building an official home where repeat customers can reorder directly without per-transaction cuts.',
     },
     content: [
       {
         type: 'paragraph',
-        text: 'At the end of every month when reviewing the books for your F&B outlet, clinic, or service business in [Jurang Mangu](/area/jurang-mangu), Bintaro, or BSD, you may notice a harsh reality: gross revenue looks healthy, yet net profit is eaten away by platform commission cuts and ad spend required just to keep your social media posts visible. Relying one hundred percent on third-party channels leaves your business at the mercy of algorithm shifts and unilateral fee increases. Through our [website and landing page development service](/en/services/website-development), you can build a direct ordering channel on your own domain so repeat customers can buy again without commission deductions.',
+        text: 'At the end of every month when reviewing the books for your F&B outlet, clinic, or service business in [Jurang Mangu](/en/areas/jurang-mangu), Bintaro, or BSD, you may notice a harsh reality: gross revenue looks healthy, yet net profit is eaten away by platform commission cuts and ad spend required just to keep your social media posts visible. Relying one hundred percent on third-party channels leaves your business at the mercy of algorithm shifts and unilateral fee increases. Through our [website and landing page development service](/en/services/website-development), you can build a direct ordering channel on your own domain so repeat customers can buy again without commission deductions.',
       },
       {
         type: 'ul',
@@ -49,7 +49,7 @@ export const BLOG_POSTS_38_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Social media and marketplaces remain great for introducing your brand to new people, but are dangerous when treated as your only home because rules, layouts, and data are fully controlled by the platform.',
           'On a marketplace page, your product or service is placed right next to competitor price wars; on your own website, visitors focus entirely on your offer and strengths without distractions.',
-          'Building your own digital home does not have to be expensive on day one; you can start with a clean, fast website starting from Rp1,200,000 on an official domain registered under your own name to serve repeat customers.',
+          'Building your own digital home does not have to be expensive on day one; you can start with a clean, fast website scoped transparently as Tailored to Business Scale on an official domain registered under your own name to serve repeat customers.',
         ],
       },
       {
@@ -255,7 +255,7 @@ export const BLOG_POSTS_38_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'The starting cost to build your first business website does not have to strain your cash flow because website and landing page development at chestaadotcom starts from Rp1,200,000. You can launch a fast, clean catalog or service page registered 100% under your own domain name.',
+        text: 'The starting cost to build your first business website does not have to strain your cash flow because website and landing page development at chestaadotcom is scoped transparently as Tailored to Business Scale. You can launch a fast, clean catalog or service page registered 100% under your own domain name.',
       },
       {
         type: 'paragraph',
@@ -263,7 +263,7 @@ export const BLOG_POSTS_38_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At chestaadotcom, website and landing page development starts from Rp1,200,000, while our other services—AI agents, custom software, and workflow automation—have transparent "starting from" prices listed on our Pricing page. Before any work begins, you receive a free 30-minute audit session with Chesta Azka (who leads architecture, product, and technology and has been writing code since 2021) and Zeeshan (who leads operations and client success)—conducted online via WhatsApp and video call or in person across South Tangerang by agreement.',
+        text: 'At chestaadotcom, website and landing page development is scoped transparently as Tailored to Business Scale, while our other services—AI agents, custom software, and workflow automation—have transparent "starting from" prices listed on our Pricing page. Before any work begins, you receive a free 30-minute audit session with Chesta Azka (who leads architecture, product, and technology and has been writing code since 2021) and Zeeshan (who leads operations and client success)—conducted online via WhatsApp and video call or in person across South Tangerang by agreement.',
       },
       {
         type: 'paragraph',
@@ -294,7 +294,7 @@ export const BLOG_POSTS_38_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much does it cost to build a first business website at chestaadotcom and how does payment work?',
         answer:
-          'Website and landing page development at chestaadotcom starts from Rp1,200,000, with the final figure determined transparently after a free 30-minute audit session based on the page scope you need. Payment follows a 50% down payment before work starts and 50% settlement before handover.',
+          'Website and landing page development at chestaadotcom is scoped transparently as Tailored to Business Scale, with the final figure determined transparently after a free 30-minute audit session based on the page scope you need. Payment follows a 50% down payment before work starts and 50% settlement before handover.',
       },
       {
         question: 'Will the website domain name and hosting account be registered under my own name?',
@@ -307,7 +307,7 @@ export const BLOG_POSTS_38_EN_RAW: RawBlogPostInput[] = [
           'We do not offer upfront discounts so that mobile page loading speed and core technical quality are never compromised. If your budget is smaller, we reduce the feature scope or number of page sections together first so it fits your cash flow.',
       },
       {
-        question: 'Can a simple catalog website starting from Rp1,200,000 be expanded with new features as my business grows?',
+        question: 'Can a simple catalog website scoped transparently as Tailored to Business Scale be expanded with new features as my business grows?',
         answer:
           'Yes, because from day one the code foundation is built cleanly on your own official domain. As your business grows, you can add new branch pages, custom order logging, or a WhatsApp AI agent integration without changing the web address your customers already know.',
       },
@@ -318,7 +318,7 @@ export const BLOG_POSTS_38_EN_RAW: RawBlogPostInput[] = [
       href: '/en/services/website-development',
       label: 'Explore Website Development Service',
       description:
-        'Build a fast business website and direct-order catalog page starting from Rp1,200,000 that loads quickly on mobile phones, removes competitor distractions, and runs 100% on your own domain.',
+        'Build a fast business website and direct-order catalog page scoped transparently as Tailored to Business Scale that loads quickly on mobile phones, removes competitor distractions, and runs 100% on your own domain.',
     },
     relatedSlugs: [
       'landing-pages-for-business-ads',

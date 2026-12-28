@@ -198,7 +198,7 @@ export const BLOG_POSTS_29_30_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'To see how cross-app pipelines are built without replacing legacy software, read our guide on [business workflow automation with n8n and Make](/en/blog/business-workflow-automation-n8n-make-without-replacing-systems), explore our [workflow automation services](/en/services/workflow-automation), review our [cafe operations dashboard case study](/en/case-studies/dashboard-operasional-kafe), and see our local coverage in [Pamulang](/en/area/pamulang).',
+        text: 'To see how cross-app pipelines are built without replacing legacy software, read our guide on [business workflow automation with n8n and Make](/en/blog/business-workflow-automation-n8n-make-without-replacing-systems), explore our [workflow automation services](/en/services/workflow-automation), review our [cafe operations dashboard case study](/en/case-studies/dashboard-kafe), and see our local coverage in [Pamulang](/en/areas/pamulang).',
       },
       {
         type: 'h2',
@@ -211,7 +211,7 @@ export const BLOG_POSTS_29_30_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Because a webhook receiver URL must be reachable on the public internet so payment gateways or WhatsApp servers can deliver events, attackers can also send fake requests to that URL. Without verification, someone could send a forged JSON payload claiming a Rp10 million order was paid.',
+        text: 'Because a webhook receiver URL must be reachable on the public internet so payment gateways or WhatsApp servers can deliver events, attackers can also send fake requests to that URL. Without verification, someone could send a forged JSON payload claiming a high-value order was paid.',
       },
       {
         type: 'paragraph',
@@ -505,7 +505,7 @@ export const BLOG_POSTS_29_30_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Within three weeks, the spam listings disappeared from Google Search, mobile page speed improved dramatically, and clinic management no longer worried about weekly bot attacks. Learn more about our secure web engineering on our [website development service](/en/services/web-development) page, review our [chestaa.com v2 architecture case study](/en/case-studies/chestaa-v2-architecture), and see our coverage across [South Tangerang](/en/area/tangerang-selatan).',
+        text: 'Within three weeks, the spam listings disappeared from Google Search, mobile page speed improved dramatically, and clinic management no longer worried about weekly bot attacks. Learn more about our secure web engineering on our [website development service](/en/services/website-development) page, review our [chestaa.com v2 architecture case study](/en/case-studies/chestaa-v2), and see our coverage across [South Tangerang](/en/areas/tangerang-selatan).',
       },
       {
         type: 'h2',
@@ -558,7 +558,7 @@ export const BLOG_POSTS_29_30_EN_RAW: RawBlogPostInput[] = [
       title: 'Build a Fast, Secure Business Website with Modern Architecture',
       description:
         'We engineer business websites without vulnerable plugin bloat, complete with SSL encryption, HTTP security headers, and protected lead forms from day one.',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
       label: 'Consult on Secure Web Development',
     },
     faq: [

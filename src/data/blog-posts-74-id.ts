@@ -79,7 +79,7 @@ export const BLOG_POSTS_74_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram arsitektur website B2B sub-2 detik dengan struktur AEO, JSON-LD, dan llms.txt untuk menembus Google AI Overviews serta mesin pencari AI',
     beforeIntroSnapshot:
-      'Banyak pemilik bisnis UMKM menengah dan tim pemasaran B2B di BSD City, Bintaro, Alam Sutera, hingga Jakarta Selatan mengeluhkan fenomena serupa: artikel perusahaan masih tampil di halaman pertama Google, tetapi jumlah klik ke website terus menyusut karena calon klien langsung membaca ringkasan jawaban di Google AI Overviews, ChatGPT, atau Gemini. Perubahan perilaku pencarian ini membuat taktik SEO lama yang sekadar mengejar kepadatan kata kunci tidak lagi cukup untuk mendatangkan prospek berkualitas. Panduan ini membedah **strategi geo dan aeo di era zero click search** agar infrastruktur digital Anda—yang dibangun melalui [layanan pembuatan website berkecepatan tinggi CHESTAADOTCOM](/id/jasa/pembuatan-website)—tetap menjadi sumber rujukan utama yang dikutip mesin AI sekaligus mengonversi pengunjung serius ke WhatsApp.',
+      'Banyak pemilik bisnis UMKM menengah dan tim pemasaran B2B di BSD City, Bintaro, Alam Sutera, hingga Jakarta Selatan mengeluhkan fenomena serupa: artikel perusahaan masih tampil di halaman pertama Google, tetapi jumlah klik ke website terus menyusut karena calon klien langsung membaca ringkasan jawaban di Google AI Overviews, ChatGPT, atau Gemini. Perubahan perilaku pencarian ini membuat taktik SEO lama yang sekadar mengejar kepadatan kata kunci tidak lagi cukup untuk mendatangkan prospek berkualitas. Panduan ini membedah **strategi geo dan aeo di era zero click search** agar infrastruktur digital Anda—yang dibangun melalui [layanan pembuatan website berkecepatan tinggi chestaadotcom](/id/jasa/pembuatan-website)—tetap menjadi sumber rujukan utama yang dikutip mesin AI sekaligus mengonversi pengunjung serius ke WhatsApp.',
     content: [
       {
         type: 'ul',
@@ -216,7 +216,7 @@ export const BLOG_POSTS_74_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Setiap halaman layanan, portofolio, artikel, dan area cakupan harus menautkan identitas perusahaan pada satu grafik data yang sama mengacu pada spesifikasi [Schema.org LocalBusiness](https://schema.org/LocalBusiness) (selalu periksa dokumentasi resmi Schema.org untuk pembaruan properti terbaru). Konsistensi nama merek (`CHESTAADOTCOM`), URL kanonis tunggal (`https://www.chestaa.com`), alamat basis operasional, email resmi, dan profil media sosial yang terhubung melalui `sameAs` mencegah mesin AI mencampuradukkan perusahaan Anda dengan entitas lain.',
+        text: 'Setiap halaman layanan, portofolio, artikel, dan area cakupan harus menautkan identitas perusahaan pada satu grafik data yang sama mengacu pada spesifikasi [Schema.org LocalBusiness](https://schema.org/LocalBusiness) (selalu periksa dokumentasi resmi Schema.org untuk pembaruan properti terbaru). Konsistensi nama merek (`chestaadotcom`), URL kanonis tunggal (`https://www.chestaa.com`), alamat basis operasional, email resmi, dan profil media sosial yang terhubung melalui `sameAs` mencegah mesin AI mencampuradukkan perusahaan Anda dengan entitas lain.',
       },
       {
         type: 'h3',
@@ -318,11 +318,11 @@ export const BLOG_POSTS_74_ID_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'membangun-infrastruktur-web-seo-geo-aeo-chestaadotcom',
-        text: 'Bagaimana membangun infrastruktur web siap SEO, GEO, dan AEO bersama CHESTAADOTCOM?',
+        text: 'Bagaimana membangun infrastruktur web siap SEO, GEO, dan AEO bersama chestaadotcom?',
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM (`https://www.chestaa.com`), pembangunan website B2B sub-2 detik dan sistem otomasi selalu diawali audit alur kerja gratis 30 menit bersama Co-Founders Chesta Azka dan Zeeshan di BSD, Tangerang Selatan. Kami merancang solusi terukur sesuai skala bisnis tanpa biaya langganan per pengguna, dengan kepemilikan penuh 100% atas domain, server, kode sumber, dan data di tangan klien.',
+        text: 'Di chestaadotcom (`https://www.chestaa.com`), pembangunan website B2B sub-2 detik dan sistem otomasi selalu diawali audit alur kerja gratis 30 menit bersama Co-Founders Chesta Azka dan Zeeshan di BSD, Tangerang Selatan. Kami merancang solusi terukur sesuai skala bisnis tanpa biaya langganan per pengguna, dengan kepemilikan penuh 100% atas domain, server, kode sumber, dan data di tangan klien.',
       },
       {
         type: 'paragraph',
@@ -338,7 +338,7 @@ export const BLOG_POSTS_74_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika perusahaan Anda di Tangerang Selatan, BSD City, Alam Sutera, Bintaro, Serpong, atau Jabodetabek ingin memastikan website B2B Anda tetap muncul sebagai rujukan utama di Google dan asisten AI sekaligus menghasilkan prospek serius, silakan jadwalkan sesi audit gratis 30 menit melalui [WhatsApp resmi CHESTAADOTCOM (+62 821-2544-7232)](https://wa.me/6282125447232) atau ikuti pembaruan bedah arsitektur kami di Instagram [@chestaadotcom](https://instagram.com/chestaadotcom).',
+        text: 'Jika perusahaan Anda di Tangerang Selatan, BSD City, Alam Sutera, Bintaro, Serpong, atau Jabodetabek ingin memastikan website B2B Anda tetap muncul sebagai rujukan utama di Google dan asisten AI sekaligus menghasilkan prospek serius, silakan jadwalkan sesi audit gratis 30 menit melalui [WhatsApp resmi chestaadotcom (+62 821-2544-7232)](https://wa.me/6282125447232) atau ikuti pembaruan bedah arsitektur kami di Instagram [@chestaadotcom](https://instagram.com/chestaadotcom).',
       },
     ],
     conclusion: [
@@ -372,7 +372,7 @@ export const BLOG_POSTS_74_ID_RAW: RawBlogPostInput[] = [
       },
       {
         question:
-          'Bagaimana cara memulai pembenahan website B2B dan menentukan ruang lingkupnya di CHESTAADOTCOM?',
+          'Bagaimana cara memulai pembenahan website B2B dan menentukan ruang lingkupnya di chestaadotcom?',
         answer:
           'Setiap proyek dimulai dari audit gratis 30 menit bersama Co-Founders Chesta Azka dan Zeeshan (online atau tatap muka terjadwal di Tangerang Selatan) untuk memetakan celah teknis dan alur konversi. Ruang lingkup dan estimasi investasi disusun sebagai solusi terukur sesuai skala bisnis dengan termin DP 50% di awal dan 50% sebelum serah terima akhir.',
       },
@@ -380,7 +380,7 @@ export const BLOG_POSTS_74_ID_RAW: RawBlogPostInput[] = [
         question:
           'Siapa yang memegang hak kepemilikan domain, hosting, dan kode sumber setelah website selesai dibangun?',
         answer:
-          'Perusahaan Anda memegang 100% hak kepemilikan atas akun domain, server/hosting, repositori kode sumber (source code), dan seluruh data yang dihasilkan. CHESTAADOTCOM tidak menerapkan ketergantungan vendor (vendor lock-in) maupun biaya langganan per pengguna atas sistem yang telah diserahkan.',
+          'Perusahaan Anda memegang 100% hak kepemilikan atas akun domain, server/hosting, repositori kode sumber (source code), dan seluruh data yang dihasilkan. chestaadotcom tidak menerapkan ketergantungan vendor (vendor lock-in) maupun biaya langganan per pengguna atas sistem yang telah diserahkan.',
       },
     ],
     relatedSlugs: [

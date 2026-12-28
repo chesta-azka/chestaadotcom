@@ -17,7 +17,7 @@ export const BLOG_POSTS_71_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Website template page-builder berat sering membutuhkan 4–6 detik untuk memuat halaman katalog di jaringan seluler 4G akibat tumpukan JavaScript, CSS tidak terpakai, dan gambar tanpa kompresi modern.',
       'Arsitektur website B2B sub-2 detik memadukan rendering sisi server (SSR/SSG), optimasi aset AVIF/WebP otomatis, dan markup Schema.org terstruktur agar cepat dibuka prospek sekaligus mudah dikutip Google dan mesin jawaban AI.',
-      'Di CHESTAADOTCOM, perancangan ulang website B2B selalu diawali audit gratis 30 menit dengan pendekatan Solusi Terukur Sesuai Skala Bisnis dan 100% kepemilikan domain, server, serta kode sumber di tangan perusahaan Anda.',
+      'Di chestaadotcom, perancangan ulang website B2B selalu diawali audit gratis 30 menit dengan pendekatan Solusi Terukur Sesuai Skala Bisnis dan 100% kepemilikan domain, server, serta kode sumber di tangan perusahaan Anda.',
     ],
     sources: [
       {
@@ -74,7 +74,7 @@ export const BLOG_POSTS_71_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Perbandingan teknis arsitektur website B2B cepat sub-2 detik berbasis SSR melawan template berat pada Core Web Vitals',
     beforeIntroSnapshot:
-      'Banyak perusahaan B2B, kontraktor, dan distributor peralatan komersial di BSD City, Alam Sutera, Bintaro, hingga Jakarta Selatan rutin mengalokasikan anggaran pemasaran digital, namun mengeluhkan rasio konsultasi WhatsApp yang stagnan. Saat diaudit lebih dalam, akar masalahnya sering bukan pada kualitas produk atau penawaran, melainkan halaman tujuan yang dibangun di atas template page-builder berat berkecepatan 4–6 detik di ponsel. Panduan ini membedah secara objektif **arsitektur website b2b cepat vs template berat** agar manajemen perusahaan Anda dapat mengambil keputusan teknis yang terukur melalui [layanan pembuatan website B2B CHESTAADOTCOM](/id/layanan/pembuatan-website).',
+      'Banyak perusahaan B2B, kontraktor, dan distributor peralatan komersial di BSD City, Alam Sutera, Bintaro, hingga Jakarta Selatan rutin mengalokasikan anggaran pemasaran digital, namun mengeluhkan rasio konsultasi WhatsApp yang stagnan. Saat diaudit lebih dalam, akar masalahnya sering bukan pada kualitas produk atau penawaran, melainkan halaman tujuan yang dibangun di atas template page-builder berat berkecepatan 4–6 detik di ponsel. Panduan ini membedah secara objektif **arsitektur website b2b cepat vs template berat** agar manajemen perusahaan Anda dapat mengambil keputusan teknis yang terukur melalui [layanan pembuatan website B2B chestaadotcom](/id/jasa/pembuatan-website).',
     content: [
       {
         type: 'ul',
@@ -245,7 +245,7 @@ export const BLOG_POSTS_71_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Pendekatan rekayasa yang disiplin ini sejalan dengan rekam jejak sistem operasional nyata yang telah kami kerjakan di CHESTAADOTCOM (seluruh identitas klien dijaga ketat sesuai perjanjian kerahasiaan):',
+        text: 'Pendekatan rekayasa yang disiplin ini sejalan dengan rekam jejak sistem operasional nyata yang telah kami kerjakan di chestaadotcom (seluruh identitas klien dijaga ketat sesuai perjanjian kerahasiaan):',
       },
       {
         type: 'ul',
@@ -278,15 +278,15 @@ export const BLOG_POSTS_71_ID_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'merencanakan-arsitektur-website-b2b-terukur-bersama-chestaadotcom',
-        text: 'Bagaimana merencanakan arsitektur website B2B terukur bersama CHESTAADOTCOM?',
+        text: 'Bagaimana merencanakan arsitektur website B2B terukur bersama chestaadotcom?',
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, setiap pengembangan arsitektur website B2B sub-2 detik dimulai dari audit gratis 30 menit langsung bersama Co-Founders Chesta Azka dan Zeeshan di BSD, Tangerang Selatan. Kami menerapkan model Solusi Terukur Sesuai Skala Bisnis, dihitung sesuai ruang lingkup setelah audit, dengan jaminan kepemilikan 100% kode dan infrastruktur klien.',
+        text: 'Di chestaadotcom, setiap pengembangan arsitektur website B2B sub-2 detik dimulai dari audit gratis 30 menit langsung bersama Co-Founders Chesta Azka dan Zeeshan di BSD, Tangerang Selatan. Kami menerapkan model Solusi Terukur Sesuai Skala Bisnis, dihitung sesuai ruang lingkup setelah audit, dengan jaminan kepemilikan 100% kode dan infrastruktur klien.',
       },
       {
         type: 'paragraph',
-        text: 'Kami memahami bahwa setiap perusahaan B2B memiliki kompleksitas katalog, target area layanan, serta kebutuhan integrasi yang berbeda. Oleh karena itu, melalui [layanan pembuatan website CHESTAADOTCOM](/id/layanan/pembuatan-website), kami tidak memaksakan paket seragam yang membuang anggaran pada fitur yang tidak terpakai.',
+        text: 'Kami memahami bahwa setiap perusahaan B2B memiliki kompleksitas katalog, target area layanan, serta kebutuhan integrasi yang berbeda. Oleh karena itu, melalui [layanan pembuatan website chestaadotcom](/id/jasa/pembuatan-website), kami tidak memaksakan paket seragam yang membuang anggaran pada fitur yang tidak terpakai.',
       },
       {
         type: 'paragraph',
@@ -294,18 +294,18 @@ export const BLOG_POSTS_71_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Bagi perusahaan di [BSD City](/id/area/bsd-city), Alam Sutera, Bintaro, Serpong, Pamulang, Jurang Mangu, hingga Lebak Bulus dan Jakarta Selatan, komunikasi harian dilakukan secara responsif melalui WhatsApp maupun video call, dengan opsi pertemuan tatap muka terjadwal di area Tangerang Selatan. Silakan hubungi kami melalui [WhatsApp resmi CHESTAADOTCOM (+62 821-2544-7232)](https://wa.me/6282125447232) atau email `chestacode@gmail.com` untuk menjadwalkan audit teknis website Anda.',
+        text: 'Bagi perusahaan di [BSD City](/id/area/bsd-city), Alam Sutera, Bintaro, Serpong, Pamulang, Jurang Mangu, hingga Lebak Bulus dan Jakarta Selatan, komunikasi harian dilakukan secara responsif melalui WhatsApp maupun video call, dengan opsi pertemuan tatap muka terjadwal di area Tangerang Selatan. Silakan hubungi kami melalui [WhatsApp resmi chestaadotcom (+62 821-2544-7232)](https://wa.me/6282125447232) atau email `chestacode@gmail.com` untuk menjadwalkan audit teknis website Anda.',
       },
     ],
     conclusion: [
-      'Mempertahankan website template berat berkecepatan 4–6 detik di tengah persaingan akuisisi B2B modern berarti membiarkan sebagian anggaran iklan dan prospek organik hilang bahkan sebelum penawaran Anda terbaca. Dengan beralih ke arsitektur website B2B cepat sub-2 detik yang menggabungkan HTML semantik pra-render, optimasi gambar dinamis, keamanan tanpa beban plugin berlebih, serta data terstruktur Schema.org, perusahaan Anda memperoleh fondasi digital yang cepat di ponsel sekaligus siap dikutip Google dan mesin jawaban AI. Jadwalkan audit gratis 30 menit bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM untuk memetakan rencana migrasi yang terukur sesuai skala bisnis perusahaan Anda.',
+      'Mempertahankan website template berat berkecepatan 4–6 detik di tengah persaingan akuisisi B2B modern berarti membiarkan sebagian anggaran iklan dan prospek organik hilang bahkan sebelum penawaran Anda terbaca. Dengan beralih ke arsitektur website B2B cepat sub-2 detik yang menggabungkan HTML semantik pra-render, optimasi gambar dinamis, keamanan tanpa beban plugin berlebih, serta data terstruktur Schema.org, perusahaan Anda memperoleh fondasi digital yang cepat di ponsel sekaligus siap dikutip Google dan mesin jawaban AI. Jadwalkan audit gratis 30 menit bersama Chesta Azka dan Zeeshan di chestaadotcom untuk memetakan rencana migrasi yang terukur sesuai skala bisnis perusahaan Anda.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Arsitektur Website B2B Cepat (<2 Detik) & SEO/GEO Terstruktur',
       description:
         'Solusi Terukur Sesuai Skala Bisnis: website B2B dan katalog visual sub-2 detik berbasis arsitektur modern, Schema.org tervalidasi, integrasi WhatsApp terstruktur, dan 100% kepemilikan aset di tangan perusahaan Anda.',
-      href: '/id/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website B2B',
     },
     faq: [
@@ -329,7 +329,7 @@ export const BLOG_POSTS_71_ID_RAW: RawBlogPostInput[] = [
       },
       {
         question:
-          'Bagaimana penentuan ruang lingkup dan estimasi investasi pembangunan website B2B sub-2 detik di CHESTAADOTCOM?',
+          'Bagaimana penentuan ruang lingkup dan estimasi investasi pembangunan website B2B sub-2 detik di chestaadotcom?',
         answer:
           'Setiap proyek menggunakan pendekatan Solusi Terukur Sesuai Skala Bisnis dan dihitung sesuai ruang lingkup setelah audit gratis 30 menit bersama Co-Founders Chesta Azka dan Zeeshan. Estimasi disesuaikan dengan jumlah halaman, kompleksitas katalog visual, kebutuhan dwibahasa, serta integrasi WhatsApp atau CRM, dengan termin pembayaran DP 50% dan pelunasan 50% sebelum serah terima.',
       },

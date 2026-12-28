@@ -13,7 +13,7 @@ export const BLOG_POSTS_17_18_EN_RAW: RawBlogPostInput[] = [
     title:
       'Schema Markup for Local Businesses: A Practical Guide for Website Owners',
     seoTitle:
-      'JSON-LD Schema Markup Guide for Local Businesses | CHESTAADOTCOM',
+      'JSON-LD Schema Markup Guide for Local Businesses | chestaadotcom',
     excerpt:
       'An honest, practical guide to implementing JSON-LD schema markup (LocalBusiness, Service, FAQPage, BreadcrumbList) on local business websites so search engines parse your business facts accurately.',
     metaDescription:
@@ -56,7 +56,7 @@ export const BLOG_POSTS_17_18_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'When a prospective customer opens the homepage of your clinic or auto repair shop, their eyes immediately recognize that "Monday to Saturday, 09:00 to 17:00" is your operating schedule and "Starting from IDR 1,200,000" is your baseline service price. Humans rely on visual intuition to tell an office address apart from a phone number.',
+        text: 'When a prospective customer opens the homepage of your clinic or auto repair shop, their eyes immediately recognize that "Monday to Saturday, 09:00 to 17:00" is your operating schedule and "Tailored to Business Scale" is your baseline service price. Humans rely on visual intuition to tell an office address apart from a phone number.',
       },
       {
         type: 'paragraph',
@@ -327,8 +327,8 @@ export const BLOG_POSTS_17_18_EN_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Build a Business Website with Clean Semantic HTML & JSON-LD Schema',
       description:
-        'Every website we build starting from IDR 1,200,000 includes semantic HTML structure, unique metadata, and valid JSON-LD schema markup. Start with a free 30-minute audit.',
-      href: '/jasa/pembuatan-website',
+        'Every website we build tailored to business scale includes semantic HTML structure, unique metadata, and valid JSON-LD schema markup. Start with a free 30-minute audit.',
+      href: '/en/services/website-development',
       label: 'View Website Development Service',
     },
     faq: [
@@ -364,7 +364,7 @@ export const BLOG_POSTS_17_18_EN_RAW: RawBlogPostInput[] = [
       },
       {
         question:
-          'Do websites built by CHESTAADOTCOM already include baseline schema markup?',
+          'Do websites built by chestaadotcom already include baseline schema markup?',
         answer:
           'Yes. Every website and landing page we build includes relevant JSON-LD markup such as business identity, breadcrumb navigation structure, and FAQ schema on pages with a visible Q&A section.',
       },
@@ -387,7 +387,7 @@ export const BLOG_POSTS_17_18_EN_RAW: RawBlogPostInput[] = [
     title:
       'Invoice and Billing Automation for Professional Services: A Workflow You Can Build Step by Step',
     seoTitle:
-      'Invoice & Billing Automation for Professional Services | CHESTAADOTCOM',
+      'Invoice & Billing Automation for Professional Services | chestaadotcom',
     excerpt:
       'A step-by-step guide to building an automated invoicing, billing delivery, polite due-date reminder, and payment logging workflow for professional service businesses.',
     metaDescription:
@@ -659,7 +659,7 @@ export const BLOG_POSTS_17_18_EN_RAW: RawBlogPostInput[] = [
       title: 'Streamline Your Business Invoicing & Payment Reminder Workflow',
       description:
         'We connect spreadsheets, PDF invoice generation, email, and WhatsApp reminders around your business SOPs without replacing your existing tools. Start with a free 30-minute audit.',
-      href: '/jasa/otomasi-workflow',
+      href: '/en/services/workflow-automation',
       label: 'View Workflow Automation Service',
     },
     faq: [

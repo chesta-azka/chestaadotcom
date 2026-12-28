@@ -170,7 +170,7 @@ function main() {
   const warnings: string[] = [];
 
   console.log('======================================================================');
-  console.log(' CHESTAADOTCOM — CONTENT, CLUSTER, LINK, CTR, HONESTY & DATE LINTER');
+  console.log(' chestaadotcom — CONTENT, CLUSTER, LINK, CTR, HONESTY & DATE LINTER');
   console.log('======================================================================\n');
 
   // 1. Validate Topic Clusters
@@ -209,9 +209,9 @@ function main() {
     );
   }
 
-  // 2. Validate All Posts (Cluster assignment, CTR Title/Desc, Dates <= 2026-10-29, Honesty Sweep, Link Quality)
+  // 2. Validate All Posts (Cluster assignment, CTR Title/Desc, Dates <= 2026-12-24, Honesty Sweep, Link Quality)
   const allPosts = [...BLOG_POSTS, ...ENGLISH_BLOG_POSTS];
-  const MAX_BUILD_DATE = '2026-10-29';
+  const MAX_BUILD_DATE = '2026-12-24';
   const referenceNow = new Date(`${MAX_BUILD_DATE}T00:00:00Z`).getTime();
 
   for (const post of allPosts) {
@@ -237,8 +237,8 @@ function main() {
         `${label} seoTitle is ${post.seoTitle.length} chars (must be 50-62): "${post.seoTitle}"`
       );
     }
-    if (!post.seoTitle.endsWith('| CHESTAADOTCOM')) {
-      errors.push(`${label} seoTitle must end with "| CHESTAADOTCOM": "${post.seoTitle}"`);
+    if (!post.seoTitle.endsWith('| chestaadotcom')) {
+      errors.push(`${label} seoTitle must end with "| chestaadotcom": "${post.seoTitle}"`);
     }
 
     // CTR Description: 140-160 chars, complete sentence, no trailing connector

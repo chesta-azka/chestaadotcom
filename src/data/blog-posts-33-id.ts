@@ -54,7 +54,7 @@ export const BLOG_POSTS_33_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Dilema ini sering dihadapi pemilik klinik perawatan, lembaga kursus, bengkel, dan jasa profesional di [Alam Sutera](/area/alam-sutera), BSD, serta Jabodetabek. Lewat layanan [AI agent untuk WhatsApp bisnis](/layanan/ai-agent), kami membantu membangun sistem penjawab yang membaca dokumen panduan resmimu secara akurat tanpa membuat pelanggan merasa sedang berbicara dengan mesin penjawab tombol yang kaku.',
+        text: 'Dilema ini sering dihadapi pemilik klinik perawatan, lembaga kursus, bengkel, dan jasa profesional di [Alam Sutera](/id/area/alam-sutera), BSD, serta Jabodetabek. Lewat layanan [AI agent untuk WhatsApp bisnis](/id/jasa/ai-agent), kami membantu membangun sistem penjawab yang membaca dokumen panduan resmimu secara akurat tanpa membuat pelanggan merasa sedang berbicara dengan mesin penjawab tombol yang kaku.',
       },
       {
         type: 'h2',
@@ -197,7 +197,7 @@ export const BLOG_POSTS_33_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Aturan praktis kami di CHESTAADOTCOM sangat tegas: kalau SOP layanan dan daftar harga di tempatmu masih berubah setiap minggu tanpa catatan tertulis yang tertib, jangan pasang AI agent dulu. Luangkan waktu beberapa hari untuk menyatukan seluruh informasi dasar ke dalam satu dokumen bersih yang disepakati bersama.',
+        text: 'Aturan praktis kami di chestaadotcom sangat tegas: kalau SOP layanan dan daftar harga di tempatmu masih berubah setiap minggu tanpa catatan tertulis yang tertib, jangan pasang AI agent dulu. Luangkan waktu beberapa hari untuk menyatukan seluruh informasi dasar ke dalam satu dokumen bersih yang disepakati bersama.',
       },
       {
         type: 'callout',
@@ -247,7 +247,7 @@ export const BLOG_POSTS_33_ID_RAW: RawBlogPostInput[] = [
           'Rapikan satu dokumen utama yang memuat rincian layanan, alamat cabang, jam operasional, dan patokan harga "mulai dari" yang berlaku sah saat ini.',
           'Tentukan daftar situasi merah yang wajib langsung dioper ke manusia, seperti keluhan hasil layanan, permintaan pengembalian dana, atau pesanan jumlah besar di luar paket standar.',
           'Tetapkan gaya bahasa sapaan yang sesuai dengan karakter bisnismu, misalnya apakah menyapa pelanggan dengan sebutan Kak, Bapak/Ibu, atau gaya percakapan profesional yang ringkas.',
-          'Pastikan trafik iklanmu sudah disaring lebih dulu menggunakan halaman yang jelas seperti yang kami bahas pada panduan [landing page untuk iklan bisnis](/blog/landing-page-untuk-iklan-bisnis) agar AI agent tidak dibanjiri klik nyasar tanpa konteks.',
+          'Pastikan trafik iklanmu sudah disaring lebih dulu menggunakan halaman yang jelas seperti yang kami bahas pada panduan [landing page untuk iklan bisnis](/id/blog/landing-page-untuk-iklan-bisnis) agar AI agent tidak dibanjiri klik nyasar tanpa konteks.',
           'Jadwalkan sesi audit gratis 30 menit bersama tim kami untuk menguji apakah alur chat dan dokumen bisnis kamu sudah siap diintegrasikan.',
         ],
       },
@@ -266,11 +266,11 @@ export const BLOG_POSTS_33_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, prinsip kepemilikan penuh berlaku tanpa kompromi: seluruh akun, domain, hosting, dan basis data klien didaftarkan atas nama klien, dan seluruh data tetap menjadi milikmu. Kami juga merancang batas akses sistem dengan mengacu pada prinsip pencegahan risiko di [dokumentasi resmi OWASP Top Ten](https://owasp.org/www-project-top-ten/) agar instruksi percakapan tidak mudah dimanipulasi pihak luar; cek dokumentasi resmi untuk angka dan ketentuan terbaru.',
+        text: 'Di chestaadotcom, prinsip kepemilikan penuh berlaku tanpa kompromi: seluruh akun, domain, hosting, dan basis data klien didaftarkan atas nama klien, dan seluruh data tetap menjadi milikmu. Kami juga merancang batas akses sistem dengan mengacu pada prinsip pencegahan risiko di [dokumentasi resmi OWASP Top Ten](https://owasp.org/www-project-top-ten/) agar instruksi percakapan tidak mudah dimanipulasi pihak luar; cek dokumentasi resmi untuk angka dan ketentuan terbaru.',
       },
       {
         type: 'paragraph',
-        text: 'Apabila data yang dikumpulkan dari percakapan WhatsApp tersebut perlu diteruskan ke pencatatan stok, jadwal kerja staf, atau laporan harian terpusat, kamu juga dapat meninjau panduan kami tentang [kapan operasional bisnis harus pindah dari spreadsheet ke software custom](/blog/pindah-dari-spreadsheet-ke-software-custom) agar alur datanya menyatu dari ujung ke ujung.',
+        text: 'Apabila data yang dikumpulkan dari percakapan WhatsApp tersebut perlu diteruskan ke pencatatan stok, jadwal kerja staf, atau laporan harian terpusat, kamu juga dapat meninjau panduan kami tentang [kapan operasional bisnis harus pindah dari spreadsheet ke software custom](/id/blog/pindah-dari-spreadsheet-ke-software-custom) agar alur datanya menyatu dari ujung ke ujung.',
       },
       {
         type: 'h2',
@@ -291,7 +291,7 @@ export const BLOG_POSTS_33_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, layanan AI agent memiliki patokan harga mulai dari yang tertera terbuka di halaman Harga kami, dan biaya finalnya ditentukan setelah sesi audit gratis 30 menit dengan skema pembayaran DP 50% di awal serta pelunasan 50% sebelum serah terima. Bila anggaranmu terbatas, kami tidak memberi diskon yang menurunkan kualitas sistem, melainkan mempersempit ruang lingkup tugas agent ke alur tanya-jawab yang paling mendesak lebih dulu.',
+        text: 'Di chestaadotcom, layanan AI agent memiliki patokan harga mulai dari yang tertera terbuka di halaman Harga kami, dan biaya finalnya ditentukan setelah sesi audit gratis 30 menit dengan skema pembayaran DP 50% di awal serta pelunasan 50% sebelum serah terima. Bila anggaranmu terbatas, kami tidak memberi diskon yang menurunkan kualitas sistem, melainkan mempersempit ruang lingkup tugas agent ke alur tanya-jawab yang paling mendesak lebih dulu.',
       },
       {
         type: 'ul',
@@ -317,7 +317,7 @@ export const BLOG_POSTS_33_ID_RAW: RawBlogPostInput[] = [
           'Sistem kami dirancang dengan batas aman (handover) yang tegas. Begitu pelanggan menyampaikan keluhan atau pertanyaan di luar cakupan dokumen resmi, AI agent tidak akan mengarang jawaban, melainkan langsung mengalihkan obrolan beserta ringkasannya ke admin manusia.',
       },
       {
-        question: 'Berapa biaya pembuatan AI agent untuk WhatsApp bisnis di CHESTAADOTCOM?',
+        question: 'Berapa biaya pembuatan AI agent untuk WhatsApp bisnis di chestaadotcom?',
         answer:
           'Layanan AI agent kami memiliki harga mulai dari yang tertera di halaman Harga, dan angka finalnya dikunci secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup dokumen serta integrasi yang dibutuhkan. Pembayaran dilakukan dengan DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima.',
       },
@@ -335,7 +335,7 @@ export const BLOG_POSTS_33_ID_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'ai-agent',
       title: 'Jasa Pembuatan AI Agent WhatsApp Bisnis di Tangerang Selatan',
-      href: '/layanan/ai-agent',
+      href: '/id/jasa/ai-agent',
       label: 'Lihat Layanan AI Agent',
       description:
         'Bangun asisten WhatsApp pintar berbasis dokumen SOP resmi perusahaan dengan aturan handover rapi ke staf admin manusia.',

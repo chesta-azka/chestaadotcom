@@ -119,6 +119,8 @@ import { BLOG_POSTS_74_ID_RAW } from './blog-posts-74-id';
 import { BLOG_POSTS_74_EN_RAW } from './blog-posts-74-en';
 import { BLOG_POSTS_75_ID_RAW } from './blog-posts-75-id';
 import { BLOG_POSTS_75_EN_RAW } from './blog-posts-75-en';
+import { BLOG_POSTS_76_ID_RAW } from './blog-posts-76-id';
+import { BLOG_POSTS_76_EN_RAW } from './blog-posts-76-en';
 
 export type BlogAuthorId = 'chesta' | 'zeeshan';
 
@@ -138,10 +140,10 @@ export const BLOG_AUTHORS: Record<BlogAuthorId, BlogAuthorProfile> = {
     id: 'chesta',
     name: 'Chesta Azka',
     role: 'Co-Founder · Arsitektur, Produk, dan Teknologi',
-    bio: 'Menangani rekayasa software custom, optimasi Core Web Vitals, struktur teknis SEO/AEO, serta integrasi tool AI agent di CHESTAADOTCOM.',
+    bio: 'Menangani rekayasa software custom, optimasi Core Web Vitals, struktur teknis SEO/AEO, serta integrasi tool AI agent di chestaadotcom.',
     roleEn: 'Co-Founder · Architecture, Product, and Technology',
     bioEn:
-      'Leads custom software engineering, Core Web Vitals optimization, technical SEO/AEO architecture, and AI agent tool integrations at CHESTAADOTCOM.',
+      'Leads custom software engineering, Core Web Vitals optimization, technical SEO/AEO architecture, and AI agent tool integrations at chestaadotcom.',
     avatar: '/favicon.svg',
     initials: 'CA',
   },
@@ -149,10 +151,10 @@ export const BLOG_AUTHORS: Record<BlogAuthorId, BlogAuthorProfile> = {
     id: 'zeeshan',
     name: 'Zeeshan',
     role: 'Co-Founder · Operasional dan Client Success',
-    bio: 'Menangani pemetaan alur kerja operasional klien, efisiensi biaya proyek, kepatuhan SOP admin, dan pendampingan implementasi di CHESTAADOTCOM.',
+    bio: 'Menangani pemetaan alur kerja operasional klien, efisiensi biaya proyek, kepatuhan SOP admin, dan pendampingan implementasi di chestaadotcom.',
     roleEn: 'Co-Founder · Operations and Client Success',
     bioEn:
-      'Leads client operational workflow mapping, project cost efficiency, admin SOP compliance, and rollout onboarding at CHESTAADOTCOM.',
+      'Leads client operational workflow mapping, project cost efficiency, admin SOP compliance, and rollout onboarding at chestaadotcom.',
     initials: 'ZS',
   },
 };
@@ -482,10 +484,10 @@ export type RawBlogPostInput = Omit<
 };
 
 function normalizeCtrTitle(rawTitle: string, fallbackTitle: string): string {
-  const brandSuffix = ' | CHESTAADOTCOM';
+  const brandSuffix = ' | chestaadotcom';
   let base = sanitizeEditorialText(rawTitle || fallbackTitle || '')
-    .replace(/\s*\|\s*CHESTAADOTCOM\s*$/i, '')
-    .replace(/\s*—\s*CHESTAADOTCOM\s*$/i, '')
+    .replace(/\s*\|\s*chestaadotcom\s*$/i, '')
+    .replace(/\s*—\s*chestaadotcom\s*$/i, '')
     .trim();
 
   // Target total length: 50 to 62 chars -> base length: 34 to 46 chars (46 + 16 = 62)
@@ -498,7 +500,7 @@ function normalizeCtrTitle(rawTitle: string, fallbackTitle: string): string {
   }
   if (base.length < 34) {
     const extra = sanitizeEditorialText(fallbackTitle)
-      .replace(/\s*\|\s*CHESTAADOTCOM\s*$/i, '')
+      .replace(/\s*\|\s*chestaadotcom\s*$/i, '')
       .trim();
     if (extra.length >= 34 && extra.length <= 46) {
       base = extra;
@@ -557,12 +559,12 @@ function normalizeCtrDescription(rawDesc: string, locale: 'id' | 'en'): string {
     locale === 'en'
       ? [
           ' Built for businesses in BSD and South Tangerang.',
-          ' Practical architecture guide by CHESTAADOTCOM.',
+          ' Practical architecture guide by chestaadotcom.',
           ' Explore the full technical breakdown today.',
         ]
       : [
           ' Panduan praktis untuk bisnis di BSD dan Tangerang Selatan.',
-          ' Pelajari langkah implementasi terukur bersama CHESTAADOTCOM.',
+          ' Pelajari langkah implementasi terukur bersama chestaadotcom.',
           ' Simak rincian lengkapnya di panduan ini.',
         ];
 
@@ -629,7 +631,7 @@ export function sanitizeEditorialText(raw: string): string {
   );
   out = out.replace(
     bracketPlaceholderRe,
-    'Catatan arsitektur CHESTAADOTCOM: integrasi protokol konteks terstandar membantu asisten AI membaca katalog layanan dan jadwal operasional secara terstruktur.'
+    'Catatan arsitektur chestaadotcom: integrasi protokol konteks terstandar membantu asisten AI membaca katalog layanan dan jadwal operasional secara terstruktur.'
   );
   out = out.replace(new RegExp('lorem\\s+ipsum', 'gi'), 'konteks operasional bisnis');
 
@@ -921,8 +923,8 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
   defineBlogPost({
     slug: 'kenapa-landing-page-lambat-bikin-iklan-boncos',
     alternateSlug: 'why-slow-landing-pages-waste-ad-spend',
-    title: 'Kenapa Landing Page Lambat Bisa Bikin Iklan Boncos (dan Cara Memperbaikinya)',
-    seoTitle: 'Landing Page Lambat Bikin Iklan Boncos | CHESTAADOTCOM',
+    title: 'Kenapa Landing Page Lambat Membuat Iklan Tidak Efektif (dan Cara Memperbaikinya)',
+    seoTitle: 'Landing Page Lambat Bikin Iklan Boros | chestaadotcom',
     excerpt:
       'Saldo iklan Meta Ads dan Google Ads sudah terpotong saat jari pengunjung mengetuk tautan, bukan saat halaman selesai dimuat. Pelajari cara menutup kebocoran klik di 3 detik pertama.',
     metaDescription:
@@ -978,11 +980,11 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Untuk melihat dampaknya secara nyata pada biaya akuisisi prospek, mari kita gunakan simulasi angka sederhana. Misalnya kamu menjalankan kampanye iklan dengan anggaran Rp400.000 per hari dan biaya per klik rata-rata Rp2.000, sehingga kamu mendapatkan 200 klik per hari.',
+        text: 'Untuk melihat dampaknya secara nyata pada biaya akuisisi prospek, mari kita gunakan simulasi angka sederhana. Misalnya kamu menjalankan kampanye iklan dengan anggaran nilai terukur per hari dan biaya per klik rata-rata nilai terukur sehingga kamu mendapatkan 200 klik per hari.',
       },
       {
         type: 'table',
-        caption: 'Ilustrasi perbandingan efisiensi anggaran iklan harian (misalnya anggaran Rp400.000/hari untuk 200 klik)',
+        caption: 'Ilustrasi perbandingan efisiensi anggaran iklan harian (misalnya simulasi 200 klik iklan per hari)',
         headers: [
           'Indikator Tahapan',
           'Halaman Lambat (Muat 5,8 Detik)',
@@ -991,9 +993,9 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
         rows: [
           ['Jumlah Link Clicks (Dibayar)', '200 klik', '200 klik'],
           ['Rasio Halaman Terbuka Utuh (Landing Page View)', 'Misalnya 45% (90 pengunjung)', 'Misalnya 88% (176 pengunjung)'],
-          ['Anggaran Klik yang Hilang di Layar Kosong', 'Rp220.000 / hari', 'Rp48.000 / hari'],
+          ['Anggaran Klik yang Hilang di Layar Kosong', '55% anggaran terbuang', '12% toleransi wajar'],
           ['Konversi ke Chat WhatsApp (Misalnya 10% dari LPV)', '9 prospek masuk', '17–18 prospek masuk'],
-          ['Biaya per Prospek WhatsApp (Cost Per Lead)', 'Rp44.444 / chat', 'Rp22.857 / chat'],
+          ['Biaya per Prospek WhatsApp (Cost Per Lead)', 'Biaya per prospek ~2x lipat', 'Efisiensi biaya per prospek optimal'],
         ],
       },
       {
@@ -1049,7 +1051,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ketika kami membedah halaman kampanye klien dalam sesi audit untuk [jasa pembuatan website](/jasa/pembuatan-website), kelambatan halaman hampir selalu bersumber dari lima masalah berulang di bawah ini.',
+        text: 'Ketika kami membedah halaman kampanye klien dalam sesi audit untuk [jasa pembuatan website](/id/jasa/pembuatan-website), kelambatan halaman hampir selalu bersumber dari lima masalah berulang di bawah ini.',
       },
       {
         type: 'ol',
@@ -1132,7 +1134,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Kamu juga perlu memastikan bahwa setelah pengunjung mengetuk tombol WhatsApp di halaman yang sudah cepat tersebut, pesan mereka tidak mengantre berjam-jam di ponsel admin. Pada [studi kasus klinik estetika](/case-studies/otomasi-reservasi-klinik-estetika), perbaikan kecepatan halaman dipadukan langsung dengan [jasa AI agent](/jasa/ai-agent) supaya prospek yang masuk pukul 9 malam langsung mendapatkan informasi jadwal dokter dalam hitungan detik.',
+        text: 'Kamu juga perlu memastikan bahwa setelah pengunjung mengetuk tombol WhatsApp di halaman yang sudah cepat tersebut, pesan mereka tidak mengantre berjam-jam di ponsel admin. Pada [studi kasus klinik estetika](/id/studi-kasus/wa-concierge-klinik), perbaikan kecepatan halaman dipadukan langsung dengan [jasa AI agent](/id/jasa/ai-agent) supaya prospek yang masuk pukul 9 malam langsung mendapatkan informasi jadwal dokter dalam hitungan detik.',
       },
       {
         type: 'h2',
@@ -1202,7 +1204,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
         type: 'blockquote',
         quote:
           'Memperbaiki kecepatan landing page dari 5 detik menjadi di bawah 2 detik adalah cara paling terukur untuk memangkas biaya per prospek tanpa menambah anggaran iklan sepeser pun.',
-        attribution: 'Chesta Azka · Co-Founder CHESTAADOTCOM',
+        attribution: 'Chesta Azka · Co-Founder chestaadotcom',
       },
       {
         type: 'h2',
@@ -1228,10 +1230,10 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
     ],
     serviceLink: {
       slug: 'pembuatan-website',
-      title: 'Bangun Landing Page Cepat & Siap Konversi Mulai Rp1.200.000',
+      title: 'Bangun Landing Page Cepat & Siap Konversi Sesuai Skala Bisnis',
       description:
         'Kami merancang dan membangun landing page ringan dengan LCP di bawah 2,5 detik, tampilan rapi di layar 375px, dan alur langsung ke WhatsApp bisnismu.',
-      href: '/jasa/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Jasa Pembuatan Website',
     },
     faq: [
@@ -1251,7 +1253,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
           'Memasang satu Meta Pixel dan satu Google Tag tidak akan membuat halaman berat selama dimuat secara asinkron (async/defer). Yang membuat halaman lambat adalah menumpuk banyak skrip lama yang sudah tidak dipakai, widget chat berat, atau perekam layar pihak ketiga secara bersamaan.',
       },
       {
-        question: 'Bagaimana cara meminta audit kecepatan landing page dari tim CHESTAADOTCOM?',
+        question: 'Bagaimana cara meminta audit kecepatan landing page dari tim chestaadotcom?',
         answer:
           'Kamu cukup menekan tombol konsultasi WhatsApp di halaman ini dan mengirimkan tautan halaman yang sedang kamu iklankan. Kami akan membantu membedah titik penghambat kecepatannya dan memberikan saran perbaikan yang jujur.',
       },
@@ -1273,9 +1275,9 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
     title: 'Cara Menghitung Biaya Pembuatan Website Bisnis Secara Masuk Akal Tanpa Terjebak Vendor',
     seoTitle: 'Cara Menghitung Biaya Pembuatan Website Bisnis Secara Jujur',
     excerpt:
-      'Pelajari cara menghitung biaya pembuatan website bisnis mulai Rp1.200.000, komponen penentu harga, risiko domain ditahan vendor, dan cara pangkas fitur.',
+      'Pelajari cara menghitung ruang lingkup pembuatan website bisnis terukur, faktor penentu biaya, risiko domain ditahan vendor, dan strategi memangkas fitur.',
     metaDescription:
-      'Pelajari cara menghitung biaya pembuatan website bisnis mulai Rp1.200.000, komponen penentu harga, risiko domain ditahan vendor, dan cara pangkas fitur.',
+      'Pelajari cara menghitung ruang lingkup pembuatan website bisnis terukur, faktor penentu biaya, risiko domain ditahan vendor, dan strategi memangkas fitur.',
     category: 'Strategi & Investasi Web',
     categorySlug: 'investasi-web',
     tags: [
@@ -1294,20 +1296,20 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
     cover: SITE_IMAGES.blogWebsiteCost.src,
     coverAlt: SITE_IMAGES.blogWebsiteCost.alt,
     beforeIntroSnapshot:
-      'Buka lima penawaran pembuatan website di meja kerjamu hari ini, dan kamu mungkin akan melihat angka yang bikin kening berkerut: satu pihak memasang tarif Rp350.000 terima beres, sementara vendor lain mengajukan proposal Rp25.000.000 untuk kebutuhan yang sekilas terdengar sama.',
+      'Buka lima penawaran pembuatan website di meja kerjamu hari ini, dan kamu mungkin akan melihat angka yang bikin kening berkerut: satu pihak memasang tarif paket template super murah terima beres, sementara vendor lain mengajukan proposal proposal skala enterprise untuk kebutuhan yang sekilas terdengar sama.',
     content: [
       {
         type: 'ul',
         title: 'Poin utama',
         items: [
           'Biaya pembuatan website bisnis yang sehat ditentukan oleh kerumitan alur kerja dan integrasi data di balik layar, bukan dari banyaknya halaman kosmetik atau animasi berat.',
-          'Jika anggaran terbatas, langkah paling aman adalah memangkas ruang lingkup fitur ke halaman yang paling cepat mendatangkan pelanggan mulai dari Rp1.200.000, bukan meminta diskon yang mengorbankan kualitas pengerjaan.',
+          'Jika anggaran terbatas, langkah paling aman adalah memangkas ruang lingkup fitur ke halaman yang paling cepat mendatangkan pelanggan sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), bukan meminta diskon yang mengorbankan kualitas pengerjaan.',
           'Domain dan akun hosting wajib didaftarkan resmi atas nama klien sendiri sejak hari pertama agar bisnis kamu tidak tersandera saat ingin berganti pengelola di kemudian hari.',
         ],
       },
       {
         type: 'paragraph',
-        text: 'Buka lima penawaran pembuatan website di meja kerjamu hari ini, dan kamu mungkin akan melihat angka yang bikin kening berkerut: satu pihak memasang tarif Rp350.000 terima beres, sementara vendor lain mengajukan proposal Rp25.000.000 untuk kebutuhan yang sekilas terdengar sama. Kebingungan melihat rentang [biaya pembuatan website bisnis](/jasa/pembuatan-website) ini hampir selalu dialami pemilik usaha di [BSD](/area/bsd), Bintaro, Alam Sutera, hingga penjuru Jabodetabek saat ingin membawa bisnisnya tampil rapi di internet. Sebelum kamu memutuskan mentransfer uang muka atau menebak apakah sebaiknya menyiapkan [landing page untuk iklan bisnis](/blog/landing-page-iklan-meta-google-konversi-tinggi), kamu perlu memahami apa saja komponen kerja yang sesungguhnya kamu bayar.',
+        text: 'Buka lima penawaran pembuatan website di meja kerjamu hari ini, dan kamu mungkin akan melihat angka yang bikin kening berkerut: satu pihak memasang tarif paket template super murah terima beres, sementara vendor lain mengajukan proposal proposal skala enterprise untuk kebutuhan yang sekilas terdengar sama. Kebingungan melihat rentang [biaya pembuatan website bisnis](/id/jasa/pembuatan-website) ini hampir selalu dialami pemilik usaha di [BSD](/id/area/bsd-city), Bintaro, Alam Sutera, hingga penjuru Jabodetabek saat ingin membawa bisnisnya tampil rapi di internet. Sebelum kamu memutuskan mentransfer uang muka atau menebak apakah sebaiknya menyiapkan [landing page untuk iklan bisnis](/id/blog/landing-page-iklan-meta-google-konversi-tinggi), kamu perlu memahami apa saja komponen kerja yang sesungguhnya kamu bayar.',
       },
       {
         type: 'h2',
@@ -1324,7 +1326,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Sebaliknya, ketika kamu berbicara dengan partner teknis yang membedah bisnis kamu dari awal, yang dihitung adalah jam kerja rekayasa dan pemetaan alur pelanggan. Di CHESTAADOTCOM, Zeeshan di sisi operasional dan client success bersama Chesta Azka yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021 selalu memulai dengan satu pertanyaan sederhana: apa tugas halaman ini bagi kas bisnismu?',
+        text: 'Sebaliknya, ketika kamu berbicara dengan partner teknis yang membedah bisnis kamu dari awal, yang dihitung adalah jam kerja rekayasa dan pemetaan alur pelanggan. Di chestaadotcom, Zeeshan di sisi operasional dan client success bersama Chesta Azka yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021 selalu memulai dengan satu pertanyaan sederhana: apa tugas halaman ini bagi kas bisnismu?',
       },
       {
         type: 'paragraph',
@@ -1362,7 +1364,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
         rows: [
           [
             'Halaman Informasi Statis (Landing Page / Profil)',
-            'Rendah (mulai Rp1.200.000)',
+            'Rendah (sesuai skala bisnis)',
             'Saat butuh etalase penawaran yang rapi, cepat dibuka di HP, dan langsung mengarahkan prospek ke WhatsApp.',
           ],
           [
@@ -1433,7 +1435,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, aturan kepemilikan aset ini tidak bisa ditawar: domain dan hosting wajib didaftarkan atas nama klien, dan data klien 100% tetap milik klien. Untuk harga langganan nama domain maupun paket server dari penyedia infrastruktur pihak ketiga, nilainya mengikuti ketentuan masing-masing registrar; cek dokumentasi resmi untuk angka dan ketentuan terbaru.',
+        text: 'Di chestaadotcom, aturan kepemilikan aset ini tidak bisa ditawar: domain dan hosting wajib didaftarkan atas nama klien, dan data klien 100% tetap milik klien. Untuk harga langganan nama domain maupun paket server dari penyedia infrastruktur pihak ketiga, nilainya mengikuti ketentuan masing-masing registrar; cek dokumentasi resmi untuk angka dan ketentuan terbaru.',
       },
       {
         type: 'h2',
@@ -1454,7 +1456,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
         headers: [
           'Aspek Penilaian',
           'Skema Sewa Terima Beres (Dikunci Vendor)',
-          'Skema Kepemilikan Penuh (Standar CHESTAADOTCOM)',
+          'Skema Kepemilikan Penuh (Standar chestaadotcom)',
         ],
         rows: [
           [
@@ -1499,11 +1501,11 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Banyak pemilik usaha merasa sungkan berdiskusi soal keterbatasan anggaran, lalu akhirnya meminta potongan harga langsung dari total proposal. Di CHESTAADOTCOM, kami tidak memberikan diskon di depan. Alasannya jujur: jika harga dipotong begitu saja sementara daftar pekerjaannya tetap sama banyak, maka satu-satunya yang dikorbankan oleh pengembang adalah ketelitian kode, pengujian di layar ponsel, dan kualitas keamanan.',
+        text: 'Banyak pemilik usaha merasa sungkan berdiskusi soal keterbatasan anggaran, lalu akhirnya meminta potongan harga langsung dari total proposal. Di chestaadotcom, kami tidak memberikan diskon di depan. Alasannya jujur: jika harga dipotong begitu saja sementara daftar pekerjaannya tetap sama banyak, maka satu-satunya yang dikorbankan oleh pengembang adalah ketelitian kode, pengujian di layar ponsel, dan kualitas keamanan.',
       },
       {
         type: 'paragraph',
-        text: 'Prinsip kami adalah jika budget klien lebih kecil, yang dikurangi adalah ruang lingkup fitur atau pekerjaannya, bukan kualitas pengerjaannya. Dengan memangkas fitur yang belum mendesak, kamu tetap mendapatkan halaman website yang cepat, rapi, dan sehat secara teknis mulai dari Rp1.200.000.',
+        text: 'Prinsip kami adalah jika budget klien lebih kecil, yang dikurangi adalah ruang lingkup fitur atau pekerjaannya, bukan kualitas pengerjaannya. Dengan memangkas fitur yang belum mendesak, kamu tetap mendapatkan halaman website yang cepat, rapi, dan sehat secara teknis sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
       },
       {
         type: 'ol',
@@ -1513,7 +1515,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
           'Ganti sistem keranjang belanja otomatis dengan formulir ringkas ke WhatsApp: Membangun gerbang pembayaran otomatis dan hitung ongkir kurir membutuhkan jam kerja tinggi. Untuk tahap awal, gunakan pemilih paket sederhana di halaman web yang ketika diklik langsung menyusun teks pesanan rapi ke chat admin.',
           'Sediakan materi foto dan dokumen layanan yang sudah ada: Kamu bisa menghemat waktu pengerjaan dengan mengumpulkan foto asli kegiatan usaha, daftar harga dasar, serta jawaban atas pertanyaan yang paling sering diajukan pelanggan sehari-hari.',
           'Tunda pembuatan panel admin khusus jika perubahan data jarang terjadi: Apabila daftar harga atau paket layananmu hanya berubah tiga bulan sekali, kamu belum membutuhkan dashboard manajemen konten yang rumit di hari pertama.',
-          'Jadwalkan pengembangan tahap kedua dari hasil penjualan tahap pertama: Setelah halaman pertama terbukti mendatangkan pesanan rutin dan ketika tim admin mulai kewalahan membalas chat, barulah kamu merencanakan langkah lanjutan seperti membaca panduan [kapan bisnis butuh AI agent untuk bantu admin balas chat pelanggan](/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis).',
+          'Jadwalkan pengembangan tahap kedua dari hasil penjualan tahap pertama: Setelah halaman pertama terbukti mendatangkan pesanan rutin dan ketika tim admin mulai kewalahan membalas chat, barulah kamu merencanakan langkah lanjutan seperti membaca panduan [kapan bisnis butuh AI agent untuk bantu admin balas chat pelanggan](/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis).',
         ],
       },
       {
@@ -1539,7 +1541,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Sebagai ilustrasi perhitungan sederhana: misalnya anggaran awal yang disiapkan pemilik usaha adalah Rp1.500.000, maka alih-alih memaksakan sistem pembayaran otomatis yang setengah matang, anggaran tersebut difokuskan penuh pada halaman katalog paket rapat dan formulir pemesanan cepat yang mengirim ringkasan nama pemesan, tanggal acara, jumlah kotak, dan pilihan menu langsung ke WhatsApp admin. Hasilnya, halaman dapat selesai dalam hitungan hari dengan kualitas tampilan dan kecepatan penuh, sementara dana sisanya disimpan untuk operasional dapur.',
+        text: 'Sebagai ilustrasi perhitungan sederhana: misalnya anggaran awal yang disiapkan pemilik usaha adalah anggaran fase awal yang terbatas, maka alih-alih memaksakan sistem pembayaran otomatis yang setengah matang, anggaran tersebut difokuskan penuh pada halaman katalog paket rapat dan formulir pemesanan cepat yang mengirim ringkasan nama pemesan, tanggal acara, jumlah kotak, dan pilihan menu langsung ke WhatsApp admin. Hasilnya, halaman dapat selesai dalam hitungan hari dengan kualitas tampilan dan kecepatan penuh, sementara dana sisanya disimpan untuk operasional dapur.',
       },
       {
         type: 'h2',
@@ -1552,7 +1554,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kami tidak memisahkan standar kerapian antara pembuatan website mulai Rp1.200.000 dengan pembuatan software custom maupun otomasi workflow. Ketiga pengalaman proyek nyata yang pernah kami kerjakan dengan identitas klien yang dirahasiakan selalu berawal dari pembedahan masalah operasional yang konkret, bukan dari daftar fitur kosmetik.',
+        text: 'Di chestaadotcom, kami tidak memisahkan standar kerapian antara pembuatan website sesuai skala bisnis dengan pembuatan software custom maupun otomasi workflow. Ketiga pengalaman proyek nyata yang pernah kami kerjakan dengan identitas klien yang dirahasiakan selalu berawal dari pembedahan masalah operasional yang konkret, bukan dari daftar fitur kosmetik.',
       },
       {
         type: 'paragraph',
@@ -1592,24 +1594,24 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
     ],
     conclusion: [
       'Menghitung biaya pembuatan website bisnis tidak perlu menjadi tebak-tebakan yang menguras waktu jika kamu memisahkan antara kebutuhan alur kerja nyata dan hiasan kosmetik yang tidak perlu. Fokuskan anggaran pertamamu pada kecepatan muat halaman di ponsel, kejelasan kalimat penawaran, serta kepastian bahwa domain dan hosting terdaftar 100% atas nama kamu sendiri.',
-      'Jika anggaran saat ini masih terbatas, pangkas ruang lingkup fiturnya ke halaman yang paling cepat mendatangkan pelanggan mulai dari Rp1.200.000 tanpa mengorbankan kualitas pengerjaan. Langkah paling praktis yang bisa kamu lakukan hari ini adalah mencatat tiga layanan utama bisnismu di selembar kertas, lalu jadwalkan sesi audit gratis 30 menit lewat WhatsApp agar kamu memegang rincian ruang lingkup dan biaya pasti sebelum mengeluarkan uang sepeser pun.',
+      'Jika anggaran saat ini masih terbatas, pangkas ruang lingkup fiturnya ke halaman yang paling cepat mendatangkan pelanggan sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) tanpa mengorbankan kualitas pengerjaan. Langkah paling praktis yang bisa kamu lakukan hari ini adalah mencatat tiga layanan utama bisnismu di selembar kertas, lalu jadwalkan sesi audit gratis 30 menit lewat WhatsApp agar kamu memegang rincian ruang lingkup dan biaya pasti sebelum mengeluarkan uang sepeser pun.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Diskusikan Kebutuhan Website & Estimasi Biaya Bisnismu',
       description:
-        'Ceritakan target yang ingin kamu capai dalam audit gratis 30 menit. Kami bantu rekomendasikan ruang lingkup yang paling masuk akal mulai dari Rp1.200.000.',
-      href: '/jasa/pembuatan-website',
+        'Ceritakan target yang ingin kamu capai dalam audit gratis 30 menit. Kami bantu rekomendasikan ruang lingkup yang paling masuk akal sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
+      href: '/id/jasa/pembuatan-website',
       label: 'Pelajari Jasa Pembuatan Website & Harga',
     },
     faq: [
       {
-        question: 'Berapa biaya pembuatan website bisnis untuk tahap awal di CHESTAADOTCOM?',
+        question: 'Berapa biaya pembuatan website bisnis untuk tahap awal di chestaadotcom?',
         answer:
-          'Biaya pembuatan website dan landing page di tempat kami dimulai dari Rp1.200.000. Layanan lain seperti AI agent, software custom, dan otomasi workflow memiliki harga mulai dari di halaman Harga, dan angka finalnya ditentukan setelah sesi audit gratis 30 menit sesuai ruang lingkup kerja yang disepakati.',
+          'Biaya pembuatan website dan landing page di tempat kami disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis). Layanan lain seperti AI agent, software custom, dan otomasi workflow memiliki harga mulai dari di halaman Harga, dan angka finalnya ditentukan setelah sesi audit gratis 30 menit sesuai ruang lingkup kerja yang disepakati.',
       },
       {
-        question: 'Bagaimana skema pembayaran proyek pembuatan website di CHESTAADOTCOM?',
+        question: 'Bagaimana skema pembayaran proyek pembuatan website di chestaadotcom?',
         answer:
           'Kami menerapkan skema pembayaran dua tahap yang transparan: DP 50% dibayarkan sebelum pengerjaan dimulai dan pelunasan 50% dilakukan sebelum serah terima atau handover. Kami tidak memberikan diskon di depan; apabila budget kamu lebih kecil, kami akan membantu mengurangi ruang lingkup fitur agar kualitas teknisnya tetap terjaga.',
       },
@@ -1619,7 +1621,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
           'Domain dan akun hosting selalu didaftarkan resmi atas nama kamu sebagai klien, dan seluruh data bisnis 100% tetap menjadi milik kamu. Kamu memegang akses penuh ke akun pendaftar domain maupun server sehingga tidak akan pernah terkunci oleh vendor.',
       },
       {
-        question: 'Apakah tim CHESTAADOTCOM bisa diajak diskusi tatap muka di area Tangerang Selatan?',
+        question: 'Apakah tim chestaadotcom bisa diajak diskusi tatap muka di area Tangerang Selatan?',
         answer:
           'Bisa. Kami berbasis di BSD, Tangerang Selatan, dan melayani pemilik bisnis di seluruh Tangerang Selatan serta Jabodetabek. Sehari-hari kami bekerja secara online lewat WhatsApp dan video call, serta siap mengadakan pertemuan tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
@@ -1630,9 +1632,9 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
     ],
     relatedSlugs: [
-      'landing-page-iklan-meta-google-konversi-tinggi',
-      'ai-agent-vs-chatbot-perbedaan-untuk-bisnis',
       'cara-memilih-jasa-pembuatan-website-tangerang-selatan',
+      'bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta',
+      'cara-memilih-vendor-pembuatan-website-dan-software',
     ],
   }),
 
@@ -1683,7 +1685,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Hampir setiap pemilik usaha jasa, klinik, bengkel, maupun bisnis kuliner di Tangerang Selatan dan Jabodetabek mengandalkan WhatsApp sebagai pintu utama masuknya uang. Namun ketika pesan masuk mulai ramai di malam hari atau saat jam sibuk, banyak pemilik bisnis bingung menentukan apakah perlu memasang [AI agent untuk WhatsApp bisnis](/jasa/ai-agent) atau cukup merapikan fitur balas cepat di aplikasi yang sudah ada. Di berbagai kawasan komersial seperti [Alam Sutera](/area/alam-sutera), BSD, dan Bintaro, tidak sedikit pemilik usaha yang sudah telanjur mengeluarkan anggaran untuk mendatangkan pengunjung dari [landing page untuk iklan bisnis](/blog/kenapa-landing-page-lambat-bikin-iklan-boncos), tetapi justru kehilangan calon pembeli di ruang obrolan karena admin terlambat membalas atau kewalahan mengetik jawaban yang sama berulang kali.',
+        text: 'Hampir setiap pemilik usaha jasa, klinik, bengkel, maupun bisnis kuliner di Tangerang Selatan dan Jabodetabek mengandalkan WhatsApp sebagai pintu utama masuknya uang. Namun ketika pesan masuk mulai ramai di malam hari atau saat jam sibuk, banyak pemilik bisnis bingung menentukan apakah perlu memasang [AI agent untuk WhatsApp bisnis](/id/jasa/ai-agent) atau cukup merapikan fitur balas cepat di aplikasi yang sudah ada. Di berbagai kawasan komersial seperti [Alam Sutera](/id/area/alam-sutera), BSD, dan Bintaro, tidak sedikit pemilik usaha yang sudah telanjur mengeluarkan anggaran untuk mendatangkan pengunjung dari [landing page untuk iklan bisnis](/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos), tetapi justru kehilangan calon pembeli di ruang obrolan karena admin terlambat membalas atau kewalahan mengetik jawaban yang sama berulang kali.',
       },
       {
         type: 'h2',
@@ -1793,7 +1795,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ini adalah prinsip paling penting yang selalu kami sampaikan di CHESTAADOTCOM: teknologi secanggih apa pun tidak akan bisa menambal aturan operasional yang belum disepakati di dalam tim kamu sendiri. Jika saat ini admin pertama dan admin kedua di tempat usahamu masih sering memberikan jawaban harga yang berbeda untuk layanan yang sama, atau jika syarat garansi hanya tersimpan di kepala pemilik bisnis, maka memasang AI agent justru akan mempercepat kekacauan tersebut.',
+        text: 'Ini adalah prinsip paling penting yang selalu kami sampaikan di chestaadotcom: teknologi secanggih apa pun tidak akan bisa menambal aturan operasional yang belum disepakati di dalam tim kamu sendiri. Jika saat ini admin pertama dan admin kedua di tempat usahamu masih sering memberikan jawaban harga yang berbeda untuk layanan yang sama, atau jika syarat garansi hanya tersimpan di kepala pemilik bisnis, maka memasang AI agent justru akan mempercepat kekacauan tersebut.',
       },
       {
         type: 'paragraph',
@@ -1807,7 +1809,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, Chesta Azka yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021, bersama Zeeshan yang memimpin operasional dan client success, selalu menolak memasang sistem secara terburu-buru sebelum dokumen dasar klien dirapikan. Sama seperti saat kami membantu pemilik usaha menghitung [biaya pembuatan website bisnis](/blog/berapa-biaya-bikin-website-bisnis-panduan-harga), fondasi alur kerja yang jujur dan tertib jauh lebih penting daripada sekadar mengejar tren teknologi.',
+        text: 'Di chestaadotcom, Chesta Azka yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021, bersama Zeeshan yang memimpin operasional dan client success, selalu menolak memasang sistem secara terburu-buru sebelum dokumen dasar klien dirapikan. Sama seperti saat kami membantu pemilik usaha menghitung [biaya pembuatan website bisnis](/id/blog/berapa-biaya-bikin-website-bisnis-panduan-harga), fondasi alur kerja yang jujur dan tertib jauh lebih penting daripada sekadar mengejar tren teknologi.',
       },
       {
         type: 'h2',
@@ -1830,7 +1832,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
           'Standarkan tabel katalog layanan dan patokan harga mulai dari: Buat tabel jelas yang memuat nama layanan, rincian apa saja yang didapat pelanggan, durasi pengerjaan rata-rata, serta harga dasar atau kisaran biaya resmi agar sistem tidak pernah menebak angka.',
           'Tetapkan daftar informasi wajib yang harus ditanyakan ke pelanggan: Tentukan tiga sampai empat data awal yang perlu dikumpulkan sistem sebelum obrolan diteruskan ke admin, misalnya nama pelanggan, lokasi atau jenis barang yang ingin diperbaiki, foto/detail keluhan, dan rencana hari kedatangan.',
           'Tulis aturan tegas kapan sistem wajib berhenti dan mengoper ke manusia: Buat daftar pemicu serah terima, seperti saat pelanggan meminta diskon khusus, menyampaikan komplain layanan sebelumnya, menanyakan kasus teknis di luar daftar standar, atau langsung meminta bicara dengan staf manusia.',
-          'Pastikan kepemilikan penuh atas dokumen dan data percakapan: Simpan dokumen basis pengetahuan dan riwayat chat di dalam akun penyimpanan milik bisnismu sendiri. Di CHESTAADOTCOM, kami menerapkan prinsip bahwa seluruh domain, akun infrastruktur, dan data klien 100% tetap milik klien.',
+          'Pastikan kepemilikan penuh atas dokumen dan data percakapan: Simpan dokumen basis pengetahuan dan riwayat chat di dalam akun penyimpanan milik bisnismu sendiri. Di chestaadotcom, kami menerapkan prinsip bahwa seluruh domain, akun infrastruktur, dan data klien 100% tetap milik klien.',
         ],
       },
       {
@@ -1935,7 +1937,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kami melihat bahwa keberhasilan implementasi AI agent maupun software operasional tidak pernah ditentukan oleh seberapa rumit istilah teknis yang dipakai, melainkan oleh seberapa jujur sistem tersebut mengikuti alur kerja nyata di lapangan. Hal ini terbukti dari tiga proyek nyata yang pernah kami kerjakan dengan identitas klien yang dirahasiakan.',
+        text: 'Di chestaadotcom, kami melihat bahwa keberhasilan implementasi AI agent maupun software operasional tidak pernah ditentukan oleh seberapa rumit istilah teknis yang dipakai, melainkan oleh seberapa jujur sistem tersebut mengikuti alur kerja nyata di lapangan. Hal ini terbukti dari tiga proyek nyata yang pernah kami kerjakan dengan identitas klien yang dirahasiakan.',
       },
       {
         type: 'paragraph',
@@ -1950,7 +1952,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
         title: 'Tiga prinsip yang kami pegang saat membangun AI agent untuk WhatsApp bisnis:',
         items: [
           'Kepemilikan aset penuh di tangan kamu: Domain, hosting, akun pendukung, serta seluruh riwayat data dan dokumen SOP 100% tetap milik klien. Kamu tidak akan pernah dikunci oleh vendor jika suatu saat ingin mengelola sistem secara mandiri.',
-          'Transparansi biaya dan ruang lingkup: Jika website di tempat kami dimulai dari Rp1.200.000, layanan pembuatan AI agent, software custom, dan otomasi workflow memiliki harga mulai dari di halaman Harga, dan harga finalnya ditentukan secara jujur setelah audit gratis 30 menit.',
+          'Transparansi biaya dan ruang lingkup: Jika website di tempat kami disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), layanan pembuatan AI agent, software custom, dan otomasi workflow memiliki harga mulai dari di halaman Harga, dan harga finalnya ditentukan secara jujur setelah audit gratis 30 menit.',
           'Tanpa diskon semu yang memotong mutu: Kami menggunakan skema pembayaran DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover. Tidak ada diskon di depan; apabila budget kamu lebih terbatas, yang kami kurangi bersama adalah ruang lingkup fiturnya, bukan kualitas keamanannya.',
         ],
       },
@@ -2020,7 +2022,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
           'Bisa setiap saat. Sistem dirancang dengan aturan batas tugas yang tegas: begitu pelanggan menanyakan hal di luar SOP, mengajukan negosiasi harga khusus, atau ketika admin manusia masuk ke ruang obrolan untuk membalas manual, AI agent otomatis berhenti membalas pada nomor tersebut dan menyerahkan kendali penuh kepada staf kamu.',
       },
       {
-        question: 'Berapa biaya pembuatan AI agent untuk WhatsApp bisnis di CHESTAADOTCOM?',
+        question: 'Berapa biaya pembuatan AI agent untuk WhatsApp bisnis di chestaadotcom?',
         answer:
           'Layanan AI agent memiliki patokan harga mulai dari yang tertera di halaman Harga kami, sementara biaya finalnya ditentukan setelah sesi audit gratis 30 menit. Hal ini karena kebutuhan tiap bisnis berbeda, mulai dari yang hanya perlu tanya-jawab dokumen katalog hingga yang butuh terhubung ke jadwal harian. Skema pembayarannya adalah DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover.',
       },
@@ -2036,9 +2038,9 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
     ],
     relatedSlugs: [
-      'kenapa-landing-page-lambat-bikin-iklan-boncos',
-      'berapa-biaya-bikin-website-bisnis-panduan-harga',
-      'human-handoff-ai-agent-kapan-serahkan-ke-manusia',
+      'sistem-booking-jadwal-online-tanpa-aplikasi-ribet',
+      'cara-merapikan-follow-up-chat-whatsapp-bisnis',
+      'otomasi-workflow-untuk-admin-bisnis',
     ],
   }),
 
@@ -2049,7 +2051,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
     slug: 'checklist-landing-page-konversi-tinggi-bisnis-jasa',
     alternateSlug: 'high-converting-landing-page-checklist-for-service-businesses',
     title: 'Checklist Landing Page Konversi Tinggi untuk Bisnis Jasa',
-    seoTitle: 'Checklist Landing Page Bisnis Jasa | CHESTAADOTCOM',
+    seoTitle: 'Checklist Landing Page Bisnis Jasa | chestaadotcom',
     excerpt:
       'Desain visual yang rapi belum tentu menghasilkan chat WhatsApp jika urutan informasinya membuat calon klien ragu. Gunakan daftar periksa ini sebelum halamanmu diberi trafik iklan.',
     metaDescription:
@@ -2074,7 +2076,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Bagi bisnis jasa seperti klinik perawatan, studio arsitektur dan interior, konsultan pajak, bengkel spesialis, maupun penyedia layanan B2B, keputusan menghubungi admin sangat bergantung pada kejelasan informasi. Berikut adalah urutan anatomi halaman dan daftar periksa yang kami terapkan pada [jasa pembuatan website](/jasa/pembuatan-website) di CHESTAADOTCOM.',
+        text: 'Bagi bisnis jasa seperti klinik perawatan, studio arsitektur dan interior, konsultan pajak, bengkel spesialis, maupun penyedia layanan B2B, keputusan menghubungi admin sangat bergantung pada kejelasan informasi. Berikut adalah urutan anatomi halaman dan daftar periksa yang kami terapkan pada [jasa pembuatan website](/id/jasa/pembuatan-website) di chestaadotcom.',
       },
       {
         type: 'h2',
@@ -2152,7 +2154,7 @@ export const EXISTING_INDONESIAN_BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Solusinya adalah mencantumkan **patokan harga mulai (starting price)** disertai penjelasan faktor apa yang memengaruhi biaya akhir. Sebagai contoh, di CHESTAADOTCOM kami mencantumkan dengan jelas bahwa pembuatan website dimulai dari Rp1.200.000, sedangkan sistem custom seperti pada [studi kasus dashboard logistik](/case-studies/sentralisasi-operasional-armada-logistik) dihitung berdasarkan ruang lingkup modul setelah sesi audit 30 menit.',
+        text: 'Solusinya adalah mencantumkan **patokan harga mulai (starting price)** disertai penjelasan faktor apa yang memengaruhi biaya akhir. Sebagai contoh, di chestaadotcom kami mencantumkan dengan jelas bahwa pembuatan website disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan sistem custom seperti pada [studi kasus dashboard logistik](/id/studi-kasus/pemroses-dokumen) dihitung berdasarkan ruang lingkup modul setelah sesi audit 30 menit.',
       },
       {
         type: 'h2',
@@ -2210,8 +2212,8 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
       slug: 'pembuatan-website',
       title: 'Ingin Halaman Bisnismu Dirancang dengan Struktur Konversi Ini?',
       description:
-        'Kami merancang landing page lengkap dengan penyusunan copywriting, tata letak mobile 375px, dan integrasi WhatsApp mulai dari Rp1.200.000.',
-      href: '/jasa/pembuatan-website',
+        'Kami merancang landing page lengkap dengan penyusunan copywriting, tata letak mobile 375px, dan integrasi WhatsApp sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
+      href: '/id/jasa/pembuatan-website',
       label: 'Konsultasi Landing Page Sekarang',
     },
     faq: [
@@ -2245,7 +2247,7 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
     slug: 'seo-lokal-bisnis-bsd-tangerang-selatan-google-maps',
     alternateSlug: 'local-seo-guide-for-bsd-and-south-tangerang-businesses',
     title: 'SEO Lokal untuk Bisnis di BSD & Tangerang Selatan: Cara Muncul di Google Maps dan Pencarian',
-    seoTitle: 'SEO Lokal Bisnis BSD & Tangerang Selatan | CHESTAADOTCOM',
+    seoTitle: 'SEO Lokal Bisnis BSD & Tangerang Selatan | chestaadotcom',
     excerpt:
       'Saat warga di BSD City, Bintaro, atau Gading Serpong mencari klinik, restoran, atau jasa terdekat di Google, pastikan bisnismu muncul di tiga teratas peta lokal dan halaman pertama.',
     metaDescription:
@@ -2381,7 +2383,7 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
   "name": "Nama Usaha Profesional Kamu",
   "url": "https://namabisniskamu.com",
   "telephone": "+6282125447232",
-  "priceRange": "Mulai dari Rp1.200.000",
+  "priceRange": "Solusi Terukur Sesuai Skala Bisnis",
   "image": "https://namabisniskamu.com/foto-depan-ruko-bsd.webp",
   "address": {
     "@type": "PostalAddress",
@@ -2544,7 +2546,7 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
       slug: 'pembuatan-website',
       title: 'Bangun Website Bisnis dengan Fondasi SEO Lokal & AEO Lengkap',
       description:
-        'Setiap website yang kami rancang sudah dilengkapi struktur HTML semantik, JSON-LD LocalBusiness, sitemap dinamis, dan kecepatan tinggi mulai dari Rp1.200.000.',
+        'Setiap website yang kami rancang sudah dilengkapi struktur HTML semantik, JSON-LD LocalBusiness, sitemap dinamis, dan kecepatan tinggi sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
       href: '/id/jasa/pembuatan-website',
       label: 'Konsultasi Website & SEO Lokal',
     },
@@ -2560,7 +2562,7 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
           'Sangat bisa. Google Business Profile menyediakan fitur Service-Area Business untuk penyedia jasa yang mendatangi rumah atau kantor klien, sehingga alamat rumah pribadi tetap aman tersimpan sembari menjangkau wilayah BSD, Bintaro, dan Tangsel.',
       },
       {
-        question: 'Apakah website dari CHESTAADOTCOM sudah langsung memiliki pengaturan schema LocalBusiness dan sitemap?',
+        question: 'Apakah website dari chestaadotcom sudah langsung memiliki pengaturan schema LocalBusiness dan sitemap?',
         answer:
           'Ya. Seluruh halaman website yang kami bangun sudah dilengkapi meta title, meta description, OpenGraph, JSON-LD LocalBusiness/ProfessionalService, serta terdaftar otomatis di sitemap XML dan arsip AI llms.txt.',
       },
@@ -2578,6 +2580,7 @@ export function buildServiceWaLink(serviceName: string, pagePath: string): strin
     relatedSlugs: [
       'schema-markup-untuk-bisnis-lokal-panduan-praktis',
       'geo-dan-aeo-cara-bisnis-lokal-muncul-di-ai',
+      'seo-lokal-untuk-bisnis-di-tangerang-selatan',
     ],
   }),
 ];
@@ -3032,6 +3035,7 @@ function enrichClusterAndInternalLinks(
 }
 
 const RAW_INDONESIAN_BLOG_POSTS: BlogPost[] = [
+  ...BLOG_POSTS_76_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_75_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_74_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_73_ID_RAW.map(defineBlogPost),
@@ -3091,6 +3095,7 @@ const RAW_INDONESIAN_BLOG_POSTS: BlogPost[] = [
 ];
 
 const RAW_ENGLISH_BLOG_POSTS: BlogPost[] = [
+  ...BLOG_POSTS_76_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_75_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_74_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_73_EN_RAW.map(defineBlogPost),

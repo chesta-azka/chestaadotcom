@@ -89,8 +89,8 @@ export default function AreaDetailPage() {
         <SEOMetadata
           title={
             isEn
-              ? 'Service Area Not Found | CHESTAADOTCOM'
-              : 'Halaman Area Tidak Ditemukan | CHESTAADOTCOM'
+              ? 'Service Area Not Found | chestaadotcom'
+              : 'Halaman Area Tidak Ditemukan | chestaadotcom'
           }
           description={
             isEn
@@ -169,7 +169,7 @@ export default function AreaDetailPage() {
       {
         '@type': 'LocalBusiness',
         '@id': `https://www.chestaa.com${location.pathname}#localbusiness`,
-        name: `CHESTAADOTCOM — ${areaPage.name}`,
+        name: `chestaadotcom — ${areaPage.name}`,
         url: `https://www.chestaa.com${location.pathname}`,
         telephone: '+62-821-2544-7232',
         email: 'chestacode@gmail.com',

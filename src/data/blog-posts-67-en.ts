@@ -329,7 +329,7 @@ export const BLOG_POSTS_67_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Building a custom geo-fenced attendance and shift reporting module at chestaadotcom is priced by feature scope with zero recurring per-employee fees: custom software and workflow automation have transparent starting prices on our Pricing page (while website development starts from Rp1,200,000), finalized after a free 30-minute audit.',
+        text: 'Building a custom geo-fenced attendance and shift reporting module at chestaadotcom is priced by feature scope with zero recurring per-employee fees: custom software and workflow automation have transparent starting prices on our Pricing page (while website development is scoped transparently as Tailored to Business Scale), finalized after a free 30-minute audit.',
       },
       {
         type: 'paragraph',
@@ -337,7 +337,7 @@ export const BLOG_POSTS_67_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'For front-end company profiles and service information pages, website development starts from Rp1,200,000. For custom field-attendance software modules, WhatsApp shift-alert workflow automation, or internal SOP AI agents, transparent "starting from" prices for each service are listed on our Pricing page.',
+        text: 'For front-end company profiles and service information pages, website development is scoped transparently as Tailored to Business Scale. For custom field-attendance software modules, WhatsApp shift-alert workflow automation, or internal SOP AI agents, transparent "starting from" prices for each service are listed on our Pricing page.',
       },
       {
         type: 'paragraph',
@@ -386,7 +386,7 @@ export const BLOG_POSTS_67_EN_RAW: RawBlogPostInput[] = [
         question:
           'How much does it cost to build an attendance and shift reporting module at chestaadotcom?',
         answer:
-          'Custom software and workflow automation services have transparent starting prices listed on our Pricing page (while website development starts from Rp1,200,000). The final figure is determined after a free 30-minute audit session based on your module scope, with a 50% down payment before work begins and 50% final payment before handover.',
+          'Custom software and workflow automation services have transparent starting prices listed on our Pricing page (while website development is scoped transparently as Tailored to Business Scale). The final figure is determined after a free 30-minute audit session based on your module scope, with a 50% down payment before work begins and 50% final payment before handover.',
       },
       {
         question:

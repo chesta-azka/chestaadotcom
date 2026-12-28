@@ -32,7 +32,7 @@ const FORBIDDEN_ANIMATED_PROPERTIES = [
 
 async function runMotionContractVerification() {
   console.log('===============================================================');
-  console.log('CHESTAADOTCOM - MOTION PRIORITY CONTRACT VERIFICATION SUITE');
+  console.log('chestaadotcom - MOTION PRIORITY CONTRACT VERIFICATION SUITE');
   console.log('Mobile Emulation: 390x844 (iPhone 13), 4x CPU Throttling, Touch');
   console.log('===============================================================\n');
 

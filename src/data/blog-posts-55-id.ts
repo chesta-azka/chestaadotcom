@@ -8,7 +8,7 @@ export const BLOG_POSTS_55_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'otomasi-dan-software',
     title: 'Cara Merapikan Follow-Up Chat WA Tanpa Aplikasi CRM Mahal',
-    seoTitle: 'Cara Merapikan Follow-Up Chat WA Bisnis | CHESTAADOTCOM',
+    seoTitle: 'Cara Merapikan Follow-Up Chat WA Bisnis | chestaadotcom',
     primaryKeyword: 'cara merapikan follow up chat whatsapp bisnis',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
@@ -71,7 +71,7 @@ export const BLOG_POSTS_55_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Seorang calon pelanggan sudah bertanya panjang lebar soal rincian layananmu di WhatsApp lalu menutup obrolan dengan kalimat "nanti saya kabari setelah diskusi di rumah dulu", tetapi keesokan paginya obrolan itu tenggelam di bawah puluhan chat baru dan tidak pernah dihubungi kembali. Sebelum kamu terburu-buru menambah anggaran iklan bulan depan, menerapkan **cara merapikan follow up chat whatsapp bisnis** yang sudah masuk ke ponsel admin jauh lebih cepat menghasilkan transaksi nyata. Memasang jembatan pencatatan dan pengingat otomatis melalui [layanan otomasi workflow](/layanan/otomasi-workflow) membantu pemilik bisnis di kawasan seperti [Lebak Bulus](/area/lebak-bulus), Bintaro, BSD, Alam Sutera, Pamulang, dan Jurang Mangu menyelamatkan puluhan prospek hangat yang selama ini tercecer.',
+        text: 'Seorang calon pelanggan sudah bertanya panjang lebar soal rincian layananmu di WhatsApp lalu menutup obrolan dengan kalimat "nanti saya kabari setelah diskusi di rumah dulu", tetapi keesokan paginya obrolan itu tenggelam di bawah puluhan chat baru dan tidak pernah dihubungi kembali. Sebelum kamu terburu-buru menambah anggaran iklan bulan depan, menerapkan **cara merapikan follow up chat whatsapp bisnis** yang sudah masuk ke ponsel admin jauh lebih cepat menghasilkan transaksi nyata. Memasang jembatan pencatatan dan pengingat otomatis melalui [layanan otomasi workflow](/id/jasa/otomasi-workflow) membantu pemilik bisnis di kawasan seperti [Lebak Bulus](/id/area/lebak-bulus), Bintaro, BSD, Alam Sutera, Pamulang, dan Jurang Mangu menyelamatkan puluhan prospek hangat yang selama ini tercecer.',
       },
       {
         type: 'ul',
@@ -101,7 +101,7 @@ export const BLOG_POSTS_55_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Akibatnya, biaya pemasaran yang sudah susah payah kamu keluarkan untuk mendatangkan klik menjadi sia-sia sebagaimana kami kupas pada panduan [penyebab iklan Meta dan Google Ads boncos](/blog/penyebab-iklan-meta-dan-google-ads-boncos). Kebocoran omzet ini bukan terjadi karena layananmu kurang bagus, melainkan karena tidak ada sistem di luar kepala admin yang menjaga agar setiap penanya disapa kembali sampai ada keputusan jelas.',
+        text: 'Akibatnya, biaya pemasaran yang sudah susah payah kamu keluarkan untuk mendatangkan klik menjadi sia-sia sebagaimana kami kupas pada panduan [penyebab iklan Meta dan Google Ads kurang efisien](/id/blog/penyebab-iklan-meta-dan-google-ads-boncos). Kebocoran omzet ini bukan terjadi karena layananmu kurang bagus, melainkan karena tidak ada sistem di luar kepala admin yang menjaga agar setiap penanya disapa kembali sampai ada keputusan jelas.',
       },
       {
         type: 'h2',
@@ -187,7 +187,7 @@ export const BLOG_POSTS_55_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Alur paling rapi sebenarnya dimulai bahkan sebelum percakapan pertama terjadi di WhatsApp. Ketika halaman web bisnismu sudah dilengkapi [form estimasi harga di website bisnis](/blog/form-estimasi-harga-di-website-bisnis), pengunjung akan memilih jenis layanan, ukuran kebutuhan, serta lokasi mereka terlebih dahulu untuk melihat kisaran anggaran awal.',
+        text: 'Alur paling rapi sebenarnya dimulai bahkan sebelum percakapan pertama terjadi di WhatsApp. Ketika halaman web bisnismu sudah dilengkapi [form estimasi harga di website bisnis](/id/blog/form-estimasi-harga-di-website-bisnis), pengunjung akan memilih jenis layanan, ukuran kebutuhan, serta lokasi mereka terlebih dahulu untuk melihat kisaran anggaran awal.',
       },
       {
         type: 'paragraph',
@@ -235,7 +235,7 @@ export const BLOG_POSTS_55_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario:** Bayangkan sebuah lembaga kursus bahasa dan bimbingan belajar di area Lebak Bulus dan Bintaro yang setiap minggu menerima puluhan pesan WhatsApp dari orang tua murid yang menanyakan jadwal kelas dan kisaran biaya bulanan (misalnya Rp650.000 sebagai angka ilustrasi). Karena admin hanya mengandalkan ingatan dan fitur pin chat di WhatsApp, banyak orang tua yang awalnya minta waktu berdiskusi dengan pasangan akhirnya terlewat dihubungi kembali tiga hari kemudian. Setelah mereka memasang alur otomasi workflow sederhana yang mencatat setiap pendaftar kelas percobaan ke satu tabel terpusat dan mengirim pengingat jadwal follow-up harian ke admin, tidak ada lagi calon murid yang terlupakan di tumpukan chat.',
+        text: '**Contoh skenario:** Bayangkan sebuah lembaga kursus bahasa dan bimbingan belajar di area Lebak Bulus dan Bintaro yang setiap minggu menerima puluhan pesan WhatsApp dari orang tua murid yang menanyakan jadwal kelas dan kisaran biaya bulanan (misalnya nilai terukur sebagai angka ilustrasi). Karena admin hanya mengandalkan ingatan dan fitur pin chat di WhatsApp, banyak orang tua yang awalnya minta waktu berdiskusi dengan pasangan akhirnya terlewat dihubungi kembali tiga hari kemudian. Setelah mereka memasang alur otomasi workflow sederhana yang mencatat setiap pendaftar kelas percobaan ke satu tabel terpusat dan mengirim pengingat jadwal follow-up harian ke admin, tidak ada lagi calon murid yang terlupakan di tumpukan chat.',
       },
       {
         type: 'paragraph',
@@ -243,7 +243,7 @@ export const BLOG_POSTS_55_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Prinsip membangun sistem yang ringan dan benar-benar terpakai oleh staf lapangan ini selalu kami terapkan bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM dari pengalaman mengerjakan proyek-proyek nyata (nama klien dirahasiakan sesuai kesepakatan): mulai dari sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, hingga sistem operasional untuk sebuah gudang logistik. Baik di gudang maupun di meja admin WhatsApp, alat yang langkahnya ringkas selalu jauh lebih disiplin dijalankan daripada sistem raksasa yang rumit.',
+        text: 'Prinsip membangun sistem yang ringan dan benar-benar terpakai oleh staf lapangan ini selalu kami terapkan bersama Chesta Azka dan Zeeshan di chestaadotcom dari pengalaman mengerjakan proyek-proyek nyata (nama klien dirahasiakan sesuai kesepakatan): mulai dari sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, hingga sistem operasional untuk sebuah gudang logistik. Baik di gudang maupun di meja admin WhatsApp, alat yang langkahnya ringkas selalu jauh lebih disiplin dijalankan daripada sistem raksasa yang rumit.',
       },
       {
         type: 'h2',
@@ -298,15 +298,15 @@ export const BLOG_POSTS_55_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, pembuatan halaman website bisnis penyaring prospek dimulai dari Rp1.200.000, sedangkan layanan otomasi workflow rekap prospek, AI agent WhatsApp, dan software custom memiliki harga mulai dari di halaman Harga dengan biaya final yang dikunci secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup alur kerja bisnismu.',
+        text: 'Di chestaadotcom, pembuatan halaman website bisnis penyaring prospek disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan otomasi workflow rekap prospek, AI agent WhatsApp, dan software custom memiliki harga mulai dari di halaman Harga dengan biaya final yang dikunci secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup alur kerja bisnismu.',
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kamu tidak berbicara dengan tenaga penjual perantara, melainkan langsung bersama dua co-founder yang setara: Chesta Azka yang memimpin arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success. Kami berbasis di BSD, Tangerang Selatan, dan melayani pemilik bisnis di seluruh Tangerang Selatan serta Jabodetabek melalui WhatsApp, video call, maupun pertemuan tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Di chestaadotcom, kamu tidak berbicara dengan tenaga penjual perantara, melainkan langsung bersama dua co-founder yang setara: Chesta Azka yang memimpin arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success. Kami berbasis di BSD, Tangerang Selatan, dan melayani pemilik bisnis di seluruh Tangerang Selatan serta Jabodetabek melalui WhatsApp, video call, maupun pertemuan tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
-        text: 'Lewat sesi audit gratis 30 menit, kami akan membedah bagaimana chat calon pelangganmu masuk setiap hari dan di titik mana admin paling sering kelupaan melakukan follow-up. Jika bisnismu baru membutuhkan halaman website ringan dengan form estimasi yang merapikan pesan masuk ke WhatsApp, biayanya dimulai dari Rp1.200.000; apabila kamu membutuhkan pipa otomasi workflow untuk rekap prospek dan pengingat harian otomatis, biayanya mengacu pada harga mulai dari di halaman Harga dan ditetapkan secara pasti setelah ruang lingkupnya disepakati.',
+        text: 'Lewat sesi audit gratis 30 menit, kami akan membedah bagaimana chat calon pelangganmu masuk setiap hari dan di titik mana admin paling sering kelupaan melakukan follow-up. Jika bisnismu baru membutuhkan halaman website ringan dengan form estimasi yang merapikan pesan masuk ke WhatsApp, biayanya disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis); apabila kamu membutuhkan pipa otomasi workflow untuk rekap prospek dan pengingat harian otomatis, biayanya mengacu pada harga mulai dari di halaman Harga dan ditetapkan secara pasti setelah ruang lingkupnya disepakati.',
       },
       {
         type: 'paragraph',
@@ -315,7 +315,7 @@ export const BLOG_POSTS_55_ID_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Menaikkan omzet penjualan dari WhatsApp tidak selalu menuntut anggaran iklan yang lebih besar atau langganan aplikasi CRM korporat yang rumit. Dengan merapikan alur pencatatan prospek sejak pesan pertama masuk dan menyiapkan pengingat tindak lanjut harian yang sopan bagi staf admin, bisnismu dapat mengubah lebih banyak percakapan hangat menjadi transaksi nyata.',
-      'Jika kamu mengelola klinik, kursus, studio interior, katering, kos-kosan, atau jasa profesional di Lebak Bulus, Bintaro, BSD, Alam Sutera, Pamulang, Tangerang Selatan, maupun Jabodetabek dan ingin merapikan alur follow-up admin WhatsApp bisnismu, jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM.',
+      'Jika kamu mengelola klinik, kursus, studio interior, katering, kos-kosan, atau jasa profesional di Lebak Bulus, Bintaro, BSD, Alam Sutera, Pamulang, Tangerang Selatan, maupun Jabodetabek dan ingin merapikan alur follow-up admin WhatsApp bisnismu, jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di chestaadotcom.',
     ],
     faq: [
       {
@@ -336,7 +336,7 @@ export const BLOG_POSTS_55_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya membuat otomasi workflow rekap prospek di chestaadotcom?',
         answer:
-          'Pembuatan website penyaring prospek di CHESTAADOTCOM dimulai dari Rp1.200.000, sedangkan layanan otomasi workflow, AI agent, dan software custom memiliki harga mulai dari di halaman Harga dengan angka final yang ditetapkan setelah sesi audit gratis 30 menit. Pembayaran menggunakan skema DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover.',
+          'Pembuatan website penyaring prospek di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan otomasi workflow, AI agent, dan software custom memiliki harga mulai dari di halaman Harga dengan angka final yang ditetapkan setelah sesi audit gratis 30 menit. Pembayaran menggunakan skema DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover.',
       },
       {
         question: 'Apakah saya bisa berkonsultasi dulu untuk memetakan alur admin bisnis saya?',
@@ -350,7 +350,7 @@ export const BLOG_POSTS_55_ID_RAW: RawBlogPostInput[] = [
       description:
         'Bangun alur pencatatan prospek dan pengingat follow-up harian otomatis yang ringan dipakai admin tanpa biaya sewa aplikasi CRM bulanan per kepala staf.',
       label: 'Pelajari Layanan Otomasi Workflow Bisnis',
-      href: '/layanan/otomasi-workflow',
+      href: '/id/jasa/otomasi-workflow',
     },
     relatedSlugs: [
       'penyebab-iklan-meta-dan-google-ads-boncos',

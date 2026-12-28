@@ -339,7 +339,7 @@ export default function ProjectsSection() {
         >
           <p className="text-slate-600 font-sans mb-6 text-sm md:text-base">Punya ide proyek impian berarsitektur sub-detik?</p>
           <motion.a 
-            href={`https://wa.me/6282125447232?text=${encodeURIComponent('Halo Mas Chesta, saya tertarik memulai proyek pembuatan website bersama CHESTAADOTCOM.')}`}
+            href={`https://wa.me/6282125447232?text=${encodeURIComponent('Halo Mas Chesta, saya tertarik memulai proyek pembuatan website bersama chestaadotcom.')}`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-8 py-3.5 bg-purple-950 hover:bg-purple-900 text-white font-bold rounded-full transition-all duration-300 text-sm sm:text-base shadow-md shadow-purple-950/20 cursor-pointer"

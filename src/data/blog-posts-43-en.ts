@@ -41,7 +41,7 @@ export const BLOG_POSTS_43_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'When you type the name of your service firm, clinic, distributor, or workshop in [South Tangerang](/area/tangerang-selatan) and Greater Jakarta into a mobile browser, the company website you paid good money for two years ago still appears on screen. Yet when you ask your admin how many paying customers came from the WhatsApp button on that website this month, the answer is zero. Diagnosing the bottlenecks on your existing pages and restructuring your offer through a conversion-focused [web development service](/en/services/web-development) turns an idle digital brochure into a steady channel for real buyer inquiries.',
+        text: 'When you type the name of your service firm, clinic, distributor, or workshop in [South Tangerang](/en/areas/tangerang-selatan) and Greater Jakarta into a mobile browser, the company website you paid good money for two years ago still appears on screen. Yet when you ask your admin how many paying customers came from the WhatsApp button on that website this month, the answer is zero. Diagnosing the bottlenecks on your existing pages and restructuring your offer through a conversion-focused [web development service](/en/services/website-development) turns an idle digital brochure into a steady channel for real buyer inquiries.',
       },
       {
         type: 'ul',
@@ -184,7 +184,7 @@ export const BLOG_POSTS_43_EN_RAW: RawBlogPostInput[] = [
           [
             '**Cost & Time Efficiency:** Updating headlines, photos, and CTA buttons takes less effort than starting over.',
             '**Right Move:** Execute a targeted conversion cleanup on your home page and top-selling service page first.',
-            '**Right Move:** If untangling a previous vendor’s broken code costs more than a clean new build starting from Rp1,200,000, choose a fresh build.',
+            '**Right Move:** If untangling a previous vendor’s broken code costs more than a clean new build scoped transparently as Tailored to Business Scale, choose a fresh build.',
           ],
         ],
       },
@@ -263,12 +263,12 @@ export const BLOG_POSTS_43_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'what-are-the-steps-to-start-fixing-your-website-in-phases-starting-from-rp1200000',
-        text: 'What are the steps to start fixing your website in phases starting from Rp1,200,000?',
+        id: 'what-are-the-steps-to-start-fixing-your-website-in-phases-starting-from-nilai terukur',
+        text: 'What are the steps to start fixing your website in phases scoped transparently as Tailored to Business Scale?',
       },
       {
         type: 'paragraph',
-        text: 'Starting your website turnaround in phases is done by scheduling a free 30-minute audit session to decide whether your old site simply needs a conversion flow cleanup or a clean rebuild of its main service page starting from Rp1,200,000, then expanding secondary pages once WhatsApp inquiries start flowing.',
+        text: 'Starting your website turnaround in phases is done by scheduling a free 30-minute audit session to decide whether your old site simply needs a conversion flow cleanup or a clean rebuild of its main service page scoped transparently as Tailored to Business Scale, then expanding secondary pages once WhatsApp inquiries start flowing.',
       },
       {
         type: 'paragraph',
@@ -276,7 +276,7 @@ export const BLOG_POSTS_43_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'During those 30 minutes, we inspect your existing website together and tell you honestly which parts can be salvaged and which parts need to be replaced. Website and landing page development with us starts from Rp1,200,000, while our AI agent, custom software, and workflow automation services have transparent "starting from" prices listed on our Pricing page.',
+        text: 'During those 30 minutes, we inspect your existing website together and tell you honestly which parts can be salvaged and which parts need to be replaced. Website and landing page development with us is scoped transparently as Tailored to Business Scale, while our AI agent, custom software, and workflow automation services have transparent "starting from" prices listed on our Pricing page.',
       },
       {
         type: 'paragraph',
@@ -312,7 +312,7 @@ export const BLOG_POSTS_43_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much does fixing or building a business website cost at chestaadotcom and how does payment work?',
         answer:
-          'Website and landing page development starts from Rp1,200,000, with the final figure locked in transparently after a free 30-minute audit session based on the page scope needed. Payment works on a 50% down payment before work begins and 50% settlement before handover.',
+          'Website and landing page development is scoped transparently as Tailored to Business Scale, with the final figure locked in transparently after a free 30-minute audit session based on the page scope needed. Payment works on a 50% down payment before work begins and 50% settlement before handover.',
       },
       {
         question: 'What if my budget for fixing our website is limited—can I ask for a discount?',
@@ -328,10 +328,10 @@ export const BLOG_POSTS_43_EN_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Conversion-Focused Business Website Development & Redesign',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
       label: 'Explore Website Development Service',
       description:
-        'Turn an underperforming business website into a fast, conversion-focused web page starting from Rp1,200,000 with 100% domain ownership under your own name.',
+        'Turn an underperforming business website into a fast, conversion-focused web page scoped transparently as Tailored to Business Scale with 100% domain ownership under your own name.',
     },
     relatedSlugs: [
       'business-website-development-cost-south-tangerang',

@@ -175,11 +175,11 @@ export default function BlogHubPage() {
   const seoTitle =
     slice.currentPage > 1
       ? isEn
-        ? `Blog on AI Agents & Web — Page ${slice.currentPage} | CHESTAADOTCOM`
-        : `Blog AI Agent & Otomasi — Halaman ${slice.currentPage} | CHESTAADOTCOM`
+        ? `Blog on AI Agents & Web — Page ${slice.currentPage} | chestaadotcom`
+        : `Blog AI Agent & Otomasi — Halaman ${slice.currentPage} | chestaadotcom`
       : isEn
-        ? 'Blog on AI Agents, Websites & Automation | CHESTAADOTCOM'
-        : 'Blog AI Agent, Website & Otomasi Bisnis | CHESTAADOTCOM';
+        ? 'Blog on AI Agents, Websites & Automation | chestaadotcom'
+        : 'Blog AI Agent, Website & Otomasi Bisnis | chestaadotcom';
 
   const seoDescription = isEn
     ? 'Practical engineering notes on AI agents, fast websites, and workflow automation for businesses in South Tangerang and Greater Jakarta by our co-founders.'

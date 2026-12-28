@@ -78,7 +78,7 @@ export const BLOG_POSTS_69_EN_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Sub-2-second B2B visual catalog web architecture showing dynamic image optimization and direct WhatsApp lead routing',
     beforeIntroSnapshot:
-      'Property developers, architectural design-build studios, interior contractors, and building material showrooms across South Tangerang and South Jakarta regularly invest heavily in professional project photography and digital ads, yet lose high-value corporate prospects when their visual catalog freezes for over five seconds on mobile data. Maintaining razor-sharp architectural detail never requires a sluggish site when your firm deploys [sub-2-second B2B web development infrastructure](/en/services/web-development) combining dynamic asset optimization with a structured WhatsApp consultation path.',
+      'Property developers, architectural design-build studios, interior contractors, and building material showrooms across South Tangerang and South Jakarta regularly invest heavily in professional project photography and digital ads, yet lose high-value corporate prospects when their visual catalog freezes for over five seconds on mobile data. Maintaining razor-sharp architectural detail never requires a sluggish site when your firm deploys [sub-2-second B2B web development infrastructure](/en/services/website-development) combining dynamic asset optimization with a structured WhatsApp consultation path.',
     content: [
       {
         type: 'ul',
@@ -359,7 +359,7 @@ export const BLOG_POSTS_69_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Explore our B2B architecture capabilities on our [B2B web development service page](/en/services/web-development), or start a **Consultation & Estimate via WhatsApp** directly via [chestaadotcom official WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232?text=Hello%20chestaadotcom%20team%2C%20I%20would%20like%20to%20schedule%20a%20free%2030-minute%20audit%20for%20our%20fast%20B2B%20visual%20catalog%20website.) to book your free 30-minute website speed and conversion audit.',
+        text: 'Explore our B2B architecture capabilities on our [B2B web development service page](/en/services/website-development), or start a **Consultation & Estimate via WhatsApp** directly via [chestaadotcom official WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232?text=Hello%20chestaadotcom%20team%2C%20I%20would%20like%20to%20schedule%20a%20free%2030-minute%20audit%20for%20our%20fast%20B2B%20visual%20catalog%20website.) to book your free 30-minute website speed and conversion audit.',
       },
     ],
     conclusion: [
@@ -370,7 +370,7 @@ export const BLOG_POSTS_69_EN_RAW: RawBlogPostInput[] = [
       title: 'Fast Sub-2-Second Visual Catalog Web Development for B2B Firms',
       description:
         'Tailored Solution Matched to Business Scale: modern sub-2-second web architecture, dynamic optimization for high-res project photos, SEO/GEO/AEO structure, and contextual WhatsApp conversion flows with 100% client asset ownership.',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
       label: 'Explore B2B Web Development Services',
     },
     faq: [

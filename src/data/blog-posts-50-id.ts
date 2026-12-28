@@ -8,7 +8,7 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'agentic-ai',
     title: 'Agentic Commerce: Menyiapkan Website Bisnis Agar Bisa Dibaca, Dipilih, dan Ditransaksikan oleh AI Agent',
-    seoTitle: 'Agentic Commerce: Siapkan Website Bisnis | CHESTAADOTCOM',
+    seoTitle: 'Agentic Commerce: Siapkan Website Bisnis | chestaadotcom',
     primaryKeyword: 'agentic commerce website bisnis',
     datePublished: '2026-11-14',
     dateModified: '2026-11-14',
@@ -17,7 +17,7 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Agentic Commerce mengubah fungsi website bisnis dari sekadar brosur visual bagi manusia menjadi sumber data terstruktur yang dibaca, dibandingkan, dan dipilih langsung oleh asisten AI milik calon pelanggan.',
       'Website yang mengunci daftar harga di dalam gambar poster atau menyembunyikan cakupan wilayah akan dilewati oleh AI agent karena mesin tidak bisa memverifikasi kecocokan layanan dengan kriteria pembeli.',
-      'Di CHESTAADOTCOM, pembuatan website siap Agentic Commerce dimulai dari Rp1.200.000 dan layanan AI agent dikunci lewat audit gratis 30 menit dengan skema DP 50%, pelunasan 50% sebelum serah terima, serta domain 100% milik klien.',
+      'Di chestaadotcom, pembuatan website siap Agentic Commerce disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) dan layanan AI agent dikunci lewat audit gratis 30 menit dengan skema DP 50%, pelunasan 50% sebelum serah terima, serta domain 100% milik klien.',
     ],
     sources: [
       {
@@ -73,7 +73,7 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Semakin banyak calon pelanggan di BSD, Bintaro, dan Jakarta yang tidak lagi membuka sepuluh tab browser sendiri, melainkan menyuruh asisten AI mencari penyedia jasa dengan patokan anggaran dan lokasi tertentu. Jika website bisnismu masih menaruh daftar harga di dalam foto poster dan hanya memasang tombol "Hubungi Kami" tanpa rincian ruang lingkup, asisten AI akan langsung mencoret usahamu dari daftar rekomendasi. Sebelum merombak halaman bisnis melalui [layanan pembuatan website](/layanan/pembuatan-website) untuk menjangkau pasar [BSD City](/area/bsd-city) dan Tangerang Selatan, pelajari cara menyiapkan arsitektur Agentic Commerce yang bertumpu pada [panduan lengkap cara kerja Agentic AI untuk pemula](/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula).',
+        text: 'Semakin banyak calon pelanggan di BSD, Bintaro, dan Jakarta yang tidak lagi membuka sepuluh tab browser sendiri, melainkan menyuruh asisten AI mencari penyedia jasa dengan patokan anggaran dan lokasi tertentu. Jika website bisnismu masih menaruh daftar harga di dalam foto poster dan hanya memasang tombol "Hubungi Kami" tanpa rincian ruang lingkup, asisten AI akan langsung mencoret usahamu dari daftar rekomendasi. Sebelum merombak halaman bisnis melalui [layanan pembuatan website](/id/jasa/pembuatan-website) untuk menjangkau pasar [BSD City](/id/area/bsd-city) dan Tangerang Selatan, pelajari cara menyiapkan arsitektur Agentic Commerce yang bertumpu pada [panduan lengkap cara kerja Agentic AI untuk pemula](/id/blog/panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula).',
       },
       {
         type: 'ul',
@@ -81,7 +81,7 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Agentic Commerce mengubah fungsi website bisnis dari sekadar brosur visual bagi manusia menjadi sumber data terstruktur yang dibaca, dibandingkan, dan dipilih langsung oleh asisten AI milik calon pelanggan.',
           'Website yang mengunci daftar harga di dalam gambar poster atau menyembunyikan cakupan wilayah akan dilewati oleh AI agent karena mesin tidak bisa memverifikasi kecocokan layanan dengan kriteria pembeli.',
-          'Di CHESTAADOTCOM, pembuatan website siap Agentic Commerce dimulai dari Rp1.200.000 dan layanan AI agent dikunci lewat audit gratis 30 menit dengan skema DP 50%, pelunasan 50% sebelum serah terima, serta domain 100% milik klien.',
+          'Di chestaadotcom, pembuatan website siap Agentic Commerce disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) dan layanan AI agent dikunci lewat audit gratis 30 menit dengan skema DP 50%, pelunasan 50% sebelum serah terima, serta domain 100% milik klien.',
         ],
       },
       {
@@ -99,7 +99,7 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Kini, calon pembeli yang sibuk mulai mengetik perintah spesifik ke asisten AI di ponsel mereka, misalnya: "Carikan katering rapat di sekitar BSD yang bisa kirim 40 kotak besok pagi dengan anggaran di bawah Rp50.000 per kotak, lalu siapkan draf pesanannya." Asisten AI tersebut kemudian bertindak sebagai pembeli perantara yang mengunjungi beberapa situs katering sekaligus dalam hitungan detik.',
+        text: 'Kini, calon pembeli yang sibuk mulai mengetik perintah spesifik ke asisten AI di ponsel mereka, misalnya: "Carikan katering rapat di sekitar BSD yang bisa kirim 40 kotak besok pagi dengan anggaran di bawah nilai terukur per kotak, lalu siapkan draf pesanannya." Asisten AI tersebut kemudian bertindak sebagai pembeli perantara yang mengunjungi beberapa situs katering sekaligus dalam hitungan detik.',
       },
       {
         type: 'paragraph',
@@ -200,7 +200,7 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
           'Penemuan Kandidat Lokasi: Agen mencari halaman web yang mencantumkan kecocokan wilayah secara eksplisit sesuai [spesifikasi resmi Schema.org untuk penandaan entitas bisnis lokal dan cakupan layanannya](https://schema.org/LocalBusiness) (cek dokumentasi resmi untuk angka dan ketentuan terbaru).',
           'Ekstraksi Struktur Penawaran: Agen membaca blok JSON-LD dan tabel HTML di halaman layanan untuk mengambil daftar paket beserta angka harga "mulai dari" tanpa harus menebak dari gambar.',
           'Verifikasi Ruang Lingkup & Syarat: Agen memeriksa bagian rincian layanan dan FAQ untuk memastikan apa saja yang sudah termasuk di dalam harga dasar dan bagaimana tahapan pembayarannya.',
-          'Pengecekan Ketersediaan Aktual: Jika website menyediakan jembatan ke asisten percakapan atau API jadwal seperti yang kami bahas di [panduan menghubungkan MCP dan AI agent WhatsApp ke database CRM bisnis](/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis), agen memeriksa apakah slot waktu yang diminta masih terbuka.',
+          'Pengecekan Ketersediaan Aktual: Jika website menyediakan jembatan ke asisten percakapan atau API jadwal seperti yang kami bahas di [panduan menghubungkan MCP dan AI agent WhatsApp ke database CRM bisnis](/id/blog/mcp-dan-ai-agent-whatsapp-database-crm-bisnis), agen memeriksa apakah slot waktu yang diminta masih terbuka.',
           'Penyusunan Draf Transaksi: Agen merangkum pilihan paket, perkiraan biaya, dan jadwal yang cocok ke dalam format pesan terstruktur atau formulir pemesanan yang sudah terisi otomatis.',
           'Penyerahan Konfirmasi ke Manusia: Agen menampilkan ringkasan akhir beserta tautan konfirmasi kepada pengguna manusia agar pengguna sendiri yang menekan tombol kirim ke WhatsApp resmi atau menyelesaikan pembayaran uang muka.',
         ],
@@ -224,7 +224,7 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Untuk bisnis jasa yang harga akhirnya bergantung pada tingkat kerumitan lapangan, kamu tidak perlu memaksakan satu harga tunggal untuk semua skenario. Gunakan properti spesifikasi harga rentang atau harga dasar di dalam skema penawaran sebagaimana telah kami bedah di [panduan praktis schema markup untuk bisnis lokal](/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis), lalu jelaskan faktor apa saja yang menentukan biaya final saat survei atau sesi audit.',
+        text: 'Untuk bisnis jasa yang harga akhirnya bergantung pada tingkat kerumitan lapangan, kamu tidak perlu memaksakan satu harga tunggal untuk semua skenario. Gunakan properti spesifikasi harga rentang atau harga dasar di dalam skema penawaran sebagaimana telah kami bedah di [panduan praktis schema markup untuk bisnis lokal](/id/blog/schema-markup-untuk-bisnis-lokal-panduan-praktis), lalu jelaskan faktor apa saja yang menentukan biaya final saat survei atau sesi audit.',
       },
       {
         type: 'paragraph',
@@ -264,7 +264,7 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, pengalaman proyek nyata kami meliputi pembangunan sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, serta sistem operasional untuk sebuah gudang logistik. Dari ketiga proyek nyata tersebut, kami belajar bahwa data yang tersusun rapi di tingkat tabel bukan hanya menyelamatkan tim internal dari salah catat, melainkan juga membuat informasi bisnis sangat mudah disajikan secara akurat ke kanal pelanggan.',
+        text: 'Di chestaadotcom, pengalaman proyek nyata kami meliputi pembangunan sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, serta sistem operasional untuk sebuah gudang logistik. Dari ketiga proyek nyata tersebut, kami belajar bahwa data yang tersusun rapi di tingkat tabel bukan hanya menyelamatkan tim internal dari salah catat, melainkan juga membuat informasi bisnis sangat mudah disajikan secara akurat ke kanal pelanggan.',
       },
       {
         type: 'paragraph',
@@ -272,7 +272,7 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ketika seorang calon pasien meminta asisten AI di ponselnya untuk mencari klinik di BSD yang melayani pembersihan karang gigi pada hari Sabtu beserta perkiraan biayanya, website lama klinik tersebut sama sekali tidak muncul karena tidak memiliki teks spesifikasi yang bisa diverifikasi mesin. Pola hambatan konversi seperti ini sejalan dengan pemetaan yang kami susun pada [studi kasus alur WhatsApp concierge klinik](/studi-kasus/wa-concierge-klinik).',
+        text: 'Ketika seorang calon pasien meminta asisten AI di ponselnya untuk mencari klinik di BSD yang melayani pembersihan karang gigi pada hari Sabtu beserta perkiraan biayanya, website lama klinik tersebut sama sekali tidak muncul karena tidak memiliki teks spesifikasi yang bisa diverifikasi mesin. Pola hambatan konversi seperti ini sejalan dengan pemetaan yang kami susun pada [studi kasus alur WhatsApp concierge klinik](/id/studi-kasus/wa-concierge-klinik).',
       },
       {
         type: 'paragraph',
@@ -308,11 +308,11 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'berapa-biaya-menyiapkan-website-dan-alur-agentic-commerce-di-chestaadotcom-serta-bagaimana-memulainya',
-        text: 'Berapa biaya menyiapkan website dan alur Agentic Commerce di CHESTAADOTCOM serta bagaimana memulainya?',
+        text: 'Berapa biaya menyiapkan website dan alur Agentic Commerce di chestaadotcom serta bagaimana memulainya?',
       },
       {
         type: 'paragraph',
-        text: 'Biaya pembuatan website dan landing page bisnis yang terstruktur rapi di CHESTAADOTCOM dimulai dari Rp1.200.000, sedangkan integrasi AI agent dan software custom ditentukan setelah sesi audit gratis 30 menit. Seluruh pengerjaan menggunakan skema DP 50 persen dan pelunasan 50 persen sebelum serah terima, dengan domain, hosting, serta data milik klien sepenuhnya.',
+        text: 'Biaya pembuatan website dan landing page bisnis yang terstruktur rapi di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan integrasi AI agent dan software custom ditentukan setelah sesi audit gratis 30 menit. Seluruh pengerjaan menggunakan skema DP 50 persen dan pelunasan 50 persen sebelum serah terima, dengan domain, hosting, serta data milik klien sepenuhnya.',
       },
       {
         type: 'h3',
@@ -321,7 +321,7 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, setiap proyek ditangani langsung oleh dua co-founder setara: Chesta Azka yang memimpin arsitektur, produk, serta teknologi (menulis kode sejak 2021), dan Zeeshan yang menangani operasional serta client success. Kami menerapkan kebijakan tanpa diskon di depan; jika anggaran bisnismu lebih kecil, yang kami kurangi adalah ruang lingkup fitur pada tahap pertama agar kecepatan halaman, struktur JSON-LD, dan kualitas kode inti tetap terjaga penuh.',
+        text: 'Di chestaadotcom, setiap proyek ditangani langsung oleh dua co-founder setara: Chesta Azka yang memimpin arsitektur, produk, serta teknologi (menulis kode sejak 2021), dan Zeeshan yang menangani operasional serta client success. Kami menerapkan kebijakan tanpa diskon di depan; jika anggaran bisnismu lebih kecil, yang kami kurangi adalah ruang lingkup fitur pada tahap pertama agar kecepatan halaman, struktur JSON-LD, dan kualitas kode inti tetap terjaga penuh.',
       },
       {
         type: 'h3',
@@ -337,14 +337,14 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
       'Menyiapkan website bisnis untuk era Agentic Commerce bukanlah soal memasang fitur gimik yang mahal, melainkan soal menyajikan tabel layanan, patokan harga, cakupan wilayah, dan jalur pemesanan yang jujur serta terstruktur agar mudah dibaca oleh manusia maupun AI agent.',
       'Langkah pertama yang bisa langsung kamu lakukan hari ini tanpa mengeluarkan biaya adalah membuka halaman website atau profil bisnismu dari ponsel, lalu memeriksa apakah daftar layanan, harga "mulai dari", dan area operasionalmu sudah tertulis sebagai teks biasa atau masih terkunci di dalam gambar poster.',
       'Catat 3 sampai 5 paket layanan utamamu beserta batas ruang lingkup dan informasi yang wajib disiapkan pelanggan sebelum memesan.',
-      'Setelah catatan itu siap, jadwalkan sesi audit gratis 30 menit bersama kami di CHESTAADOTCOM untuk menyusun struktur halaman web atau integrasi AI agent WhatsApp yang rapi, cepat, dan 100% menjadi milik bisnismu.',
+      'Setelah catatan itu siap, jadwalkan sesi audit gratis 30 menit bersama kami di chestaadotcom untuk menyusun struktur halaman web atau integrasi AI agent WhatsApp yang rapi, cepat, dan 100% menjadi milik bisnismu.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Jasa Pembuatan Website Bisnis Cepat & Terstruktur Siap Dibaca AI Agent',
       description:
-        'Bangun website dan landing page bisnis mulai dari Rp1.200.000 dengan struktur HTML semantik, JSON-LD Schema.org akurat, serta alur konfirmasi WhatsApp terukur.',
-      href: '/layanan/pembuatan-website',
+        'Bangun website dan landing page bisnis sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) dengan struktur HTML semantik, JSON-LD Schema.org akurat, serta alur konfirmasi WhatsApp terukur.',
+      href: '/id/jasa/pembuatan-website',
       label: 'Pelajari Layanan Pembuatan Website',
     },
     faq: [
@@ -364,12 +364,12 @@ export const BLOG_POSTS_50_ID_RAW: RawBlogPostInput[] = [
           'Agen pencari dan perayap web memprioritaskan pembacaan teks HTML semantik dan skrip data terstruktur JSON-LD agar bisa membandingkan banyak situs dalam hitungan detik. Informasi yang terkunci di dalam gambar tanpa teks pendamping sering dilewati karena berisiko salah tafsir.',
       },
       {
-        question: 'Apakah website mulai dari Rp1.200.000 di CHESTAADOTCOM sudah dilengkapi struktur dasar yang rapi untuk mesin pencari dan AI?',
+        question: 'Apakah website sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) di chestaadotcom sudah dilengkapi struktur dasar yang rapi untuk mesin pencari dan AI?',
         answer:
           'Ya, setiap website dan landing page yang kami bangun sejak paket awal sudah menggunakan struktur HTML semantik yang cepat, penanda metadata yang bersih, dan tombol pemesanan WhatsApp berparameter. Jika dibutuhkan integrasi ke basis data stok atau AI agent, ruang lingkupnya dapat dipetakan melalui sesi audit gratis 30 menit.',
       },
       {
-        question: 'Bagaimana aturan kepemilikan domain dan tahapan pembayaran proyek di CHESTAADOTCOM?',
+        question: 'Bagaimana aturan kepemilikan domain dan tahapan pembayaran proyek di chestaadotcom?',
         answer:
           'Seluruh domain dan hosting didaftarkan langsung atas nama klien dan seluruh data bisnis tetap 100% milik klien. Pembayaran dilakukan dengan skema DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover).',
       },

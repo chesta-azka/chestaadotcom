@@ -352,8 +352,8 @@ export default function HowItWorksPage() {
         '@id': `https://www.chestaa.com${location.pathname}#webpage`,
         url: `https://www.chestaa.com${location.pathname}`,
         name: isEn
-          ? 'How We Work: Free Audit to Handover | CHESTAADOTCOM'
-          : 'Cara Kerja: Audit Gratis sampai Handover | CHESTAADOTCOM',
+          ? 'How We Work: Free Audit to Handover | chestaadotcom'
+          : 'Cara Kerja: Audit Gratis sampai Handover | chestaadotcom',
         description: isEn
           ? 'See our workflow: 30-min free audit, written proposal, prototype, build, to handover. Know what you receive at every phase.'
           : 'Lihat alur kerja kami: audit gratis 30 menit, proposal tertulis, prototipe, pengerjaan, sampai handover. Tahu apa yang kamu terima di setiap tahap.',
@@ -361,7 +361,7 @@ export default function HowItWorksPage() {
         isPartOf: {
           '@type': 'WebSite',
           '@id': 'https://www.chestaa.com/#website',
-          name: 'CHESTAADOTCOM',
+          name: 'chestaadotcom',
           url: 'https://www.chestaa.com',
         },
       },
@@ -386,7 +386,7 @@ export default function HowItWorksPage() {
       {
         '@type': 'ItemList',
         '@id': `https://www.chestaa.com${location.pathname}#process-list`,
-        name: isEn ? 'CHESTAADOTCOM 6-Phase Engineering Process' : 'Alur Pengerjaan 6 Tahap CHESTAADOTCOM',
+        name: isEn ? 'chestaadotcom 6-Phase Engineering Process' : 'Alur Pengerjaan 6 Tahap chestaadotcom',
         itemListElement: PROCESS_PHASES.map((phase, idx) => ({
           '@type': 'ListItem',
           position: idx + 1,
@@ -402,8 +402,8 @@ export default function HowItWorksPage() {
       <SEOMetadata
         title={
           isEn
-            ? 'How We Work: Free Audit to Handover | CHESTAADOTCOM'
-            : 'Cara Kerja: Audit Gratis sampai Handover | CHESTAADOTCOM'
+            ? 'How We Work: Free Audit to Handover | chestaadotcom'
+            : 'Cara Kerja: Audit Gratis sampai Handover | chestaadotcom'
         }
         description={
           isEn
@@ -724,18 +724,23 @@ export default function HowItWorksPage() {
 
           <div className="mt-8 overflow-x-auto rounded-[20px] border border-[rgba(91,60,196,0.18)] shadow-[0_4px_20px_rgba(23,18,43,0.04)]">
             <table className="w-full text-left border-collapse min-w-[600px]">
+              <caption className="sr-only">
+                {isEn
+                  ? 'Estimated delivery timeline, revision limit, and support window per solution scope'
+                  : 'Tabel estimasi waktu pengerjaan, batas revisi, dan dukungan perbaikan per paket'}
+              </caption>
               <thead>
                 <tr className="bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)] text-[13px] font-mono uppercase tracking-wider text-[#17122B]">
-                  <th className="p-4 sm:p-5 font-semibold">
+                  <th scope="col" className="p-4 sm:p-5 font-semibold">
                     {isEn ? 'Package' : 'Paket'}
                   </th>
-                  <th className="p-4 sm:p-5 font-semibold">
+                  <th scope="col" className="p-4 sm:p-5 font-semibold">
                     {isEn ? 'Estimated Time' : 'Estimasi Waktu'}
                   </th>
-                  <th className="p-4 sm:p-5 font-semibold">
+                  <th scope="col" className="p-4 sm:p-5 font-semibold">
                     {isEn ? 'Revision Limit' : 'Batas Revisi'}
                   </th>
-                  <th className="p-4 sm:p-5 font-semibold">
+                  <th scope="col" className="p-4 sm:p-5 font-semibold">
                     {isEn ? 'Support Window' : 'Dukungan Perbaikan'}
                   </th>
                 </tr>
@@ -743,9 +748,9 @@ export default function HowItWorksPage() {
               <tbody className="divide-y divide-[rgba(91,60,196,0.1)] text-[14px] text-[#17122B]">
                 {PRICING_PACKAGES.map((pkg) => (
                   <tr key={pkg.id} className="hover:bg-[#F8F6FE]/50 transition-colors">
-                    <td className="p-4 sm:p-5 font-display font-semibold text-[#6A3FD0]">
+                    <th scope="row" className="p-4 sm:p-5 font-display font-semibold text-[#6A3FD0] text-left">
                       {isEn ? pkg.nameEn : pkg.nameId}
-                    </td>
+                    </th>
                     <td className="p-4 sm:p-5 font-mono text-[13.5px]">
                       {isEn ? pkg.timeEn : pkg.timeId}
                     </td>

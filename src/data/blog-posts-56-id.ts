@@ -8,7 +8,7 @@ export const BLOG_POSTS_56_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'seo-lokal-dan-geo',
     title: 'Strategi SEO, GEO, dan AEO agar Bisnis Tidak Bergantung Iklan',
-    seoTitle: 'Strategi SEO, GEO, dan AEO Bisnis Lokal | CHESTAADOTCOM',
+    seoTitle: 'Strategi SEO, GEO, dan AEO Bisnis Lokal | chestaadotcom',
     primaryKeyword: 'strategi seo geo dan aeo untuk bisnis lokal',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
@@ -17,7 +17,7 @@ export const BLOG_POSTS_56_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Iklan berbayar dan website SEO/GEO/AEO bukan dua hal yang saling menggantikan; saat calon pembeli melihat iklanmu di media sosial, mereka sering mengecek namamu di Google atau bertanya ke AI terlebih dahulu. Jika websitemu tidak muncul atau isinya kosong, biaya iklanmu terbuang percuma.',
       'SEO, GEO, dan AEO sebenarnya punya satu syarat dasar yang sama: halaman website cepat di HP dengan teks HTML jujur yang menjawab pertanyaan spesifik pelanggan (layanan, area operasional, dan harga mulai dari), bukan trik menyembunyikan kata kunci.',
-      'Kamu tidak perlu tim konten besar untuk memulai; satu website ringan mulai Rp1.200.000 yang memuat halaman layanan terstruktur, penanda data Schema.org, dan FAQ faktual sudah menjadi fondasi kuat untuk mendukung iklan sekaligus menangkap pencari organik.',
+      'Kamu tidak perlu tim konten besar untuk memulai; satu website ringan sesuai skala bisnis yang memuat halaman layanan terstruktur, penanda data Schema.org, dan FAQ faktual sudah menjadi fondasi kuat untuk mendukung iklan sekaligus menangkap pencari organik.',
     ],
     sources: [
       {
@@ -76,7 +76,7 @@ export const BLOG_POSTS_56_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Begitu saldo iklan dimatikan sehari saja, notifikasi WhatsApp bisnis langsung sunyi senyap karena tidak ada satu pun pintu masuk organik yang bekerja mendatangkan calon pelanggan. Mengandalkan iklan berbayar sendirian makin berat seiring naiknya biaya per klik setiap bulan, sehingga menerapkan **strategi seo geo dan aeo untuk bisnis lokal** menjadi langkah krusial agar website bisnismu terbaca oleh pencarian Google sekaligus dikutip oleh asisten AI. Membangun halaman yang rapi secara teknis melalui [layanan pembuatan website bisnis](/layanan/pembuatan-website) membantu pemilik usaha di [Tangerang Selatan](/area/tangerang-selatan), BSD, Bintaro, Alam Sutera, Pamulang, dan Jurang Mangu memiliki mesin penarik prospek organik yang sekaligus memperkuat kampanye iklan mereka.',
+        text: 'Begitu saldo iklan dimatikan sehari saja, notifikasi WhatsApp bisnis langsung sunyi senyap karena tidak ada satu pun pintu masuk organik yang bekerja mendatangkan calon pelanggan. Mengandalkan iklan berbayar sendirian makin berat seiring naiknya biaya per klik setiap bulan, sehingga menerapkan **strategi seo geo dan aeo untuk bisnis lokal** menjadi langkah krusial agar website bisnismu terbaca oleh pencarian Google sekaligus dikutip oleh asisten AI. Membangun halaman yang rapi secara teknis melalui [layanan pembuatan website bisnis](/id/jasa/pembuatan-website) membantu pemilik usaha di [Tangerang Selatan](/id/area/tangerang-selatan), BSD, Bintaro, Alam Sutera, Pamulang, dan Jurang Mangu memiliki mesin penarik prospek organik yang sekaligus memperkuat kampanye iklan mereka.',
       },
       {
         type: 'ul',
@@ -84,7 +84,7 @@ export const BLOG_POSTS_56_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Iklan berbayar dan website SEO/GEO/AEO bukan dua hal yang saling menggantikan; saat calon pembeli melihat iklanmu di media sosial, mereka sering mengecek namamu di Google atau bertanya ke AI terlebih dahulu. Jika websitemu tidak muncul atau isinya kosong, biaya iklanmu terbuang percuma.',
           'SEO, GEO, dan AEO sebenarnya punya satu syarat dasar yang sama: halaman website cepat di HP dengan teks HTML jujur yang menjawab pertanyaan spesifik pelanggan (layanan, area operasional, dan harga mulai dari), bukan trik menyembunyikan kata kunci.',
-          'Kamu tidak perlu tim konten besar untuk memulai; satu website ringan mulai Rp1.200.000 yang memuat halaman layanan terstruktur, penanda data Schema.org, dan FAQ faktual sudah menjadi fondasi kuat untuk mendukung iklan sekaligus menangkap pencari organik.',
+          'Kamu tidak perlu tim konten besar untuk memulai; satu website ringan sesuai skala bisnis yang memuat halaman layanan terstruktur, penanda data Schema.org, dan FAQ faktual sudah menjadi fondasi kuat untuk mendukung iklan sekaligus menangkap pencari organik.',
         ],
       },
       {
@@ -106,7 +106,7 @@ export const BLOG_POSTS_56_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Lebih penting lagi, perilaku calon pelanggan saat ini sudah berubah: ketika melihat video iklan klinik gigi atau jasa renovasi di Instagram, mereka jarang langsung membeli. Mereka akan membuka tab baru di Google atau bertanya ke ChatGPT untuk mengecek reputasi dan kisaran harga layananmu; jika hasil pencarian namamu kosong atau halaman webmu lambat sebagaimana kami bahas di artikel [penyebab iklan Meta dan Google Ads boncos](/blog/penyebab-iklan-meta-dan-google-ads-boncos), calon pembeli dari iklan tersebut langsung batal menghubungi adminmu.',
+        text: 'Lebih penting lagi, perilaku calon pelanggan saat ini sudah berubah: ketika melihat video iklan klinik gigi atau jasa renovasi di Instagram, mereka jarang langsung membeli. Mereka akan membuka tab baru di Google atau bertanya ke ChatGPT untuk mengecek reputasi dan kisaran harga layananmu; jika hasil pencarian namamu kosong atau halaman webmu lambat sebagaimana kami bahas di artikel [penyebab iklan Meta dan Google Ads kurang efisien](/id/blog/penyebab-iklan-meta-dan-google-ads-boncos), calon pembeli dari iklan tersebut langsung batal menghubungi adminmu.',
       },
       {
         type: 'h2',
@@ -221,7 +221,7 @@ export const BLOG_POSTS_56_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Fondasi ketiga adalah menyambungkan website tersebut secara timbal balik dengan titik peta bisnismu sebagaimana kami uraikan pada panduan [menghubungkan Google Maps dengan website bisnis](/blog/menghubungkan-google-maps-dengan-website-bisnis). Ketika data di Google Business Profile cocok seratus persen dengan teks dan Schema.org di websitemu, ditambah fondasi keempat berupa seksi FAQ yang menjawab pertanyaan harga dan alur kerja secara lugas, tingkat kepercayaan mesin pencari maupun AI terhadap bisnismu akan melonjak.',
+        text: 'Fondasi ketiga adalah menyambungkan website tersebut secara timbal balik dengan titik peta bisnismu sebagaimana kami uraikan pada panduan [menghubungkan Google Maps dengan website bisnis](/id/blog/menghubungkan-google-maps-dengan-website-bisnis). Ketika data di Google Business Profile cocok seratus persen dengan teks dan Schema.org di websitemu, ditambah fondasi keempat berupa seksi FAQ yang menjawab pertanyaan harga dan alur kerja secara lugas, tingkat kepercayaan mesin pencari maupun AI terhadap bisnismu akan melonjak.',
       },
       {
         type: 'h2',
@@ -261,7 +261,7 @@ export const BLOG_POSTS_56_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario:** Bayangkan sebuah klinik gigi keluarga dan ortodonti di area BSD dan Alam Sutera, Tangerang Selatan yang setiap bulan rutin memasang iklan media sosial. Pemilik klinik menyadari bahwa banyak calon pasien yang melihat iklan tidak langsung menekan tombol pesan, melainkan mencari ulasan dan rincian biaya konsultasi (misalnya Rp250.000 sebagai angka ilustrasi) lewat Google dan asisten AI terlebih dahulu. Setelah klinik tersebut membenahi halaman websitenya dengan struktur teks yang menjawab pertanyaan seputar prosedur, jadwal dokter akhir pekan, cakupan area BSD hingga Bintaro, serta data terstruktur LocalBusiness dan FAQ, halaman tersebut tidak hanya meyakinkan orang yang datang dari iklan, tetapi juga mulai mendatangkan chat WhatsApp organik dari orang yang mencari langsung di Google dan asisten AI.',
+        text: '**Contoh skenario:** Bayangkan sebuah klinik gigi keluarga dan ortodonti di area BSD dan Alam Sutera, Tangerang Selatan yang setiap bulan rutin memasang iklan media sosial. Pemilik klinik menyadari bahwa banyak calon pasien yang melihat iklan tidak langsung menekan tombol pesan, melainkan mencari ulasan dan rincian biaya konsultasi (misalnya nilai terukur sebagai angka ilustrasi) lewat Google dan asisten AI terlebih dahulu. Setelah klinik tersebut membenahi halaman websitenya dengan struktur teks yang menjawab pertanyaan seputar prosedur, jadwal dokter akhir pekan, cakupan area BSD hingga Bintaro, serta data terstruktur LocalBusiness dan FAQ, halaman tersebut tidak hanya meyakinkan orang yang datang dari iklan, tetapi juga mulai mendatangkan chat WhatsApp organik dari orang yang mencari langsung di Google dan asisten AI.',
       },
       {
         type: 'paragraph',
@@ -269,7 +269,7 @@ export const BLOG_POSTS_56_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Pentingnya struktur informasi yang tertib dan tidak ambigu ini juga selalu kami buktikan bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM saat mengerjakan proyek-proyek nyata di lapangan (nama klien dirahasiakan sesuai kesepakatan): seperti sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, serta sistem untuk sebuah gudang logistik. Baik ketika merancang database operasional gudang maupun menata halaman web untuk mesin pencari dan AI, data yang terstruktur rapi selalu menghasilkan keputusan yang lebih cepat dan akurat.',
+        text: 'Pentingnya struktur informasi yang tertib dan tidak ambigu ini juga selalu kami buktikan bersama Chesta Azka dan Zeeshan di chestaadotcom saat mengerjakan proyek-proyek nyata di lapangan (nama klien dirahasiakan sesuai kesepakatan): seperti sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, serta sistem untuk sebuah gudang logistik. Baik ketika merancang database operasional gudang maupun menata halaman web untuk mesin pencari dan AI, data yang terstruktur rapi selalu menghasilkan keputusan yang lebih cepat dan akurat.',
       },
       {
         type: 'h2',
@@ -303,15 +303,15 @@ export const BLOG_POSTS_56_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, pembangunan halaman website bisnis yang siap mendukung SEO, GEO, AEO, sekaligus menjadi halaman tujuan iklan yang cepat dimulai dari Rp1.200.000, sementara layanan AI agent, otomasi workflow, dan software custom memiliki harga mulai dari di halaman Harga dengan biaya final yang dikunci setelah audit gratis 30 menit.',
+        text: 'Di chestaadotcom, pembangunan halaman website bisnis yang siap mendukung SEO, GEO, AEO, sekaligus menjadi halaman tujuan iklan yang cepat disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sementara layanan AI agent, otomasi workflow, dan software custom memiliki harga mulai dari di halaman Harga dengan biaya final yang dikunci setelah audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, kamu berdiskusi langsung bersama dua co-founder yang setara tanpa perantara tim sales: Chesta Azka yang memimpin arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success. Kami berbasis di BSD, Tangerang Selatan, dan melayani bisnis di seluruh Tangerang Selatan serta Jabodetabek lewat WhatsApp, video call, maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Di chestaadotcom, kamu berdiskusi langsung bersama dua co-founder yang setara tanpa perantara tim sales: Chesta Azka yang memimpin arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success. Kami berbasis di BSD, Tangerang Selatan, dan melayani bisnis di seluruh Tangerang Selatan serta Jabodetabek lewat WhatsApp, video call, maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
-        text: 'Dalam sesi audit gratis 30 menit, kami akan memeriksa bagaimana halaman websitemu saat ini terbaca oleh Google dan asisten AI, sekaligus mengecek kecepatannya saat dibuka dari klik iklan di ponsel. Jika bisnismu baru membutuhkan satu halaman website cepat mulai Rp1.200.000 yang sudah tertata struktur heading, FAQ, dan tombol WhatsApp-nya, kami kerjakan dengan rapi; apabila kamu membutuhkan halaman layanan multi-area, AI agent WhatsApp, otomasi workflow, atau software custom, harga finalnya ditetapkan secara transparan sesuai ruang lingkup hasil audit.',
+        text: 'Dalam sesi audit gratis 30 menit, kami akan memeriksa bagaimana halaman websitemu saat ini terbaca oleh Google dan asisten AI, sekaligus mengecek kecepatannya saat dibuka dari klik iklan di ponsel. Jika bisnismu baru membutuhkan satu halaman website cepat sesuai skala bisnis yang sudah tertata struktur heading, FAQ, dan tombol WhatsApp-nya, kami kerjakan dengan rapi; apabila kamu membutuhkan halaman layanan multi-area, AI agent WhatsApp, otomasi workflow, atau software custom, harga finalnya ditetapkan secara transparan sesuai ruang lingkup hasil audit.',
       },
       {
         type: 'paragraph',
@@ -320,7 +320,7 @@ export const BLOG_POSTS_56_ID_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Melepaskan bisnis dari ketergantungan mutlak pada saldo iklan bulanan bukan berarti kamu harus memusuhi iklan berbayar, melainkan membangun rumah digital yang bekerja dua puluh empat jam menangkap pencari organik sekaligus menguatkan kepercayaan orang yang melihat iklanmu. Menerapkan **strategi seo geo dan aeo untuk bisnis lokal** lewat halaman HTML yang cepat di ponsel, paragraf jawaban langsung yang jujur soal harga mulai dari, serta data terstruktur Schema.org akan membuat websitemu mudah ditemukan di Google dan dirujuk oleh asisten AI.',
-      'Jika kamu mengelola klinik, studio interior, kos-kosan, katering, atau usaha jasa profesional di BSD, Bintaro, Alam Sutera, Pamulang, Jurang Mangu, Tangerang Selatan, dan Jabodetabek, jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM untuk merapikan fondasi website dan alur WhatsApp bisnismu.',
+      'Jika kamu mengelola klinik, studio interior, kos-kosan, katering, atau usaha jasa profesional di BSD, Bintaro, Alam Sutera, Pamulang, Jurang Mangu, Tangerang Selatan, dan Jabodetabek, jadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di chestaadotcom untuk merapikan fondasi website dan alur WhatsApp bisnismu.',
     ],
     faq: [
       {
@@ -334,9 +334,9 @@ export const BLOG_POSTS_56_ID_RAW: RawBlogPostInput[] = [
           'Syarat paling dasarnya adalah memiliki halaman website resmi dengan teks HTML yang jelas menyebutkan jenis layanan, area operasional nyata, kisaran harga mulai dari, daftar FAQ faktual, serta data terstruktur Schema.org LocalBusiness yang konsisten dengan profil Google Maps bisnismu.',
       },
       {
-        question: 'Apakah website sederhana mulai Rp1.200.000 sudah bisa memakai struktur SEO, GEO, dan AEO?',
+        question: 'Apakah website sederhana sesuai skala bisnis sudah bisa memakai struktur SEO, GEO, dan AEO?',
         answer:
-          'Sudah bisa. Bahkan satu halaman website ringan mulai Rp1.200.000 di CHESTAADOTCOM sudah disusun dengan struktur heading yang rapi, waktu muat cepat di perangkat seluler, paragraf informasi layanan yang lugas, serta tombol WhatsApp terarah atas nama domain bisnismu sendiri.',
+          'Sudah bisa. Bahkan satu halaman website ringan sesuai skala bisnis di chestaadotcom sudah disusun dengan struktur heading yang rapi, waktu muat cepat di perangkat seluler, paragraf informasi layanan yang lugas, serta tombol WhatsApp terarah atas nama domain bisnismu sendiri.',
       },
       {
         question: 'Mengapa website saya yang tampilannya bagus di laptop tetap tidak muncul di pencarian Google?',
@@ -346,16 +346,16 @@ export const BLOG_POSTS_56_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Bagaimana cara mengetahui bagian mana dari website saya yang perlu diperbaiki lebih dulu?',
         answer:
-          'Kamu dapat menjadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di CHESTAADOTCOM lewat WhatsApp, video call, atau tatap muka di area Tangerang Selatan sesuai kesepakatan untuk membedah keterbacaan halaman web dan alur konversi WhatsApp bisnismu.',
+          'Kamu dapat menjadwalkan sesi audit gratis 30 menit bersama Chesta Azka dan Zeeshan di chestaadotcom lewat WhatsApp, video call, atau tatap muka di area Tangerang Selatan sesuai kesepakatan untuk membedah keterbacaan halaman web dan alur konversi WhatsApp bisnismu.',
       },
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Layanan Pembuatan Website Bisnis Cepat & Siap SEO, GEO, AEO',
       description:
-        'Bangun website bisnis mulai Rp1.200.000 dengan struktur HTML cepat, data terstruktur Schema.org, dan alur konversi WhatsApp yang menopang iklan sekaligus pencarian organik.',
+        'Bangun website bisnis sesuai skala bisnis dengan struktur HTML cepat, data terstruktur Schema.org, dan alur konversi WhatsApp yang menopang iklan sekaligus pencarian organik.',
       label: 'Pelajari Layanan Pembuatan Website Bisnis',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
     },
     relatedSlugs: [
       'penyebab-iklan-meta-dan-google-ads-boncos',

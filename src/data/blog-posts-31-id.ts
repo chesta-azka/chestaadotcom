@@ -41,7 +41,7 @@ export const BLOG_POSTS_31_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Laporan dashboard iklan kamu menunjukkan ratusan klik masuk minggu ini, tetapi ponsel admin di [Alam Sutera](/area/alam-sutera), BSD, atau Bintaro hanya dipenuhi chat singkat "Berapa harganya kak?" yang langsung senyap begitu dijawab. Mengarahkan trafik berbayar langsung ke tombol chat tanpa halaman perantara memaksa stafmu bekerja sebagai brosur hidup bagi orang yang belum tentu cocok dengan layananmu. Lewat layanan [pembuatan website dan landing page](/layanan/pembuatan-website), satu halaman cepat yang memuat rincian layanan dan kisaran biaya awal akan menyaring prospek sebelum mereka menekan tombol WhatsApp.',
+        text: 'Laporan dashboard iklan kamu menunjukkan ratusan klik masuk minggu ini, tetapi ponsel admin di [Alam Sutera](/id/area/alam-sutera), BSD, atau Bintaro hanya dipenuhi chat singkat "Berapa harganya kak?" yang langsung senyap begitu dijawab. Mengarahkan trafik berbayar langsung ke tombol chat tanpa halaman perantara memaksa stafmu bekerja sebagai brosur hidup bagi orang yang belum tentu cocok dengan layananmu. Lewat layanan [pembuatan website dan landing page](/id/jasa/pembuatan-website), satu halaman cepat yang memuat rincian layanan dan kisaran biaya awal akan menyaring prospek sebelum mereka menekan tombol WhatsApp.',
       },
       {
         type: 'ul',
@@ -49,7 +49,7 @@ export const BLOG_POSTS_31_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Mengarahkan iklan langsung ke tombol WhatsApp memaksa admin kamu menjadi brosur hidup yang menjelaskan hal dasar berulang-ulang kepada orang yang belum tentu cocok dengan kisaran harga layananmu.',
           'Penyebab utama orang menutup halaman landing page sebelum sempat membaca penawaran adalah waktu muat yang lambat di jaringan seluler akibat efek animasi berat dan ukuran gambar yang tidak dioptimalkan.',
-          'Untuk menguji efektivitas iklan, kamu tidak perlu langsung membangun website besar; satu halaman landing page fokus mulai dari Rp1.200.000 dengan domain milik sendiri sudah cukup untuk menyaring prospek yang serius.',
+          'Untuk menguji efektivitas iklan, kamu tidak perlu langsung membangun website besar; satu halaman landing page fokus sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) dengan domain milik sendiri sudah cukup untuk menyaring prospek yang serius.',
         ],
       },
       {
@@ -203,7 +203,7 @@ export const BLOG_POSTS_31_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Solusi paling adil untuk layanan kustom seperti klinik tindakan medis, desain interior, bengkel spesialis, maupun pengembangan perangkat lunak adalah menulis angka "mulai dari" beserta penjelasan faktor apa yang memengaruhi harga akhir. Di chestaadotcom sendiri, kami menulis secara terbuka bahwa pembuatan website dan landing page dimulai dari Rp1.200.000, lalu menjelaskan komponen penyesuaiannya seperti yang kami bahas pada artikel [rincian biaya pembuatan website bisnis dan cara mengatur ruang lingkupnya](/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
+        text: 'Solusi paling adil untuk layanan kustom seperti klinik tindakan medis, desain interior, bengkel spesialis, maupun pengembangan perangkat lunak adalah menulis angka "mulai dari" beserta penjelasan faktor apa yang memengaruhi harga akhir. Di chestaadotcom sendiri, kami menulis secara terbuka bahwa pembuatan website dan landing page disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), lalu menjelaskan komponen penyesuaiannya seperti yang kami bahas pada artikel [rincian biaya pembuatan website bisnis dan cara mengatur ruang lingkupnya](/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
       },
       {
         type: 'h2',
@@ -255,7 +255,7 @@ export const BLOG_POSTS_31_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Apabila keenam langkah di atas sudah rapi sehingga prospek yang masuk ke WhatsApp sudah berkualitas, namun tim adminmu masih kewalahan karena pesan banyak masuk di atas pukul delapan malam, kamu dapat melengkapi halaman tersebut dengan mengikuti panduan kami tentang [cara balas chat WhatsApp pelanggan otomatis tanpa terasa kaku](/blog/cara-balas-chat-whatsapp-pelanggan-otomatis).',
+        text: 'Apabila keenam langkah di atas sudah rapi sehingga prospek yang masuk ke WhatsApp sudah berkualitas, namun tim adminmu masih kewalahan karena pesan banyak masuk di atas pukul delapan malam, kamu dapat melengkapi halaman tersebut dengan mengikuti panduan kami tentang [cara balas chat WhatsApp pelanggan otomatis tanpa terasa kaku](/id/blog/cara-balas-chat-whatsapp-pelanggan-otomatis).',
       },
       {
         type: 'h2',
@@ -264,15 +264,15 @@ export const BLOG_POSTS_31_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Memulai pembuatan landing page dari ruang lingkup kecil sesuai anggaran dilakukan dengan memfokuskan halaman pada satu layanan utama yang paling siap dijual, menyingkirkan fitur tambahan yang belum mendesak, dan membangun satu halaman cepat mulai dari Rp1.200.000 di atas domain resmi yang terdaftar atas nama bisnismu sendiri.',
+        text: 'Memulai pembuatan landing page dari ruang lingkup kecil sesuai anggaran dilakukan dengan memfokuskan halaman pada satu layanan utama yang paling siap dijual, menyingkirkan fitur tambahan yang belum mendesak, dan membangun satu halaman cepat sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) di atas domain resmi yang terdaftar atas nama bisnismu sendiri.',
       },
       {
         type: 'paragraph',
-        text: 'Untuk menguji efektivitas iklan bulan ini, kamu sama sekali tidak perlu menunggu sampai punya anggaran puluhan juta rupiah guna membangun situs korporat besar. Satu halaman landing page yang fokus, cepat dibuka di jaringan seluler, dan memuat struktur penyaring prospek yang jujur jauh lebih menghasilkan dibanding sepuluh halaman profil perusahaan yang isinya mengambang.',
+        text: 'Untuk menguji efektivitas iklan bulan ini, kamu sama sekali tidak perlu menunggu sampai punya anggaran anggaran skala besar guna membangun situs korporat besar. Satu halaman landing page yang fokus, cepat dibuka di jaringan seluler, dan memuat struktur penyaring prospek yang jujur jauh lebih menghasilkan dibanding sepuluh halaman profil perusahaan yang isinya mengambang.',
       },
       {
         type: 'paragraph',
-        text: 'Di chestaadotcom, layanan pembuatan website dan landing page dimulai dari Rp1.200.000, sedangkan layanan lain seperti AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" yang tertera di halaman Harga kami. Setiap pengerjaan selalu diawali dengan sesi audit gratis 30 menit bersama Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) dan Zeeshan (yang menangani operasional dan client success) untuk mengecek halaman lama atau alur iklanmu—baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Di chestaadotcom, layanan pembuatan website dan landing page disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan lain seperti AI agent, software custom, dan otomasi workflow memiliki harga "mulai dari" yang tertera di halaman Harga kami. Setiap pengerjaan selalu diawali dengan sesi audit gratis 30 menit bersama Chesta Azka (yang menangani arsitektur, produk, dan teknologi serta menulis kode sejak 2021) dan Zeeshan (yang menangani operasional dan client success) untuk mengecek halaman lama atau alur iklanmu—baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
@@ -298,7 +298,7 @@ export const BLOG_POSTS_31_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya pembuatan landing page untuk iklan bisnis di chestaadotcom?',
         answer:
-          'Pembuatan website dan landing page di chestaadotcom dimulai dari Rp1.200.000, sedangkan angka finalnya ditentukan secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup konten dan fitur yang dibutuhkan bisnismu. Pembayaran dilakukan dengan skema DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum handover (serah terima).',
+          'Pembuatan website dan landing page di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan angka finalnya ditentukan secara transparan setelah sesi audit gratis 30 menit sesuai ruang lingkup konten dan fitur yang dibutuhkan bisnismu. Pembayaran dilakukan dengan skema DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum handover (serah terima).',
       },
       {
         question: 'Apakah domain dan hosting landing page yang dibuat akan menjadi milik saya sepenuhnya?',
@@ -324,10 +324,10 @@ export const BLOG_POSTS_31_ID_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Jasa Pembuatan Website & Landing Page Cepat di Tangerang Selatan',
-      href: '/layanan/pembuatan-website',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website',
       description:
-        'Bangun landing page kampanye iklan dan website bisnis mulai dari Rp1.200.000 yang ringan di jaringan seluler, menyaring prospek berkualitas ke WhatsApp, dan 100% atas nama domainmu sendiri.',
+        'Bangun landing page kampanye iklan dan website bisnis sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) yang ringan di jaringan seluler, menyaring prospek berkualitas ke WhatsApp, dan 100% atas nama domainmu sendiri.',
     },
     relatedSlugs: [
       'biaya-pembuatan-website-bisnis-tangerang-selatan',

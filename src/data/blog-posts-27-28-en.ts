@@ -41,7 +41,7 @@ export const BLOG_POSTS_27_28_EN_RAW: RawBlogPostInput[] = [
     founderNote: {
       author: 'zeeshan',
       title: 'Operations Note · Ads Only Buy the Click, the Landing Page Wins the Customer',
-      text: 'When you pay Rp5,000 per click on Google Ads or Instagram, you only buy three seconds of a visitor attention. If your destination page greets them with ten unrelated navigation links, that ad spend evaporates without a trace.',
+      text: 'When you pay every paid click on Google Ads or Instagram, you only buy three seconds of a visitor attention. If your destination page greets them with ten unrelated navigation links, that ad spend evaporates without a trace.',
     },
     content: [
       {
@@ -55,7 +55,7 @@ export const BLOG_POSTS_27_28_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'A prospective patient in Serpong sees an Instagram ad from a dental clinic offering a scaling and polishing package for Rp250,000. Interested, she taps "Learn More." Unfortunately, the link drops her onto the clinic general homepage filled with company history, a directory of 20 specialist doctors, and community event news. Unable to find the scaling promo quickly, she closes her phone browser.',
+        text: 'A prospective patient in Serpong sees an Instagram ad from a dental clinic offering a scaling and polishing package for nilai terukur Interested, she taps "Learn More." Unfortunately, the link drops her onto the clinic general homepage filled with company history, a directory of 20 specialist doctors, and community event news. Unable to find the scaling promo quickly, she closes her phone browser.',
       },
       {
         type: 'paragraph',
@@ -207,7 +207,7 @@ export const BLOG_POSTS_27_28_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'In the prior month campaign, the clinic sent all Google and Instagram ad clicks to its general homepage covering every medical department. Out of 500 ad clicks costing Rp2,500,000, only 11 visitors messaged on WhatsApp, resulting in a cost per lead of Rp227,000.',
+        text: 'In the prior month campaign, the clinic sent all Google and Instagram ad clicks to its general homepage covering every medical department. Out of 500 ad clicks only 11 visitors messaged on WhatsApp (2.2% conversion rate), driving acquisition cost sharply upward.',
       },
       {
         type: 'paragraph',
@@ -226,7 +226,7 @@ export const BLOG_POSTS_27_28_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'With this focused page structure, visitors immediately understood the treatment scope and price within a single scroll. You can explore our high-speed page engineering on our [website development service](/en/services/web-development) page, review our [clinic WhatsApp concierge case study](/en/case-studies/wa-concierge-klinik), and check our coverage in [BSD City](/en/area/bsd).',
+        text: 'With this focused page structure, visitors immediately understood the treatment scope and price within a single scroll. You can explore our high-speed page engineering on our [website development service](/en/services/website-development) page, review our [clinic WhatsApp concierge case study](/en/case-studies/wa-concierge-klinik), and check our coverage in [BSD City](/en/areas/bsd-city).',
       },
       {
         type: 'h2',
@@ -276,10 +276,10 @@ export const BLOG_POSTS_27_28_EN_RAW: RawBlogPostInput[] = [
     ],
     serviceLink: {
       slug: 'pembuatan-website',
-      title: 'Build Fast, High-Converting Ad Landing Pages with CHESTAADOTCOM',
+      title: 'Build Fast, High-Converting Ad Landing Pages with chestaadotcom',
       description:
         'We design and engineer dedicated Meta Ads and Google Ads landing pages with green Core Web Vitals, clear copywriting, and WhatsApp tracking.',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
       label: 'Consult on Ad Landing Pages',
     },
     faq: [
@@ -528,7 +528,7 @@ export const BLOG_POSTS_27_28_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Following these changes, mobile LCP dropped to 1.6 seconds, INP improved to 85 milliseconds, and CLS reached a rock-solid 0.00. Shoppers could browse wood finishes and tap the WhatsApp inquiry button without delay. Explore our performance-first engineering on our [website development service](/en/services/web-development) page, review our coverage in [South Tangerang](/en/area/tangerang-selatan), and read our [chestaa.com v2 architecture case study](/en/case-studies/chestaa-v2-architecture).',
+        text: 'Following these changes, mobile LCP dropped to 1.6 seconds, INP improved to 85 milliseconds, and CLS reached a rock-solid 0.00. Shoppers could browse wood finishes and tap the WhatsApp inquiry button without delay. Explore our performance-first engineering on our [website development service](/en/services/website-development) page, review our coverage in [South Tangerang](/en/areas/tangerang-selatan), and read our [chestaa.com v2 architecture case study](/en/case-studies/chestaa-v2).',
       },
       {
         type: 'h2',
@@ -585,7 +585,7 @@ export const BLOG_POSTS_27_28_EN_RAW: RawBlogPostInput[] = [
       title: 'Get a Fast Business Website with Green Core Web Vitals',
       description:
         'Every website we build is engineered from the ground up to pass LCP, INP, and CLS standards on both mobile and desktop.',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
       label: 'Consult on Website Performance',
     },
     faq: [

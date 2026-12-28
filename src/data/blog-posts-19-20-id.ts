@@ -13,7 +13,7 @@ export const BLOG_POSTS_19_20_ID_RAW: RawBlogPostInput[] = [
     title:
       'AI untuk Kos-kosan dan Properti Sewa: Dari Pertanyaan Kamar Kosong sampai Pengingat Bayar',
     seoTitle:
-      'AI Agent untuk Kos-kosan & Properti Sewa | CHESTAADOTCOM',
+      'AI Agent untuk Kos-kosan & Properti Sewa | chestaadotcom',
     excerpt:
       'Panduan praktis menggunakan AI agent dan otomasi sederhana untuk operasional rumah kos dan properti sewa: menjawab ketersediaan kamar, menjadwalkan survei, hingga pengingat sewa bulanan.',
     metaDescription:
@@ -551,7 +551,7 @@ export const BLOG_POSTS_19_20_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Prinsip membagi ruang lingkup berdasarkan prioritas bisnis ini sama persis dengan cara kami merinci [biaya pembuatan website bisnis di Tangerang Selatan](/id/blog/harga-website-tangerang-selatan-komponen-biaya). Di CHESTAADOTCOM, setiap proyek dimulai dari sesi audit gratis 30 menit untuk membedah alur kerja dan menyepakati batasan modul yang benar-benar berdampak. Pembayaran pun diatur transparan dengan DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima, di mana akun server serta domain resmi didaftarkan atas nama klien sendiri.',
+        text: 'Prinsip membagi ruang lingkup berdasarkan prioritas bisnis ini sama persis dengan cara kami merinci [biaya pembuatan website bisnis di Tangerang Selatan](/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan). Di CHESTAADOTCOM, setiap proyek dimulai dari sesi audit gratis 30 menit untuk membedah alur kerja dan menyepakati batasan modul yang benar-benar berdampak. Pembayaran pun diatur transparan dengan DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima, di mana akun server serta domain resmi didaftarkan atas nama klien sendiri.',
       },
       {
         type: 'table',

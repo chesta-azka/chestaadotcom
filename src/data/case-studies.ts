@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SINGLE SOURCE OF TRUTH: CASE STUDIES (data/case-studies) — CHESTAADOTCOM
+ * SINGLE SOURCE OF TRUTH: CASE STUDIES (data/case-studies) — chestaadotcom
  * ============================================================================
  * Sample Case Study Content Rules:
  * - Every case study in this dataset is a SAMPLE case study ("Studi kasus contoh" / "Sample case study").
@@ -265,7 +265,7 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
             type: 'text',
             paragraphs: [
               'Di banyak klinik perawatan kulit, gigi, maupun fisioterapi skala kecil di Tangerang Selatan dan Jakarta Selatan, WhatsApp bukan sekadar saluran tanya jawab tambahan—WhatsApp adalah meja resepsionis utama. Calon pasien jarang mengisi formulir panjang di website untuk memesan jadwal. Mereka lebih suka mengirim pesan singkat seperti menanyakan kisaran harga perawatan dasar, menanyakan apakah hari Sabtu sore masih ada jadwal kosong, atau meminta pindah jam karena terjebak macet di jalan.',
-              'Kami membangun WA Concierge sebagai contoh proyek CHESTAADOTCOM untuk menguji secara langsung bagaimana sebuah agen percakapan bekerja ketika dihubungkan ke kalender terapis dan tabel CRM. Alih-alih membuat demo presentasi yang hanya menjawab satu kalimat rapi, kami ingin menguji skenario percakapan sehari-hari yang penuh singkatan, perubahan niat di tengah obrolan, serta batas tegas antara tugas yang boleh diselesaikan otomatis dan tugas yang wajib diserahkan ke admin manusia.',
+              'Kami membangun WA Concierge sebagai contoh proyek chestaadotcom untuk menguji secara langsung bagaimana sebuah agen percakapan bekerja ketika dihubungkan ke kalender terapis dan tabel CRM. Alih-alih membuat demo presentasi yang hanya menjawab satu kalimat rapi, kami ingin menguji skenario percakapan sehari-hari yang penuh singkatan, perubahan niat di tengah obrolan, serta batas tegas antara tugas yang boleh diselesaikan otomatis dan tugas yang wajib diserahkan ke admin manusia.',
             ],
           },
         ],
@@ -519,14 +519,14 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
     ],
     pullQuote: {
       text: 'Tugas agen bukan menggantikan penilaian staf klinik, melainkan membereskan tanya-jawab jadwal yang berulang supaya staf manusia bisa fokus melayani pasien yang butuh perhatian khusus.',
-      attribution: 'Chesta Azka — Catatan Studi Kasus Contoh CHESTAADOTCOM',
+      attribution: 'Chesta Azka — Catatan Studi Kasus Contoh chestaadotcom',
     },
     projectSlug: 'wa-concierge-klinik',
     relatedServiceSlugs: ['ai-agent'],
     relatedPostSlugs: ['otomasi-whatsapp-ai-klinik-fnb-alur-kerja'],
     draft: false,
     seo: {
-      title: 'Studi Kasus WA Concierge Agen Klinik | CHESTAADOTCOM',
+      title: 'Studi Kasus WA Concierge Agen Klinik | chestaadotcom',
       description:
         'Studi kasus contoh WA Concierge: merancang agen booking WhatsApp untuk klinik dengan cek kalender terapis, pengingat H-1, dan serah ke staf.',
     },
@@ -595,7 +595,7 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
           {
             type: 'text',
             paragraphs: [
-              'Ketika CHESTAADOTCOM berkembang dari mengerjakan halaman web sederhana menjadi partner teknis untuk pembuatan website, AI agent bisnis, pengembangan software custom, dan otomasi workflow di BSD, Tangerang Selatan, situs lama kami tidak lagi mencerminkan cara kami bekerja. Situs adalah benda pertama yang diuji oleh calon klien ketika kami berbicara soal kecepatan muat halaman, kerapian struktur informasi, dan kejelasan penjelasan teknis.',
+              'Ketika chestaadotcom berkembang dari mengerjakan halaman web sederhana menjadi partner teknis untuk pembuatan website, AI agent bisnis, pengembangan software custom, dan otomasi workflow di BSD, Tangerang Selatan, situs lama kami tidak lagi mencerminkan cara kami bekerja. Situs adalah benda pertama yang diuji oleh calon klien ketika kami berbicara soal kecepatan muat halaman, kerapian struktur informasi, dan kejelasan penjelasan teknis.',
               'Kami memutuskan membangun ulang chestaa.com dari nol sebagai contoh proyek rekayasa yang menerapkan seluruh standar yang kami tawarkan ke klien: halaman harus bisa dibaca tuntas tanpa menunggu bundel JavaScript berat, tersedia secara utuh dalam bahasa Indonesia (`/id`) dan bahasa Inggris (`/en`), serta transparan membedakan mana contoh proyek, proyek nyata, dan target desain.',
             ],
           },
@@ -850,14 +850,14 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
     ],
     pullQuote: {
       text: 'Situs agensi teknologi seharusnya menjadi contoh langsung dari kerapian arsitektur, kecepatan muat di HP, dan kejujuran informasi yang dijanjikan kepada klien.',
-      attribution: 'Chesta Azka — Catatan Studi Kasus Contoh CHESTAADOTCOM',
+      attribution: 'Chesta Azka — Catatan Studi Kasus Contoh chestaadotcom',
     },
     projectSlug: 'chestaa-v2',
     relatedServiceSlugs: ['pembuatan-website'],
     relatedPostSlugs: ['berapa-biaya-bikin-website-bisnis-panduan-harga'],
     draft: false,
     seo: {
-      title: 'Studi Kasus Membangun Ulang chestaa.com | CHESTAADOTCOM',
+      title: 'Studi Kasus Membangun Ulang chestaa.com | chestaadotcom',
       description:
         'Studi kasus contoh membangun ulang chestaa.com sebagai situs statis dua bahasa (/id dan /en) dengan target LCP < 1,8 detik serta CLS < 0,02.',
     },
@@ -927,7 +927,7 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
             type: 'text',
             paragraphs: [
               'Tim pemasaran properti dan kantor agen pemasaran di koridor pengembangan seperti BSD City, Serpong, dan sekitarnya sangat bergantung pada kampanye iklan digital serta halaman landing proyek untuk menjaring minat calon pembeli. Ketika seseorang mengisi formulir untuk meminta brosur harga atau jadwal kunjungan rumah contoh (show unit), minat mereka sedang berada di titik paling tinggi pada lima hingga lima belas menit pertama setelah menekan tombol kirim.',
-              'Kami merancang contoh proyek Alur Lead Properti di CHESTAADOTCOM untuk memodelkan bagaimana sebuah tim pemasaran properti dapat menghapus jeda waktu antara masuknya formulir iklan dan sapaan pertama dari agen penjualan di lapangan—tanpa mengharuskan admin pemasaran menyalin baris data satu per satu dari berkas spreadsheet ke ruang obrolan grup WhatsApp.',
+              'Kami merancang contoh proyek Alur Lead Properti di chestaadotcom untuk memodelkan bagaimana sebuah tim pemasaran properti dapat menghapus jeda waktu antara masuknya formulir iklan dan sapaan pertama dari agen penjualan di lapangan—tanpa mengharuskan admin pemasaran menyalin baris data satu per satu dari berkas spreadsheet ke ruang obrolan grup WhatsApp.',
             ],
           },
         ],
@@ -1102,7 +1102,7 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
           {
             type: 'text',
             paragraphs: [
-              'Seluruh angka di bawah ini merupakan target desain dari contoh proyek Alur Lead Properti di CHESTAADOTCOM, dirancang sebagai tolok ukur kecepatan penyaluran data dan ketertiban tindak lanjut, bukan klaim hasil kampanye klien.',
+              'Seluruh angka di bawah ini merupakan target desain dari contoh proyek Alur Lead Properti di chestaadotcom, dirancang sebagai tolok ukur kecepatan penyaluran data dan ketertiban tindak lanjut, bukan klaim hasil kampanye klien.',
             ],
           },
           {
@@ -1181,14 +1181,14 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
     ],
     pullQuote: {
       text: 'Otomasi lead yang berguna tidak memaksa agen belajar aplikasi rumit; tugasnya memastikan begitu calon pembeli mengirim formulir, agen yang tepat langsung tahu dan diingatkan sampai tuntas.',
-      attribution: 'Zeeshan — Catatan Studi Kasus Contoh CHESTAADOTCOM',
+      attribution: 'Zeeshan — Catatan Studi Kasus Contoh chestaadotcom',
     },
     projectSlug: 'lead-properti',
     relatedServiceSlugs: ['otomasi-workflow'],
     relatedPostSlugs: ['otomasi-whatsapp-ai-klinik-fnb-alur-kerja'],
     draft: false,
     seo: {
-      title: 'Studi Kasus Alur Lead Properti Otomatis | CHESTAADOTCOM',
+      title: 'Studi Kasus Alur Lead Properti Otomatis | chestaadotcom',
       description:
         'Studi kasus contoh alur lead properti: otomasi dari formulir iklan ke CRM, pembagian ke agen < 1 menit, dan pengingat follow-up H+1 serta H+3.',
     },
@@ -1259,7 +1259,7 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
             paragraphs: [
               'Di industri makanan dan minuman (F&B) multi-cabang, mengelola tiga gerai kafe di Serpong, Bintaro, dan BSD sering kali menghadirkan tantangan operasional yang jauh lebih melelahkan daripada saat mengelola satu gerai tunggal. Setiap malam tepat pukul sepuluh, barista dan kepala shift di masing-masing gerai harus menghitung tumpukan struk kasir, menimbang sisa fisik biji kopi, sirup, dan susu, lalu mengetik angka ke lembar spreadsheet lokal di komputer kasir.',
               'Pemilik kafe biasanya baru bisa membaca total omzet harian dan sisa bahan baku keesokan siangnya setelah ketiga lembar rekap dikirimkan lewat grup obrolan WhatsApp dan digabungkan secara manual. Jeda waktu setengah hari ini membuat pemilik bisnis tidak memiliki visibilitas real-time terhadap performa gerai mereka sendiri.',
-              'Kami membangun contoh proyek Dashboard Operasional Kafe di CHESTAADOTCOM untuk memodelkan solusi software custom yang realistis bagi pemilik bisnis F&B. Tujuannya adalah menyatukan angka penjualan harian dan pergerakan stok dari beberapa gerai ke satu layar terpusat, tanpa harus memaksa tim mengganti aplikasi kasir (POS) yang sudah mereka pakai sehari-hari.',
+              'Kami membangun contoh proyek Dashboard Operasional Kafe di chestaadotcom untuk memodelkan solusi software custom yang realistis bagi pemilik bisnis F&B. Tujuannya adalah menyatukan angka penjualan harian dan pergerakan stok dari beberapa gerai ke satu layar terpusat, tanpa harus memaksa tim mengganti aplikasi kasir (POS) yang sudah mereka pakai sehari-hari.',
             ],
           },
         ],
@@ -1447,7 +1447,7 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
           {
             type: 'text',
             paragraphs: [
-              'Sebagai contoh proyek rekayasa CHESTAADOTCOM, seluruh indikator di bawah ini adalah sasaran desain sistem yang kami tetapkan dalam uji simulasi operasional, bukan klaim hasil pengukuran dari klien nyata.',
+              'Sebagai contoh proyek rekayasa chestaadotcom, seluruh indikator di bawah ini adalah sasaran desain sistem yang kami tetapkan dalam uji simulasi operasional, bukan klaim hasil pengukuran dari klien nyata.',
             ],
           },
           {
@@ -1527,14 +1527,14 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
     ],
     pullQuote: {
       text: 'Kami tidak membuang mesin kasir yang sudah akrab dengan barista; kami hanya membangun jembatan agar data penjualan dan sisa stok masuk ke satu layar yang rapi.',
-      attribution: 'Chesta Azka — Catatan Studi Kasus Contoh CHESTAADOTCOM',
+      attribution: 'Chesta Azka — Catatan Studi Kasus Contoh chestaadotcom',
     },
     projectSlug: 'dashboard-kafe',
     relatedServiceSlugs: ['software-custom'],
     relatedPostSlugs: ['otomasi-whatsapp-ai-klinik-fnb-alur-kerja'],
     draft: false,
     seo: {
-      title: 'Studi Kasus Dashboard Operasional Kafe | CHESTAADOTCOM',
+      title: 'Studi Kasus Dashboard Operasional Kafe | chestaadotcom',
       description:
         'Studi kasus contoh Dashboard Operasional Kafe: menyatukan penjualan harian, stok bahan baku, dan laporan antar cabang kafe tanpa ganti kasir.',
     },
@@ -1605,7 +1605,7 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
             paragraphs: [
               'Di firma konsultan akuntansi, kantor konsultan pajak, dan praktik notaris di Tangerang Selatan dan Jakarta, dokumen administratif datang dalam gelombang besar setiap awal bulan. Staf operasional menerima puluhan berkas PDF dari klien dan vendor yang mencakup invoice tagihan, bukti potong pajak penghasilan (PPh 21 dan PPh 23), pindaian struk pembayaran operasional, serta lembar kontrak kerja.',
               'Tantangan terbesarnya adalah keberagaman tata letak dokumen. Tidak ada satu pun standar format yang seragam: sebagian vendor melampirkan invoice digital dengan tabel yang rapi, sebagian mengirimkan pindaian kertas yang miring atau sedikit buram, dan sebagian lainnya melampirkan foto bukti pembayaran yang diambil menggunakan kamera ponsel dengan pencahayaan seadanya.',
-              'Kami merancang contoh proyek Pemroses Dokumen AI di CHESTAADOTCOM untuk mengeksplorasi bagaimana model bahasa dan visi komputer modern dapat mempercepat penyalinan data tanpa mengorbankan ketepatan angka finansial. Kami berpegang pada satu prinsip tegas: efisiensi tidak boleh mengorbankan akurasi data hukum dan pembukuan.',
+              'Kami merancang contoh proyek Pemroses Dokumen AI di chestaadotcom untuk mengeksplorasi bagaimana model bahasa dan visi komputer modern dapat mempercepat penyalinan data tanpa mengorbankan ketepatan angka finansial. Kami berpegang pada satu prinsip tegas: efisiensi tidak boleh mengorbankan akurasi data hukum dan pembukuan.',
             ],
           },
         ],
@@ -1793,7 +1793,7 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
           {
             type: 'text',
             paragraphs: [
-              'Seluruh indikator kinerja di bawah ini merupakan sasaran desain rekayasa yang kami gunakan dalam pengujian simulasi perancangan CHESTAADOTCOM, bukan klaim hasil pengukuran dari klien aktif.',
+              'Seluruh indikator kinerja di bawah ini merupakan sasaran desain rekayasa yang kami gunakan dalam pengujian simulasi perancangan chestaadotcom, bukan klaim hasil pengukuran dari klien aktif.',
             ],
           },
           {
@@ -1873,14 +1873,14 @@ export const CASE_STUDIES_DATA: CaseStudyItem[] = [
     ],
     pullQuote: {
       text: 'Otomasi dokumen finansial bukan soal membiarkan AI bekerja tanpa diawasi, melainkan memangkas waktu salin manual hingga 80% sambil memastikan manusia tetap menjadi pemegang keputusan akhir.',
-      attribution: 'Chesta Azka — Catatan Studi Kasus Contoh CHESTAADOTCOM',
+      attribution: 'Chesta Azka — Catatan Studi Kasus Contoh chestaadotcom',
     },
     projectSlug: 'pemroses-dokumen',
     relatedServiceSlugs: ['ai-agent', 'software-custom'],
     relatedPostSlugs: ['keamanan-ai-agent-prompt-injection-data-pelanggan'],
     draft: false,
     seo: {
-      title: 'Studi Kasus Sistem Pemroses Dokumen AI | CHESTAADOTCOM',
+      title: 'Studi Kasus Sistem Pemroses Dokumen AI | chestaadotcom',
       description:
         'Studi kasus contoh Pemroses Dokumen AI: ekstraksi data dokumen ke tabel web dengan peninjauan manusia, layar terbagi, dan catatan log audit.',
     },

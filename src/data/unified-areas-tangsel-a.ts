@@ -23,9 +23,9 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and workflow automation for South Tangerang B2B firms. Tailored scope, free 30-minute audit.',
     quickSummaryId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk pelaku usaha di ketujuh kecamatan Kota Tangerang Selatan. Halaman web dihitung sesuai skala bisnis tergantung kompleksitas, sedangkan layanan sistem dan otomasi dihitung setelah audit gratis 30 menit.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan dan melayani pembuatan website, AI agent WhatsApp, software custom, serta otomasi workflow untuk pelaku usaha di ketujuh kecamatan Kota Tangerang Selatan. Halaman web dihitung sesuai skala bisnis tergantung kompleksitas, sedangkan layanan sistem dan otomasi dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners across all seven districts of South Tangerang City. Solutions fit your business scale depending on complexity, while software and automation are quoted after a free 30-minute audit.',
+      'chestaadotcom is based in BSD, South Tangerang and provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners across all seven districts of South Tangerang City. Solutions fit your business scale depending on complexity, while software and automation are quoted after a free 30-minute audit.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di Tangerang Selatan ingin punya halaman web yang jelas dan cepat dibuka di HP, merapikan balasan chat pelanggan, atau menyatukan pencatatan operasional harian.',
@@ -123,11 +123,11 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     howWeWorkHeadingId: 'Cara kami bekerja dengan klien di Tangerang Selatan',
     howWeWorkHeadingEn: 'How we work with clients in South Tangerang',
     howWeWorkParagraphsId: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan. Koordinasi harian seperti diskusi alur kerja, pengiriman materi, dan peninjauan prototipe kami jalankan secara online lewat WhatsApp dan video call agar praktis bagi jadwalmu.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan. Koordinasi harian seperti diskusi alur kerja, pengiriman materi, dan peninjauan prototipe kami jalankan secara online lewat WhatsApp dan video call agar praktis bagi jadwalmu.',
       'Untuk klien di wilayah Tangerang Selatan, pertemuan tatap muka juga dapat dijadwalkan sesuai kesepakatan bersama apabila kamu ingin membedah alur operasional secara langsung. Seluruh proyek dikerjakan langsung oleh co-founder kami, Chesta Azka dan Zeeshan, melalui empat langkah kerja berikut.',
     ],
     howWeWorkParagraphsEn: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang. Day-to-day coordination—including workflow mapping, content handoff, and prototype reviews—runs online via WhatsApp and video call so it fits smoothly into your schedule.',
+      'chestaadotcom is based in BSD, South Tangerang. Day-to-day coordination—including workflow mapping, content handoff, and prototype reviews—runs online via WhatsApp and video call so it fits smoothly into your schedule.',
       'For clients in the South Tangerang area, in-person meetings can also be scheduled by agreement whenever you prefer to walk through your operational flow together. Every project is handled directly by our co-founders, Chesta Azka and Zeeshan, through four structured steps.',
     ],
     processStepsId: [
@@ -188,7 +188,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       'Four core services you can choose based on your business priorities in South Tangerang, complete with area-specific pages for website development and AI agents:',
     faqsId: [
       {
-        question: 'Apakah tim CHESTAADOTCOM bisa diajak bertemu tatap muka di Tangerang Selatan?',
+        question: 'Apakah tim chestaadotcom bisa diajak bertemu tatap muka di Tangerang Selatan?',
         answer:
           'Bisa. Kami berbasis di BSD, Tangerang Selatan. Pekerjaan harian berjalan online lewat WhatsApp dan video call, dan pertemuan tatap muka di area Tangerang Selatan dapat dijadwalkan sesuai kesepakatan.',
       },
@@ -205,7 +205,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     ],
     faqsEn: [
       {
-        question: 'Can we schedule an in-person meeting with CHESTAADOTCOM in South Tangerang?',
+        question: 'Can we schedule an in-person meeting with chestaadotcom in South Tangerang?',
         answer:
           'Yes. We are based in BSD, South Tangerang. Day-to-day work runs online via WhatsApp and video call, and in-person meetings in the South Tangerang area can be scheduled by agreement.',
       },
@@ -505,9 +505,9 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     metaDescriptionEn:
       'Fast business websites, WhatsApp AI agents, mobile ops reporting, and workflow automation in Pamulang, South Tangerang. Tailored scope, free 30m audit.',
     quickSummaryId:
-      'CHESTAADOTCOM membantu bisnis jasa lapangan, F&B multi-gerai, dan pengelola hunian sewa di Kecamatan Pamulang, Tangerang Selatan membangun website cepat, modul laporan operasional mobile, AI agent WhatsApp, dan otomasi pengingat tagihan. Seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit.',
+      'chestaadotcom membantu bisnis jasa lapangan, F&B multi-gerai, dan pengelola hunian sewa di Kecamatan Pamulang, Tangerang Selatan membangun website cepat, modul laporan operasional mobile, AI agent WhatsApp, dan otomasi pengingat tagihan. Seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis dengan estimasi ruang lingkup setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM equips field service operators, multi-outlet F&B brands, and rental property managers in Pamulang District, South Tangerang with fast websites, mobile operational reporting modules, WhatsApp AI agents, and automated reminders. Every solution is Tailored to Business Scale and scoped after a free 30-minute audit.',
+      'chestaadotcom equips field service operators, multi-outlet F&B brands, and rental property managers in Pamulang District, South Tangerang with fast websites, mobile operational reporting modules, WhatsApp AI agents, and automated reminders. Every solution is Tailored to Business Scale and scoped after a free 30-minute audit.',
     cekCepatId: {
       cocokKalau:
         'Bisnis jasa lapangan, F&B multi-gerai, atau pengelolaan hunian sewa Anda di Pamulang membutuhkan laporan operasional langsung dari ponsel serta pengingat jadwal dan tagihan WhatsApp yang berjalan otomatis.',
@@ -760,9 +760,9 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     metaDescriptionEn:
       'Websites, boarding school administration systems, WhatsApp AI agents, and automation in Jurang Mangu, Pondok Aren. Tailored to scale with free 30m audit.',
     quickSummaryId:
-      'CHESTAADOTCOM mendampingi lembaga pendidikan, pesantren, dan UMKM jasa bertumbuh di Kelurahan Jurang Mangu, Pondok Aren membangun sistem administrasi terpusat, website profil cepat, AI agent WhatsApp, serta otomasi dokumen. Didukung pengalaman nyata membangun sistem administrasi pesantren (Proyek nyata · klien dirahasiakan), seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis.',
+      'chestaadotcom mendampingi lembaga pendidikan, pesantren, dan UMKM jasa bertumbuh di Kelurahan Jurang Mangu, Pondok Aren membangun sistem administrasi terpusat, website profil cepat, AI agent WhatsApp, serta otomasi dokumen. Didukung pengalaman nyata membangun sistem administrasi pesantren (Proyek nyata · klien dirahasiakan), seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis.',
     quickSummaryEn:
-      'CHESTAADOTCOM supports educational institutions, boarding schools (pesantren), and growing service SMEs in Jurang Mangu, Pondok Aren with administration systems, fast institutional websites, WhatsApp AI agents, and document automation. Backed by real boarding school system experience (Real project · client kept confidential), every solution is Tailored to Business Scale.',
+      'chestaadotcom supports educational institutions, boarding schools (pesantren), and growing service SMEs in Jurang Mangu, Pondok Aren with administration systems, fast institutional websites, WhatsApp AI agents, and document automation. Backed by real boarding school system experience (Real project · client kept confidential), every solution is Tailored to Business Scale.',
     cekCepatId: {
       cocokKalau:
         'Lembaga pendidikan, yayasan pesantren, atau UMKM jasa bertumbuh Anda di Jurang Mangu ingin merapikan administrasi siswa/santri, pendaftaran baru, dan arsip SPP tanpa bergantung pada rekap kertas.',
@@ -860,11 +860,11 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     howWeWorkHeadingId: 'Cara kami bekerja dengan klien di Jurang Mangu',
     howWeWorkHeadingEn: 'How we work with clients in Jurang Mangu',
     howWeWorkParagraphsId: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan berjarak dekat dengan wilayah Jurang Mangu, Pondok Aren. Diskusi rutin, pemetaan alur tata usaha, dan uji coba modul dilakukan secara online melalui WhatsApp dan video call agar tidak mengganggu jam layanan lembaga Anda.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan dan berjarak dekat dengan wilayah Jurang Mangu, Pondok Aren. Diskusi rutin, pemetaan alur tata usaha, dan uji coba modul dilakukan secara online melalui WhatsApp dan video call agar tidak mengganggu jam layanan lembaga Anda.',
       'Apabila pengurus yayasan atau pimpinan UMKM jasa memerlukan diskusi tatap muka di Tangerang Selatan untuk membedah alur administrasi, jadwal dapat disepakati bersama. Seluruh pengerjaan ditangani langsung oleh Chesta Azka dan Zeeshan dalam empat langkah jelas.',
     ],
     howWeWorkParagraphsEn: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang, close to Jurang Mangu and Pondok Aren. Regular scoping discussions, workflow reviews, and module tests run online via WhatsApp and video call without disrupting daily institutional operations.',
+      'chestaadotcom is based in BSD, South Tangerang, close to Jurang Mangu and Pondok Aren. Regular scoping discussions, workflow reviews, and module tests run online via WhatsApp and video call without disrupting daily institutional operations.',
       'Whenever foundation directors or service SME owners prefer an in-person scoping session in South Tangerang to map administrative procedures, meetings can be scheduled by agreement. Chesta Azka and Zeeshan lead every stage directly.',
     ],
     processStepsId: [
@@ -925,7 +925,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       'Four core services built for schools, boarding schools, and growing service SMEs in Jurang Mangu, including dedicated Jurang Mangu website development and AI agent pages:',
     faqsId: [
       {
-        question: 'Apakah CHESTAADOTCOM berpengalaman membangun sistem administrasi pesantren dan lembaga pendidikan di Jurang Mangu?',
+        question: 'Apakah chestaadotcom berpengalaman membangun sistem administrasi pesantren dan lembaga pendidikan di Jurang Mangu?',
         answer:
           'Ya. Kami memiliki rekam jejak nyata membangun sistem administrasi pesantren (Proyek nyata · klien dirahasiakan) yang merapikan data santri, keuangan SPP, serta laporan harian pengurus. Panduan sistem internal dan website pesantren serta sekolah kami menjelaskan arsitektur bertahap agar staf tata usaha di Jurang Mangu mudah mengadopsinya tanpa kerumitan teknis.',
         linkLabel: 'Baca panduan sistem & website pesantren/sekolah',
@@ -948,7 +948,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     ],
     faqsEn: [
       {
-        question: 'Does CHESTAADOTCOM have real experience building boarding school and school administration systems in Jurang Mangu?',
+        question: 'Does chestaadotcom have real experience building boarding school and school administration systems in Jurang Mangu?',
         answer:
           'Yes. We bring proven delivery experience building a boarding school administration system (Real project · client kept confidential) that organizes student records, tuition tracking, and daily administrative reporting. Our school and boarding school systems guide details how Jurang Mangu foundations adopt modular web software smoothly without burdening non-technical staff.',
         linkLabel: 'Read our school & boarding school systems guide',
@@ -1015,9 +1015,9 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     metaDescriptionEn:
       'Warehouse and cold-chain tracking software, fast websites, and AI agents in Serpong District, South Tangerang. Tailored to business scale, free 30m audit.',
     quickSummaryId:
-      'CHESTAADOTCOM membangun software pencatatan stok, pemantauan suhu penyimpanan, pelacakan barang rusak, website B2B cepat, dan otomasi operasional untuk pergudangan, distribusi rantai dingin, serta produksi skala menengah di Kecamatan Serpong. Berpengalaman pada proyek nyata pencatatan suhu dan stok (Proyek nyata · klien dirahasiakan), seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis.',
+      'chestaadotcom membangun software pencatatan stok, pemantauan suhu penyimpanan, pelacakan barang rusak, website B2B cepat, dan otomasi operasional untuk pergudangan, distribusi rantai dingin, serta produksi skala menengah di Kecamatan Serpong. Berpengalaman pada proyek nyata pencatatan suhu dan stok (Proyek nyata · klien dirahasiakan), seluruh layanan merupakan Solusi Terukur Sesuai Skala Bisnis.',
     quickSummaryEn:
-      'CHESTAADOTCOM builds inventory software, cold-storage temperature monitoring, defect tracking apps, fast B2B websites, and workflow automation for warehousing, cold-chain distribution, and mid-scale production in Serpong District. Proven through real stock and temperature tracking delivery (Real project · client kept confidential), every solution is Tailored to Business Scale.',
+      'chestaadotcom builds inventory software, cold-storage temperature monitoring, defect tracking apps, fast B2B websites, and workflow automation for warehousing, cold-chain distribution, and mid-scale production in Serpong District. Proven through real stock and temperature tracking delivery (Real project · client kept confidential), every solution is Tailored to Business Scale.',
     cekCepatId: {
       cocokKalau:
         'Gudang, distribusi rantai dingin, dapur produksi, atau pabrik skala menengah Anda di Serpong sering mengalami selisih stok, pencatatan suhu manual di kertas, dan laporan barang rusak yang terlambat.',
@@ -1115,11 +1115,11 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     howWeWorkHeadingId: 'Cara kami bekerja dengan klien di Serpong',
     howWeWorkHeadingEn: 'How we work with clients in Serpong',
     howWeWorkParagraphsId: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan—berada langsung di wilayah Serpong. Koordinasi pemetaan SOP gudang, tinjauan prototipe, dan pengujian aplikasi operasional berjalan efektif via WhatsApp dan video call.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan—berada langsung di wilayah Serpong. Koordinasi pemetaan SOP gudang, tinjauan prototipe, dan pengujian aplikasi operasional berjalan efektif via WhatsApp dan video call.',
       'Untuk peninjauan alur kerja operasional secara langsung di area Serpong dan Tangerang Selatan, pertemuan tatap muka dapat dijadwalkan sesuai kesepakatan bersama. Seluruh pengerjaan dipimpin langsung oleh Chesta Azka dan Zeeshan dalam empat tahapan terstruktur.',
     ],
     howWeWorkParagraphsEn: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang—right inside the Serpong corridor. Warehouse SOP mapping, prototype walkthroughs, and operational app tests run efficiently over WhatsApp and video call.',
+      'chestaadotcom is based in BSD, South Tangerang—right inside the Serpong corridor. Warehouse SOP mapping, prototype walkthroughs, and operational app tests run efficiently over WhatsApp and video call.',
       'For on-site operational workflow reviews in Serpong and South Tangerang, in-person sessions can be scheduled by agreement. Chesta Azka and Zeeshan lead every delivery stage across four clear milestones.',
     ],
     processStepsId: [
@@ -1180,7 +1180,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       'Four core services engineered to strengthen warehousing, cold-chain distribution, and mid-scale production control in Serpong District:',
     faqsId: [
       {
-        question: 'Apakah CHESTAADOTCOM berpengalaman membangun sistem pelacakan suhu, stok, dan barang rusak untuk gudang di Serpong?',
+        question: 'Apakah chestaadotcom berpengalaman membangun sistem pelacakan suhu, stok, dan barang rusak untuk gudang di Serpong?',
         answer:
           'Ya. Kami memiliki rekam jejak pengiriman nyata untuk sistem web mobile-first pencatatan suhu cold-storage, pembukuan stok, dan pelacakan barang gagal (Proyek nyata · klien dirahasiakan). Anda dapat meninjau arsitektur teknis serta empat masalah operasional yang kami selesaikan pada halaman proyek nyata NDA kami untuk membantu tim gudang rantai dingin di Serpong beralih dari kertas ke ponsel secara mulus.',
         linkLabel: 'Lihat detail proyek nyata (NDA) suhu, stok & barang gagal',
@@ -1203,7 +1203,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     ],
     faqsEn: [
       {
-        question: 'Does CHESTAADOTCOM have proven experience building temperature, stock, and defect tracking software in Serpong?',
+        question: 'Does chestaadotcom have proven experience building temperature, stock, and defect tracking software in Serpong?',
         answer:
           'Yes. We have delivered a real mobile-first web application covering cold-storage temperature monitoring, batch stock bookkeeping, and defective-goods tracking (Real project · client kept confidential). You can inspect the NDA-safe architecture and four solved bottlenecks on our real project detail page to see how Serpong cold-chain and warehouse teams replace paper clipboards with smartphone logging.',
         linkLabel: 'View the confidential real project (NDA) overview',
@@ -1270,9 +1270,9 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Ciputat District, South Tangerang. Websites for your business.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kecamatan Ciputat, Tangerang Selatan. Dirancang bagi klinik, kafe dan restoran, kos-kosan, bimbel, toko online, maupun kontraktor. Solusi sesuai skala bisnis, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
+      'chestaadotcom melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk pelaku usaha di Kecamatan Ciputat, Tangerang Selatan. Dirancang bagi klinik, kafe dan restoran, kos-kosan, bimbel, toko online, maupun kontraktor. Solusi sesuai skala bisnis, sedangkan layanan sistem lainnya dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Ciputat District, South Tangerang. Built for clinics, cafes and restaurants, boarding houses, tutoring centers, online shops, and contractors. Solutions fit your business scale, with systems quoted after a free audit.',
+      'chestaadotcom provides website development, WhatsApp AI agents, custom software, and workflow automation for business owners in Ciputat District, South Tangerang. Built for clinics, cafes and restaurants, boarding houses, tutoring centers, online shops, and contractors. Solutions fit your business scale, with systems quoted after a free audit.',
     cekCepatId: {
       cocokKalau:
         'Usahamu di Kecamatan Ciputat ingin mempermudah pelanggan mengecek layanan lewat HP, menanggapi chat WhatsApp dengan cepat, atau merapikan pembukuan pesanan harian.',
@@ -1370,11 +1370,11 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     howWeWorkHeadingId: 'Cara kami bekerja dengan klien di Ciputat',
     howWeWorkHeadingEn: 'How we work with clients in Ciputat',
     howWeWorkParagraphsId: [
-      'Berbasis di BSD, Tangerang Selatan, CHESTAADOTCOM mendampingi pelaku usaha di Kecamatan Ciputat secara online melalui WhatsApp dan video call untuk seluruh tahapan diskusi hingga rilis.',
+      'Berbasis di BSD, Tangerang Selatan, chestaadotcom mendampingi pelaku usaha di Kecamatan Ciputat secara online melalui WhatsApp dan video call untuk seluruh tahapan diskusi hingga rilis.',
       'Karena masih berada di dalam Kota Tangerang Selatan, pertemuan tatap muka juga dapat dijadwalkan sesuai kesepakatan apabila dibutuhkan. Empat langkah kerja kami memastikan setiap proyek berjalan terukur.',
     ],
     howWeWorkParagraphsEn: [
-      'Based in BSD, South Tangerang, CHESTAADOTCOM supports business owners in Ciputat District online via WhatsApp and video call across every stage from initial discussion to launch.',
+      'Based in BSD, South Tangerang, chestaadotcom supports business owners in Ciputat District online via WhatsApp and video call across every stage from initial discussion to launch.',
       'Because Ciputat is within South Tangerang City, in-person meetings can also be scheduled by agreement when needed. Our four-step process keeps every project predictable.',
     ],
     processStepsId: [
@@ -1497,9 +1497,9 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     metaDescriptionEn:
       'Website development, WhatsApp AI agents, custom software, and business automation in Pondok Aren, South Tangerang. Scoped to scale, free 30-min audit.',
     quickSummaryId:
-      'CHESTAADOTCOM melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di Kecamatan Pondok Aren, Tangerang Selatan. Cocok bagi klinik, kafe dan restoran, kontraktor, bimbel, properti, maupun jasa profesional. Solusi sesuai skala bisnis, sedangkan sistem dan otomasi dihitung setelah audit gratis 30 menit.',
+      'chestaadotcom melayani pembuatan website, AI agent WhatsApp, software custom, dan otomasi workflow untuk bisnis di Kecamatan Pondok Aren, Tangerang Selatan. Cocok bagi klinik, kafe dan restoran, kontraktor, bimbel, properti, maupun jasa profesional. Solusi sesuai skala bisnis, sedangkan sistem dan otomasi dihitung setelah audit gratis 30 menit.',
     quickSummaryEn:
-      'CHESTAADOTCOM provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Pondok Aren District, South Tangerang. Built for clinics, cafes and restaurants, contractors, tutoring centers, property agencies, and professional services. Solutions fit your business scale, with systems quoted after a free audit.',
+      'chestaadotcom provides website development, WhatsApp AI agents, custom software, and workflow automation for businesses in Pondok Aren District, South Tangerang. Built for clinics, cafes and restaurants, contractors, tutoring centers, property agencies, and professional services. Solutions fit your business scale, with systems quoted after a free audit.',
     cekCepatId: {
       cocokKalau:
         'Bisnismu di Kecamatan Pondok Aren ingin punya halaman web yang cepat dibuka di HP, menangani chat reservasi di luar jam kerja, atau merapikan pencatatan tim.',
@@ -1597,11 +1597,11 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     howWeWorkHeadingId: 'Cara kami bekerja dengan klien di Pondok Aren',
     howWeWorkHeadingEn: 'How we work with clients in Pondok Aren',
     howWeWorkParagraphsId: [
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan. Seluruh proses koordinasi harian bersama pelaku usaha di Kecamatan Pondok Aren dilakukan secara online lewat WhatsApp dan video call agar ringkas dan hemat waktu.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan. Seluruh proses koordinasi harian bersama pelaku usaha di Kecamatan Pondok Aren dilakukan secara online lewat WhatsApp dan video call agar ringkas dan hemat waktu.',
       'Pertemuan tatap muka di area Pondok Aren maupun Tangerang Selatan juga bisa dijadwalkan sesuai kesepakatan bersama. Kami menjalankan setiap proyek melalui empat langkah kerja berikut.',
     ],
     howWeWorkParagraphsEn: [
-      'CHESTAADOTCOM is based in BSD, South Tangerang. All daily coordination with business owners in Pondok Aren District takes place online via WhatsApp and video call to keep things fast and convenient.',
+      'chestaadotcom is based in BSD, South Tangerang. All daily coordination with business owners in Pondok Aren District takes place online via WhatsApp and video call to keep things fast and convenient.',
       'In-person meetings in Pondok Aren or across South Tangerang can also be scheduled by agreement. We run every project through four structured steps.',
     ],
     processStepsId: [
@@ -1662,7 +1662,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
       'Four services you can choose based on your business needs in Pondok Aren District:',
     faqsId: [
       {
-        question: 'Apakah tim CHESTAADOTCOM melayani kelurahan-kelurahan di dalam Kecamatan Pondok Aren?',
+        question: 'Apakah tim chestaadotcom melayani kelurahan-kelurahan di dalam Kecamatan Pondok Aren?',
         answer:
           'Ya, kami melayani seluruh wilayah Kecamatan Pondok Aren—termasuk Jurang Mangu dan kawasan sekitarnya—baik secara online lewat WhatsApp dan video call maupun tatap muka di area Tangerang Selatan sesuai kesepakatan.',
       },
@@ -1679,7 +1679,7 @@ export const UNIFIED_AREAS_TANGSEL_A: UnifiedAreaSeed[] = [
     ],
     faqsEn: [
       {
-        question: 'Does CHESTAADOTCOM serve subdistricts across Pondok Aren District?',
+        question: 'Does chestaadotcom serve subdistricts across Pondok Aren District?',
         answer:
           'Yes, we serve all of Pondok Aren District—including Jurang Mangu and surrounding neighborhoods—both online via WhatsApp and video call and in person in the South Tangerang area by agreement.',
       },

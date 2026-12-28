@@ -125,7 +125,7 @@ export default function BlogSection() {
             </button>
 
             <Link 
-              to="/blog" 
+              to="/id/blog" 
               className="group inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-slate-900 hover:bg-[#6b21a8] text-white text-xs font-mono font-medium tracking-wider uppercase transition-colors shrink-0 shadow-sm"
             >
                <span>Buka Semua ({stats.totalBlogPosts})</span>
@@ -211,14 +211,17 @@ export default function BlogSection() {
                 initial={{ opacity: 0, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.35, delay: i * 0.05 }}
-                onClick={() => window.location.href = `/blog?read=${art.slug}&origin=home`}
+                onClick={() => window.location.href = `/id/blog/${art.slug}`}
               >
                 <div className="w-full h-44 overflow-hidden rounded-2xl mb-6 border border-slate-100 relative bg-slate-100">
                   <img 
                     src={art.image || "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=600&auto=format&fit=crop"} 
                     alt={art.title} 
+                    width={800}
+                    height={450}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
+                    decoding="async"
                   />
                   {art.recommended && (
                     <div className="absolute top-3 right-3 bg-white/95 backdrop-blur-md px-2.5 py-1 rounded-full border border-amber-200 shadow-sm flex items-center gap-1 text-[10px] font-mono font-medium text-amber-800">
@@ -244,7 +247,7 @@ export default function BlogSection() {
                 </p>
                 
                 <Link 
-                  to={`/blog?read=${art.slug}&origin=home`} 
+                  to={`/id/blog/${art.slug}`} 
                   className="mt-auto pt-4 flex items-center justify-between text-xs font-mono font-medium tracking-wider text-[#6b21a8] border-t border-slate-100 group-hover:border-purple-100"
                 >
                   <span>Baca Insight</span>

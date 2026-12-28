@@ -33,12 +33,12 @@ export default function AreasHubPage() {
   const waLabel = getWhatsAppCtaLabel(locale);
 
   const pageTitle = isEn
-    ? 'Service Areas: Tangsel, Tangerang, Depok & Jakarta | CHESTAADOTCOM'
-    : 'Area Layanan: Tangsel, Tangerang, Depok & Jakarta | CHESTAADOTCOM';
+    ? 'Service Areas: Tangsel, Tangerang, Depok & Jakarta | chestaadotcom'
+    : 'Area Layanan: Tangsel, Tangerang, Depok & Jakarta | chestaadotcom';
 
   const pageDescription = isEn
-    ? 'CHESTAADOTCOM is based in BSD, South Tangerang and serves businesses across South Tangerang, Tangerang Regency, Tangerang City, Depok, and South Jakarta.'
-    : 'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan melayani bisnis di Tangerang Selatan, Kabupaten Tangerang, Kota Tangerang, Depok, dan Jakarta Selatan.';
+    ? 'chestaadotcom is based in BSD, South Tangerang and serves businesses across South Tangerang, Tangerang Regency, Tangerang City, Depok, and South Jakarta.'
+    : 'chestaadotcom berbasis di BSD, Tangerang Selatan dan melayani bisnis di Tangerang Selatan, Kabupaten Tangerang, Kota Tangerang, Depok, dan Jakarta Selatan.';
 
   // Build grouped indexable areas per region
   const groupedRegions = REGION_GROUPS.map((group) => {
@@ -86,8 +86,8 @@ export default function AreasHubPage() {
 
             <p className="text-[17px] text-[#5B5675] leading-[1.68]">
               {isEn
-                ? 'CHESTAADOTCOM is based in BSD, South Tangerang. We work with businesses across South Tangerang, Tangerang Regency, Tangerang City, Depok City, and South Jakarta—online via WhatsApp and video call, or in person in the South Tangerang area by agreement.'
-                : 'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan. Kami melayani bisnis di wilayah Tangerang Selatan, Kabupaten Tangerang, Kota Tangerang, Kota Depok, dan Jakarta Selatan—secara online melalui WhatsApp dan video call, atau tatap muka di area Tangerang Selatan sesuai kesepakatan.'}
+                ? 'chestaadotcom is based in BSD, South Tangerang. We work with businesses across South Tangerang, Tangerang Regency, Tangerang City, Depok City, and South Jakarta—online via WhatsApp and video call, or in person in the South Tangerang area by agreement.'
+                : 'chestaadotcom berbasis di BSD, Tangerang Selatan. Kami melayani bisnis di wilayah Tangerang Selatan, Kabupaten Tangerang, Kota Tangerang, Kota Depok, dan Jakarta Selatan—secara online melalui WhatsApp dan video call, atau tatap muka di area Tangerang Selatan sesuai kesepakatan.'}
             </p>
 
             <div className="pt-2 flex flex-wrap gap-3">
@@ -215,8 +215,8 @@ export default function AreasHubPage() {
         buttonLabel={waLabel}
         whatsappMessage={
           isEn
-            ? 'Hello CHESTAADOTCOM, I am located outside South Tangerang and would like a consultation.'
-            : 'Halo CHESTAADOTCOM, saya berada di luar Tangerang Selatan dan ingin konsultasi.'
+            ? 'Hello chestaadotcom, I am located outside South Tangerang and would like a consultation.'
+            : 'Halo chestaadotcom, saya berada di luar Tangerang Selatan dan ingin konsultasi.'
         }
       />
     </div>

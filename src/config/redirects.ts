@@ -31,6 +31,7 @@ export const LEGACY_SERVICE_REDIRECT_MAP: Record<string, string> = {
   'web-landing-page': 'pembuatan-website',
   'custom-web-development': 'pembuatan-website',
   'landing-page': 'pembuatan-website',
+  'landing-page-konversi': 'pembuatan-website',
   'website-mesin-konversi': 'pembuatan-website',
   'jasa-pembuatan-website-toko-online': 'pembuatan-website',
   'arsitektur-headless-ecommerce': 'pembuatan-website',
@@ -280,7 +281,44 @@ export function resolveRedirectTarget(rawPathname: string): string | null {
         id: 'panduan-lengkap-cara-kerja-agentic-ai-untuk-pemula',
         en: 'guide-how-agentic-ai-works-for-beginners',
       },
+      'implementasi-ai-automation-efisiensi-bisnis-bsd-city': {
+        id: 'sistem-ai-internal-untuk-operasional-bisnis',
+        en: 'internal-ai-system-for-business-operations',
+      },
+      'masa-depan-ai-bsd-city-cisauk': {
+        id: 'panduan-jasa-website-ai-agent-otomasi-tangerang-selatan',
+        en: 'web-development-ai-agent-automation-south-tangerang',
+      },
+      'pabrik-konten-otomatis-cara-kreator-muda-menggunakan-ai-untuk-berkarya-tanpa-batas': {
+        id: 'otomasi-workflow-untuk-admin-bisnis',
+        en: 'workflow-automation-for-business-admins',
+      },
+      'desain-arsitektur-microservices-vs-monolith-2026': {
+        id: 'software-custom-untuk-operasional-bisnis',
+        en: 'custom-software-for-business-operations',
+      },
     };
+
+    const crossSectionLegacyBlogMap: Record<string, { id: string; en: string }> = {
+      'perjalanan-chesta-azka-sofyan': {
+        id: '/id/tentang',
+        en: '/en/about',
+      },
+      'mengapa-bisnis-di-bsd-membutuhkan-automasi-ai': {
+        id: '/id/area/bsd-city',
+        en: '/en/areas/bsd-city',
+      },
+      'transformasi-digital-enterprise-chestaa-bsd': {
+        id: '/id/jasa/software-custom',
+        en: '/en/services/custom-software',
+      },
+    };
+
+    if (rawSlug in crossSectionLegacyBlogMap) {
+      return locale === 'en'
+        ? crossSectionLegacyBlogMap[rawSlug].en
+        : crossSectionLegacyBlogMap[rawSlug].id;
+    }
 
     if (rawSlug in legacyBlogSlugMap) {
       const mapped = legacyBlogSlugMap[rawSlug];
@@ -360,6 +398,7 @@ export function resolveRedirectTarget(rawPathname: string): string | null {
     'property-lead-flow': 'lead-properti',
     'lead-properti-crm': 'lead-properti',
     'chestaa-v2-architecture': 'chestaa-v2',
+    'chestaa-nexus': 'chestaa-v2',
     'sentralisasi-operasional-armada-logistik': 'pemroses-dokumen',
   };
 

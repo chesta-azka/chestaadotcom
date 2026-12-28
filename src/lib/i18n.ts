@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * BILINGUAL (/id | /en) LOCALIZATION & HREFLANG ROUTING LAYER — CHESTAADOTCOM
+ * BILINGUAL (/id | /en) LOCALIZATION & HREFLANG ROUTING LAYER — chestaadotcom
  * ============================================================================
  * Strict route map:
  * - /id <-> /en
@@ -13,7 +13,7 @@
  */
 
 import { getBlogAlternateSlugs } from '../data/blog-slugs';
-import { getRealProjectBySlug } from '../data/experience';
+import { getRealProjectSlugPair } from '../data/experience-slugs';
 import {
   SERVICE_ID_TO_EN_SLUG,
   resolveCanonicalServiceSlug,
@@ -57,7 +57,7 @@ function normalizeInternalBarePath(rawBare: string): string {
   }
   if (path.startsWith('/portfolio/')) {
     const rawProjectSlug = path.slice('/portfolio/'.length).trim();
-    const realProject = getRealProjectBySlug(rawProjectSlug);
+    const realProject = getRealProjectSlugPair(rawProjectSlug);
     if (realProject) {
       return `/portfolio/${realProject.slugId}`;
     }
@@ -245,7 +245,7 @@ function buildCanonicalLocalePath(barePath: string, locale: LocaleCode): string 
 
   if (normalized.startsWith('/portfolio/')) {
     const slug = normalized.slice('/portfolio/'.length).trim();
-    const realProject = getRealProjectBySlug(slug);
+    const realProject = getRealProjectSlugPair(slug);
     if (realProject) {
       return locale === 'en'
         ? `/en/portfolio/${realProject.slugEn}`
@@ -429,7 +429,7 @@ export function getHreflangAlternates(
 
 export const KEYED_TRANSLATIONS: Record<LocaleCode, Record<string, string>> = {
   id: {
-    'nav.brandAria': 'CHESTAADOTCOM Beranda',
+    'nav.brandAria': 'chestaadotcom Beranda',
     'nav.freeConsultation': 'Audit gratis 30 menit',
     'nav.freeConsultationWa': 'Mulai dari audit gratis 30 menit via WhatsApp',
     'nav.openMenu': 'Buka menu',
@@ -529,7 +529,7 @@ export const KEYED_TRANSLATIONS: Record<LocaleCode, Record<string, string>> = {
     'sim.e6.note': 'Di luar jam kerja, terjawab dalam hitungan detik.',
   },
   en: {
-    'nav.brandAria': 'CHESTAADOTCOM Home',
+    'nav.brandAria': 'chestaadotcom Home',
     'nav.freeConsultation': 'Free 30-min audit',
     'nav.freeConsultationWa': 'Start with a free 30-minute audit via WhatsApp',
     'nav.openMenu': 'Open menu',

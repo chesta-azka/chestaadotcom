@@ -260,8 +260,12 @@ export function HeroPurple({
                   <img
                     src={currentTab.image}
                     alt={currentTab.headline}
+                    width={1200}
+                    height={675}
+                    loading="eager"
+                    fetchPriority="high"
+                    decoding="async"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
-                    loading="lazy"
                   />
                   
                   {/* Subtle Dark Vignette Gradient */}

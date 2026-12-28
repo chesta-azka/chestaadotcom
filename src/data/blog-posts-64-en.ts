@@ -17,7 +17,7 @@ export const BLOG_POSTS_64_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Allowing customer service staff to handle buyers on their personal WhatsApp numbers means your repeat customer list and pricing negotiation history walk out the door whenever an employee resigns.',
       'Adding more admins without a single master SOP document and an external lead tracking board only multiplies conflicting price quotes and dropped chats during shift handovers.',
-      'Before adding another admin salary to your payroll, organize three foundational layers first: a front-end qualifying website (starting from Rp1,200,000), a single-SOP AI agent for baseline questions, and centralized lead-tracking automation.',
+      'Before adding another admin salary to your payroll, organize three foundational layers first: a front-end qualifying website (scoped transparently as Tailored to Business Scale), a single-SOP AI agent for baseline questions, and centralized lead-tracking automation.',
     ],
     sources: [
       {
@@ -75,7 +75,7 @@ export const BLOG_POSTS_64_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Allowing customer service staff to handle buyers on their personal WhatsApp numbers means your repeat customer list and pricing negotiation history walk out the door whenever an employee resigns.',
           'Adding more admins without a single master SOP document and an external lead tracking board only multiplies conflicting price quotes and dropped chats during shift handovers.',
-          'Before adding another admin salary to your payroll, organize three foundational layers first: a front-end qualifying website (starting from Rp1,200,000), a single-SOP AI agent for baseline questions, and centralized lead-tracking automation.',
+          'Before adding another admin salary to your payroll, organize three foundational layers first: a front-end qualifying website (scoped transparently as Tailored to Business Scale), a single-SOP AI agent for baseline questions, and centralized lead-tracking automation.',
         ],
       },
       {
@@ -279,7 +279,7 @@ export const BLOG_POSTS_64_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Scenario example:** Imagine an office event catering and corporate meal-box provider operating in Alam Sutera and BSD, South Tangerang, with three sales admins working across two shifts. Previously, all three admins served buyers using separate phone numbers, which once caused a corporate client to receive two conflicting price quotes for the exact same menu (for example, a Rp5,000 per-box discrepancy as an illustrative figure).',
+        text: '**Scenario example:** Imagine an office event catering and corporate meal-box provider operating in Alam Sutera and BSD, South Tangerang, with three sales admins working across two shifts. Previously, all three admins served buyers using separate phone numbers, which once caused a corporate client to receive two conflicting price quotes for the exact same menu (for example, a nilai terukur per-box discrepancy as an illustrative figure).',
       },
       {
         type: 'paragraph',
@@ -317,7 +317,7 @@ export const BLOG_POSTS_64_EN_RAW: RawBlogPostInput[] = [
           '**Compile one master FAQ and starting-price SOP document as the single source of truth for all admin shifts:** Write down standardized answers for your top ten customer questions, down-payment rules (such as a 50% DP), delivery fees, and warranty terms in one central document so admins never improvise conflicting quotes.',
           '**Establish a written shift-handover checklist so morning inquiries are never dropped by the afternoon shift:** Require outgoing shift admins to log a brief handover note listing any open threads waiting on warehouse stock checks or price confirmations.',
           '**Move qualified lead logging out of the chat window into a central tracking board:** Whenever a serious buyer asks for schedule availability or an itemized quote, record their name, WhatsApp number, requirement, and assigned admin on a shared central board.',
-          '**Place a fast service-information website (starting from Rp1,200,000) at the front of your funnel to filter basic questions:** Let a fast mobile web page explain your service catalog, coverage across South Tangerang and Greater Jakarta, and baseline FAQs so repetitive typing drops immediately.',
+          '**Place a fast service-information website (scoped transparently as Tailored to Business Scale) at the front of your funnel to filter basic questions:** Let a fast mobile web page explain your service catalog, coverage across South Tangerang and Greater Jakarta, and baseline FAQs so repetitive typing drops immediately.',
           '**Verify that ownership of your official phone number, domain, hosting, and customer database sits 100% under the owner’s account:** Audit your recovery emails and admin credentials so revoking a departing staff member’s access takes two minutes with zero data loss.',
         ],
       },
@@ -328,11 +328,11 @@ export const BLOG_POSTS_64_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Setting up a structured chat workflow and customer filtering system at chestaadotcom can be phased to match your budget: starting from a Rp1,200,000 qualifying business website, up to workflow automation, SOP-grounded AI agents, and custom lead-tracking software whose starting prices appear on our Pricing page and are finalized after a free 30-minute audit.',
+        text: 'Setting up a structured chat workflow and customer filtering system at chestaadotcom can be phased to match your budget: starting from a a tailored starter scope qualifying business website, up to workflow automation, SOP-grounded AI agents, and custom lead-tracking software whose starting prices appear on our Pricing page and are finalized after a free 30-minute audit.',
       },
       {
         type: 'paragraph',
-        text: 'We always advise business owners across South Tangerang and Greater Jakarta to fix admin bottlenecks starting from the highest-leverage point. If your admins are overwhelmed because social media visitors keep asking the exact same basic price and location questions, you can start with a front-end qualifying website from Rp1,200,000.',
+        text: 'We always advise business owners across South Tangerang and Greater Jakarta to fix admin bottlenecks starting from the highest-leverage point. If your admins are overwhelmed because social media visitors keep asking the exact same basic price and location questions, you can start with a front-end qualifying website from a tailored starter scope.',
       },
       {
         type: 'paragraph',
@@ -385,7 +385,7 @@ export const BLOG_POSTS_64_EN_RAW: RawBlogPostInput[] = [
         question:
           'How much does it cost to build a chat-recap automation and AI agent system at chestaadotcom?',
         answer:
-          'A front-end qualifying website starts from Rp1,200,000, while workflow automation, AI agents, and custom software have transparent starting prices listed on our Pricing page. The final figure is determined after a free 30-minute audit session based on your team’s scope, with a 50% down payment before work begins and 50% final payment before handover.',
+          'A front-end qualifying website is scoped transparently as Tailored to Business Scale, while workflow automation, AI agents, and custom software have transparent starting prices listed on our Pricing page. The final figure is determined after a free 30-minute audit session based on your team’s scope, with a 50% down payment before work begins and 50% final payment before handover.',
       },
       {
         question:

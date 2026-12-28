@@ -124,13 +124,13 @@ export default function WorkflowPage() {
       <SEOMetadata
         title={
           isEn
-            ? 'How We Work & Project Delivery Stages | CHESTAADOTCOM'
-            : 'Cara Kerja & Tahapan Pengerjaan Proyek | CHESTAADOTCOM'
+            ? 'How We Work & Project Delivery Stages | chestaadotcom'
+            : 'Cara Kerja & Tahapan Pengerjaan Proyek | chestaadotcom'
         }
         description={
           isEn
-            ? '4 measured steps for custom software and AI agent delivery at CHESTAADOTCOM: Free 30-minute audit, Fixed scope & architecture, Build & edge-case testing, Full handover & SOP with 30-day warranty.'
-            : '4 langkah terukur pengerjaan software custom dan AI agent di CHESTAADOTCOM: Audit gratis 30 menit, Scope & arsitektur, Build & test skenario ekstrem, Handover & SOP dengan garansi 30 hari.'
+            ? '4 measured steps for custom software and AI agent delivery at chestaadotcom: Free 30-minute audit, Fixed scope & architecture, Build & edge-case testing, Full handover & SOP with 30-day warranty.'
+            : '4 langkah terukur pengerjaan software custom dan AI agent di chestaadotcom: Audit gratis 30 menit, Scope & arsitektur, Build & test skenario ekstrem, Handover & SOP dengan garansi 30 hari.'
         }
         path={toLocalizedHref('/workflow', locale, prefixMode)}
       />
@@ -139,7 +139,7 @@ export default function WorkflowPage() {
         <Breadcrumb items={[{ label: isEn ? 'How It Works' : 'Cara Kerja' }]} />
 
         <header className="max-w-2xl mb-12">
-          <Tag>{isEn ? 'CHESTAADOTCOM WORKFLOW' : 'PROSES KERJA CHESTAADOTCOM'}</Tag>
+          <Tag>{isEn ? 'chestaadotcom WORKFLOW' : 'PROSES KERJA chestaadotcom'}</Tag>
           <h1 className="mt-2">
             {isEn
               ? '4 measured steps from initial audit to a cleanly running system'

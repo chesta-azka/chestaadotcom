@@ -26,9 +26,10 @@ export default function GlossaryTermPage() {
   return (
     <div className="relative w-full flex flex-col bg-[#0b0b0f] text-slate-100 overflow-x-hidden selection:bg-indigo-600 selection:text-white font-sans">
       <SEOMetadata
-        title={`${glossaryItem.term} - Definisi & Penerapan Bisnis | Kamus AI Chestaa`}
-        description={`Ketahui definisi teknis ${glossaryItem.term} dan bagaimana Chestaa menerapkannya untuk efisiensi korporat dan pelipatgandaan ROAS.`}
+        title={`${glossaryItem.term} - Definisi & Penerapan Bisnis | Kamus AI chestaadotcom`}
+        description={`Ketahui definisi teknis ${glossaryItem.term} dan bagaimana chestaadotcom menerapkannya untuk efisiensi operasional B2B.`}
         currentRoute={`/kamus-ai-teknologi/${glossaryItem.slug}`}
+        noindex
       />
       <GlossarySchema item={glossaryItem} />
 
@@ -91,7 +92,7 @@ export default function GlossaryTermPage() {
           </h2>
           <div className="p-10 rounded-3xl bg-gradient-to-br from-indigo-950/40 to-purple-950/30 border border-indigo-500/30 backdrop-blur-2xl text-left space-y-6 shadow-2xl">
             <p className="text-xl sm:text-2xl text-white font-medium leading-relaxed italic">
-              "Jujurly, paham teori {glossaryItem.term} itu bagus, tapi eksekusi di bisnis itu beda cerita. Daripada lo pusing mikirin teknisnya, tim arsitek Chestaa bisa ngebangun infrastruktur {glossaryItem.term} ini langsung ke dalam ekosistem perusahaan lo dalam hitungan minggu."
+              "Memahami teori {glossaryItem.term} adalah langkah awal yang penting, sementara eksekusi di sistem bisnis membutuhkan implementasi yang terukur. Tim engineer chestaadotcom merancang infrastruktur {glossaryItem.term} langsung ke dalam alur operasional perusahaan Anda secara bertahap."
             </p>
             <div className="pt-4 border-t border-white/10 flex items-center justify-between flex-wrap gap-4">
               <span className="text-xs text-slate-400 font-mono">[ Integrasi Langsung Ke Layanan Korporat ]</span>
@@ -138,7 +139,7 @@ export default function GlossaryTermPage() {
               Konsultasi Integrasi {glossaryItem.term}
             </h3>
             <p className="text-sm text-slate-300 leading-relaxed">
-              Jujurly, mengintegrasikan {glossaryItem.term} ke sistem lama butuh arsitek yang tepat. [SPLIT] Mau saya bantu rancang implementasinya untuk bisnis Anda sekarang?
+              Mengintegrasikan {glossaryItem.term} ke sistem perusahaan membutuhkan arsitektur yang rapi dan kontrol akses yang jelas. Jadwalkan Audit Gratis 30 Menit untuk memetakan implementasinya di bisnis Anda.
             </p>
             <Link
               to="/"

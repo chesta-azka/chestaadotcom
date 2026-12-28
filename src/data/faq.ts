@@ -30,18 +30,18 @@ export const AUDIT_FAQ_CAPSULES: AuditFAQItem[] = [
     questionId: 'Apakah sesi audit gratis 30 menit ini benar-benar tanpa ikatan kontrak?',
     questionEn: 'Is this 30-minute audit session truly free with no contract obligation?',
     answerId:
-      'Ya, sesi audit alur kerja berdurasi 30 menit di CHESTAADOTCOM sepenuhnya gratis tanpa kewajiban melanjutkan proyek. Dalam sesi ini, Anda bersama co-founder kami menelusuri hambatan operasional, mengevaluasi kelayakan arsitektur website atau otomasi AI, serta memperoleh peta prioritas solusi yang objektif sebelum mengambil keputusan bisnis.',
+      'Ya, sesi audit alur kerja berdurasi 30 menit di chestaadotcom sepenuhnya gratis tanpa kewajiban melanjutkan proyek. Dalam sesi ini, Anda bersama co-founder kami menelusuri hambatan operasional, mengevaluasi kelayakan arsitektur website atau otomasi AI, serta memperoleh peta prioritas solusi yang objektif sebelum mengambil keputusan bisnis.',
     answerEn:
-      'Yes, our 30-minute business workflow audit at CHESTAADOTCOM is completely free with zero obligation to proceed. During this focused session, you and our co-founders map operational bottlenecks, evaluate website speed or operational AI feasibility, and receive an objective implementation roadmap tailored to your company before making any commitment.',
+      'Yes, our 30-minute business workflow audit at chestaadotcom is completely free with zero obligation to proceed. During this focused session, you and our co-founders map operational bottlenecks, evaluate website speed or operational AI feasibility, and receive an objective implementation roadmap tailored to your company before making any commitment.',
   },
   {
     id: 'pembicara-langsung-saat-sesi-audit',
     questionId: 'Siapa yang akan berdiskusi langsung bersama perusahaan Anda saat sesi audit?',
     questionEn: 'Who will speak directly with our company during the audit session?',
     answerId:
-      'Perusahaan Anda berdiskusi langsung dengan kedua co-founder CHESTAADOTCOM, yaitu Chesta Azka (Arsitektur, Produk, Teknologi; menulis kode sejak 2021) dan Zeeshan (Operasional dan Client Success). Pendekatan langsung tanpa perantara tenaga penjualan memastikan diagnosa teknis website cepat, guardrails AI, hingga estimasi ruang lingkup akurat sejak menit pertama.',
+      'Perusahaan Anda berdiskusi langsung dengan kedua co-founder chestaadotcom, yaitu Chesta Azka (Arsitektur, Produk, Teknologi; menulis kode sejak 2021) dan Zeeshan (Operasional dan Client Success). Pendekatan langsung tanpa perantara tenaga penjualan memastikan diagnosa teknis website cepat, guardrails AI, hingga estimasi ruang lingkup akurat sejak menit pertama.',
     answerEn:
-      'Your company speaks directly with CHESTAADOTCOM co-founders Chesta Azka (Architecture, Product, Technology; coding since 2021) and Zeeshan (Operations and Client Success). Working directly without intermediary sales representatives guarantees accurate technical diagnostics across high-speed web architecture, deterministic AI guardrails, and realistic project scoping from the very first conversation.',
+      'Your company speaks directly with chestaadotcom co-founders Chesta Azka (Architecture, Product, Technology; coding since 2021) and Zeeshan (Operations and Client Success). Working directly without intermediary sales representatives guarantees accurate technical diagnostics across high-speed web architecture, deterministic AI guardrails, and realistic project scoping from the very first conversation.',
   },
   {
     id: 'persiapan-dan-metode-pertemuan-audit',
@@ -60,9 +60,9 @@ export const AUDIT_FAQ_CAPSULES: AuditFAQItem[] = [
       'Bagaimana penentuan investasi proyek, termin pembayaran, dan kepemilikan aset sistem?',
     questionEn: 'How are project investment, payment milestones, and asset ownership structured?',
     answerId:
-      'CHESTAADOTCOM menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit, tanpa biaya langganan per pengguna. Pembayaran berjalan transparan melalui DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima, dengan kepemilikan penuh domain, hosting, kode sumber, serta data klien.',
+      'chestaadotcom menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit, tanpa biaya langganan per pengguna. Pembayaran berjalan transparan melalui DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima, dengan kepemilikan penuh domain, hosting, kode sumber, serta data klien.',
     answerEn:
-      'CHESTAADOTCOM applies a Tailored to Business Scale model scoped after a free 30-minute audit, free from recurring per-user seat fees. Payments follow transparent terms: 50% upfront deposit before development and 50% settlement prior to handover, while your company retains 100% ownership of domains, hosting, source code, and data.',
+      'chestaadotcom applies a Tailored to Business Scale model scoped after a free 30-minute audit, free from recurring per-user seat fees. Payments follow transparent terms: 50% upfront deposit before development and 50% settlement prior to handover, while your company retains 100% ownership of domains, hosting, source code, and data.',
   },
 ];
 
@@ -80,8 +80,8 @@ export const FAQ_THREADS: FAQThread[] = [
   {
     id: 'harga-mulai-dari-berapa',
     category: 'pricing',
-    questionId: 'Bagaimana skema estimasi biaya proyek di CHESTAADOTCOM?',
-    questionEn: 'How is project investment estimated at CHESTAADOTCOM?',
+    questionId: 'Bagaimana skema estimasi biaya proyek di chestaadotcom?',
+    questionEn: 'How is project investment estimated at chestaadotcom?',
     author: 'zeeshan',
     answerId:
       'Setiap solusi dirancang dengan pendekatan Solusi Terukur Sesuai Skala Bisnis dan dihitung sesuai ruang lingkup setelah audit gratis 30 menit, bergantung pada struktur halaman serta kompleksitas integrasi sistem perusahaan Anda. Rincian ruang lingkup tersedia di halaman Harga dan dituliskan secara transparan dalam proposal resmi.',
@@ -91,14 +91,14 @@ export const FAQ_THREADS: FAQThread[] = [
       {
         labelId: 'Lihat rincian ruang lingkup di halaman Harga',
         labelEn: 'See full scope breakdown on Pricing page',
-        href: '/harga',
+        href: '/id/harga',
       },
     ],
   },
   {
     id: 'bayarnya-gimana-ada-dp',
     category: 'pricing',
-    questionId: 'Bagaimana skema termin pembayaran proyek di CHESTAADOTCOM?',
+    questionId: 'Bagaimana skema termin pembayaran proyek di chestaadotcom?',
     questionEn: 'How do payment terms and milestone deposits work?',
     author: 'zeeshan',
     answerId:
@@ -109,7 +109,7 @@ export const FAQ_THREADS: FAQThread[] = [
       {
         labelId: 'Lihat alur pembayaran di halaman Cara Kerja',
         labelEn: 'See payment flow on How We Work page',
-        href: '/cara-kerja',
+        href: '/id/cara-kerja',
       },
     ],
   },
@@ -127,7 +127,7 @@ export const FAQ_THREADS: FAQThread[] = [
       {
         labelId: 'Lihat penjelasan prinsip penentuan ruang lingkup kami',
         labelEn: 'Read our scope and pricing principles',
-        href: '/harga#tanpa-diskon',
+        href: '/id/harga#tanpa-diskon',
       },
     ],
   },
@@ -145,7 +145,7 @@ export const FAQ_THREADS: FAQThread[] = [
       {
         labelId: 'Daftar komponen infrastruktur di halaman Harga',
         labelEn: 'List of external infrastructure costs on Pricing page',
-        href: '/harga#biaya-luar',
+        href: '/id/harga#biaya-luar',
       },
     ],
   },
@@ -156,14 +156,14 @@ export const FAQ_THREADS: FAQThread[] = [
     questionEn: 'Can our company start incrementally with a single priority workflow?',
     author: 'zeeshan',
     answerId:
-      'Tentu dapat. Banyak klien B2B memulai dari satu arsitektur halaman akuisisi cepat atau satu alur otomasi prioritas terlebih dahulu, kemudian menambahkan modul tambahan secara bertahap sesuai pertumbuhan operasional dan hasil evaluasi di lapangan.',
+      'Tentu dapat dilakukan secara bertahap sesuai prioritas perusahaan Anda. Banyak klien B2B kami memulai dari satu arsitektur halaman akuisisi cepat atau satu alur otomasi penting terlebih dahulu, kemudian menambahkan modul serta integrasi tambahan secara modular mengikuti pertumbuhan tim dan evaluasi hasil operasional di lapangan.',
     answerEn:
-      'Yes. Many B2B companies begin with a single high-speed acquisition page or one priority automation workflow, then expand additional modules incrementally as operational needs grow.',
+      'Yes, you can start incrementally from your highest-priority bottleneck. Many B2B clients launch with one sub-2-second acquisition page or one critical workflow automation first, then add connected dashboards, role permissions, or AI modules in phased iterations as operational complexity grows and delivers measurable field impact.',
     crossLinks: [
       {
         labelId: 'Pelajari modul tambahan di halaman Harga',
         labelEn: 'Explore modular add-ons on Pricing page',
-        href: '/harga#harga-satuan',
+        href: '/id/harga#harga-satuan',
       },
     ],
   },
@@ -181,7 +181,7 @@ export const FAQ_THREADS: FAQThread[] = [
       {
         labelId: 'Jadwalkan audit gratis 30 menit',
         labelEn: 'Schedule a free 30-minute audit',
-        href: '/audit-gratis',
+        href: '/id/audit-gratis',
       },
     ],
   },
@@ -195,9 +195,9 @@ export const FAQ_THREADS: FAQThread[] = [
     answerEn: AUDIT_FAQ_CAPSULES[1].answerEn,
     crossLinks: [
       {
-        labelId: 'Lihat profil Co-Founder CHESTAADOTCOM',
-        labelEn: 'View CHESTAADOTCOM Co-Founder profiles',
-        href: '/about',
+        labelId: 'Lihat profil Co-Founder chestaadotcom',
+        labelEn: 'View chestaadotcom Co-Founder profiles',
+        href: '/id/tentang',
       },
     ],
   },
@@ -213,7 +213,7 @@ export const FAQ_THREADS: FAQThread[] = [
       {
         labelId: 'Susun jadwal audit di halaman Audit Gratis',
         labelEn: 'Configure your session on the Free Audit page',
-        href: '/audit-gratis',
+        href: '/id/audit-gratis',
       },
     ],
   },
@@ -229,7 +229,7 @@ export const FAQ_THREADS: FAQThread[] = [
       {
         labelId: 'Buka kalkulator & ketentuan ruang lingkup',
         labelEn: 'View scope terms on Pricing page',
-        href: '/harga',
+        href: '/id/harga',
       },
     ],
   },
@@ -240,14 +240,14 @@ export const FAQ_THREADS: FAQThread[] = [
     questionEn: 'How long does development take for websites, automation, or custom software?',
     author: 'chesta',
     answerId:
-      'Durasi pengerjaan menyesuaikan kompleksitas solusi. Landing page umumnya selesai dalam hitungan hari, website korporasi dan otomasi beberapa hari hingga beberapa minggu, sementara sistem AI agent maupun software operasional custom berlangsung dalam hitungan minggu setelah ruang lingkup dikunci pada sesi audit.',
+      'Durasi pengerjaan menyesuaikan kompleksitas ruang lingkup proyek. Landing page B2B berkecepatan tinggi umumnya siap dalam beberapa hari kerja, website korporasi serta otomasi workflow berlangsung beberapa hari hingga minggu, sedangkan sistem AI agent maupun software operasional custom dikerjakan dalam hitungan minggu setelah lingkup dikunci pada sesi audit.',
     answerEn:
-      'Timelines depend on solution complexity. Landing pages typically finish within days, corporate websites and automations span days to weeks, while operational AI agents and custom software require a few weeks once scope is locked during the audit.',
+      'Delivery timelines depend on technical complexity and integration count. High-speed B2B landing pages typically ship within days, corporate websites and workflow automations take days to weeks, while operational AI agents and custom software require a few weeks once full requirements are locked during your free audit.',
     crossLinks: [
       {
         labelId: 'Tabel estimasi waktu per ruang lingkup',
         labelEn: 'Timeline breakdown per scope',
-        href: '/cara-kerja#tabel-waktu',
+        href: '/id/cara-kerja#tabel-waktu',
       },
     ],
   },
@@ -269,14 +269,14 @@ export const FAQ_THREADS: FAQThread[] = [
     questionEn: 'How do you ensure the delivered system aligns with company expectations?',
     author: 'chesta',
     answerId:
-      'Sebelum fase pembangunan penuh dijalankan, perusahaan Anda meninjau dan menyetujui rancangan prototipe serta dokumen ruang lingkup tertulis terlebih dahulu. Revisi terstruktur diselesaikan sesuai batas paket yang disepakati sebelum sistem diuji dan diserahterimakan.',
+      'Sebelum tahap pemrograman penuh dimulai, perusahaan Anda meninjau dan menyetujui rancangan prototipe layar serta dokumen ruang lingkup tertulis terlebih dahulu. Revisi terstruktur diselesaikan sesuai putaran yang disepakati pada proposal agar setiap fitur benar-benar selaras dengan kebutuhan tim sebelum diuji dan diserahterimakan.',
     answerEn:
-      'Before full engineering proceeds, your company reviews and approves both the interactive prototype and the written scope specification. Structured revision rounds within the agreed scope finalize details prior to user testing and handover.',
+      'Before full engineering begins, your team reviews and approves both the interactive screen prototype and the written scope specification. Structured revision rounds included in your agreement refine every workflow detail prior to user acceptance testing, handover training, and production deployment without unexpected scope drift.',
     crossLinks: [
       {
         labelId: 'Aturan revisi terstruktur',
         labelEn: 'Structured revision protocol',
-        href: '/cara-kerja#revisi',
+        href: '/id/cara-kerja#revisi',
       },
     ],
   },
@@ -292,7 +292,7 @@ export const FAQ_THREADS: FAQThread[] = [
       {
         labelId: 'Jadwalkan audit gratis 30 menit',
         labelEn: 'Schedule a free 30-minute audit',
-        href: '/audit-gratis',
+        href: '/id/audit-gratis',
       },
     ],
   },
@@ -303,14 +303,14 @@ export const FAQ_THREADS: FAQThread[] = [
     questionEn: 'Is ongoing technical support provided after system launch?',
     author: 'zeeshan',
     answerId:
-      'Ya, setiap proyek dilengkapi masa dukungan teknis pasca-rilis sesuai kesepakatan ruang lingkup. Setelah periode tersebut selesai, perusahaan Anda bebas memilih opsi paket pemeliharaan berkala atau mengelola operasional infrastruktur secara mandiri.',
+      'Ya, setiap sistem yang dibangun dilengkapi masa dukungan perbaikan teknis pasca-rilis sesuai ruang lingkup yang disepakati pada proposal. Setelah jendela dukungan awal selesai, perusahaan Anda bebas memilih layanan pemeliharaan berkala opsional dari tim kami atau mengelola infrastruktur sepenuhnya secara mandiri bersama tim internal.',
     answerEn:
-      'Yes, every engagement includes a post-launch support window aligned with the project scope. Once that window concludes, your company may select an optional care plan or manage infrastructure independently without vendor lock-in.',
+      'Yes, every project includes a dedicated post-launch technical support window documented in your official proposal. Once that initial period concludes, your organization can freely choose an optional recurring maintenance plan with us or transition full operations and codebase stewardship to your internal team.',
     crossLinks: [
       {
         labelId: 'Lihat paket pemeliharaan berkala',
         labelEn: 'View monthly care packages',
-        href: '/harga#paket-rawat',
+        href: '/id/harga#paket-rawat',
       },
     ],
   },
@@ -345,16 +345,16 @@ export const FAQ_THREADS: FAQThread[] = [
     questionEn: 'Under whose name are domain, cloud hosting, and digital assets registered?',
     author: 'zeeshan',
     answerId:
-      'Seluruh domain dan akun cloud hosting didaftarkan langsung atas nama perusahaan Anda sebagai pemilik sah, sehingga perusahaan Anda memegang kendali penuh infrastruktur tanpa ketergantungan vendor.',
+      'Seluruh nama domain, akun cloud hosting, repositori kode sumber, serta basis data didaftarkan secara resmi atas nama perusahaan Anda sebagai pemilik sah. Dengan kepemilikan penuh ini, perusahaan Anda memegang kendali infrastruktur secara utuh tanpa ketergantungan vendor maupun biaya langganan berulang.',
     answerEn:
-      'All domain names and cloud hosting accounts are registered directly under your company name, giving your organization complete infrastructure control with zero vendor lock-in.',
+      'All domain names, cloud hosting accounts, source code repositories, and operational databases are registered directly under your company’s legal name. This full ownership ensures your organization retains complete infrastructure control, portability, and operational autonomy from day one with zero vendor lock-in or per-user fees.',
   },
 
   // AI AGENT DAN OTOMASI
   {
     id: 'ai-agent-itu-beda-dari-chatbot-biasa',
     category: 'ai',
-    questionId: 'Apa perbedaan Internal AI agent CHESTAADOTCOM dibandingkan chatbot standar?',
+    questionId: 'Apa perbedaan Internal AI agent chestaadotcom dibandingkan chatbot standar?',
     questionEn: 'How does an operational AI agent differ from a basic rule-based chatbot?',
     author: 'chesta',
     answerId:
@@ -391,9 +391,9 @@ export const FAQ_THREADS: FAQThread[] = [
     questionEn: 'How does AI agent onboarding work if our team currently uses standard WhatsApp?',
     author: 'chesta',
     answerId:
-      'Automasi WhatsApp resmi berjalan melalui WhatsApp Business Platform dari Meta yang memiliki aturan verifikasi akun dan nomor tersendiri. Tim kami memandu pemilihan opsi registrasi serta konfigurasi alur yang sesuai pada saat audit berlangsung.',
+      'Automasi WhatsApp resmi perusahaan beroperasi melalui WhatsApp Business Platform dari Meta yang menetapkan aturan verifikasi bisnis dan nomor telepon tersendiri. Pada sesi audit gratis 30 menit, tim kami menjelaskan persyaratan teknis, membantu memilih nomor yang tepat, dan merancang alur integrasi yang aman.',
     answerEn:
-      'Official WhatsApp automation operates over Meta’s WhatsApp Business Platform, which follows specific number and account verification policies. We explain compliant onboarding paths and guide setup during your audit.',
+      'Official business WhatsApp automation runs on Meta’s WhatsApp Business Platform, which enforces specific business verification and dedicated phone number policies. During your free 30-minute audit, our co-founders explain compliant registration paths, help verify number readiness, and map safe escalation workflows for your operations team.',
   },
 
   // DATA DAN KEAMANAN
@@ -411,7 +411,7 @@ export const FAQ_THREADS: FAQThread[] = [
       {
         labelId: 'Kebijakan privasi data klien',
         labelEn: 'Client data privacy policy',
-        href: '/privasi',
+        href: '/id/privasi',
       },
     ],
   },
@@ -422,17 +422,17 @@ export const FAQ_THREADS: FAQThread[] = [
     questionEn: 'Who holds legal ownership of the custom source code and infrastructure?',
     author: 'chesta',
     answerId:
-      'Kepemilikan penuh atas kode sumber software custom, domain, hosting, dan database tercatat atas nama perusahaan Anda sesuai perjanjian tertulis sejak awal proyek tanpa biaya sewa lisensi per pengguna.',
+      'Kepemilikan penuh atas kode sumber software custom, repositori, domain, hosting, dan seluruh basis data tercatat resmi atas nama perusahaan Anda sesuai perjanjian tertulis sejak awal proyek. Anda tidak dikenakan biaya sewa lisensi per pengguna meski jumlah staf operasional terus bertambah seiring pertumbuhan bisnis.',
     answerEn:
-      'Full ownership of custom source code, domains, cloud hosting, and databases belongs to your company under written contract terms from day one, free of per-seat SaaS licensing fees.',
+      'Full legal ownership of custom source code, repositories, domains, cloud hosting, and operational databases belongs directly to your company under written contract terms from day one. Your organization can scale staff accounts freely without recurring per-seat SaaS licensing fees or vendor lock-in.',
   },
 
   // KERJA SAMA
   {
     id: 'kalian-sudah-pernah-ngerjain-proyek-apa',
     category: 'partnership',
-    questionId: 'Apa saja rekam jejak proyek dan studi kasus yang pernah dibangun CHESTAADOTCOM?',
-    questionEn: 'What real systems and flagship case studies has CHESTAADOTCOM delivered?',
+    questionId: 'Apa saja rekam jejak proyek dan studi kasus yang pernah dibangun chestaadotcom?',
+    questionEn: 'What real systems and flagship case studies has chestaadotcom delivered?',
     author: 'chesta',
     answerId:
       'Chesta Azka menulis kode sejak 2021 dengan rekam jejak mencakup studi kasus arsitektur web sub-2 detik Rumah Tropis (/id/portfolio/rumah-tropis) serta tiga implementasi nyata berlabel Proyek nyata · klien dirahasiakan: sistem pencatatan suhu, inventaris, dan pelacakan cacat produksi brand minuman berskala korporasi, sistem operasional pondok pesantren, serta sistem operasional gudang logistik.',
@@ -442,35 +442,35 @@ export const FAQ_THREADS: FAQThread[] = [
       {
         labelId: 'Profil tim di halaman Tentang',
         labelEn: 'Team profile on About page',
-        href: '/about',
+        href: '/id/tentang',
       },
       {
         labelId: 'Studi kasus Rumah Tropis & portofolio',
         labelEn: 'Rumah Tropis case study & portfolio',
-        href: '/portfolio/rumah-tropis',
+        href: '/id/portfolio/rumah-tropis',
       },
       {
         labelId: 'Studi kasus pengerjaan',
         labelEn: 'Detailed case studies',
-        href: '/case-studies',
+        href: '/id/studi-kasus',
       },
     ],
   },
   {
     id: 'kalian-di-mana-bisa-ketemu-langsung',
     category: 'partnership',
-    questionId: 'Di mana basis studio CHESTAADOTCOM dan wilayah mana saja yang dilayani?',
-    questionEn: 'Where is CHESTAADOTCOM based and which business areas do you serve?',
+    questionId: 'Di mana basis studio chestaadotcom dan wilayah mana saja yang dilayani?',
+    questionEn: 'Where is chestaadotcom based and which business areas do you serve?',
     author: 'zeeshan',
     answerId:
-      'CHESTAADOTCOM berbasis di BSD, Tangerang Selatan, dan melayani perusahaan di BSD City, Alam Sutera, Bintaro, Serpong, Pamulang, Jurang Mangu, Lebak Bulus, Jakarta Selatan, dan Jabodetabek. Diskusi harian dilakukan via WhatsApp atau Google Meet, dengan opsi pertemuan tatap muka terjadwal di Tangerang Selatan.',
+      'chestaadotcom berbasis di BSD, Tangerang Selatan, dan melayani perusahaan di BSD City, Alam Sutera, Bintaro, Serpong, Pamulang, Jurang Mangu, Lebak Bulus, Jakarta Selatan, dan Jabodetabek. Diskusi harian dilakukan via WhatsApp atau Google Meet, dengan opsi pertemuan tatap muka terjadwal di Tangerang Selatan.',
     answerEn:
-      'CHESTAADOTCOM is based in BSD, South Tangerang, serving organizations across BSD City, Alam Sutera, Bintaro, Serpong, Pamulang, Jurang Mangu, Lebak Bulus, South Jakarta, and Greater Jakarta. Daily collaboration runs online via WhatsApp and video call, alongside scheduled in-person meetings in South Tangerang.',
+      'chestaadotcom is based in BSD, South Tangerang, serving organizations across BSD City, Alam Sutera, Bintaro, Serpong, Pamulang, Jurang Mangu, Lebak Bulus, South Jakarta, and Greater Jakarta. Daily collaboration runs online via WhatsApp and video call, alongside scheduled in-person meetings in South Tangerang.',
     crossLinks: [
       {
         labelId: 'Lokasi & area layanan BSD Tangerang Selatan',
         labelEn: 'BSD & South Tangerang service area',
-        href: '/about#lokasi',
+        href: '/id/tentang#lokasi',
       },
     ],
   },

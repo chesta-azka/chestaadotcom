@@ -79,8 +79,8 @@ export default function ServiceAreaPage() {
         <SEOMetadata
           title={
             isEn
-              ? 'Service Area Page Not Found | CHESTAADOTCOM'
-              : 'Halaman Area Layanan Tidak Ditemukan | CHESTAADOTCOM'
+              ? 'Service Area Page Not Found | chestaadotcom'
+              : 'Halaman Area Layanan Tidak Ditemukan | chestaadotcom'
           }
           description={
             isEn

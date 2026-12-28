@@ -7,17 +7,17 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
     alternateSlug: 'business-website-pricing-1-million-vs-10-million-rupiah',
     locale: 'id',
     clusterId: 'biaya-dan-memilih-vendor',
-    title: 'Website Bisnis Rp1 Jutaan vs Belasan Juta: Apa Bedanya?',
-    seoTitle: 'Website Bisnis Rp1 Jutaan vs Belasan Juta | CHESTAADOTCOM',
+    title: 'Website Bisnis Starter vs Skala Kustom: Apa Bedanya?',
+    seoTitle: 'Website Bisnis Starter vs Skala Kustom | chestaadotcom',
     primaryKeyword: 'perbandingan harga pembuatan website bisnis',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
     coverIdea:
-      'Diagram skematik yang membandingkan tiga tingkatan ruang lingkup pembuatan website bisnis dari paket halaman konversi mulai Rp1,2 juta, website multi-halaman SEO/GEO/AEO, hingga software custom operasional lengkap dengan indikator kepemilikan domain klien.',
+      'Diagram skematik yang membandingkan tiga tingkatan ruang lingkup pembuatan website bisnis dari paket halaman konversi mulai ruang lingkup awal, website multi-halaman SEO/GEO/AEO, hingga software custom operasional lengkap dengan indikator kepemilikan domain klien.',
     keyPoints: [
-      'Website seharga mulai Rp1.200.000 bukan berarti murahan, dan website belasan juta bukan jaminan otomatis mendatangkan pembeli; pembeda harga yang jujur terletak pada ruang lingkup halaman, alur interaktif, dan integrasi data di belakang layar.',
+      'Website dengan ruang lingkup fase pertama bukan berarti murahan, dan website skala besar bukan jaminan otomatis mendatangkan pembeli; pembeda harga yang jujur terletak pada ruang lingkup halaman, alur interaktif, dan integrasi data di belakang layar.',
       'Banyak pemilik usaha membuang anggaran untuk halaman profil panjang atau animasi pembuka yang membebani layar HP, padahal yang menghasilkan chat WhatsApp adalah satu halaman cepat dengan penawaran jelas, harga mulai dari, dan struktur yang terbaca Google serta asisten AI.',
-      'Di CHESTAADOTCOM tidak ada diskon di depan yang mengorbankan mutu teknis; jika anggaran awalmu terbatas, ruang lingkup fiturnya yang kami pangkas ke bagian paling berdampak lebih dulu dengan kepemilikan domain dan hosting tetap 100 persen atas namamu.',
+      'Di chestaadotcom tidak ada diskon di depan yang mengorbankan mutu teknis; jika anggaran awalmu terbatas, ruang lingkup fiturnya yang kami pangkas ke bagian paling berdampak lebih dulu dengan kepemilikan domain dan hosting tetap 100 persen atas namamu.',
     ],
     sources: [
       {
@@ -45,9 +45,9 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
       ],
     },
     excerpt:
-      'Perbandingan jujur website bisnis mulai Rp1,2 juta hingga belasan juta di Tangerang Selatan agar kamu tidak salah pilih vendor atau membayar fitur sia-sia.',
+      'Perbandingan jujur ruang lingkup website bisnis dari paket awal hingga sistem kustom di Tangerang Selatan agar Anda tidak membayar fitur yang tidak terpakai.',
     metaDescription:
-      'Perbandingan jujur website bisnis mulai Rp1,2 juta hingga belasan juta di Tangerang Selatan agar kamu tidak salah pilih vendor atau membayar fitur sia-sia.',
+      'Perbandingan jujur ruang lingkup website bisnis dari paket awal hingga sistem kustom di Tangerang Selatan agar Anda tidak membayar fitur yang tidak terpakai.',
     category: 'Biaya & Memilih Vendor',
     categorySlug: 'biaya-dan-memilih-vendor',
     tags: [
@@ -65,21 +65,21 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
     coverImageKey: 'clusterCostVendor',
     cover: SITE_IMAGES.clusterCostVendor.src,
     coverAlt:
-      'Diagram perbandingan harga pembuatan website bisnis mulai Rp1,2 juta hingga sistem custom di Tangerang Selatan',
+      'Diagram perbandingan ruang lingkup website bisnis dari halaman awal hingga sistem kustom di Tangerang Selatan',
     beforeIntroSnapshot:
-      'Seorang pemilik usaha meminta penawaran pembuatan website ke tiga tempat berbeda di hari yang sama, lalu menerima tiga angka yang sangat bertolak belakang: ada yang menawarkan ratusan ribu, ada yang mulai Rp1.200.000, dan ada yang langsung menembak belasan juta rupiah.',
+      'Seorang pemilik usaha meminta penawaran pembuatan website ke tiga tempat berbeda di hari yang sama, lalu menerima tiga angka yang sangat bertolak belakang: ada yang menawarkan paket sangat murah, ada yang sesuai skala bisnis, dan ada yang langsung menembak skala investasi menengah-besar.',
     content: [
       {
         type: 'paragraph',
-        text: 'Seorang pemilik usaha meminta penawaran pembuatan website ke tiga tempat berbeda di hari yang sama, lalu menerima tiga angka yang sangat bertolak belakang: ada yang menawarkan ratusan ribu, ada yang mulai Rp1.200.000, dan ada yang langsung menembak belasan juta rupiah. Tanpa memahami **perbandingan harga pembuatan website bisnis** berdasarkan ruang lingkup kerja di balik angka tersebut, kamu berisiko membayar mahal untuk fitur yang tidak pernah dibuka pelanggan, atau sebaliknya, terjebak paket murah yang menyandera nama domainmu. Melalui panduan ini, kita membedah rincian biaya [layanan pembuatan website bisnis](/layanan/pembuatan-website) bagi pemilik usaha di [Tangerang Selatan](/area/tangerang-selatan) dan Jabodetabek secara transparan.',
+        text: 'Seorang pemilik usaha meminta penawaran pembuatan website ke tiga tempat berbeda di hari yang sama, lalu menerima tiga angka yang sangat bertolak belakang: ada yang menawarkan paket sangat murah, ada yang sesuai skala bisnis, dan ada yang langsung menembak skala investasi menengah-besar. Tanpa memahami **perbandingan harga pembuatan website bisnis** berdasarkan ruang lingkup kerja di balik angka tersebut, kamu berisiko membayar mahal untuk fitur yang tidak pernah dibuka pelanggan, atau sebaliknya, terjebak paket murah yang menyandera nama domainmu. Melalui panduan ini, kita membedah rincian biaya [layanan pembuatan website bisnis](/id/jasa/pembuatan-website) bagi pemilik usaha di [Tangerang Selatan](/id/area/tangerang-selatan) dan Jabodetabek secara transparan.',
       },
       {
         type: 'ul',
         title: 'Poin utama',
         items: [
-          'Website seharga mulai Rp1.200.000 bukan berarti murahan, dan website belasan juta bukan jaminan otomatis mendatangkan pembeli; pembeda harga yang jujur terletak pada ruang lingkup halaman, alur interaktif, dan integrasi data di belakang layar.',
+          'Website dengan ruang lingkup fase pertama bukan berarti murahan, dan website skala besar bukan jaminan otomatis mendatangkan pembeli; pembeda harga yang jujur terletak pada ruang lingkup halaman, alur interaktif, dan integrasi data di belakang layar.',
           'Banyak pemilik usaha membuang anggaran untuk halaman profil panjang atau animasi pembuka yang membebani layar HP, padahal yang menghasilkan chat WhatsApp adalah satu halaman cepat dengan penawaran jelas, harga mulai dari, dan struktur yang terbaca Google serta asisten AI.',
-          'Di CHESTAADOTCOM tidak ada diskon di depan yang mengorbankan mutu teknis; jika anggaran awalmu terbatas, ruang lingkup fiturnya yang kami pangkas ke bagian paling berdampak lebih dulu dengan kepemilikan domain dan hosting tetap 100 persen atas namamu.',
+          'Di chestaadotcom tidak ada diskon di depan yang mengorbankan mutu teknis; jika anggaran awalmu terbatas, ruang lingkup fiturnya yang kami pangkas ke bagian paling berdampak lebih dulu dengan kepemilikan domain dan hosting tetap 100 persen atas namamu.',
         ],
       },
       {
@@ -93,7 +93,7 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Penyebab pertama adalah perbedaan jenis pekerjaan yang sering kali disebut dengan satu istilah yang sama, yaitu "website". Bagi sebagian penyedia jasa, membuat website berarti menata satu halaman penawaran (landing page) yang fokus mengarahkan pengunjung ke tombol WhatsApp. Bagi vendor lain, angka belasan juta yang diajukan sudah mencakup belasan halaman layanan terpisah, basis data katalog produk, hingga sistem pencatatan pesanan.',
+        text: 'Penyebab pertama adalah perbedaan jenis pekerjaan yang sering kali disebut dengan satu istilah yang sama, yaitu "website". Bagi sebagian penyedia jasa, membuat website berarti menata satu halaman penawaran (landing page) yang fokus mengarahkan pengunjung ke tombol WhatsApp. Bagi vendor lain, angka skala besar yang diajukan sudah mencakup belasan halaman layanan terpisah, basis data katalog produk, hingga sistem pencatatan pesanan.',
       },
       {
         type: 'paragraph',
@@ -105,16 +105,16 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'apa-saja-yang-seharusnya-kamu-dapatkan-pada-website-bisnis-mulai-rp1200000',
-        text: 'Apa saja yang seharusnya kamu dapatkan pada website bisnis mulai Rp1.200.000?',
+        id: 'apa-saja-yang-seharusnya-kamu-dapatkan-pada-website-bisnis-mulai-nilai terukur',
+        text: 'Apa saja yang seharusnya kamu dapatkan pada website bisnis sesuai skala bisnis?',
       },
       {
         type: 'paragraph',
-        text: 'Pada anggaran awal mulai Rp1.200.000, kamu seharusnya sudah mendapatkan satu halaman website bisnis resmi yang terbuka cepat di layar ponsel, memuat teks penawaran dan harga mulai dari secara jujur, memiliki struktur kode yang terbaca Google maupun asisten AI, serta terdaftar penuh atas nama domainmu sendiri.',
+        text: 'Pada anggaran awal sesuai skala bisnis, kamu seharusnya sudah mendapatkan satu halaman website bisnis resmi yang terbuka cepat di layar ponsel, memuat teks penawaran dan harga mulai dari secara jujur, memiliki struktur kode yang terbaca Google maupun asisten AI, serta terdaftar penuh atas nama domainmu sendiri.',
       },
       {
         type: 'paragraph',
-        text: 'Banyak pemilik klinik, bengkel spesialis, maupun usaha katering di BSD dan Pamulang mengira anggaran satu jutaan hanya cukup untuk membuat halaman kumpulan tautan sederhana. Padahal, jika ruang lingkupnya difokuskan pada satu halaman layanan utama yang padat informasi, anggaran mulai Rp1.200.000 di CHESTAADOTCOM sudah sangat memadai untuk menjadi ujung tombak penerima klik iklan maupun pencarian lokal.',
+        text: 'Banyak pemilik klinik, bengkel spesialis, maupun usaha katering di BSD dan Pamulang mengira anggaran satu jutaan hanya cukup untuk membuat halaman kumpulan tautan sederhana. Padahal, jika ruang lingkupnya difokuskan pada satu halaman layanan utama yang padat informasi, anggaran sesuai skala bisnis di chestaadotcom sudah sangat memadai untuk menjadi ujung tombak penerima klik iklan maupun pencarian lokal.',
       },
       {
         type: 'paragraph',
@@ -122,16 +122,16 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Syarat kedua adalah kesiapan struktur teks HTML, jawaban langsung 40 hingga 60 kata di bawah subjudul pertanyaan, dan penanda Schema.org dasar sebagaimana kami rinci dalam panduan [strategi SEO, GEO, dan AEO untuk bisnis lokal](/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal). Ditambah dengan tombol WhatsApp yang sudah terisi format pesan otomatis serta pendaftaran domain resmi atas namamu sendiri, satu halaman ringkas ini sudah siap bekerja mendatangkan prospek nyata.',
+        text: 'Syarat kedua adalah kesiapan struktur teks HTML, jawaban langsung 40 hingga 60 kata di bawah subjudul pertanyaan, dan penanda Schema.org dasar sebagaimana kami rinci dalam panduan [strategi SEO, GEO, dan AEO untuk bisnis lokal](/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal). Ditambah dengan tombol WhatsApp yang sudah terisi format pesan otomatis serta pendaftaran domain resmi atas namamu sendiri, satu halaman ringkas ini sudah siap bekerja mendatangkan prospek nyata.',
       },
       {
         type: 'h2',
         id: 'kapan-sebuah-bisnis-memang-wajar-membayar-biaya-lebih-tinggi-hingga-belasan-juta-rupiah',
-        text: 'Kapan sebuah bisnis memang wajar membayar biaya lebih tinggi hingga belasan juta rupiah?',
+        text: 'Kapan sebuah bisnis memang wajar membayar biaya lebih tinggi hingga skala investasi menengah-besar?',
       },
       {
         type: 'paragraph',
-        text: 'Sebuah bisnis wajar membayar biaya pembuatan website hingga belasan juta rupiah apabila operasionalnya menuntut puluhan halaman layanan dan area yang terpisah, kalkulator interaktif penyaring prospek, penyambungan langsung ke AI agent WhatsApp, atau sistem perangkat lunak custom untuk mencatat transaksi dan stok internal.',
+        text: 'Sebuah bisnis wajar membayar biaya pembuatan website hingga skala investasi menengah-besar apabila operasionalnya menuntut puluhan halaman layanan dan area yang terpisah, kalkulator interaktif penyaring prospek, penyambungan langsung ke AI agent WhatsApp, atau sistem perangkat lunak custom untuk mencatat transaksi dan stok internal.',
       },
       {
         type: 'paragraph',
@@ -139,7 +139,7 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Anggaran yang lebih besar juga sangat masuk akal ketika website tidak lagi sekadar menjadi brosur bacaan pasif, melainkan bekerja menyaring calon pembeli secara otomatis. Contoh paling nyata adalah penambahan komponen interaktif seperti yang kami bahas pada panduan [form estimasi harga di website bisnis](/blog/form-estimasi-harga-di-website-bisnis), di mana pengunjung dapat memilih spesifikasi kebutuhan mereka sendiri sebelum mengirim rincian pesan yang sudah matang ke WhatsApp admin.',
+        text: 'Anggaran yang lebih besar juga sangat masuk akal ketika website tidak lagi sekadar menjadi brosur bacaan pasif, melainkan bekerja menyaring calon pembeli secara otomatis. Contoh paling nyata adalah penambahan komponen interaktif seperti yang kami bahas pada panduan [form estimasi harga di website bisnis](/id/blog/form-estimasi-harga-di-website-bisnis), di mana pengunjung dapat memilih spesifikasi kebutuhan mereka sendiri sebelum mengirim rincian pesan yang sudah matang ke WhatsApp admin.',
       },
       {
         type: 'paragraph',
@@ -147,12 +147,12 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'perbandingan-jujur-ruang-lingkup-website-mulai-rp12-juta-kelas-menengah-dan-sistem-custom',
-        text: 'Perbandingan jujur ruang lingkup website mulai Rp1,2 juta, kelas menengah, dan sistem custom',
+        id: 'perbandingan-jujur-ruang-lingkup-website-mulai-nilai terukur-juta-kelas-menengah-dan-sistem-custom',
+        text: 'Perbandingan jujur ruang lingkup website mulai ruang lingkup awal, kelas menengah, dan sistem custom',
       },
       {
         type: 'paragraph',
-        text: 'Membandingkan ruang lingkup kerja secara berdampingan membantu pemilik bisnis melihat dengan terang perbedaan antara halaman konversi awal mulai Rp1,2 juta, website multi-halaman penangkap pencarian organik, serta sistem software custom, sehingga kamu hanya mengeluarkan anggaran sesuai tahap pertumbuhan usahamu saat ini.',
+        text: 'Membandingkan ruang lingkup kerja secara berdampingan membantu pemilik bisnis melihat dengan terang perbedaan antara halaman konversi awal mulai ruang lingkup awal, website multi-halaman penangkap pencarian organik, serta sistem software custom, sehingga kamu hanya mengeluarkan anggaran sesuai tahap pertumbuhan usahamu saat ini.',
       },
       {
         type: 'paragraph',
@@ -162,7 +162,7 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
         type: 'table',
         headers: [
           'Komponen Kerja',
-          'Ruang Lingkup Awal (Mulai Rp1,2 Juta)',
+          'Ruang Lingkup Awal (Mulai nilai terukur)',
           'Website Multi-Halaman & Konversi',
           'Software Custom & Otomasi',
         ],
@@ -199,7 +199,7 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
           ],
         ],
         caption:
-          'Tabel perbandingan ruang lingkup pembuatan website bisnis mulai Rp1.200.000 hingga sistem software custom dan otomasi operasional.',
+          'Tabel perbandingan ruang lingkup pembuatan website bisnis sesuai skala bisnis hingga sistem software custom dan otomasi operasional.',
       },
       {
         type: 'paragraph',
@@ -264,15 +264,15 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario:** Bayangkan seorang pemilik usaha jasa perawatan AC dan instalasi listrik rumah tinggal yang melayani area Pamulang dan BSD, Tangerang Selatan. Saat berencana merapikan pemasaran digitalnya, ia menerima dua penawaran yang sangat kontras. Penawaran pertama bernilai belasan juta rupiah untuk membangun website profil perusahaan lengkap dengan puluhan halaman sejarah usaha, galeri efek geser berat, dan panel berita internal. Penawaran kedua adalah opsi ruang lingkup ringkas mulai Rp1.200.000 yang fokus pada satu halaman layanan super cepat di HP, rincian area jangkauan di Tangerang Selatan, patokan biaya servis awal yang transparan (misalnya cuci dan pengecekan AC mulai Rp85.000 per unit sebagai angka ilustrasi), serta tombol WhatsApp dengan format pesan otomatis.',
+        text: '**Contoh skenario:** Bayangkan seorang pemilik usaha jasa perawatan AC dan instalasi listrik rumah tinggal yang melayani area Pamulang dan BSD, Tangerang Selatan. Saat berencana merapikan pemasaran digitalnya, ia menerima dua penawaran yang sangat kontras. Penawaran pertama bernilai skala investasi menengah-besar untuk membangun website profil perusahaan lengkap dengan puluhan halaman sejarah usaha, galeri efek geser berat, dan panel berita internal. Penawaran kedua adalah opsi ruang lingkup ringkas sesuai skala bisnis yang fokus pada satu halaman layanan super cepat di HP, rincian area jangkauan di Tangerang Selatan, patokan biaya servis awal yang transparan (misalnya cuci dan pengecekan AC mulai tarif dasar transparan per unit sebagai angka ilustrasi), serta tombol WhatsApp dengan format pesan otomatis.',
       },
       {
         type: 'paragraph',
-        text: 'Setelah membedah kebiasaan nyata pelanggannya dalam sesi diskusi 30 menit, terlihat jelas bahwa warga di BSD atau Pamulang yang AC rumahnya tiba-tiba tidak dingin di siang hari tidak pernah membaca halaman "Sejarah Perusahaan". Mereka hanya butuh memastikan apakah teknisi melayani area perumahan mereka, berapa patokan biaya awalnya, dan seberapa cepat tombol WhatsApp merespons. Pemilik usaha tersebut akhirnya memilih memulai dari ruang lingkup ringkas mulai Rp1.200.000, lalu mengalokasikan sisa anggarannya untuk menjalankan iklan pencarian lokal yang langsung menghasilkan jadwal kunjungan teknisi.',
+        text: 'Setelah membedah kebiasaan nyata pelanggannya dalam sesi diskusi 30 menit, terlihat jelas bahwa warga di BSD atau Pamulang yang AC rumahnya tiba-tiba tidak dingin di siang hari tidak pernah membaca halaman "Sejarah Perusahaan". Mereka hanya butuh memastikan apakah teknisi melayani area perumahan mereka, berapa patokan biaya awalnya, dan seberapa cepat tombol WhatsApp merespons. Pemilik usaha tersebut akhirnya memilih memulai dari ruang lingkup ringkas sesuai skala bisnis, lalu mengalokasikan sisa anggarannya untuk menjalankan iklan pencarian lokal yang langsung menghasilkan jadwal kunjungan teknisi.',
       },
       {
         type: 'paragraph',
-        text: 'Prinsip mendahulukan fungsi inti di atas kosmetik ini juga selalu dipegang oleh kedua co-founder setara di CHESTAADOTCOM, yaitu Chesta Azka (yang menangani arsitektur, produk, serta teknologi dan menulis kode sejak 2021) bersama Zeeshan (yang menangani operasional serta client success). Dalam pengalaman proyek nyata kami dengan klien yang dirahasiakan, mulai dari membangun sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, hingga sistem operasional untuk sebuah gudang logistik, proyek yang paling berhasil selalu dimulai dari ruang lingkup tajam yang langsung dipakai staf setiap hari.',
+        text: 'Prinsip mendahulukan fungsi inti di atas kosmetik ini juga selalu dipegang oleh kedua co-founder setara di chestaadotcom, yaitu Chesta Azka (yang menangani arsitektur, produk, serta teknologi dan menulis kode sejak 2021) bersama Zeeshan (yang menangani operasional serta client success). Dalam pengalaman proyek nyata kami dengan klien yang dirahasiakan, mulai dari membangun sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, sistem internal untuk sebuah pondok pesantren, hingga sistem operasional untuk sebuah gudang logistik, proyek yang paling berhasil selalu dimulai dari ruang lingkup tajam yang langsung dipakai staf setiap hari.',
       },
       {
         type: 'h2',
@@ -306,15 +306,15 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Menentukan ruang lingkup dan biaya pembuatan website yang pas di CHESTAADOTCOM dilakukan melalui sesi audit gratis selama 30 menit bersama Chesta Azka dan Zeeshan, di mana kami membedah alur akuisisi pelangganmu sebelum mengunci rincian pekerjaan dan angka investasi final.',
+        text: 'Menentukan ruang lingkup dan biaya pembuatan website yang pas di chestaadotcom dilakukan melalui sesi audit gratis selama 30 menit bersama Chesta Azka dan Zeeshan, di mana kami membedah alur akuisisi pelangganmu sebelum mengunci rincian pekerjaan dan angka investasi final.',
       },
       {
         type: 'paragraph',
-        text: 'Kami berbasis di BSD, Tangerang Selatan, dan melayani pemilik usaha di seluruh kawasan Tangerang Selatan maupun Jabodetabek. Kolaborasi sehari-hari berjalan praktis lewat WhatsApp dan video call, serta dapat dijadwalkan tatap muka langsung di area Tangerang Selatan sesuai kesepakatan. Sebelum kamu mengeluarkan uang sepeser pun, kita akan duduk bersama selama 30 menit untuk melihat apakah bisnismu saat ini cukup memulai dari satu halaman website konversi mulai Rp1.200.000, atau sudah membutuhkan layanan AI agent, software custom, maupun otomasi workflow yang harga awalnya tertera di halaman Harga kami.',
+        text: 'Kami berbasis di BSD, Tangerang Selatan, dan melayani pemilik usaha di seluruh kawasan Tangerang Selatan maupun Jabodetabek. Kolaborasi sehari-hari berjalan praktis lewat WhatsApp dan video call, serta dapat dijadwalkan tatap muka langsung di area Tangerang Selatan sesuai kesepakatan. Sebelum kamu mengeluarkan uang sepeser pun, kita akan duduk bersama selama 30 menit untuk melihat apakah bisnismu saat ini cukup memulai dari satu halaman website konversi sesuai skala bisnis, atau sudah membutuhkan layanan AI agent, software custom, maupun otomasi workflow yang harga awalnya tertera di halaman Harga kami.',
       },
       {
         type: 'paragraph',
-        text: 'Satu aturan komersial yang selalu kami pegang teguh adalah kami tidak pernah memberikan diskon di depan. Di banyak tempat, harga awal sengaja dinaikkan tinggi lalu diberi coretan diskon besar yang ujungnya memaksa pemotongan kualitas server atau keamanan kode. Di CHESTAADOTCOM, jika anggaranmu saat ini lebih kecil, yang kami kurangi adalah ruang lingkup fiturnya ke bagian yang paling cepat menghasilkan pelanggan lebih dulu, sehingga kualitas teknis intinya tetap terjaga seratus persen.',
+        text: 'Satu aturan komersial yang selalu kami pegang teguh adalah kami tidak pernah memberikan diskon di depan. Di banyak tempat, harga awal sengaja dinaikkan tinggi lalu diberi coretan diskon besar yang ujungnya memaksa pemotongan kualitas server atau keamanan kode. Di chestaadotcom, jika anggaranmu saat ini lebih kecil, yang kami kurangi adalah ruang lingkup fiturnya ke bagian yang paling cepat menghasilkan pelanggan lebih dulu, sehingga kualitas teknis intinya tetap terjaga seratus persen.',
       },
       {
         type: 'paragraph',
@@ -323,21 +323,21 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Memahami **perbandingan harga pembuatan website bisnis** pada akhirnya membantumu berhenti melihat website sebagai biaya dekorasi, melainkan sebagai investasi alur kerja yang harus kembali dalam bentuk chat WhatsApp pelanggan yang lebih tertata. Langkah pertama yang bisa langsung kamu lakukan hari ini tanpa keluar uang sama sekali adalah mencatat tiga pertanyaan yang paling sering ditanyakan calon pembeli di WhatsApp adminmu, lalu memeriksa apakah informasi tersebut sudah bisa ditemukan di Google dalam waktu kurang dari tiga detik lewat layar ponsel.',
-      'Jika kamu belum memiliki halaman resmi atau ragu apakah penawaran vendor yang sedang kamu pegang sudah sesuai dengan kebutuhan nyata usahamu, jadwalkan sesi audit gratis 30 menit bersama tim CHESTAADOTCOM lewat WhatsApp hari ini. Kita akan memetakan ruang lingkup halaman yang paling masuk akal untuk anggaran dan target bisnismu di Tangerang Selatan maupun Jabodetabek tanpa paksaan membeli fitur yang belum kamu perlukan.',
+      'Jika kamu belum memiliki halaman resmi atau ragu apakah penawaran vendor yang sedang kamu pegang sudah sesuai dengan kebutuhan nyata usahamu, jadwalkan sesi audit gratis 30 menit bersama tim chestaadotcom lewat WhatsApp hari ini. Kita akan memetakan ruang lingkup halaman yang paling masuk akal untuk anggaran dan target bisnismu di Tangerang Selatan maupun Jabodetabek tanpa paksaan membeli fitur yang belum kamu perlukan.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Pembuatan Website & Landing Page Bisnis',
       description:
-        'Bangun halaman website bisnis mulai Rp1.200.000 yang cepat di HP, terstruktur untuk SEO/GEO/AEO, dan terdaftar 100% atas nama domainmu sendiri.',
-      href: '/layanan/pembuatan-website',
+        'Bangun halaman website bisnis sesuai skala bisnis yang cepat di HP, terstruktur untuk SEO/GEO/AEO, dan terdaftar 100% atas nama domainmu sendiri.',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website',
     },
     faq: [
       {
-        question: 'Apakah website mulai Rp1.200.000 sudah cukup untuk tujuan iklan dan pencarian Google?',
+        question: 'Apakah website sesuai skala bisnis sudah cukup untuk tujuan iklan dan pencarian Google?',
         answer:
-          'Sudah sangat cukup untuk tahap awal akuisisi pelanggan. Pada ruang lingkup mulai Rp1.200.000 di CHESTAADOTCOM, kamu mendapatkan satu halaman layanan terfokus yang cepat dibuka di jaringan seluler HP, memuat teks HTML bersih beserta penanda Schema.org dasar agar terbaca Google dan asisten AI, serta tombol WhatsApp dengan pesan terisi otomatis.',
+          'Sudah sangat cukup untuk tahap awal akuisisi pelanggan. Pada ruang lingkup sesuai skala bisnis di chestaadotcom, kamu mendapatkan satu halaman layanan terfokus yang cepat dibuka di jaringan seluler HP, memuat teks HTML bersih beserta penanda Schema.org dasar agar terbaca Google dan asisten AI, serta tombol WhatsApp dengan pesan terisi otomatis.',
       },
       {
         question: 'Mengapa chestaadotcom tidak memberikan diskon di depan melainkan menyesuaikan ruang lingkup?',
@@ -352,7 +352,7 @@ export const BLOG_POSTS_57_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Bagaimana skema pembayaran pembuatan website di chestaadotcom?',
         answer:
-          'Seluruh proyek pembuatan website dan sistem di CHESTAADOTCOM menggunakan skema pembayaran dua tahap yang transparan, yaitu uang muka (DP) sebesar 50 persen sebelum pengerjaan dimulai dan pelunasan 50 persen setelah halaman selesai dibangun serta diuji bersama sebelum serah terima penuh (handover).',
+          'Seluruh proyek pembuatan website dan sistem di chestaadotcom menggunakan skema pembayaran dua tahap yang transparan, yaitu uang muka (DP) sebesar 50 persen sebelum pengerjaan dimulai dan pelunasan 50 persen setelah halaman selesai dibangun serta diuji bersama sebelum serah terima penuh (handover).',
       },
       {
         question: 'Siapa yang memegang kepemilikan domain, hosting, dan data setelah proyek selesai?',

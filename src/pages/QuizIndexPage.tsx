@@ -49,7 +49,7 @@ export default function QuizIndexPage() {
   return (
     <div className="min-h-screen bg-slate-50 font-sans selection:bg-purple-100 selection:text-purple-900 pt-24 md:pt-32 pb-24">
       <SEOMetadata 
-        title="Technical Quiz & Assessment | CHESTAADOTCOM Academy BSD & Cisauk"
+        title="Technical Quiz & Assessment | chestaadotcom Academy BSD & Cisauk"
         description="Uji kemampuan teknis Anda di bidang modern web architecture dan AI. Dapatkan roadmap belajar khusus dari software house elit di BSD City & Cisauk."
         path="/academy/quiz"
         breadcrumbs={[
@@ -66,11 +66,11 @@ export default function QuizIndexPage() {
           animate={{ opacity: 1, y: 0 }}
           className="flex flex-wrap items-center gap-2 px-3.5 py-1.5 mb-10 bg-white border border-slate-200 rounded-full w-max font-sans text-xs"
         >
-          <Link to="/" className="text-slate-600 hover:text-purple-900 transition-colors flex items-center gap-1 font-medium">
+          <Link to="/id" className="text-slate-600 hover:text-purple-900 transition-colors flex items-center gap-1 font-medium">
             <Home className="w-3.5 h-3.5" /> Beranda
           </Link>
           <ChevronRight className="w-3.5 h-3.5 text-slate-300" />
-          <Link to="/academy" className="text-slate-600 hover:text-purple-900 transition-colors font-medium">
+          <Link to="/id/academy" className="text-slate-600 hover:text-purple-900 transition-colors font-medium">
             Academy & Docs
           </Link>
           <ChevronRight className="w-3.5 h-3.5 text-slate-300" />

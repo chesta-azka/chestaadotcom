@@ -17,7 +17,7 @@ export const BLOG_POSTS_66_ID_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Membeli ulasan palsu atau memberi imbalan demi bintang lima melanggar kebijakan Google dan berisiko membuat profil petamu ditangguhkan; cara paling aman adalah meminta masukan jujur tepat setelah layanan selesai.',
       'Pelanggan yang kecewa sering menulis ulasan buruk di publik bukan karena ingin menjatuhkan bisnismu, melainkan karena tidak menemukan saluran cepat untuk menyampaikan keluhan langsung ke pemilik atau pengelola.',
-      'Dengan satu halaman web feedback ringan (mulai dari ruang lingkup website Rp1.200.000) yang terhubung ke otomasi workflow WhatsApp, keluhan langsung masuk sebagai peringatan ke ponsel pemilik untuk segera dibereskan, sementara pelanggan yang puas mudah mengakses tautan ulasan Google Maps resmi.',
+      'Dengan satu halaman web feedback ringan (mulai dari ruang lingkup halaman web fase pertama) yang terhubung ke otomasi workflow WhatsApp, keluhan langsung masuk sebagai peringatan ke ponsel pemilik untuk segera dibereskan, sementara pelanggan yang puas mudah mengakses tautan ulasan Google Maps resmi.',
     ],
     sources: [
       {
@@ -77,7 +77,7 @@ export const BLOG_POSTS_66_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram sistem feedback otomatis lewat halaman web ringan dan WhatsApp untuk menyelesaikan komplain serta menaikkan ulasan Google Maps',
     beforeIntroSnapshot:
-      'Puluhan pelanggan keluar dari tempat usahamu dengan puas minggu ini tanpa pernah menulis satu kalimat pun di Google Maps, tetapi satu pelanggan yang kesal karena pesanannya terlambat langsung menulis ulasan bintang satu yang dilihat ratusan calon pembeli baru. Kamu tidak perlu membeli ulasan palsu yang membahayakan akunmu; terapkan sistem feedback otomatis untuk naikkan ulasan google maps melalui halaman web ringan dan notifikasi komplain lewat [layanan otomasi workflow bisnis](/layanan/otomasi-workflow) untuk menjaga reputasi usahamu di [area Tangerang Selatan dan sekitarnya](/area/tangerang-selatan).',
+      'Puluhan pelanggan keluar dari tempat usahamu dengan puas minggu ini tanpa pernah menulis satu kalimat pun di Google Maps, tetapi satu pelanggan yang kesal karena pesanannya terlambat langsung menulis ulasan bintang satu yang dilihat ratusan calon pembeli baru. Kamu tidak perlu membeli ulasan palsu yang membahayakan akunmu; terapkan sistem feedback otomatis untuk naikkan ulasan google maps melalui halaman web ringan dan notifikasi komplain lewat [layanan otomasi workflow bisnis](/id/jasa/otomasi-workflow) untuk menjaga reputasi usahamu di [area Tangerang Selatan dan sekitarnya](/id/area/tangerang-selatan).',
     content: [
       {
         type: 'ul',
@@ -85,7 +85,7 @@ export const BLOG_POSTS_66_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Membeli ulasan palsu atau memberi imbalan demi bintang lima melanggar kebijakan Google dan berisiko membuat profil petamu ditangguhkan; cara paling aman adalah meminta masukan jujur tepat setelah layanan selesai.',
           'Pelanggan yang kecewa sering menulis ulasan buruk di publik bukan karena ingin menjatuhkan bisnismu, melainkan karena tidak menemukan saluran cepat untuk menyampaikan keluhan langsung ke pemilik atau pengelola.',
-          'Dengan satu halaman web feedback ringan (mulai dari ruang lingkup website Rp1.200.000) yang terhubung ke otomasi workflow WhatsApp, keluhan langsung masuk sebagai peringatan ke ponsel pemilik untuk segera dibereskan, sementara pelanggan yang puas mudah mengakses tautan ulasan Google Maps resmi.',
+          'Dengan satu halaman web feedback ringan (mulai dari ruang lingkup halaman web fase pertama) yang terhubung ke otomasi workflow WhatsApp, keluhan langsung masuk sebagai peringatan ke ponsel pemilik untuk segera dibereskan, sementara pelanggan yang puas mudah mengakses tautan ulasan Google Maps resmi.',
         ],
       },
       {
@@ -107,7 +107,7 @@ export const BLOG_POSTS_66_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Selain kesegaran ulasan, keterbacaan entitas bisnismu juga bergantung pada bagaimana profil petamu terhubung ke halaman web resmi. Pastikan kamu sudah menerapkan langkah pada panduan [menghubungkan Google Maps dengan website bisnis](/blog/menghubungkan-google-maps-dengan-website-bisnis) agar informasi alamat, jam operasional, dan rincian layanan di kedua saluran tersebut saling menguatkan.',
+        text: 'Selain kesegaran ulasan, keterbacaan entitas bisnismu juga bergantung pada bagaimana profil petamu terhubung ke halaman web resmi. Pastikan kamu sudah menerapkan langkah pada panduan [menghubungkan Google Maps dengan website bisnis](/id/blog/menghubungkan-google-maps-dengan-website-bisnis) agar informasi alamat, jam operasional, dan rincian layanan di kedua saluran tersebut saling menguatkan.',
       },
       {
         type: 'h2',
@@ -204,7 +204,7 @@ export const BLOG_POSTS_66_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Tahap pertama adalah pemicu pasca-layanan. Pelanggan dapat memindai kode QR yang terpasang di meja kasir sambil menunggu kembalian, atau menerima pesan ucapan terima kasih otomatis beberapa saat setelah kunjungan mereka tercatat pada [sistem repeat order dan member pelanggan via WhatsApp](/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp).',
+        text: 'Tahap pertama adalah pemicu pasca-layanan. Pelanggan dapat memindai kode QR yang terpasang di meja kasir sambil menunggu kembalian, atau menerima pesan ucapan terima kasih otomatis beberapa saat setelah kunjungan mereka tercatat pada [sistem repeat order dan member pelanggan via WhatsApp](/id/blog/sistem-repeat-order-dan-member-pelanggan-via-whatsapp).',
       },
       {
         type: 'paragraph',
@@ -326,11 +326,11 @@ export const BLOG_POSTS_66_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Biaya membangun halaman feedback pelanggan dan otomasi notifikasi di chestaadotcom dapat disesuaikan secara bertahap: mulai dari pembuatan website bisnis dan halaman feedback ringan seharga Rp1.200.000, hingga integrasi otomasi workflow peringatan WhatsApp serta modul software custom rekap evaluasi cabang yang harga mulai darinya tertera di halaman Harga.',
+        text: 'Biaya membangun halaman feedback pelanggan dan otomasi notifikasi di chestaadotcom dapat disesuaikan secara bertahap: mulai dari pembuatan website bisnis dan halaman feedback ringan seharga skala awal terukur, hingga integrasi otomasi workflow peringatan WhatsApp serta modul software custom rekap evaluasi cabang yang harga mulai darinya tertera di halaman Harga.',
       },
       {
         type: 'paragraph',
-        text: 'Bagi pemilik klinik, restoran, salon, atau bengkel di Tangerang Selatan dan Jabodetabek yang baru ingin merapikan kehadiran digitalnya, kamu bisa memulai dari pembuatan website resmi berdomain sendiri yang sudah mencakup halaman informasi layanan dan halaman feedback pelanggan mulai dari Rp1.200.000.',
+        text: 'Bagi pemilik klinik, restoran, salon, atau bengkel di Tangerang Selatan dan Jabodetabek yang baru ingin merapikan kehadiran digitalnya, kamu bisa memulai dari pembuatan website resmi berdomain sendiri yang sudah mencakup halaman informasi layanan dan halaman feedback pelanggan sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
       },
       {
         type: 'paragraph',
@@ -357,7 +357,7 @@ export const BLOG_POSTS_66_ID_RAW: RawBlogPostInput[] = [
       title: 'Otomasi Workflow Feedback Pelanggan, Peringatan Komplain WA & Ulasan Google Maps',
       description:
         'Pasang halaman web feedback cepat tanpa login yang langsung mengirimkan peringatan keluhan ke WhatsApp manajer dan memudahkan pelanggan puas menulis ulasan Google Maps.',
-      href: '/layanan/otomasi-workflow',
+      href: '/id/jasa/otomasi-workflow',
       label: 'Lihat Layanan Otomasi Workflow',
     },
     faq: [
@@ -383,7 +383,7 @@ export const BLOG_POSTS_66_ID_RAW: RawBlogPostInput[] = [
         question:
           'Berapa biaya membuat halaman feedback dan otomasi notifikasi WhatsApp di chestaadotcom?',
         answer:
-          'Pembuatan website bisnis termasuk halaman feedback ringan dimulai dari Rp1.200.000, sedangkan penambahan otomasi workflow notifikasi WhatsApp, AI agent, atau software custom rekap cabang memiliki harga mulai dari di halaman Harga kami. Angka finalnya ditentukan setelah sesi audit gratis 30 menit dengan skema DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover.',
+          'Pembuatan website bisnis termasuk halaman feedback ringan disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan penambahan otomasi workflow notifikasi WhatsApp, AI agent, atau software custom rekap cabang memiliki harga mulai dari di halaman Harga kami. Angka finalnya ditentukan setelah sesi audit gratis 30 menit dengan skema DP 50% sebelum pengerjaan dan pelunasan 50% sebelum handover.',
       },
       {
         question:

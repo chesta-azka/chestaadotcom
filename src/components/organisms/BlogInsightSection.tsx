@@ -52,7 +52,7 @@ export default function BlogInsightSection() {
           </div>
 
           <Link
-            to="/blog"
+            to="/id/blog"
             className="inline-flex items-center gap-2 text-xs font-mono tracking-wider uppercase text-purple-700 hover:text-purple-900 group cursor-pointer self-start md:self-end shrink-0 transition-colors"
           >
             <span>Buka Seluruh Artikel</span>
@@ -104,7 +104,7 @@ export default function BlogInsightSection() {
                     </div>
 
                     <h3 className="text-xl sm:text-2xl font-medium text-slate-900 leading-snug tracking-tight mb-3 group-hover:text-purple-800 transition-colors">
-                      <Link to={`/blog/${featuredArticle.slug}`}>
+                      <Link to={`/id/blog/${featuredArticle.slug}`}>
                         {featuredArticle.title}
                       </Link>
                     </h3>
@@ -121,7 +121,7 @@ export default function BlogInsightSection() {
                       <span className="text-slate-500">{featuredArticle.author?.role || 'Principal Architect'}</span>
                     </div>
                     <Link
-                      to={`/blog/${featuredArticle.slug}`}
+                      to={`/id/blog/${featuredArticle.slug}`}
                       className="inline-flex items-center gap-1.5 text-xs font-mono tracking-wider uppercase text-purple-700 hover:text-purple-900 group/link cursor-pointer transition-colors"
                     >
                       <span>Mulai Membaca</span>
@@ -174,7 +174,7 @@ export default function BlogInsightSection() {
                       </div>
 
                       <h4 className="text-sm sm:text-base font-medium text-slate-900 group-hover:text-purple-700 transition-colors leading-snug tracking-tight line-clamp-2 mb-2">
-                        <Link to={`/blog/${article.slug}`}>
+                        <Link to={`/id/blog/${article.slug}`}>
                           {article.title}
                         </Link>
                       </h4>
@@ -189,7 +189,7 @@ export default function BlogInsightSection() {
                       <div className="flex items-center gap-2">
                         <span className="text-slate-400 hidden sm:inline">{article.date}</span>
                         <Link
-                          to={`/blog/${article.slug}`}
+                          to={`/id/blog/${article.slug}`}
                           className="inline-flex items-center gap-0.5 text-purple-700 hover:text-purple-900 group/link transition-colors"
                         >
                           <span>Baca</span>
@@ -208,7 +208,7 @@ export default function BlogInsightSection() {
         {/* BOTTOM MINIMALIST ACTION BAR */}
         <div className="mt-16 text-center pt-10 border-t border-slate-100">
           <Link
-            to="/blog"
+            to="/id/blog"
             className="inline-flex items-center gap-2 px-8 py-3.5 rounded-xl bg-slate-950 hover:bg-slate-900 text-white text-xs font-mono font-medium tracking-widest uppercase shadow-sm hover:shadow transition-all group border border-slate-950 cursor-pointer"
           >
             <span>Jelajahi Seluruh Jurnal Riset</span>

@@ -11,7 +11,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
     slugAliases: ['cara-kerja-ai-agent-customer-service-whatsapp'],
     locale: 'id',
     title: 'AI Agent vs Chatbot: Apa Bedanya dan Mana yang Dibutuhkan Bisnismu',
-    seoTitle: 'AI Agent vs Chatbot: Beda & Pilihan Bisnis | CHESTAADOTCOM',
+    seoTitle: 'AI Agent vs Chatbot: Beda & Pilihan Bisnis | chestaadotcom',
     excerpt:
       'Chatbot biasa hanya membalas teks dari pohon aturan statis, sedangkan AI agent mampu membaca konteks, memanggil tool seperti kalender atau database, mengeksekusi tugas, dan memeriksa hasilnya.',
     metaDescription:
@@ -228,7 +228,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Oleh karena itu, pada setiap implementasi [jasa AI agent](/jasa/ai-agent) di CHESTAADOTCOM, kami menerapkan tiga lapis pengaman arsitektur yang tidak boleh ditawar:',
+        text: 'Oleh karena itu, pada setiap implementasi [jasa AI agent](/id/jasa/ai-agent) di chestaadotcom, kami menerapkan tiga lapis pengaman arsitektur yang tidak boleh ditawar:',
       },
       {
         type: 'h3',
@@ -296,7 +296,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       title: 'Audit Alur Chat WhatsApp & Rancang AI Agent Bisnismu',
       description:
         'Kami merancang dan mengintegrasikan AI agent WhatsApp & CRM lengkap dengan koneksi kalender/database, guardrail SOP, dan serah terima ke staf manusia. Biaya dihitung transparan setelah audit gratis 30 menit.',
-      href: '/jasa/ai-agent',
+      href: '/id/jasa/ai-agent',
       label: 'Pelajari Jasa AI Agent',
     },
     faq: [
@@ -311,7 +311,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
           'Agent kami dikunci dengan aturan ketat agar tidak mengarang jawaban di luar dokumen resmi. Jika muncul pertanyaan khusus atau di luar cakupan SOP, agent akan memberi tahu pelanggan secara sopan dan langsung meneruskan percakapan ke staf admin manusia beserta ringkasannya.',
       },
       {
-        question: 'Berapa biaya pembuatan AI agent di CHESTAADOTCOM?',
+        question: 'Berapa biaya pembuatan AI agent di chestaadotcom?',
         answer:
           'Biaya pembuatan AI agent bergantung pada jumlah tool yang dihubungkan (misalnya Google Calendar, Sheets, atau database operasional) dan kompleksitas aturan bisnis. Oleh karena itu, biayanya dihitung secara transparan setelah sesi audit alur gratis 30 menit bersama kami.',
       },
@@ -336,7 +336,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
     alternateSlug: 'mcp-model-context-protocol-for-business-owners',
     locale: 'id',
     title: 'MCP (Model Context Protocol) untuk Pemilik Bisnis: Cara AI Agent Terhubung ke Tool Kamu',
-    seoTitle: 'MCP (Model Context Protocol) untuk Bisnis | CHESTAADOTCOM',
+    seoTitle: 'MCP (Model Context Protocol) untuk Bisnis | chestaadotcom',
     excerpt:
       'Model Context Protocol (MCP) adalah standar terbuka yang menyederhanakan cara AI agent membaca dan menjalankan tool kerja seperti kalender, spreadsheet, dan database tanpa integrasi tambal-sulam.',
     metaDescription:
@@ -357,7 +357,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
     founderNote: {
       author: 'chesta',
       title: 'Catatan Arsitektur Co-Founder · Standarisasi Integrasi Tool AI',
-      text: 'Di CHESTAADOTCOM, kami memisahkan definisi fungsi tool (seperti pembacaan slot kalender dan pencatatan baris lembar kerja) dari kode model bahasa utama. Dengan arsitektur modular seperti Model Context Protocol (MCP), izin baca dan tulis setiap alat kerja dapat dibatasi secara ketat tanpa membuat kode penyambung yang rapuh.',
+      text: 'Di chestaadotcom, kami memisahkan definisi fungsi tool (seperti pembacaan slot kalender dan pencatatan baris lembar kerja) dari kode model bahasa utama. Dengan arsitektur modular seperti Model Context Protocol (MCP), izin baca dan tulis setiap alat kerja dapat dibatasi secara ketat tanpa membuat kode penyambung yang rapuh.',
     },
     content: [
       {
@@ -427,7 +427,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Agar tidak terdengar abstrak, mari kita lihat bagaimana sebuah bisnis jasa konsultasi atau klinik di Tangerang Selatan memakai arsitektur ini pada layanan [jasa AI agent](/jasa/ai-agent) mereka. Misalkan bisnis kamu menyimpan jadwal ruang konsultasi di **Google Calendar** dan mencatat rekap pendaftaran klien di **Google Sheets**.',
+        text: 'Agar tidak terdengar abstrak, mari kita lihat bagaimana sebuah bisnis jasa konsultasi atau klinik di Tangerang Selatan memakai arsitektur ini pada layanan [jasa AI agent](/id/jasa/ai-agent) mereka. Misalkan bisnis kamu menyimpan jadwal ruang konsultasi di **Google Calendar** dan mencatat rekap pendaftaran klien di **Google Sheets**.',
       },
       {
         type: 'ol',
@@ -469,7 +469,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Tidak semua perpindahan data antar-aplikasi membutuhkan AI agent. Jika alur kerjamu bersifat pasti dan selalu sama—misalnya setiap kali formulir website diisi, datanya langsung disalin ke Google Sheets dan mengirim notifikasi ke grup WhatsApp—maka menggunakan [jasa otomasi workflow](/jasa/otomasi-workflow) berbasis Make, Zapier, atau webhook server jauh lebih cepat dan murah. Namun, jika sistem harus menghadapi percakapan pelanggan yang tidak terprediksi dan memilih sendiri tool mana yang perlu dipanggil berdasarkan konteks obrolan, di situlah koneksi tool terstandar pada AI agent memberikan nilai tambah yang nyata.',
+        text: 'Tidak semua perpindahan data antar-aplikasi membutuhkan AI agent. Jika alur kerjamu bersifat pasti dan selalu sama—misalnya setiap kali formulir website diisi, datanya langsung disalin ke Google Sheets dan mengirim notifikasi ke grup WhatsApp—maka menggunakan [jasa otomasi workflow](/id/jasa/otomasi-workflow) berbasis Make, Zapier, atau webhook server jauh lebih cepat dan murah. Namun, jika sistem harus menghadapi percakapan pelanggan yang tidak terprediksi dan memilih sendiri tool mana yang perlu dipanggil berdasarkan konteks obrolan, di situlah koneksi tool terstandar pada AI agent memberikan nilai tambah yang nyata.',
       },
     ],
     conclusion: [
@@ -481,7 +481,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       title: 'Integrasikan AI Agent ke Kalender, Spreadsheet & CRM Bisnismu dengan Aman',
       description:
         'Kami merancang arsitektur AI agent dan integrasi tool dengan pembatasan hak akses (least privilege) serta log audit lengkap. Konsultasi dan audit alur 30 menit gratis.',
-      href: '/jasa/ai-agent',
+      href: '/id/jasa/ai-agent',
       label: 'Diskusikan Integrasi AI Agent',
     },
     faq: [
@@ -517,7 +517,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
     slugAliases: ['biaya-bikin-software-custom-indonesia'],
     locale: 'id',
     title: 'Vibe Coding untuk Bisnis: Kapan Kode Buatan AI Cukup dan Kapan Berbahaya',
-    seoTitle: 'Vibe Coding untuk Bisnis: Batas Aman & Risiko | CHESTAADOTCOM',
+    seoTitle: 'Vibe Coding untuk Bisnis: Batas Aman & Risiko | chestaadotcom',
     excerpt:
       'Membangun aplikasi hanya dengan mengetik prompt AI (vibe coding) sangat bagus untuk prototipe cepat, tetapi menyimpan risiko kebocoran data dan celah pembayaran jika langsung dipakai untuk operasional inti.',
     metaDescription:
@@ -561,7 +561,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       {
         type: 'ul',
         items: [
-          'Prototipe visual (Clickable Mockup) untuk menyamakan visi: Sebelum kamu meminta vendor membangun [jasa software custom](/jasa/software-custom), membuat draf layar kasar menggunakan AI jauh lebih jelas daripada sekadar menjelaskan ide lewat telepon.',
+          'Prototipe visual (Clickable Mockup) untuk menyamakan visi: Sebelum kamu meminta vendor membangun [jasa software custom](/id/jasa/software-custom), membuat draf layar kasar menggunakan AI jauh lebih jelas daripada sekadar menjelaskan ide lewat telepon.',
           'Kalkulator operasional tanpa data sensitif: Misalnya halaman hitung cepat estimasi kebutuhan bahan bangunan, simulasi margin diskon tim, atau konversi satuan ukuran yang hanya dipakai sendiri.',
           'Skrip perapihan data satu kali (One-off scripts): Misalnya skrip Python sederhana untuk merapikan format penulisan nomor telepon di file CSV lokal di laptop kamu.',
           'Alat eksperimen satu minggu (Throwaway tools): Halaman uji coba tim untuk rapat tim yang memang akan dibuang setelah keputusan bisnis diambil.',
@@ -579,7 +579,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       {
         type: 'ol',
         items: [
-          'Sistem pembayaran, saldo, dan perhitungan komisi: Kode hasil prompt sering menaruh rumus perhitungan total harga atau diskon di sisi browser (frontend). Pengguna yang mengerti sedikit inspeksi peramban dapat mengubah nilai tagihan dari Rp1.500.000 menjadi Rp1.500 sebelum menekan tombol bayar.',
+          'Sistem pembayaran, saldo, dan perhitungan komisi: Kode hasil prompt sering menaruh rumus perhitungan total harga atau diskon di sisi browser (frontend). Pengguna yang mengerti sedikit inspeksi peramban dapat mengubah nilai tagihan dari nominal tagihan penuh menjadi sepersepuluh nilai aslinya sebelum menekan tombol bayar.',
           'Autentikasi dan pembatasan hak akses staf (RBAC): Menyembunyikan tombol "Hapus Data" atau "Lihat Laporan Omzet" di tampilan layar staf kasir tidak sama dengan mengunci izinnya di server backend. Tanpa validasi token peran di sisi server, staf biasa tetap bisa memanggil URL API laporan keuangan secara langsung.',
           'Penyimpanan data pribadi pelanggan (PII & Rekam Medis): Aplikasi yang dibuat terburu-buru sering membuka izin baca database publik (misalnya aturan database yang dibiarkan `allow read, write: if true` agar cepat jalan saat dicoba), sehingga seluruh daftar nama, nomor WhatsApp, dan alamat pelanggan dapat diunduh pihak luar.',
           'Transaksi serentak (Race conditions & Concurrency): Saat dua pelanggan memesan satu slot jadwal atau barang terakhir pada detik yang sama, aplikasi tanpa penguncian transaksi database (*database transaction lock*) akan menerima kedua pesanan tersebut dan memicu jadwal bentrok.',
@@ -642,7 +642,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Prompt AI menjawab pertanyaan *"Bagaimana cara membuat fitur ini tampil di layar?"*, sedangkan seorang software engineer menjawab pertanyaan *"Bagaimana sistem ini tetap aman, akurat, dan mudah dirawat ketika dipakai oleh 20 staf selama tiga tahun ke depan?"*. Nilai utama dari [jasa software custom](/jasa/software-custom) bukanlah pada kecepatan mengetik baris kode semata, melainkan pada perancangan skema database yang tidak ganda, penanganan kondisi gagal ketika internet atau API pihak ketiga putus di tengah jalan, serta jaminan bahwa bisnis kamu memiliki sistem yang kokoh.',
+        text: 'Prompt AI menjawab pertanyaan *"Bagaimana cara membuat fitur ini tampil di layar?"*, sedangkan seorang software engineer menjawab pertanyaan *"Bagaimana sistem ini tetap aman, akurat, dan mudah dirawat ketika dipakai oleh 20 staf selama tiga tahun ke depan?"*. Nilai utama dari [jasa software custom](/id/jasa/software-custom) bukanlah pada kecepatan mengetik baris kode semata, melainkan pada perancangan skema database yang tidak ganda, penanganan kondisi gagal ketika internet atau API pihak ketiga putus di tengah jalan, serta jaminan bahwa bisnis kamu memiliki sistem yang kokoh.',
       },
     ],
     conclusion: [
@@ -654,12 +654,12 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       title: 'Ubah Prototipe Kamu Menjadi Software Operasional yang Aman & Siap Pakai',
       description:
         'Punya draf aplikasi dari hasil vibe coding atau spreadsheet yang mulai kewalahan? Kami bantu merancang ulang arsitektur database, keamanan RBAC, dan integrasinya. Audit 30 menit gratis.',
-      href: '/jasa/software-custom',
+      href: '/id/jasa/software-custom',
       label: 'Lihat Jasa Software Custom',
     },
     faq: [
       {
-        question: 'Kalau saya sudah membuat prototipe aplikasi dengan bantuan AI, apakah CHESTAADOTCOM bisa membantu mematangkannya untuk produksi?',
+        question: 'Kalau saya sudah membuat prototipe aplikasi dengan bantuan AI, apakah chestaadotcom bisa membantu mematangkannya untuk produksi?',
         answer:
           'Sangat bisa. Membawa prototipe visual yang sudah kamu buat justru mempercepat tahap pemetaan kebutuhan. Tim kami akan memeriksa struktur kodenya, memindahkan logika sensitif serta API key ke server backend yang aman, merapikan skema database relasional, dan menyiapkan sistemnya hingga siap dipakai tim kamu.',
       },
@@ -669,7 +669,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
           'Tanda paling umum adalah kunci API rahasia dipanggil langsung dari kode peramban (frontend), aturan akses database dibuka penuh tanpa filter peran pengguna, serta tidak adanya validasi ulang harga atau hak akses di sisi server.',
       },
       {
-        question: 'Berapa biaya merapikan prototipe atau membangun software custom di CHESTAADOTCOM?',
+        question: 'Berapa biaya merapikan prototipe atau membangun software custom di chestaadotcom?',
         answer:
           'Biaya bergantung pada jumlah modul, aturan hak akses staf, dan integrasi yang dibutuhkan. Kami menghitung estimasi biayanya secara transparan setelah sesi bedah alur dan audit gratis selama 30 menit.',
       },
@@ -693,7 +693,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
     ],
     locale: 'id',
     title: 'GEO dan AEO: Cara Bisnis Lokal Muncul di Jawaban ChatGPT, Gemini, dan Perplexity',
-    seoTitle: 'GEO & AEO Bisnis Lokal di ChatGPT & Gemini | CHESTAADOTCOM',
+    seoTitle: 'GEO & AEO Bisnis Lokal di ChatGPT & Gemini | chestaadotcom',
     excerpt:
       'Calon pelanggan kini bertanya langsung ke ChatGPT, Gemini, dan Perplexity untuk mencari rekomendasi vendor atau klinik terdekat. Pelajari cara menyiapkan struktur fakta dan teknis websitemu.',
     metaDescription:
@@ -714,7 +714,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
     founderNote: {
       author: 'chesta',
       title: 'Catatan Arsitektur Co-Founder · Keterbacaan Crawler AI',
-      text: 'Saat kami membangun ulang arsitektur CHESTAADOTCOM V2, kami memastikan setiap halaman layanan dan area merender HTML utuh langsung dari server lengkap dengan ringkasan fakta 40–60 kata, skema JSON-LD @graph, serta indeks /llms.txt agar perayap mesin pencari dan asisten AI dapat membaca konteks bisnis tanpa terhalang bundel JavaScript kosong.',
+      text: 'Saat kami membangun ulang arsitektur chestaadotcom V2, kami memastikan setiap halaman layanan dan area merender HTML utuh langsung dari server lengkap dengan ringkasan fakta 40–60 kata, skema JSON-LD @graph, serta indeks /llms.txt agar perayap mesin pencari dan asisten AI dapat membaca konteks bisnis tanpa terhalang bundel JavaScript kosong.',
     },
     content: [
       {
@@ -765,7 +765,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
           [
             'Transparansi harga & ruang lingkup',
             'Sering disembunyikan di balik tombol "Hubungi Sales"',
-            'Mencantumkan patokan jelas (misalnya mulai Rp1.200.000 atau alur audit)',
+            'Mencantumkan patokan jelas (misalnya sesuai skala bisnis atau alur audit)',
           ],
           [
             'Arsitektur pengiriman HTML',
@@ -781,7 +781,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Saat kami merancang arsitektur halaman melalui [jasa pembuatan website](/jasa/pembuatan-website), kami menerapkan lima fondasi teknis dan editorial berikut agar situs klien siap dibaca oleh mesin pencari Google maupun mesin jawaban AI:',
+        text: 'Saat kami merancang arsitektur halaman melalui [jasa pembuatan website](/id/jasa/pembuatan-website), kami menerapkan lima fondasi teknis dan editorial berikut agar situs klien siap dibaca oleh mesin pencari Google maupun mesin jawaban AI:',
       },
       {
         type: 'ol',
@@ -820,8 +820,8 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Bangun Website Bisnis Cepat dengan Fondasi SEO, GEO & AEO Lengkap',
       description:
-        'Kami merancang website dan landing page bisnis yang cepat (<1,2 detik), dilengkapi struktur JSON-LD @graph, pre-rendering HTML untuk crawler AI, dan /llms.txt. Mulai dari Rp1.200.000.',
-      href: '/jasa/pembuatan-website',
+        'Kami merancang website dan landing page bisnis yang cepat (<1,2 detik), dilengkapi struktur JSON-LD @graph, pre-rendering HTML untuk crawler AI, dan /llms.txt. Mulai dari skala awal terukur.',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Jasa Pembuatan Website',
     },
     faq: [
@@ -857,7 +857,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
     slugAliases: ['pekerjaan-repetitif-bisnis-otomasi-n8n-make'],
     locale: 'id',
     title: 'Otomasi Workflow Bisnis (n8n, Make, Zapier): 5 Pekerjaan Repetitif yang Bisa Jalan Sendiri',
-    seoTitle: 'Otomasi Workflow Bisnis n8n & Make: 5 Alur | CHESTAADOTCOM',
+    seoTitle: 'Otomasi Workflow Bisnis n8n & Make: 5 Alur | chestaadotcom',
     excerpt:
       'Tim admin sering menghabiskan berjam-jam hanya untuk menyalin data dari form ke spreadsheet, membuat draf invoice, dan mengirim pengingat jadwal. Pelajari 5 alur yang bisa diotomasi.',
     metaDescription:
@@ -878,7 +878,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
     founderNote: {
       author: 'zeeshan',
       title: 'Catatan Operasional Co-Founder · Pemetaan Alur Kerja Admin',
-      text: 'Dalam sesi audit alur kerja 30 menit di CHESTAADOTCOM, kami selalu memulai dengan memetakan langkah salin-tempel yang paling sering menguras waktu staf setiap hari—mulai dari pencatatan prospek WhatsApp ke lembar kerja hingga pengiriman pengingat jadwal—sebelum menentukan bagian mana yang perlu diotomasi.',
+      text: 'Dalam sesi audit alur kerja 30 menit di chestaadotcom, kami selalu memulai dengan memetakan langkah salin-tempel yang paling sering menguras waktu staf setiap hari—mulai dari pencatatan prospek WhatsApp ke lembar kerja hingga pengiriman pengingat jadwal—sebelum menentukan bagian mana yang perlu diotomasi.',
     },
     content: [
       {
@@ -887,7 +887,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Banyak pemilik bisnis mengira bahwa untuk merapikan operasional, mereka harus langsung membangun aplikasi besar dari nol. Padahal dalam banyak kasus yang kami tangani di layanan [jasa otomasi workflow](/jasa/otomasi-workflow), menyambungkan lima titik pekerjaan berulang di bawah ini saja sudah memangkas berjam-jam beban kerja admin setiap minggu.',
+        text: 'Banyak pemilik bisnis mengira bahwa untuk merapikan operasional, mereka harus langsung membangun aplikasi besar dari nol. Padahal dalam banyak kasus yang kami tangani di layanan [jasa otomasi workflow](/id/jasa/otomasi-workflow), menyambungkan lima titik pekerjaan berulang di bawah ini saja sudah memangkas berjam-jam beban kerja admin setiap minggu.',
       },
       {
         type: 'h2',
@@ -982,7 +982,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Kelemahan utama dari otomasi yang dirangkai secara asal-asalan adalah ketika salah satu API eksternal (misalnya Google Sheets sedang gangguan selama dua menit) gagal merespons, alur tersebut langsung mati dan data pesanan pelanggan hilang tanpa ada yang tahu. Dalam implementasi produksi di CHESTAADOTCOM, setiap alur wajib dilengkapi antrean percobaan ulang otomatis (*automatic retry with exponential backoff*), pencatatan *dead-letter log* (menyimpan data yang gagal ke tabel cadangan agar tidak hilang), serta peringatan instan ke tim teknis jika sebuah workflow gagal tiga kali berturut-turut.',
+        text: 'Kelemahan utama dari otomasi yang dirangkai secara asal-asalan adalah ketika salah satu API eksternal (misalnya Google Sheets sedang gangguan selama dua menit) gagal merespons, alur tersebut langsung mati dan data pesanan pelanggan hilang tanpa ada yang tahu. Dalam implementasi produksi di chestaadotcom, setiap alur wajib dilengkapi antrean percobaan ulang otomatis (*automatic retry with exponential backoff*), pencatatan *dead-letter log* (menyimpan data yang gagal ke tabel cadangan agar tidak hilang), serta peringatan instan ke tim teknis jika sebuah workflow gagal tiga kali berturut-turut.',
       },
       {
         type: 'h2',
@@ -991,7 +991,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Untuk menentukan alur mana yang paling layak dibangun lebih dulu, gunakan rumus sederhana bersama staf adminmu: kalikan waktu rata-rata pengerjaan satu tugas manual (misalnya 6 menit untuk membuat satu draf invoice dan mengirim pesan pengingat) dengan frekuensi tugas tersebut dalam satu bulan (misalnya 150 transaksi). Jika satu tugas menyita lebih dari 12 hingga 15 jam kerja per bulan dan aturannya selalu berulang sama, maka alur tersebut adalah kandidat terbaik untuk diotomasi pada minggu pertama. Setelah pipa otomasi pertama berjalan stabil dan staf merasakan berkurangnya beban ketik manual, barulah kamu menyambungkan alur berikutnya atau meningkatkannya ke [jasa AI agent](/jasa/ai-agent) untuk menangani percakapan pelanggan dua arah.',
+        text: 'Untuk menentukan alur mana yang paling layak dibangun lebih dulu, gunakan rumus sederhana bersama staf adminmu: kalikan waktu rata-rata pengerjaan satu tugas manual (misalnya 6 menit untuk membuat satu draf invoice dan mengirim pesan pengingat) dengan frekuensi tugas tersebut dalam satu bulan (misalnya 150 transaksi). Jika satu tugas menyita lebih dari 12 hingga 15 jam kerja per bulan dan aturannya selalu berulang sama, maka alur tersebut adalah kandidat terbaik untuk diotomasi pada minggu pertama. Setelah pipa otomasi pertama berjalan stabil dan staf merasakan berkurangnya beban ketik manual, barulah kamu menyambungkan alur berikutnya atau meningkatkannya ke [jasa AI agent](/id/jasa/ai-agent) untuk menangani percakapan pelanggan dua arah.',
       },
     ],
     conclusion: [
@@ -1003,7 +1003,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       title: 'Sambungkan Spreadsheet, Form, Invoice & WhatsApp Bisnismu Tanpa Salin Manual',
       description:
         'Kami merancang dan membangun pipa otomasi workflow menggunakan Make, Zapier, dan webhook API lengkap dengan sistem retry dan log error. Biaya dihitung transparan setelah audit gratis 30 menit.',
-      href: '/jasa/otomasi-workflow',
+      href: '/id/jasa/otomasi-workflow',
       label: 'Pelajari Jasa Otomasi Workflow',
     },
     faq: [
@@ -1013,7 +1013,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
           'Tidak perlu. Sebagian besar tim bisnis tetap menggunakan Google Sheets karena seluruh staf sudah terbiasa. Otomasi bekerja di belakang layar untuk mengisi, merapikan, dan mengirim notifikasi dari spreadsheet tersebut secara otomatis.',
       },
       {
-        question: 'Mengapa CHESTAADOTCOM lebih sering merekomendasikan n8n dibandingkan Zapier untuk operasional bisnis?',
+        question: 'Mengapa chestaadotcom lebih sering merekomendasikan n8n dibandingkan Zapier untuk operasional bisnis?',
         answer:
           'Karena pada Zapier, setiap langkah pengecekan dan pemformatan data dihitung sebagai tagihan per-task dalam mata uang dolar. Saat transaksi bisnismu tumbuh menjadi ribuan pesan atau baris per bulan, n8n yang di-host di server sendiri jauh lebih hemat biaya dan menjaga data tetap berada di infrastrukturmu.',
       },
@@ -1044,7 +1044,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
     title:
       'Panduan Lengkap Cara Kerja Agentic AI untuk Pemula: Konsep, Siklus ReAct, Tool Calling, dan Penerapannya di Bisnis',
     seoTitle:
-      'Panduan Lengkap Cara Kerja Agentic AI untuk Pemula | CHESTAADOTCOM',
+      'Panduan Lengkap Cara Kerja Agentic AI untuk Pemula | chestaadotcom',
     excerpt:
       'Pelajari cara kerja Agentic AI dari dasar: perbedaannya dengan LLM biasa, siklus penalaran ReAct (Reasoning + Acting), integrasi tool calling dan protokol MCP, memori kontekstual, hingga guardrail keamanan untuk operasional bisnis.',
     metaDescription:
@@ -1073,7 +1073,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
     founderNote: {
       author: 'chesta',
       title: 'Catatan Lapangan Co-Founder · Menjinakkan Siklus Agen di Produksi',
-      text: 'Ketika pertama kali membangun arsitektur agen di CHESTAADOTCOM, tantangan terbesar kami bukanlah membuat model AI menjawab pertanyaan, melainkan memastikan agen tidak terjebak dalam siklus pemanggilan alat tanpa henti (infinite tool loop) saat menghadapi data tak terduga. Di dunia nyata, kecerdasan sebuah AI agent tidak diukur dari seberapa panjang teks yang dihasilkannya, melainkan dari ketepatan ia mengenali batas izin tindakannya dan kapan ia harus dengan rendah hati menyerahkan percakapan kepada staf manusia.',
+      text: 'Ketika pertama kali membangun arsitektur agen di chestaadotcom, tantangan terbesar kami bukanlah membuat model AI menjawab pertanyaan, melainkan memastikan agen tidak terjebak dalam siklus pemanggilan alat tanpa henti (infinite tool loop) saat menghadapi data tak terduga. Di dunia nyata, kecerdasan sebuah AI agent tidak diukur dari seberapa panjang teks yang dihasilkannya, melainkan dari ketepatan ia mengenali batas izin tindakannya dan kapan ia harus dengan rendah hati menyerahkan percakapan kepada staf manusia.',
     },
     content: [
       {
@@ -1118,7 +1118,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Membangun sebuah agen AI yang handal tidak cukup hanya dengan menyambungkan kunci API model ke antarmuka chat. Dalam rekayasa sistem yang kami terapkan di CHESTAADOTCOM, sebuah arsitektur Agentic AI produksi terdiri dari tiga pilar utama yang saling terhubung:',
+        text: 'Membangun sebuah agen AI yang handal tidak cukup hanya dengan menyambungkan kunci API model ke antarmuka chat. Dalam rekayasa sistem yang kami terapkan di chestaadotcom, sebuah arsitektur Agentic AI produksi terdiri dari tiga pilar utama yang saling terhubung:',
       },
       {
         type: 'ul',
@@ -1258,7 +1258,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
         type: 'blockquote',
         quote:
           'Otomasi yang baik bukan berarti menghilangkan peran manusia secara total, melainkan menempatkan staf pada titik pengambilan keputusan yang bernilai tinggi sementara agen menangani pengumpulan konteks yang repetitif.',
-        attribution: 'Prinsip Rekayasa Sistem CHESTAADOTCOM',
+        attribution: 'Prinsip Rekayasa Sistem chestaadotcom',
       },
       {
         type: 'h2',
@@ -1280,7 +1280,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Dalam contoh proyek kami yang dapat kamu pelajari di [studi kasus WA Concierge Klinik](/studi-kasus/wa-concierge-klinik), kami merancang agen yang terhubung langsung ke WhatsApp Business Platform dan kalender terapis. Agen ini mampu membaca maksud pasien dalam bahasa percakapan sehari-hari, memeriksa slot waktu yang lowong, membuat draf reservasi sementara, mengirimkan pesan pengingat otomatis sehari sebelum jadwal (H-1), serta menyerahkan percakapan kepada staf resepsionis jika pasien menanyakan tindakan medis kompleks di luar katalog.',
+        text: 'Dalam contoh proyek kami yang dapat kamu pelajari di [studi kasus WA Concierge Klinik](/id/studi-kasus/wa-concierge-klinik), kami merancang agen yang terhubung langsung ke WhatsApp Business Platform dan kalender terapis. Agen ini mampu membaca maksud pasien dalam bahasa percakapan sehari-hari, memeriksa slot waktu yang lowong, membuat draf reservasi sementara, mengirimkan pesan pengingat otomatis sehari sebelum jadwal (H-1), serta menyerahkan percakapan kepada staf resepsionis jika pasien menanyakan tindakan medis kompleks di luar katalog.',
       },
       {
         type: 'h3',
@@ -1293,7 +1293,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Melalui pendekatan agen cerdas seperti yang kami eksplorasi pada contoh proyek kami [Pemroses Dokumen AI](/portfolio/pemroses-dokumen), agen menerima dokumen lampiran email, mengekstrak baris rincian barang secara terstruktur, memvalidasi nomor pokok wajib pajak dengan aturan matematika validasi, dan menyajikan ringkasan tabel siap tinjau kepada manajer keuangan sebelum data difinalisasi ke buku besar.',
+        text: 'Melalui pendekatan agen cerdas seperti yang kami eksplorasi pada contoh proyek kami [Pemroses Dokumen AI](/id/portfolio/pemroses-dokumen), agen menerima dokumen lampiran email, mengekstrak baris rincian barang secara terstruktur, memvalidasi nomor pokok wajib pajak dengan aturan matematika validasi, dan menyajikan ringkasan tabel siap tinjau kepada manajer keuangan sebelum data difinalisasi ke buku besar.',
       },
       {
         type: 'h2',
@@ -1384,14 +1384,14 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
     conclusion: [
       'Agentic AI bukan sekadar tren sesaat, melainkan pergeseran mendasar dalam cara software modern dibangun dan berinteraksi dengan manusia.',
       'Dengan memadukan kemampuan penalaran model bahasa, alat kerja yang terisolasi dengan aman, dan protokol standar seperti MCP, kamu dapat membangun sistem yang tidak hanya pandai berbincang, tetapi benar-benar bekerja membesarkan efisiensi bisnismu.',
-      'Jika kamu ingin mendiskusikan kelayakan penerapan AI agent untuk operasional klinik, kantor jasa, atau alur customer service bisnismu di BSD City, Tangerang Selatan, dan sekitarnya, tim rekayasa kami di CHESTAADOTCOM siap membantu memetakan arsitekturnya secara transparan.',
+      'Jika kamu ingin mendiskusikan kelayakan penerapan AI agent untuk operasional klinik, kantor jasa, atau alur customer service bisnismu di BSD City, Tangerang Selatan, dan sekitarnya, tim rekayasa kami di chestaadotcom siap membantu memetakan arsitekturnya secara transparan.',
     ],
     serviceLink: {
       slug: 'ai-agent',
       title: 'Bangun AI Agent WhatsApp dan Otomasi Operasional yang Aman untuk Bisnismu',
       description:
         'Kami merancang dan merekayasa AI agent custom dengan siklus ReAct yang disiplin, integrasi kalender dan database, serta protokol serah-ke-staf manusia yang transparan.',
-      href: '/jasa/ai-agent',
+      href: '/id/jasa/ai-agent',
       label: 'Pelajari Jasa Pembuatan AI Agent',
     },
     faq: [
@@ -1413,7 +1413,7 @@ export const NEW_BLOG_POSTS_ID_RAW: RawBlogPostInput[] = [
       {
         question: 'Berapa biaya untuk mulai mengimplementasikan AI agent di bisnis kami?',
         answer:
-          'Biaya pembuatan AI agent bergantung pada kompleksitas integrasi tool (apakah butuh integrasi ke WhatsApp Business API resmi, kalender, sistem POS, atau CRM operasional). Kami menyediakan audit kebutuhan awal secara gratis untuk memetakan alur kerja sebelum memberikan penawaran lingkup kerja transparan. [Pelajari rincian jasa AI agent kami](/jasa/ai-agent).',
+          'Biaya pembuatan AI agent bergantung pada kompleksitas integrasi tool (apakah butuh integrasi ke WhatsApp Business API resmi, kalender, sistem POS, atau CRM operasional). Kami menyediakan audit kebutuhan awal secara gratis untuk memetakan alur kerja sebelum memberikan penawaran lingkup kerja transparan. [Pelajari rincian jasa AI agent kami](/id/jasa/ai-agent).',
       },
     ],
     relatedSlugs: [

@@ -53,9 +53,9 @@ export const REGION_GROUPS: RegionGroupDefinition[] = [
     nameId: 'Tangerang Selatan',
     nameEn: 'South Tangerang',
     descriptionId:
-      'Kota tempat CHESTAADOTCOM berbasis (BSD), mencakup tujuh kecamatan, kawasan koridor komersial, dan kelurahan utama.',
+      'Kota tempat chestaadotcom berbasis (BSD), mencakup tujuh kecamatan, kawasan koridor komersial, dan kelurahan utama.',
     descriptionEn:
-      'The city where CHESTAADOTCOM is based (BSD), covering seven subdistricts, commercial corridors, and key urban villages.',
+      'The city where chestaadotcom is based (BSD), covering seven subdistricts, commercial corridors, and key urban villages.',
     areaSlugs: [
       'tangerang-selatan',
       'bsd-city',
@@ -135,17 +135,17 @@ const SEED_BY_SLUG = new Map<AreaSlug, UnifiedAreaSeed>(
 
 /**
  * Builds the SEO title following:
- * "Jasa Website, AI Agent, dan Software di {Area} | CHESTAADOTCOM"
+ * "Jasa Website, AI Agent, dan Software di {Area} | chestaadotcom"
  * (shortening the service list if over 62 characters, and ensuring >= 50 characters).
  */
 export function buildUnifiedAreaSeoTitle(areaName: string, locale: 'id' | 'en'): string {
   if (locale === 'id') {
     const candidates = [
-      `Jasa Website, AI Agent, dan Software di ${areaName} | CHESTAADOTCOM`,
-      `Jasa Website, AI Agent & Software di ${areaName} | CHESTAADOTCOM`,
-      `Jasa Website, AI & Software di ${areaName} | CHESTAADOTCOM`,
-      `Jasa Web, AI & Software di ${areaName} | CHESTAADOTCOM`,
-      `Jasa Web & Software di ${areaName} | CHESTAADOTCOM`,
+      `Jasa Website, AI Agent, dan Software di ${areaName} | chestaadotcom`,
+      `Jasa Website, AI Agent & Software di ${areaName} | chestaadotcom`,
+      `Jasa Website, AI & Software di ${areaName} | chestaadotcom`,
+      `Jasa Web, AI & Software di ${areaName} | chestaadotcom`,
+      `Jasa Web & Software di ${areaName} | chestaadotcom`,
     ];
     for (const c of candidates) {
       if (c.length >= 50 && c.length <= 62) {
@@ -156,11 +156,11 @@ export function buildUnifiedAreaSeoTitle(areaName: string, locale: 'id' | 'en'):
     return fallback;
   } else {
     const candidates = [
-      `Website, AI Agent & Software Services in ${areaName} | CHESTAADOTCOM`,
-      `Website, AI & Software Services in ${areaName} | CHESTAADOTCOM`,
-      `Web, AI Agent & Software in ${areaName} | CHESTAADOTCOM`,
-      `Web, AI & Software Services in ${areaName} | CHESTAADOTCOM`,
-      `Web & Software Services in ${areaName} | CHESTAADOTCOM`,
+      `Website, AI Agent & Software Services in ${areaName} | chestaadotcom`,
+      `Website, AI & Software Services in ${areaName} | chestaadotcom`,
+      `Web, AI Agent & Software in ${areaName} | chestaadotcom`,
+      `Web, AI & Software Services in ${areaName} | chestaadotcom`,
+      `Web & Software Services in ${areaName} | chestaadotcom`,
     ];
     for (const c of candidates) {
       if (c.length >= 50 && c.length <= 62) {
@@ -225,7 +225,7 @@ function buildServicesSectionExtendedParagraphs(
   if (locale === 'id') {
     const serviceAreaNote = seed.hasServiceAreaPages
       ? `Khusus untuk wilayah ${seed.nameId}, tersedia juga halaman spesifik layanan Pembuatan Website di ${seed.nameId} dan AI Agent di ${seed.nameId} yang merinci studi skenario tambahan serta daftar pengecekan lokal.`
-      : `Seluruh layanan untuk bisnis di ${seed.nameId} (${seed.regionLabelId}) dirangkum secara utuh pada halaman ini, dan terhubung langsung ke empat halaman layanan utama CHESTAADOTCOM beserta contoh proyek dan proyek nyata kami.`;
+      : `Seluruh layanan untuk bisnis di ${seed.nameId} (${seed.regionLabelId}) dirangkum secara utuh pada halaman ini, dan terhubung langsung ke empat halaman layanan utama chestaadotcom beserta contoh proyek dan proyek nyata kami.`;
 
     return [
       seed.servicesIntroId,
@@ -235,7 +235,7 @@ function buildServicesSectionExtendedParagraphs(
   } else {
     const serviceAreaNote = seed.hasServiceAreaPages
       ? `Specifically for ${seed.nameEn}, dedicated Website Development in ${seed.nameEn} and AI Agent in ${seed.nameEn} pages are also available with additional local scenarios and checklists.`
-      : `All services for businesses in ${seed.nameEn} (${seed.regionLabelEn}) are covered comprehensively on this page and link directly to CHESTAADOTCOM’s four core service pages along with our real and sample projects.`;
+      : `All services for businesses in ${seed.nameEn} (${seed.regionLabelEn}) are covered comprehensively on this page and link directly to chestaadotcom’s four core service pages along with our real and sample projects.`;
 
     return [
       seed.servicesIntroEn,

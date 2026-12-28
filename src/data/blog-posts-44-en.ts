@@ -83,7 +83,7 @@ export const BLOG_POSTS_44_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Let us run a simple illustrative calculation to see the hidden financial drain. Suppose a beverage production kitchen in South Tangerang experiences 15 spoiled or mispackaged bottles per shift at a production cost of Rp12,000 per bottle; across three daily shifts over 30 days, that illustrative raw material loss alone reaches Rp16,200,000 every single month.',
+        text: 'Let us run a simple illustrative calculation to see the hidden financial drain. Suppose a beverage production kitchen in South Tangerang experiences 15 spoiled or mispackaged bottles per shift at a production cost of nilai terukur per bottle; across three daily shifts over 30 days, that illustrative raw material loss alone reaches nilai terukur every single month.',
       },
       {
         type: 'paragraph',
@@ -100,7 +100,7 @@ export const BLOG_POSTS_44_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'When our team at CHESTAADOTCOM built a temperature, inventory, and defective goods tracking system for a beverage brand, the core challenge was not the stock math, but the physical working conditions of operators on the production floor. Operators needed to record cooling unit temperatures at set intervals while separating items that failed visual inspection without slowing down the packing line.',
+        text: 'When our team at chestaadotcom built a temperature, inventory, and defective goods tracking system for a beverage brand, the core challenge was not the stock math, but the physical working conditions of operators on the production floor. Operators needed to record cooling unit temperatures at set intervals while separating items that failed visual inspection without slowing down the packing line.',
       },
       {
         type: 'paragraph',
@@ -265,7 +265,7 @@ export const BLOG_POSTS_44_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'The safest way to build your first logging module without disrupting daily operations is to start with the smallest scope that closes your main loss point, such as a shift temperature and defect form. At CHESTAADOTCOM, exact scope and pricing are agreed upon after a free 30-minute audit.',
+        text: 'The safest way to build your first logging module without disrupting daily operations is to start with the smallest scope that closes your main loss point, such as a shift temperature and defect form. At chestaadotcom, exact scope and pricing are agreed upon after a free 30-minute audit.',
       },
       {
         type: 'paragraph',
@@ -273,7 +273,7 @@ export const BLOG_POSTS_44_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, website development starts from Rp1,200,000, while our custom software, workflow automation, and AI agent services list transparent "starting from" prices on our Pricing page. Your final project price is determined after a free 30-minute audit session with our two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success.',
+        text: 'At chestaadotcom, website development is scoped transparently as Tailored to Business Scale, while our custom software, workflow automation, and AI agent services list transparent "starting from" prices on our Pricing page. Your final project price is determined after a free 30-minute audit session with our two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success.',
       },
       {
         type: 'paragraph',
@@ -288,7 +288,7 @@ export const BLOG_POSTS_44_EN_RAW: RawBlogPostInput[] = [
       'Stopping raw material leaks and defective goods discrepancies in your production kitchen or warehouse does not start with buying expensive hardware, but with removing the friction in how floor staff log numbers at every shift change.',
       'Today, without spending any money, pull last week’s chiller temperature sheets and defective goods recaps, and calculate how many hours or days passed between when an incident happened on the floor and when you as the owner actually saw the numbers.',
       'If that information gap still spans several days—or if you see columns filled out all at once in identical handwriting on Friday afternoon—mark those three most critical checkpoints as the scope for your first mobile logging module.',
-      'Once your list is ready, you can book a free 30-minute operational audit with the CHESTAADOTCOM team to map out a fast mobile input flow tailored to your staff’s daily rhythm in South Tangerang or Greater Jakarta.',
+      'Once your list is ready, you can book a free 30-minute operational audit with the chestaadotcom team to map out a fast mobile input flow tailored to your staff’s daily rhythm in South Tangerang or Greater Jakarta.',
     ],
     serviceLink: {
       slug: 'software-custom',
@@ -312,7 +312,7 @@ export const BLOG_POSTS_44_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'Can this tracking system be built in stages if our initial budget is limited?',
         answer:
-          'Yes. At CHESTAADOTCOM we do not give upfront discounts, but we adjust the feature scope to fit your budget—for example, launching the shift temperature and defective goods logging module first before adding full raw material inventory tracking in a later phase.',
+          'Yes. At chestaadotcom we do not give upfront discounts, but we adjust the feature scope to fit your budget—for example, launching the shift temperature and defective goods logging module first before adding full raw material inventory tracking in a later phase.',
       },
       {
         question: 'Who owns the stock database and operational logs created in the system?',

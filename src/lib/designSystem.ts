@@ -1,6 +1,6 @@
 /**
  * @file designSystem.ts
- * @description Unified Design System Configuration for CHESTAADOTCOM
+ * @description Unified Design System Configuration for chestaadotcom
  * Standardizes border-radius, spacing, typography scales, and animation tokens
  * to ensure absolute consistency across all application pages.
  */

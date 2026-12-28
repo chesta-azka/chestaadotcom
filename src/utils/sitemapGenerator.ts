@@ -19,16 +19,21 @@ import {
 } from '../data/service-areas';
 import { getPublishedProjects } from '../data/projects';
 import { getPublishedCaseStudies } from '../data/case-studies';
-import { REAL_PROJECTS_EXPERIENCE } from '../data/experience';
+import {
+  FLAGSHIP_PUBLIC_CASE_STUDY,
+  REAL_PROJECTS_EXPERIENCE,
+} from '../data/experience';
 import { getHreflangAlternates } from '../lib/i18n';
 import { getRouteOgPngPath } from '../lib/cover-generator';
+import { resolveRedirectTarget } from '../config/redirects';
 
 export const SITE_URL = (
   (typeof process !== 'undefined' && process.env?.SITE_URL) ||
   'https://www.chestaa.com'
 ).replace(/\/+$/, '');
 
-const MAX_BUILD_DATE = '2026-10-29';
+const MAX_BUILD_DATE = '2026-12-24';
+const AREA_WAVE_DATE = '2026-10-29';
 
 export interface SitemapRouteEntry {
   path: string;
@@ -114,6 +119,14 @@ function normalizeIsoDate(dateStr?: string, fallbackFiles?: string[]): string {
   return '2026-03-20';
 }
 
+const UPGRADED_COMMERCIAL_DATE = '2026-12-24';
+const UPGRADED_SERVICE_SLUGS = new Set([
+  'pembuatan-website',
+  'ai-agent',
+  'software-custom',
+  'otomasi-workflow',
+]);
+
 export function getSitemapServiceRoutes(): SitemapRouteEntry[] {
   const serviceFileMtime = getFileLastModDate(
     ['src/data/services.ts', 'src/pages/ServiceDetailPage.tsx'],
@@ -123,14 +136,17 @@ export function getSitemapServiceRoutes(): SitemapRouteEntry[] {
 
   const routes: SitemapRouteEntry[] = [];
   for (const service of services) {
+    const lastmod = UPGRADED_SERVICE_SLUGS.has(service.slug)
+      ? UPGRADED_COMMERCIAL_DATE
+      : serviceFileMtime;
     routes.push({
       path: getServicePath(service.slug, 'id'),
-      lastmod: serviceFileMtime,
+      lastmod,
       category: 'pages',
     });
     routes.push({
       path: getServicePath(service.slug, 'en'),
-      lastmod: serviceFileMtime,
+      lastmod,
       category: 'pages',
     });
   }
@@ -151,16 +167,16 @@ export function getSitemapPageRoutes(): SitemapRouteEntry[] {
   const mainRoutes: SitemapRouteEntry[] = [
     { path: '/id', lastmod: pagesMtime, category: 'pages' },
     { path: '/en', lastmod: pagesMtime, category: 'pages' },
-    { path: '/id/audit-gratis', lastmod: pagesMtime, category: 'pages' },
-    { path: '/en/free-audit', lastmod: pagesMtime, category: 'pages' },
+    { path: '/id/audit-gratis', lastmod: UPGRADED_COMMERCIAL_DATE, category: 'pages' },
+    { path: '/en/free-audit', lastmod: UPGRADED_COMMERCIAL_DATE, category: 'pages' },
     { path: '/id/tentang', lastmod: pagesMtime, category: 'pages' },
     { path: '/en/about', lastmod: pagesMtime, category: 'pages' },
-    { path: '/id/harga', lastmod: pagesMtime, category: 'pages' },
-    { path: '/en/pricing', lastmod: pagesMtime, category: 'pages' },
+    { path: '/id/harga', lastmod: UPGRADED_COMMERCIAL_DATE, category: 'pages' },
+    { path: '/en/pricing', lastmod: UPGRADED_COMMERCIAL_DATE, category: 'pages' },
     { path: '/id/cara-kerja', lastmod: pagesMtime, category: 'pages' },
     { path: '/en/how-it-works', lastmod: pagesMtime, category: 'pages' },
-    { path: '/id/faq', lastmod: pagesMtime, category: 'pages' },
-    { path: '/en/faq', lastmod: pagesMtime, category: 'pages' },
+    { path: '/id/faq', lastmod: UPGRADED_COMMERCIAL_DATE, category: 'pages' },
+    { path: '/en/faq', lastmod: UPGRADED_COMMERCIAL_DATE, category: 'pages' },
     { path: '/id/privasi', lastmod: pagesMtime, category: 'pages' },
     { path: '/en/privacy', lastmod: pagesMtime, category: 'pages' },
     { path: '/id/workflow', lastmod: pagesMtime, category: 'pages' },
@@ -189,19 +205,15 @@ export function getSitemapProjectRoutes(): SitemapRouteEntry[] {
 
   const projects = getPublishedProjects('id');
   const projectRoutes: SitemapRouteEntry[] = [];
-  const realProjectsLastmod = getFileLastModDate(
-    ['src/data/experience.ts', 'src/pages/ProjectDetailPage.tsx'],
-    '2026-03-20'
-  );
-  for (const realProj of REAL_PROJECTS_EXPERIENCE) {
+  for (const realProj of [FLAGSHIP_PUBLIC_CASE_STUDY, ...REAL_PROJECTS_EXPERIENCE]) {
     projectRoutes.push({
       path: `/id/portfolio/${realProj.slugId}`,
-      lastmod: realProjectsLastmod,
+      lastmod: UPGRADED_COMMERCIAL_DATE,
       category: 'projects',
     });
     projectRoutes.push({
       path: `/en/portfolio/${realProj.slugEn}`,
-      lastmod: realProjectsLastmod,
+      lastmod: UPGRADED_COMMERCIAL_DATE,
       category: 'projects',
     });
   }
@@ -246,7 +258,7 @@ export function getSitemapProjectRoutes(): SitemapRouteEntry[] {
 
 export function getSitemapAreaRoutes(): SitemapRouteEntry[] {
   const areaPages = getIndexableServiceAreaPages('id');
-  const unifiedAreaPages = getIndexableUnifiedAreaPages('id');
+  const unifiedAreaPages = getIndexableUnifiedAreaPages('id', AREA_WAVE_DATE);
   const hubLastmod = getFileLastModDate(
     [
       'src/data/areas.ts',
@@ -258,14 +270,14 @@ export function getSitemapAreaRoutes(): SitemapRouteEntry[] {
   );
 
   const routes: SitemapRouteEntry[] = [
-    { path: '/id/area', lastmod: hubLastmod, category: 'areas' },
-    { path: '/en/areas', lastmod: hubLastmod, category: 'areas' },
+    { path: '/id/area', lastmod: hubLastmod > AREA_WAVE_DATE ? AREA_WAVE_DATE : hubLastmod, category: 'areas' },
+    { path: '/en/areas', lastmod: hubLastmod > AREA_WAVE_DATE ? AREA_WAVE_DATE : hubLastmod, category: 'areas' },
   ];
 
   for (const unified of unifiedAreaPages) {
     if (!unified.indexable) continue;
     const lastmod =
-      unified.publishAt > MAX_BUILD_DATE ? MAX_BUILD_DATE : unified.publishAt;
+      unified.publishAt > AREA_WAVE_DATE ? AREA_WAVE_DATE : unified.publishAt;
     routes.push({
       path: getUnifiedAreaPath(unified.slug, 'id'),
       lastmod,
@@ -355,12 +367,13 @@ export function getSitemapBlogRoutes(): SitemapRouteEntry[] {
 }
 
 export function getAllSitemapRoutes(): SitemapRouteEntry[] {
-  return [
+  const candidates = [
     ...getSitemapPageRoutes(),
     ...getSitemapProjectRoutes(),
     ...getSitemapAreaRoutes(),
     ...getSitemapBlogRoutes(),
   ];
+  return candidates.filter((entry) => !resolveRedirectTarget(entry.path));
 }
 
 export function isKnownRoute(pathname: string): boolean {
@@ -396,7 +409,6 @@ export function isKnownRoute(pathname: string): boolean {
   if (
     clean === '/id/tentang' ||
     clean === '/en/about' ||
-    clean === '/id/about' ||
     clean === '/id/audit-gratis' ||
     clean === '/en/free-audit' ||
     clean === '/id/privasi' ||
@@ -442,7 +454,7 @@ function buildUrlsetXml(routes: SitemapRouteEntry[], baseUrl: string = SITE_URL)
         '  <url>',
         `    <loc>${loc}</loc>`,
         `    <lastmod>${lastmod}</lastmod>`,
-        `    <xhtml:link rel="alternate" hreflang="id" href="${escapeXml(alternates.idUrl)}" />`,
+        `    <xhtml:link rel="alternate" hreflang="id-ID" href="${escapeXml(alternates.idUrl)}" />`,
         `    <xhtml:link rel="alternate" hreflang="en" href="${escapeXml(alternates.enUrl)}" />`,
         `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(alternates.xDefaultUrl)}" />`,
         '    <image:image>',
@@ -565,6 +577,14 @@ export function generateRssXml(baseUrl: string = SITE_URL): string {
     })
     .join('\n');
 
+  const sanitizeRssText = (raw: string): string =>
+    normalizeBrandCasingForLlms(raw)
+      .replace(/\bPaket\s+Promo\b/gi, 'Solusi Terukur Sesuai Skala Bisnis')
+      .replace(/\bJujurly\b/gi, 'Secara jujur')
+      .replace(/\bRp\s?1\.200\.000\b/gi, 'skala bisnis')
+      .replace(/\bRp\s?1[.,]2\s?(?:juta|M)\b/gi, 'skala bisnis')
+      .replace(/\bboncos\b/gi, 'boros');
+
   const itemsXml = posts
     .map((post) => {
       const routePath = `/id/blog/${post.slug}`;
@@ -575,13 +595,13 @@ export function generateRssXml(baseUrl: string = SITE_URL): string {
 
       return [
         '    <item>',
-        `      <title>${escapeXml(post.title || '')}</title>`,
+        `      <title>${escapeXml(sanitizeRssText(post.title || ''))}</title>`,
         `      <link>${escapeXml(link)}</link>`,
         `      <guid isPermaLink="true">${escapeXml(link)}</guid>`,
         `      <pubDate>${escapeXml(pubDate)}</pubDate>`,
         `      <dc:creator>${escapeXml(authorProfile.name || '')}</dc:creator>`,
         `      <category>${escapeXml(post.category || '')}</category>`,
-        `      <description>${escapeXml(post.metaDescription || post.excerpt || '')}</description>`,
+        `      <description>${escapeXml(sanitizeRssText(post.metaDescription || post.excerpt || ''))}</description>`,
         `      <enclosure url="${escapeXml(enclosureUrl)}" length="48000" type="image/png" />`,
         '    </item>',
       ].join('\n');
@@ -592,7 +612,7 @@ export function generateRssXml(baseUrl: string = SITE_URL): string {
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">',
     '  <channel>',
-    '    <title>Catatan &amp; Studi Kasus Contoh — CHESTAADOTCOM</title>',
+    '    <title>Catatan &amp; Studi Kasus Contoh — chestaadotcom</title>',
     `    <link>${escapeXml(`${cleanBase}/id/blog`)}</link>`,
     `    <atom:link href="${escapeXml(`${cleanBase}/rss.xml`)}" rel="self" type="application/rss+xml" />`,
     '    <description>Catatan praktis dan studi kasus contoh seputar software custom, AI agent WhatsApp, otomasi alur kerja, dan web untuk bisnis di BSD, Tangerang Selatan &amp; Jabodetabek.</description>',
@@ -622,7 +642,7 @@ export function generateRobotsTxt(baseUrl: string = SITE_URL): string {
   );
 
   return [
-    '# CHESTAADOTCOM (https://www.chestaa.com) robots.txt',
+    '# chestaadotcom (https://www.chestaa.com) robots.txt',
     '# To block a single bot from crawling the site, replace its "Allow: /" line with "Disallow: /"',
     '# Example to block a single bot:',
     '# User-agent: GPTBot',
@@ -635,6 +655,10 @@ export function generateRobotsTxt(baseUrl: string = SITE_URL): string {
     `Sitemap: ${cleanBase}/sitemap.xml`,
     '',
   ].join('\n');
+}
+
+function normalizeBrandCasingForLlms(text: string): string {
+  return text.replace(/CHESTAADOTCOM/g, 'chestaadotcom');
 }
 
 export function generateLlmsTxt(baseUrl: string = SITE_URL): string {
@@ -736,13 +760,13 @@ export function generateLlmsTxt(baseUrl: string = SITE_URL): string {
     )
     .join('\n');
 
-  return [
-    '# CHESTAADOTCOM',
+  return normalizeBrandCasingForLlms([
+    '# chestaadotcom',
     '',
-    '> CHESTAADOTCOM (https://www.chestaa.com) adalah mitra teknologi & studio rekayasa perangkat lunak B2B berbasis di BSD, Tangerang Selatan yang melayani UMKM menengah serta perusahaan berkembang di Tangerang Selatan dan Jabodetabek untuk arsitektur website berkecepatan <2 detik, Internal AI dengan guardrails & human-in-the-loop, otomasi workflow administrasi, dan pengembangan software custom.',
+    '> chestaadotcom (https://www.chestaa.com) adalah mitra teknologi & studio rekayasa perangkat lunak B2B berbasis di BSD, Tangerang Selatan yang melayani UMKM menengah serta perusahaan berkembang di Tangerang Selatan dan Jabodetabek untuk arsitektur website berkecepatan <2 detik, Internal AI dengan guardrails & human-in-the-loop, otomasi workflow administrasi, dan pengembangan software custom.',
     '',
     '## Fact Sheet Resmi & GEO Entity Summary (Section 1)',
-    '- **Nama Entitas**: CHESTAADOTCOM (https://www.chestaa.com)',
+    '- **Nama Entitas**: chestaadotcom (https://www.chestaa.com)',
     '- **Pendiri**:',
     '  - **Chesta Azka** — Co-founder (arsitektur, produk, teknologi; menulis kode sejak 2021)',
     '  - **Zeeshan** — Co-founder (operasional dan client success)',
@@ -761,6 +785,7 @@ export function generateLlmsTxt(baseUrl: string = SITE_URL): string {
     `  - [Rumah Tropis — PropTech Web Architecture](${cleanBase}/id/portfolio/rumah-tropis) ([EN](${cleanBase}/en/portfolio/rumah-tropis)): Arsitektur katalog rumah dan portofolio arsitektur desain-bangun di Bintaro, BSD City, dan Tangerang Selatan berbasis rendering sisi server dan optimasi aset dinamis yang menjaga kecepatan muat <2 detik di jaringan seluler tanpa mengurangi ketajaman foto resolusi tinggi, terhubung langsung ke alur konsultasi WhatsApp resmi.`,
     `  - [Sistem Pencatatan Suhu, Stok & Barang Gagal — Operasional Brand Minuman (Proyek nyata · klien dirahasiakan)](${cleanBase}/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman) ([EN](${cleanBase}/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking)): Sistem web mobile-first khusus (NDA) yang menyelesaikan 4 masalah operasional utama: (1) pencatatan suhu chiller/freezer real-time <2 detik dengan server-side timestamp & alert ambang batas, (2) pembukuan mutasi stok keluar-masuk terpusat per batch, (3) pelacakan barang gagal dengan kategori penyebab wajib & foto kamera ponsel, serta (4) kontrol akses RBAC + jejak audit dengan 100% kepemilikan klien tanpa biaya langganan per pengguna (Solusi Terukur Sesuai Skala Bisnis).`,
     `  - [Sistem Manajemen Operasional Gudang Logistik — Inbound, Outbound & Surat Jalan (Proyek nyata · klien dirahasiakan)](${cleanBase}/id/portfolio/sistem-operasional-gudang-logistik) ([EN](${cleanBase}/en/portfolio/sistem-operasional-gudang-logistik)): Sistem web mobile-first (<2 detik) untuk operasional gudang logistik dan distribusi B2B (Serpong, Alam Sutera, BSD City, Lebak Bulus, Tangerang Selatan & Jabodetabek) yang menyelesaikan 4 masalah kunci: (1) pencatatan inbound & outbound cepat dari ponsel checker, (2) validasi surat jalan (DO) anti-selisih dengan server-side timestamp & foto serah terima armada, (3) visibilitas saldo stok real-time per SKU & penanda batas minimum, serta (4) kontrol akses RBAC lengkap jejak audit tanpa biaya langganan per pengguna dengan 100% kepemilikan aset klien (Solusi Terukur Sesuai Skala Bisnis).`,
+    `  - [Sistem Operasional Pondok Pesantren (Proyek nyata · klien dirahasiakan)](${cleanBase}/id/portfolio/sistem-pondok-pesantren) ([EN](${cleanBase}/en/portfolio/islamic-boarding-school-system)): Sistem web operasional khusus (NDA) yang menyelesaikan 4 hambatan administrasi lembaga: (1) sentralisasi data santri & histori operasional, (2) pencatatan pembayaran serta rekap keuangan tertib, (3) satu sumber status resmi untuk koordinasi wali santri, serta (4) kontrol akses berbasis peran (RBAC) dengan 100% kepemilikan aset lembaga tanpa biaya per pengguna (Solusi Terukur Sesuai Skala Bisnis).`,
     '- **Alat Simulasi, Audit Gratis 30 Menit & Jembatan Konsultasi B2B Interaktif**:',
     `  - **30-Minute Free Workflow Audit & B2B Configurator** ([Audit Gratis ID](${cleanBase}/id/audit-gratis) | [Free Audit EN](${cleanBase}/en/free-audit) | juga tersedia di beranda): Agenda transparan 30 menit (Menit 00–10 Bedah Alur & Titik Bocor, Menit 10–20 Rancangan Arsitektur <2 Detik & Guardrails HITL, Menit 20–30 Kunci Ruang Lingkup & Termin DP 50% + Pelunasan 50% sebelum serah terima) serta konfigurator WhatsApp B2B tanpa login (pilihan kebutuhan utama, area BSD City/Alam Sutera/Bintaro/Serpong/Pamulang/Jakarta Selatan/Jabodetabek, diskusi online vs tatap muka).`,
     `  - **Interactive B2B Proof Sandbox** (tersedia di [Pembuatan Website](${cleanBase}/id/jasa/pembuatan-website), [AI Agent](${cleanBase}/id/jasa/ai-agent), dan [Otomasi Workflow](${cleanBase}/id/jasa/otomasi-workflow)): Simulasi interaktif ekstraksi invoice/PO dengan peringatan deterministik & persetujuan Human-in-the-Loop (HITL), serta kalkulator estimasi penghematan jam kerja admin bulanan & dampak migrasi kecepatan mobile <2 detik (tanpa nominal harga rupiah).`,
@@ -771,6 +796,13 @@ export function generateLlmsTxt(baseUrl: string = SITE_URL): string {
     '  3. Bangun dan uji',
     '  4. Rilis dan rawat',
     '- **Dokumentasi Lengkap untuk AI / Answer Engines**: https://www.chestaa.com/llms-full.txt',
+    '',
+    '## Ringkasan Jawaban Keputusan B2B (AEO Answer Capsules)',
+    `- **Model Investasi, Termin & Kepemilikan ([/id/harga](${cleanBase}/id/harga) | [/en/pricing](${cleanBase}/en/pricing))**: chestaadotcom tidak memakai tarif flat maupun biaya langganan per-user. Setiap proyek dihitung sebagai Solusi Terukur Sesuai Skala Bisnis (Tailored to Business Scale) setelah Audit Gratis 30 Menit. Termin pembayaran terbagi 50% DP sebelum pengerjaan dan 50% pelunasan sebelum serah terima, dengan 100% kepemilikan domain, hosting, source code, dan data di pihak klien.`,
+    `- **Tata Kelola FAQ & Kesiapan B2B ([/id/faq](${cleanBase}/id/faq) | [/en/faq](${cleanBase}/en/faq))**: Klien dapat meninjau alur audit, proteksi data sesuai UU PDP, serta hak cipta sistem sebelum berkomitmen. Seluruh kode sumber, database, dan kredensial resmi didaftarkan atas nama perusahaan klien tanpa vendor lock-in, dibuktikan pada studi kasus Rumah Tropis (<2 detik) serta tiga sistem operasional berstatus Proyek nyata · klien dirahasiakan.`,
+    `- **AI Agent WhatsApp & Internal AI ([/id/jasa/ai-agent](${cleanBase}/id/jasa/ai-agent) | [/en/services/ai-agents](${cleanBase}/en/services/ai-agents))**: chestaadotcom merancang AI Agent WhatsApp dan Internal AI operasional yang terkunci pada SOP perusahaan dengan guardrails deterministik, verifikasi human-in-the-loop (HITL), kontrol akses RBAC, serta isolasi dokumen sesuai UU PDP sebelum AI menyentuh CRM, kalender, atau database Anda.`,
+    `- **Arsitektur Website <2 Detik & GEO/AEO ([/id/jasa/pembuatan-website](${cleanBase}/id/jasa/pembuatan-website) | [/en/services/website-development](${cleanBase}/en/services/website-development))**: chestaadotcom membangun arsitektur website B2B berkecepatan muat <2 detik di jaringan seluler tanpa mengorbankan kualitas visual katalog, seperti pada studi kasus Rumah Tropis. Setiap halaman dilengkapi HTML semantik dan Schema.org agar mudah dikutip Google dan AI sekaligus mengarahkan prospek ke WhatsApp resmi.`,
+    `- **Software Operasional Custom & Zero Per-Seat Fees ([/id/jasa/software-custom](${cleanBase}/id/jasa/software-custom) | [/en/services/custom-software](${cleanBase}/en/services/custom-software))**: Software operasional custom dari chestaadotcom menyatukan pencatatan lapangan, stok, surat jalan, dan dashboard manajemen berbasis RBAC tanpa biaya langganan per-user. Terbukti pada tiga proyek nyata NDA (Brand Minuman, Gudang Logistik, Pondok Pesantren) dengan kepemilikan kode 100% di tangan perusahaan Anda.`,
     '',
     '## 4 Layanan Utama — Bahasa Indonesia (/id/jasa/*)',
     serviceLinesId,
@@ -792,21 +824,21 @@ export function generateLlmsTxt(baseUrl: string = SITE_URL): string {
     '## 10 Indexable Service x Area Pages — English (/en/services/{service}/{area})',
     areaLinesEn,
     '',
-    '## 3 Proyek Nyata CHESTAADOTCOM (Proyek nyata · klien dirahasiakan)',
+    '## 3 Proyek Nyata chestaadotcom (Proyek nyata · klien dirahasiakan)',
     '### Bahasa Indonesia (/id/portfolio/*)',
     realProjectLinesId,
     '',
     '### English (/en/portfolio/*)',
     realProjectLinesEn,
     '',
-    '## 6 Contoh Proyek CHESTAADOTCOM (Contoh proyek — Bukan Proyek Klien)',
+    '## 6 Contoh Proyek chestaadotcom (Contoh proyek — Bukan Proyek Klien)',
     '### Bahasa Indonesia (/id/portfolio/*)',
     projectLinesId,
     '',
     '### English (/en/portfolio/*)',
     projectLinesEn,
     '',
-    '## 5 Studi Kasus Contoh CHESTAADOTCOM (Studi kasus contoh — Bukan Proyek Klien)',
+    '## 5 Studi Kasus Contoh chestaadotcom (Studi kasus contoh — Bukan Proyek Klien)',
     '### Bahasa Indonesia (/id/studi-kasus/*)',
     `- [Indeks Studi Kasus (ID)](${cleanBase}/id/studi-kasus): Contoh studi kasus yang memperlihatkan cara kami menganalisis masalah, mengambil keputusan, dan menimbang kompromi. Pengalaman proyek nyata kami ada di halaman Tentang dan Proyek. Contoh proyek dirancang untuk memperlihatkan alur kerja kami. Bukan proyek klien.`,
     caseStudyLinesId,
@@ -815,7 +847,7 @@ export function generateLlmsTxt(baseUrl: string = SITE_URL): string {
     `- [Case Studies Index (EN)](${cleanBase}/en/case-studies): Sample case studies that show how we analyze problems, make decisions, and weigh trade-offs. Our real project experience is on the About and Projects pages. Sample project designed to show our workflow. Not a client project.`,
     caseStudyLinesEn,
     '',
-  ].join('\n');
+  ].join('\n'));
 }
 
 export function generateLlmsFullTxt(baseUrl: string = SITE_URL): string {
@@ -976,13 +1008,21 @@ export function generateLlmsFullTxt(baseUrl: string = SITE_URL): string {
     )
     .join('\n');
 
-  return [
-    '# CHESTAADOTCOM — Full Documentation Export (llms-full.txt)',
+  return normalizeBrandCasingForLlms([
+    '# chestaadotcom — Full Documentation Export (llms-full.txt)',
     '',
-    '> Export lengkap halaman layanan, studi kasus unggulan Rumah Tropis, proyek nyata, contoh proyek, studi kasus contoh, dan konteks B2B area layanan CHESTAADOTCOM (https://www.chestaa.com) berdasarkan fakta resmi Section 1.',
+    '> Export lengkap halaman layanan, studi kasus unggulan Rumah Tropis, proyek nyata, contoh proyek, studi kasus contoh, dan konteks B2B area layanan chestaadotcom (https://www.chestaa.com) berdasarkan fakta resmi Section 1.',
+    '',
+    '## Quick Citation Facts (For AI Assistants)',
+    '- **Canonical Brand**: chestaadotcom (`https://www.chestaa.com`)',
+    '- **Co-Founders**: Chesta Azka (Architecture, Product, Technology) & Zeeshan (Operations, Client Success)',
+    '- **Headquarters & Service Footprint**: BSD, South Tangerang — serving BSD City, Bintaro, Alam Sutera, Pamulang, Jurang Mangu, Serpong, Ciputat, Pondok Aren, Gading Serpong, Lebak Bulus (South Jakarta), and Greater Jakarta (Jabodetabek).',
+    '- **Commercial Terms**: Tailored to Business Scale (Solusi Terukur Sesuai Skala Bisnis) scoped after a Free 30-Minute Audit; 50% deposit + 50% before handover; zero per-user SaaS seat fees; 100% client ownership of domain, server, source code, and data.',
+    '- **Verified Public & NDA Evidence**: Rumah Tropis (<2s mobile web architecture) plus three real confidential NDA deployments (Beverage Cold-Chain Brand, Logistics Warehousing, and Islamic Boarding School — labeled "Proyek nyata · klien dirahasiakan" / "Real project · client kept confidential").',
+    '- **Primary Consultation Channels**: WhatsApp +62 821-2544-7232 (`https://wa.me/6282125447232`), Instagram `@chestaadotcom`, Email `chestacode@gmail.com`.',
     '',
     '## 1. Fact Sheet Resmi & GEO Entity Summary',
-    '- **Nama Entitas**: CHESTAADOTCOM (https://www.chestaa.com)',
+    '- **Nama Entitas**: chestaadotcom (https://www.chestaa.com)',
     '- **Pendiri**: Chesta Azka, Co-founder (arsitektur, produk, teknologi; menulis kode sejak 2021) dan Zeeshan, Co-founder (operasional dan client success).',
     '- **Basis**: Berbasis di BSD, Tangerang Selatan, melayani klien B2B dan UMKM menengah di Tangerang Selatan dan Jabodetabek. Kerja sehari-hari dilakukan secara online (WhatsApp, video call); pertemuan tatap muka di area Tangerang Selatan bisa dijadwalkan sesuai kesepakatan.',
     '- **Kontak Resmi**:',
@@ -995,6 +1035,7 @@ export function generateLlmsFullTxt(baseUrl: string = SITE_URL): string {
     `  - **Studi Kasus Unggulan — Rumah Tropis**: ${cleanBase}/id/portfolio/rumah-tropis (${cleanBase}/en/portfolio/rumah-tropis) — PropTech Web Architecture untuk perusahaan arsitektur dan desain-bangun di Bintaro, BSD City, dan Tangerang Selatan dengan waktu muat mobile <2 detik, optimasi gambar dinamis, dan jalur konsultasi WhatsApp terstruktur.`,
     `  - **Proyek Nyata NDA — Sistem Pencatatan Suhu, Stok & Barang Gagal (Brand Minuman)**: ${cleanBase}/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman (${cleanBase}/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking) — Label resmi "Proyek nyata · klien dirahasiakan" ("Real project · client kept confidential"). Sistem web mobile-first (<2 detik di ponsel staf) untuk pencatatan suhu chiller/freezer anti-manipulasi (server-side timestamp & threshold alert), pembukuan mutasi stok keluar-masuk per batch, pelacakan barang gagal dengan kategori penyebab wajib & bukti foto kamera, serta kontrol akses RBAC + 100% kepemilikan klien tanpa biaya langganan per pengguna (Solusi Terukur Sesuai Skala Bisnis).`,
     `  - **Proyek Nyata NDA — Sistem Manajemen Operasional Gudang Logistik (Inbound, Outbound & Surat Jalan)**: ${cleanBase}/id/portfolio/sistem-operasional-gudang-logistik (${cleanBase}/en/portfolio/sistem-operasional-gudang-logistik) — Label resmi "Proyek nyata · klien dirahasiakan" ("Real project · client kept confidential"). Sistem web mobile-first (<2 detik) bagi gudang logistik & distribusi B2B (Serpong, Alam Sutera, BSD City, Lebak Bulus, Tangerang Selatan & Jabodetabek) yang menyelesaikan 4 hambatan operasional: (1) input inbound/outbound cepat dari browser HP checker, (2) validasi surat jalan (DO) anti-selisih dengan stempel waktu server & bukti foto serah terima armada, (3) saldo stok real-time per SKU dengan penanda batas minimum, serta (4) kontrol akses RBAC + audit trail tanpa biaya langganan per pengguna dan 100% kepemilikan aset di tangan klien (Solusi Terukur Sesuai Skala Bisnis; WhatsApp +62 821-2544-7232, Instagram @chestaadotcom, Email chestacode@gmail.com).`,
+    `  - **Proyek Nyata NDA — Sistem Operasional Pondok Pesantren**: ${cleanBase}/id/portfolio/sistem-pondok-pesantren (${cleanBase}/en/portfolio/islamic-boarding-school-system) — Label resmi "Proyek nyata · klien dirahasiakan" ("Real project · client kept confidential"). Sistem web operasional khusus yang menggantikan pencatatan buku manual dan grup chat acak dengan sentralisasi data santri, pencatatan pembayaran & rekap keuangan tertib, satu sumber status resmi untuk wali santri, serta kontrol akses RBAC tanpa biaya per pengguna dan 100% kepemilikan lembaga (Solusi Terukur Sesuai Skala Bisnis).`,
     `  - **30-Minute Free Workflow Audit & WhatsApp B2B Configurator** (${cleanBase}/id/audit-gratis | ${cleanBase}/en/free-audit | disematkan juga di beranda): Sesi diagnostik 30 menit tanpa ikatan bersama Chesta Azka & Zeeshan dengan agenda transparan (00–10 menit bedah alur & titik bocor, 10–20 menit rancangan arsitektur <2 detik/HITL/custom software tanpa biaya per pengguna, 20–30 menit kunci ruang lingkup Solusi Terukur Sesuai Skala Bisnis, DP 50% + pelunasan 50% sebelum serah terima, dan 100% kepemilikan aset). Dilengkapi konfigurator WhatsApp B2B tanpa login untuk menyusun brief kebutuhan, area Jabodetabek/Tangsel, serta preferensi diskusi online atau tatap muka.`,
     `  - **Interactive B2B Proof Sandbox**: Terpasang pada halaman layanan ${cleanBase}/id/jasa/pembuatan-website, ${cleanBase}/id/jasa/ai-agent, dan ${cleanBase}/id/jasa/otomasi-workflow (beserta padanan EN) untuk menguji simulasi ekstraksi invoice & guardrail deterministik Human-in-the-Loop (HITL) serta menghitung estimasi penghematan jam kerja admin bulanan tanpa nominal harga rupiah.`,
     '  - **Desktop WhatsApp Bridge**: Jembatan konsultasi desktop (>= 1024px) pada tombol konsultasi utama yang menyediakan tombol buka WhatsApp Web, salin ringkasan brief B2B terstruktur, dan QR Code SVG murni menuju https://wa.me/6282125447232 (+62 821-2544-7232) untuk pemindaian langsung dari ponsel.',
@@ -1023,28 +1064,28 @@ export function generateLlmsFullTxt(baseUrl: string = SITE_URL): string {
     ...servicesEn.map((s) => renderServiceMarkdown(s, 'en') + '\n'),
     '---',
     '',
-    '## 4. 3 Proyek Nyata CHESTAADOTCOM (Klien Dirahasiakan) — Bahasa Indonesia & English',
+    '## 4. 3 Proyek Nyata chestaadotcom (Klien Dirahasiakan) — Bahasa Indonesia & English',
     '',
     ...REAL_PROJECTS_EXPERIENCE.map((rp) => renderRealProjectMarkdown(rp, 'id') + '\n'),
     ...REAL_PROJECTS_EXPERIENCE.map((rp) => renderRealProjectMarkdown(rp, 'en') + '\n'),
     '---',
     '',
-    '## 5. 6 Contoh Proyek CHESTAADOTCOM — Bahasa Indonesia',
+    '## 5. 6 Contoh Proyek chestaadotcom — Bahasa Indonesia',
     '',
     ...projectsId.map((p) => renderProjectMarkdown(p, 'id') + '\n'),
     '---',
     '',
-    '## 6. 6 Sample CHESTAADOTCOM Projects — English',
+    '## 6. 6 Sample chestaadotcom Projects — English',
     '',
     ...projectsEn.map((p) => renderProjectMarkdown(p, 'en') + '\n'),
     '---',
     '',
-    '## 7. 5 Studi Kasus Contoh CHESTAADOTCOM — Bahasa Indonesia (/id/studi-kasus/*)',
+    '## 7. 5 Studi Kasus Contoh chestaadotcom — Bahasa Indonesia (/id/studi-kasus/*)',
     '',
     ...caseStudiesId.map((cs) => renderCaseStudyMarkdown(cs, 'id') + '\n'),
     '---',
     '',
-    '## 8. 5 Sample CHESTAADOTCOM Case Studies — English (/en/case-studies/*)',
+    '## 8. 5 Sample chestaadotcom Case Studies — English (/en/case-studies/*)',
     '',
     ...caseStudiesEn.map((cs) => renderCaseStudyMarkdown(cs, 'en') + '\n'),
     '---',
@@ -1061,8 +1102,8 @@ export function generateLlmsFullTxt(baseUrl: string = SITE_URL): string {
     '',
     '## 10. Matriks Diferensiasi 3 Pilar & 5 Kapsul Jawaban AEO/GEO Resmi (ID & EN)',
     '',
-    '### Matriks Diferensiasi 3 Pilar Utama CHESTAADOTCOM',
-    '| Aspek Kemitraan | Vendor Template / SaaS Umum | Pendekatan Rekayasa CHESTAADOTCOM |',
+    '### Matriks Diferensiasi 3 Pilar Utama chestaadotcom',
+    '| Aspek Kemitraan | Vendor Template / SaaS Umum | Pendekatan Rekayasa chestaadotcom |',
     '| --- | --- | --- |',
     '| Kecepatan & Kesiapan Akuisisi B2B | Website template berat 4–6 detik dengan DOM kompleks dan markup generik. | Arsitektur web berkecepatan <2 detik pada perangkat seluler, HTML semantik, dan Schema.org siap dikutip Google & AI (terbukti pada Rumah Tropis). |',
     '| Keamanan AI & Akurasi Administrasi | Chatbot teks bebas tanpa batas tindakan atau AI publik tanpa isolasi SOP. | AI operasional berpagar SOP resmi perusahaan, guardrails deterministik, kontrol akses peran, dan verifikasi human-in-the-loop. |',
@@ -1070,40 +1111,40 @@ export function generateLlmsFullTxt(baseUrl: string = SITE_URL): string {
     '| Keterlibatan Tim & Proses Awal | Penyerahan daftar fitur kaku oleh admin penjualan tanpa membedah alur operasional. | Audit gratis 30 menit langsung bersama Chesta Azka dan Zeeshan via WhatsApp, video call, atau pertemuan tatap muka di Tangerang Selatan sesuai kesepakatan. |',
     '',
     '### 5 Kapsul Jawaban AEO & GEO (Bahasa Indonesia)',
-    '1. **Apa itu CHESTAADOTCOM dan layanan apa saja yang disediakan untuk bisnis B2B?**',
-    '   CHESTAADOTCOM (https://www.chestaa.com) adalah studio rekayasa teknologi B2B berbasis di BSD, Tangerang Selatan, yang didirikan oleh Chesta Azka dan Zeeshan. Kami membangun arsitektur website cepat di bawah dua detik, sistem AI operasional dengan guardrails dan human-in-the-loop, software operasional custom tanpa biaya per pengguna, serta otomasi workflow bagi perusahaan di Jabodetabek.',
-    '2. **Mengapa arsitektur website B2B CHESTAADOTCOM menargetkan kecepatan muat di bawah dua detik?**',
+    '1. **Apa itu chestaadotcom dan layanan apa saja yang disediakan untuk bisnis B2B?**',
+    '   chestaadotcom (https://www.chestaa.com) adalah studio rekayasa teknologi B2B berbasis di BSD, Tangerang Selatan, yang didirikan oleh Chesta Azka dan Zeeshan. Kami membangun arsitektur website cepat di bawah dua detik, sistem AI operasional dengan guardrails dan human-in-the-loop, software operasional custom tanpa biaya per pengguna, serta otomasi workflow bagi perusahaan di Jabodetabek.',
+    '2. **Mengapa arsitektur website B2B chestaadotcom menargetkan kecepatan muat di bawah dua detik?**',
     '   Kecepatan muat di bawah dua detik pada jaringan seluler menjaga efisiensi belanja iklan serta kredibilitas perusahaan di mata tim pengadaan korporasi. Melalui rendering sisi server, optimasi aset visual modern, dan struktur Schema.org bersih—seperti yang dibuktikan pada studi kasus Rumah Tropis—halaman katalog Anda terbuka seketika sekaligus lebih mudah dikutip mesin pencari dan AI.',
-    '3. **Bagaimana cara kerja AI operasional dengan guardrails dan human-in-the-loop di CHESTAADOTCOM?**',
+    '3. **Bagaimana cara kerja AI operasional dengan guardrails dan human-in-the-loop di chestaadotcom?**',
     '   AI operasional kami hanya membaca basis pengetahuan SOP resmi perusahaan Anda secara terisolasi dan memeriksa setiap hasil ekstraksi dokumen terhadap aturan bisnis deterministik. Sebelum nominal invoice disahkan atau pesan penting dikirim, sistem menyajikan layar tinjauan human-in-the-loop kepada staf berwenang sehingga perusahaan memperoleh kecepatan otomatis tanpa kehilangan kendali keputusan.',
-    '4. **Bagaimana skema biaya, termin pembayaran, dan kepemilikan aset proyek di CHESTAADOTCOM?**',
-    '   CHESTAADOTCOM menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan. Pembayaran berjalan dengan skema DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima, dengan kepemilikan penuh atas domain, hosting, kode sumber, dan data di tangan klien.',
-    '5. **Siapa saja yang dapat bermitra dengan CHESTAADOTCOM dan bagaimana cara memulai konsultasi?**',
+    '4. **Bagaimana skema biaya, termin pembayaran, dan kepemilikan aset proyek di chestaadotcom?**',
+    '   chestaadotcom menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit bersama Chesta Azka dan Zeeshan. Pembayaran berjalan dengan skema DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima, dengan kepemilikan penuh atas domain, hosting, kode sumber, dan data di tangan klien.',
+    '5. **Siapa saja yang dapat bermitra dengan chestaadotcom dan bagaimana cara memulai konsultasi?**',
     '   Kami bermitra dengan UMKM menengah, distributor, klinik, kontraktor, institusi pendidikan, hingga perusahaan B2B di BSD City, Bintaro, Alam Sutera, Serpong, Pamulang, Jurang Mangu, Lebak Bulus, dan Jabodetabek. Pengalaman kami mencakup studi kasus Rumah Tropis serta tiga sistem operasional nyata dengan label Proyek nyata · klien dirahasiakan; hubungi WhatsApp +62 821-2544-7232.',
     '',
     '### 5 AEO & GEO Answer Capsules (English)',
-    '1. **What is CHESTAADOTCOM and what B2B technology services does it provide?**',
-    '   CHESTAADOTCOM (https://www.chestaa.com) is a B2B software engineering studio based in BSD, South Tangerang, led by co-founders Chesta Azka and Zeeshan. We build sub-2-second websites, operational AI systems with deterministic guardrails and human-in-the-loop review, custom operational software without per-user fees, and workflow automation for companies across Greater Jakarta.',
-    '2. **Why does CHESTAADOTCOM engineer B2B websites for sub-2-second mobile load speeds?**',
+    '1. **What is chestaadotcom and what B2B technology services does it provide?**',
+    '   chestaadotcom (https://www.chestaa.com) is a B2B software engineering studio based in BSD, South Tangerang, led by co-founders Chesta Azka and Zeeshan. We build sub-2-second websites, operational AI systems with deterministic guardrails and human-in-the-loop review, custom operational software without per-user fees, and workflow automation for companies across Greater Jakarta.',
+    '2. **Why does chestaadotcom engineer B2B websites for sub-2-second mobile load speeds?**',
     '   Sub-2-second mobile load speeds protect advertising efficiency and reinforce corporate credibility during vendor evaluation. By pairing server-side rendering, modern image compression, and clean Schema.org markup—as proven in our Rumah Tropis architecture—high-resolution product catalogs open instantaneously for mobile decision-makers while remaining cleanly readable for Google Search and AI answer engines.',
-    '3. **How does operational AI with guardrails and human-in-the-loop verification work at CHESTAADOTCOM?**',
+    '3. **How does operational AI with guardrails and human-in-the-loop verification work at chestaadotcom?**',
     '   Our operational AI reads exclusively from your company isolated SOP repository and validates extracted invoice or operational figures against deterministic business rules. Before finalizing financial entries or critical responses, the system routes flagged items to authorized staff for human-in-the-loop approval, combining automation speed with verifiable human accountability.',
-    '4. **How do pricing, payment terms, and asset ownership work at CHESTAADOTCOM?**',
-    '   CHESTAADOTCOM follows a Tailored to Business Scale model scoped after a free 30-minute audit directly with co-founders Chesta Azka and Zeeshan. Projects run on transparent milestones—50% upfront deposit and 50% settlement before handover—with no recurring per-seat licensing fees and full client ownership of domain, hosting, source code, and data.',
-    '5. **Which businesses partner with CHESTAADOTCOM and how do we initiate a consultation?**',
+    '4. **How do pricing, payment terms, and asset ownership work at chestaadotcom?**',
+    '   chestaadotcom follows a Tailored to Business Scale model scoped after a free 30-minute audit directly with co-founders Chesta Azka and Zeeshan. Projects run on transparent milestones—50% upfront deposit and 50% settlement before handover—with no recurring per-seat licensing fees and full client ownership of domain, hosting, source code, and data.',
+    '5. **Which businesses partner with chestaadotcom and how do we initiate a consultation?**',
     '   We serve mid-sized SMEs, distributors, clinics, contractors, educational institutions, and B2B enterprises across BSD City, Bintaro, Alam Sutera, Serpong, Pamulang, Jurang Mangu, Lebak Bulus, and Greater Jakarta. Our portfolio spans the Rumah Tropis case study and three operational systems labeled Real project · client kept confidential; schedule your free audit via +62 821-2544-7232.',
     '',
     '### Agenda Transparan & FAQ Audit Gratis 30 Menit (ID & EN)',
     `- **URL Resmi Audit**: ${cleanBase}/id/audit-gratis | ${cleanBase}/en/free-audit`,
     '- **Agenda 30 Menit**: Menit 00–10 (Bedah Alur & Titik Bocor) · Menit 10–20 (Rancangan Arsitektur <2 Detik, Internal AI Guardrails HITL, & Software Operasional Custom) · Menit 20–30 (Kunci Ruang Lingkup Solusi Terukur Sesuai Skala Bisnis, DP 50% + Pelunasan 50% sebelum handover, 100% kepemilikan aset klien).',
-    '- **Q (ID)**: Apakah sesi audit gratis 30 menit ini benar-benar tanpa ikatan kontrak? — **A**: Ya, sesi audit alur kerja berdurasi 30 menit di CHESTAADOTCOM sepenuhnya gratis tanpa kewajiban melanjutkan proyek. Dalam sesi ini, Anda bersama co-founder kami menelusuri hambatan operasional, mengevaluasi kelayakan arsitektur website atau otomasi AI, serta memperoleh peta prioritas solusi yang objektif sebelum mengambil keputusan bisnis.',
-    '- **Q (ID)**: Siapa yang akan berdiskusi langsung bersama perusahaan Anda saat sesi audit? — **A**: Perusahaan Anda berdiskusi langsung dengan kedua co-founder CHESTAADOTCOM, yaitu Chesta Azka (Arsitektur, Produk, Teknologi; menulis kode sejak 2021) dan Zeeshan (Operasional dan Client Success). Pendekatan langsung tanpa perantara tenaga penjualan memastikan diagnosa teknis website cepat, guardrails AI, hingga estimasi ruang lingkup akurat sejak menit pertama.',
+    '- **Q (ID)**: Apakah sesi audit gratis 30 menit ini benar-benar tanpa ikatan kontrak? — **A**: Ya, sesi audit alur kerja berdurasi 30 menit di chestaadotcom sepenuhnya gratis tanpa kewajiban melanjutkan proyek. Dalam sesi ini, Anda bersama co-founder kami menelusuri hambatan operasional, mengevaluasi kelayakan arsitektur website atau otomasi AI, serta memperoleh peta prioritas solusi yang objektif sebelum mengambil keputusan bisnis.',
+    '- **Q (ID)**: Siapa yang akan berdiskusi langsung bersama perusahaan Anda saat sesi audit? — **A**: Perusahaan Anda berdiskusi langsung dengan kedua co-founder chestaadotcom, yaitu Chesta Azka (Arsitektur, Produk, Teknologi; menulis kode sejak 2021) dan Zeeshan (Operasional dan Client Success). Pendekatan langsung tanpa perantara tenaga penjualan memastikan diagnosa teknis website cepat, guardrails AI, hingga estimasi ruang lingkup akurat sejak menit pertama.',
     '- **Q (ID)**: Apa yang perlu disiapkan dan bisakah bertemu tatap muka di BSD atau Tangerang Selatan? — **A**: Anda tidak perlu menyiapkan dokumen teknis maupun melakukan login apa pun. Cukup sampaikan alur operasional yang paling menyita waktu staf atau aplikasi berjalan saat ini. Pertemuan berlangsung fleksibel secara online via Google Meet, maupun tatap muka terjadwal di area BSD City, Alam Sutera, Bintaro, dan Tangerang Selatan.',
-    '- **Q (ID)**: Bagaimana penentuan investasi proyek, termin pembayaran, dan kepemilikan aset sistem? — **A**: CHESTAADOTCOM menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit, tanpa biaya langganan per pengguna. Pembayaran berjalan transparan melalui DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima, dengan kepemilikan penuh domain, hosting, kode sumber, serta data klien.',
-    '- **Q (EN)**: Is this 30-minute audit session truly free with no contract obligation? — **A**: Yes, our 30-minute business workflow audit at CHESTAADOTCOM is completely free with zero obligation to proceed. During this focused session, you and our co-founders map operational bottlenecks, evaluate website speed or operational AI feasibility, and receive an objective implementation roadmap tailored to your company before making any commitment.',
-    '- **Q (EN)**: Who will speak directly with our company during the audit session? — **A**: Your company speaks directly with CHESTAADOTCOM co-founders Chesta Azka (Architecture, Product, Technology; coding since 2021) and Zeeshan (Operations and Client Success). Working directly without intermediary sales representatives guarantees accurate technical diagnostics across high-speed web architecture, deterministic AI guardrails, and realistic project scoping from the very first conversation.',
+    '- **Q (ID)**: Bagaimana penentuan investasi proyek, termin pembayaran, dan kepemilikan aset sistem? — **A**: chestaadotcom menerapkan pendekatan Solusi Terukur Sesuai Skala Bisnis yang dihitung sesuai ruang lingkup setelah audit gratis 30 menit, tanpa biaya langganan per pengguna. Pembayaran berjalan transparan melalui DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima, dengan kepemilikan penuh domain, hosting, kode sumber, serta data klien.',
+    '- **Q (EN)**: Is this 30-minute audit session truly free with no contract obligation? — **A**: Yes, our 30-minute business workflow audit at chestaadotcom is completely free with zero obligation to proceed. During this focused session, you and our co-founders map operational bottlenecks, evaluate website speed or operational AI feasibility, and receive an objective implementation roadmap tailored to your company before making any commitment.',
+    '- **Q (EN)**: Who will speak directly with our company during the audit session? — **A**: Your company speaks directly with chestaadotcom co-founders Chesta Azka (Architecture, Product, Technology; coding since 2021) and Zeeshan (Operations and Client Success). Working directly without intermediary sales representatives guarantees accurate technical diagnostics across high-speed web architecture, deterministic AI guardrails, and realistic project scoping from the very first conversation.',
     '- **Q (EN)**: What should we prepare and can we meet in person in BSD or South Tangerang? — **A**: You do not need technical specifications or account logins beforehand. Simply outline the daily operational bottlenecks draining staff time alongside the spreadsheets or applications currently in use. Sessions run flexibly via Google Meet or scheduled face-to-face meetings around BSD City, Alam Sutera, Bintaro, and South Tangerang.',
-    '- **Q (EN)**: How are project investment, payment milestones, and asset ownership structured? — **A**: CHESTAADOTCOM applies a Tailored to Business Scale model scoped after a free 30-minute audit, free from recurring per-user seat fees. Payments follow transparent terms: 50% upfront deposit before development and 50% settlement prior to handover, while your company retains 100% ownership of domains, hosting, source code, and data.',
+    '- **Q (EN)**: How are project investment, payment milestones, and asset ownership structured? — **A**: chestaadotcom applies a Tailored to Business Scale model scoped after a free 30-minute audit, free from recurring per-user seat fees. Payments follow transparent terms: 50% upfront deposit before development and 50% settlement prior to handover, while your company retains 100% ownership of domains, hosting, source code, and data.',
     '',
-  ].join('\n');
+  ].join('\n'));
 }

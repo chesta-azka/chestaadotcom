@@ -45,7 +45,7 @@ const QUICK_SUGGESTIONS = [
   {
     icon: '💳',
     label: 'Sistem Pembayaran Satset',
-    prompt: 'Bagaimana alur pembayaran Direct Transfer & E-Wallet di CHESTADOTCOM?'
+    prompt: 'Bagaimana alur pembayaran Direct Transfer & E-Wallet di chestaadotcom?'
   },
   {
     icon: '📦',
@@ -109,7 +109,7 @@ export function EcosystemChat({ isOpen = true, onClose, standalone = false, clas
   const defaultMessages: EcosystemChatMessage[] = [
     {
       role: 'ai',
-      content: 'Halo! Saya asisten AI CHESTADOTCOM (Bespoke Software & AI Architecture). Ada yang bisa kami bantu seputar arsitektur website, app, atau integrasi AI Anda?\n<opsi>Berapa Estimasi Harga Proyek?</opsi>\n<opsi>Konsultasi Arsitektur Web & AI</opsi>\n<opsi>Hubungi Principal Engineer 👨‍💻</opsi>'
+      content: 'Halo! Saya asisten AI chestaadotcom (Bespoke Software & AI Architecture). Ada yang bisa kami bantu seputar arsitektur website, app, atau integrasi AI Anda?\n<opsi>Berapa Estimasi Harga Proyek?</opsi>\n<opsi>Konsultasi Arsitektur Web & AI</opsi>\n<opsi>Hubungi Principal Engineer 👨‍💻</opsi>'
     }
   ];
 
@@ -252,7 +252,7 @@ export function EcosystemChat({ isOpen = true, onClose, standalone = false, clas
 
     setIsTyping(true);
     try {
-      const systemPrompt = `Anda adalah Asisten AI Resmi untuk CHESTADOTCOM (Bespoke Software & AI Architecture).
+      const systemPrompt = `Anda adalah Asisten AI Resmi untuk chestaadotcom (Bespoke Software & AI Architecture).
 Fokus: Web modern premium, arsitektur berperforma tinggi, Cloud Run, arsitektur microservices, AI Automation, dan sistem pembayaran (Direct Transfer & E-Wallet satset).
 
 Knowledge Base Tambahan:
@@ -280,7 +280,7 @@ Berikan narasi paragraf analitis yang profesional, padat, dan ringkas. Dilarang 
       });
 
       if (!response.ok || !response.body) {
-        const fallbackText = "Terima kasih atas pertanyaan Anda. CHESTADOTCOM merancang solusi arsitektur web modern berkinerja tinggi dan automasi sistem digital. Ada bagian spesifik yang ingin Anda diskusikan?\n<opsi>Estimasi Biaya & Waktu</opsi>\n<opsi>Konsultasi Arsitektur Web & AI</opsi>\n<opsi>Hubungi Principal Engineer 👨‍💻</opsi>";
+        const fallbackText = "Terima kasih atas pertanyaan Anda. chestaadotcom merancang solusi arsitektur web modern berkinerja tinggi dan automasi sistem digital. Ada bagian spesifik yang ingin Anda diskusikan?\n<opsi>Estimasi Biaya & Waktu</opsi>\n<opsi>Konsultasi Arsitektur Web & AI</opsi>\n<opsi>Hubungi Principal Engineer 👨‍💻</opsi>";
         const finalHistory = [...newHistory, { role: 'ai', content: fallbackText } as EcosystemChatMessage];
         setChatHistory(finalHistory);
         await saveSessionToFirestore(finalHistory);
@@ -435,7 +435,7 @@ Berikan narasi paragraf analitis yang profesional, padat, dan ringkas. Dilarang 
           <div>
             <div className="flex items-center gap-1.5">
               <h3 className="font-medium text-slate-900 text-sm tracking-tight">
-                {isHumanTakeover ? 'Principal Engineer' : 'CHESTADOTCOM AI'}
+                {isHumanTakeover ? 'Principal Engineer' : 'chestaadotcom AI'}
               </h3>
               <span className="text-[10px] uppercase font-medium tracking-wider px-1.5 py-0.2 rounded-md bg-purple-50 text-purple-900 border border-purple-100">
                 {isHumanTakeover ? 'Live Handoff' : 'Verified'}

@@ -1,4 +1,4 @@
-# CHESTAADOTCOM (https://www.chestaa.com) robots.txt
+# chestaadotcom (https://www.chestaa.com) robots.txt
 # To block a single bot from crawling the site, replace its "Allow: /" line with "Disallow: /"
 # Example to block a single bot:
 # User-agent: GPTBot

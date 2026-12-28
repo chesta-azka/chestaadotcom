@@ -41,14 +41,14 @@ export const BLOG_POSTS_41_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'At nine in the morning at the front desk of your aesthetic clinic, dental practice, or physiotherapy center in [Alam Sutera](/area/alam-sutera), BSD, and Bintaro, the receptionist’s phone chimes non-stop from social media ad clicks. Unfortunately, out of thirty people asking for promo prices that morning, nearly all of them stop replying the moment they receive the treatment rate list. Structuring your procedure information and appointment pathway through a clean [web development service](/en/services/web-development) resolves patient hesitation upfront, ensuring your receptionist spends time confirming slots with patients who are genuinely ready to visit.',
+        text: 'At nine in the morning at the front desk of your aesthetic clinic, dental practice, or physiotherapy center in [Alam Sutera](/en/areas/alam-sutera), BSD, and Bintaro, the receptionist’s phone chimes non-stop from social media ad clicks. Unfortunately, out of thirty people asking for promo prices that morning, nearly all of them stop replying the moment they receive the treatment rate list. Structuring your procedure information and appointment pathway through a clean [web development service](/en/services/website-development) resolves patient hesitation upfront, ensuring your receptionist spends time confirming slots with patients who are genuinely ready to visit.',
       },
       {
         type: 'ul',
         title: 'Key takeaways',
         items: [
           'Prospective clinic patients rarely book a medical or aesthetic procedure just from seeing a single discount poster; they need to read procedure explanations, doctor credentials, honest starting price ranges, and clinic locations on a calm website page before they feel confident clicking WhatsApp.',
-          'A clinic booking system does not have to start as a massive, complicated electronic medical record suite; often a single fast landing page (starting from Rp1,200,000) that guides prospective patients to send a pre-formatted symptom, branch, and preferred time slot message to WhatsApp cuts receptionist workload in half.',
+          'A clinic booking system does not have to start as a massive, complicated electronic medical record suite; often a single fast landing page (scoped transparently as Tailored to Business Scale) that guides prospective patients to send a pre-formatted symptom, branch, and preferred time slot message to WhatsApp cuts receptionist workload in half.',
           'Once a high volume of patient chats starts arriving late at night after the clinic closes, you can layer on an AI agent or workflow automation to log tentative appointments automatically.',
         ],
       },
@@ -267,12 +267,12 @@ export const BLOG_POSTS_41_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'when-is-a-rp1200000-landing-page-enough-for-a-clinic-and-when-do-you-need-automated-scheduling',
-        text: 'When is a Rp1,200,000 landing page enough for a clinic and when do you need automated scheduling?',
+        id: 'when-is-a-nilai terukur-landing-page-enough-for-a-clinic-and-when-do-you-need-automated-scheduling',
+        text: 'When is a a tailored starter scope landing page enough for a clinic and when do you need automated scheduling?',
       },
       {
         type: 'paragraph',
-        text: 'A clinic is well served by a landing page starting from Rp1,200,000 when daily chat volume can still be answered promptly by receptionists during operating hours and the main bottleneck is filtering price shoppers. Automated scheduling or an AI agent is needed once dozens of chats arrive overnight or multi-doctor rosters clash.',
+        text: 'A clinic is well served by a landing page scoped transparently as Tailored to Business Scale when daily chat volume can still be answered promptly by receptionists during operating hours and the main bottleneck is filtering price shoppers. Automated scheduling or an AI agent is needed once dozens of chats arrive overnight or multi-doctor rosters clash.',
       },
       {
         type: 'paragraph',
@@ -280,7 +280,7 @@ export const BLOG_POSTS_41_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'For a clinic operating one or two branches in South Tangerang that wants to stop wasting ad spend on casual price browsers, starting with our website and fast landing page service from Rp1,200,000 is more than enough to cut repetitive receptionist typing in half.',
+        text: 'For a clinic operating one or two branches in South Tangerang that wants to stop wasting ad spend on casual price browsers, starting with our website and fast landing page service from a tailored starter scope is more than enough to cut repetitive receptionist typing in half.',
       },
       {
         type: 'paragraph',
@@ -320,7 +320,7 @@ export const BLOG_POSTS_41_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much does a clinic website or landing page cost at chestaadotcom and how does payment work?',
         answer:
-          'Website and landing page development starts from Rp1,200,000, while adding automated scheduling or an AI agent has a "starting from" price on our Pricing page whose final figure is set after a free 30-minute audit session. Payment follows a 50% down payment before work begins and 50% settlement before handover.',
+          'Website and landing page development is scoped transparently as Tailored to Business Scale, while adding automated scheduling or an AI agent has a "starting from" price on our Pricing page whose final figure is set after a free 30-minute audit session. Payment follows a 50% down payment before work begins and 50% settlement before handover.',
       },
       {
         question: 'What if our clinic’s current marketing budget is tight—can we ask for a discount?',
@@ -336,10 +336,10 @@ export const BLOG_POSTS_41_EN_RAW: RawBlogPostInput[] = [
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Clinic Website Development & WhatsApp Booking Landing Pages',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
       label: 'Explore Website Development Service',
       description:
-        'Build a fast clinic website and landing page starting from Rp1,200,000 with a structured WhatsApp booking flow so your ads turn into real patient appointments.',
+        'Build a fast clinic website and landing page scoped transparently as Tailored to Business Scale with a structured WhatsApp booking flow so your ads turn into real patient appointments.',
     },
     relatedSlugs: [
       'landing-pages-for-business-ads',

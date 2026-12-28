@@ -102,7 +102,7 @@ export default function FooterSection() {
             >
               <span className="w-2 h-2 rounded-full bg-[#6A3FD0]" />
               <span className="font-display text-[16px] font-semibold tracking-tight text-[#17122B]">
-                CHESTAADOTCOM
+                chestaadotcom
               </span>
             </Link>
             <p className="text-[15px] text-[#5B5675] leading-[1.65] max-w-md">
@@ -332,7 +332,7 @@ export default function FooterSection() {
         {/* Bottom Copyright & Language Switcher */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[13px] text-[#5B5675]">
           <div className="flex flex-wrap items-center gap-4">
-            <p>© {new Date().getFullYear()} CHESTAADOTCOM · Chesta Azka &amp; Zeeshan.</p>
+            <p>© {new Date().getFullYear()} chestaadotcom · Chesta Azka &amp; Zeeshan.</p>
             <div
               aria-label={getTranslation(locale, 'nav.langSwitchLabel')}
               className="inline-flex items-center gap-1 font-mono text-[11px] px-2.5 py-0.5 rounded-full bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)]"

@@ -36,7 +36,7 @@ export const BLOG_POSTS_45_ID_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Di layar laptop ruang kerjamu, halaman promosi yang baru diserahkan pembuat website tampak bergerak mulus dengan video latar belakang dan efek geser yang apik. Namun begitu iklan dijalankan, ratusan klik yang tercatat di laporan manajer iklan hanya menghasilkan segelintir pesan WhatsApp karena calon pelanggan di lapangan justru menatap layar putih kosong di ponsel mereka. Membenahi kebocoran ini membutuhkan pendekatan [pembuatan website dan landing page yang ringan](/layanan/pembuatan-website) agar setiap klik berbayar dari calon pelanggan di [area BSD](/area/bsd) dan sekitarnya langsung terhubung ke ruang obrolan tim adminmu.',
+        text: 'Di layar laptop ruang kerjamu, halaman promosi yang baru diserahkan pembuat website tampak bergerak mulus dengan video latar belakang dan efek geser yang apik. Namun begitu iklan dijalankan, ratusan klik yang tercatat di laporan manajer iklan hanya menghasilkan segelintir pesan WhatsApp karena calon pelanggan di lapangan justru menatap layar putih kosong di ponsel mereka. Membenahi kebocoran ini membutuhkan pendekatan [pembuatan website dan landing page yang ringan](/id/jasa/pembuatan-website) agar setiap klik berbayar dari calon pelanggan di [area BSD](/id/area/bsd-city) dan sekitarnya langsung terhubung ke ruang obrolan tim adminmu.',
       },
       {
         type: 'ul',
@@ -44,7 +44,7 @@ export const BLOG_POSTS_45_ID_RAW: RawBlogPostInput[] = [
         items: [
           'Calon pelanggan yang mengeklik iklan dari Instagram atau TikTok membuka halamanmu melalui peramban mini di dalam aplikasi (in-app browser) dengan memori terbatas dan sinyal seluler yang tidak selalu stabil.',
           'Efek animasi pembuka, deretan gambar poster beresolusi besar, dan tumpukan skrip pelacak tambahan adalah penyebab utama layar ponsel menampilkan halaman putih kosong pada detik-detik pertama.',
-          'Landing page yang menghasilkan banyak percakapan WhatsApp justru mengandalkan teks HTML yang langsung terbaca, patokan harga awal yang jujur, serta tombol kontak yang menempel di layar bawah, dan bisa dimulai dari Rp1.200.000.',
+          'Landing page yang menghasilkan banyak percakapan WhatsApp justru mengandalkan teks HTML yang langsung terbaca, patokan harga awal yang jujur, serta tombol kontak yang menempel di layar bawah, dan bisa disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
         ],
       },
       {
@@ -62,11 +62,11 @@ export const BLOG_POSTS_45_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Masalah sebenarnya tersembunyi di jeda waktu antara sentuhan jari pada tombol iklan dan saat halaman benar-benar tampil utuh di layar ponsel. Mari kita hitung menggunakan angka ilustrasi: misalnya kamu memasang anggaran iklan Rp250.000 per hari dengan biaya Rp2.500 per klik sehingga menghasilkan 100 klik tautan, tetapi 55 orang di antaranya menutup halaman karena layar ponsel mereka tertahan putih kosong selama lima detik.',
+        text: 'Masalah sebenarnya tersembunyi di jeda waktu antara sentuhan jari pada tombol iklan dan saat halaman benar-benar tampil utuh di layar ponsel. Mari kita hitung menggunakan angka ilustrasi: misalnya kamu memasang anggaran iklan nilai terukur per hari dengan biaya nilai terukur per klik sehingga menghasilkan 100 klik tautan, tetapi 55 orang di antaranya menutup halaman karena layar ponsel mereka tertahan putih kosong selama lima detik.',
       },
       {
         type: 'paragraph',
-        text: 'Dari angka ilustrasi tersebut, kamu kehilangan Rp137.500 setiap hari untuk membayar pengunjung yang bahkan belum sempat membaca judul penawaranmu. Aturan keputusannya jelas: jika rasio klik iklanmu sehat tetapi pesan masuk sangat minim, periksa kecepatan muat halaman tujuan sebelum buru-buru mengganti materi video iklan.',
+        text: 'Dari angka ilustrasi tersebut, kamu kehilangan nilai terukur setiap hari untuk membayar pengunjung yang bahkan belum sempat membaca judul penawaranmu. Aturan keputusannya jelas: jika rasio klik iklanmu sehat tetapi pesan masuk sangat minim, periksa kecepatan muat halaman tujuan sebelum buru-buru mengganti materi video iklan.',
       },
       {
         type: 'h2',
@@ -87,7 +87,7 @@ export const BLOG_POSTS_45_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Tantangan ini bertambah berat karena mayoritas pengguna membuka media sosial sambil bergerak di luar ruangan. Mereka mengeklik iklan saat berada di dalam kereta komuter, duduk di lantai dasar pusat perbelanjaan kawasan Alam Sutera atau Bintaro, atau memakai sinyal seluler yang sedang padat, sehingga pertimbangan [kapan bisnis sebaiknya memakai landing page khusus atau langsung mengarahkan iklan ke WhatsApp](/blog/landing-page-untuk-iklan-bisnis) menjadi sangat menentukan.',
+        text: 'Tantangan ini bertambah berat karena mayoritas pengguna membuka media sosial sambil bergerak di luar ruangan. Mereka mengeklik iklan saat berada di dalam kereta komuter, duduk di lantai dasar pusat perbelanjaan kawasan Alam Sutera atau Bintaro, atau memakai sinyal seluler yang sedang padat, sehingga pertimbangan [kapan bisnis sebaiknya memakai landing page khusus atau langsung mengarahkan iklan ke WhatsApp](/id/blog/landing-page-untuk-iklan-bisnis) menjadi sangat menentukan.',
       },
       {
         type: 'h2',
@@ -202,7 +202,7 @@ export const BLOG_POSTS_45_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, pelajaran tentang pentingnya layar yang ringan ini kami temukan berulang kali saat mengerjakan proyek nyata di lapangan. Ketika kami membangun sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, staf produksi harus menginput angka melalui ponsel di area kerja yang lembap dan bersinyal tidak merata; jika halamannya dipenuhi grafik berat, pencatatan harian pasti macet.',
+        text: 'Di chestaadotcom, pelajaran tentang pentingnya layar yang ringan ini kami temukan berulang kali saat mengerjakan proyek nyata di lapangan. Ketika kami membangun sistem pencatatan suhu, barang, dan barang gagal untuk sebuah brand minuman, staf produksi harus menginput angka melalui ponsel di area kerja yang lembap dan bersinyal tidak merata; jika halamannya dipenuhi grafik berat, pencatatan harian pasti macet.',
       },
       {
         type: 'paragraph',
@@ -214,7 +214,7 @@ export const BLOG_POSTS_45_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Contoh skenario:** Bayangkan sebuah klinik perawatan kulit dan estetika di BSD, Tangerang Selatan yang memasang iklan video pendek untuk promo perawatan akhir pekan. Dari laporan iklan tercatat banyak orang yang mengeklik tombol menuju website, namun admin klinik di BSD hanya menerima sedikit sekali pesan WhatsApp. Saat ditelusuri lewat ponsel, ternyata halaman tujuan iklan tersebut memuat tiga file gambar poster berukuran besar dan efek animasi pembuka yang macet saat dibuka dari dalam aplikasi media sosial. Ketika halaman tersebut diganti menjadi halaman berbasis teks HTML ringan yang menampilkan rincian perawatan, patokan harga mulai dari Rp300.000 (sebagai angka ilustrasi paket dasar), dan tombol WhatsApp yang langsung menempel di bagian bawah layar, halaman dapat terbuka cepat di sinyal seluler biasa dan calon pasien bisa langsung menghubungi admin tanpa hambatan.',
+        text: '**Contoh skenario:** Bayangkan sebuah klinik perawatan kulit dan estetika di BSD, Tangerang Selatan yang memasang iklan video pendek untuk promo perawatan akhir pekan. Dari laporan iklan tercatat banyak orang yang mengeklik tombol menuju website, namun admin klinik di BSD hanya menerima sedikit sekali pesan WhatsApp. Saat ditelusuri lewat ponsel, ternyata halaman tujuan iklan tersebut memuat tiga file gambar poster berukuran besar dan efek animasi pembuka yang macet saat dibuka dari dalam aplikasi media sosial. Ketika halaman tersebut diganti menjadi halaman berbasis teks HTML ringan yang menampilkan rincian perawatan, patokan harga mulai dari nilai terukur (sebagai angka ilustrasi paket dasar), dan tombol WhatsApp yang langsung menempel di bagian bawah layar, halaman dapat terbuka cepat di sinyal seluler biasa dan calon pasien bisa langsung menghubungi admin tanpa hambatan.',
       },
       {
         type: 'h2',
@@ -269,19 +269,19 @@ export const BLOG_POSTS_45_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Merapikan atau membangun landing page iklan yang cepat tidak mengharuskan kamu merombak seluruh website perusahaan dengan biaya puluhan juta rupiah. Di CHESTAADOTCOM, pembuatan website dan halaman pendaratan kampanye dimulai dari Rp1.200.000 dengan ruang lingkup kerja yang dikunci sejak awal melalui sesi audit gratis selama 30 menit bersama tim kami.',
+        text: 'Merapikan atau membangun landing page iklan yang cepat tidak mengharuskan kamu merombak seluruh website perusahaan dengan biaya anggaran skala besar. Di chestaadotcom, pembuatan website dan halaman pendaratan kampanye disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) dengan ruang lingkup kerja yang dikunci sejak awal melalui sesi audit gratis selama 30 menit bersama tim kami.',
       },
       {
         type: 'paragraph',
-        text: 'Bagi pemilik bisnis yang sudah telanjur memiliki website profil perusahaan yang berat, langkah paling hemat adalah memisahkan satu halaman khusus iklan yang ringan tanpa mengganggu halaman lama. Penjelasan lengkap mengenai cara membagi porsi anggaran sesuai kebutuhan bisnis juga bisa kamu pelajari di artikel [rincian biaya pembuatan website bisnis di Tangerang Selatan](/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
+        text: 'Bagi pemilik bisnis yang sudah telanjur memiliki website profil perusahaan yang berat, langkah paling hemat adalah memisahkan satu halaman khusus iklan yang ringan tanpa mengganggu halaman lama. Penjelasan lengkap mengenai cara membagi porsi anggaran sesuai kebutuhan bisnis juga bisa kamu pelajari di artikel [rincian biaya pembuatan website bisnis di Tangerang Selatan](/id/blog/biaya-pembuatan-website-bisnis-tangerang-selatan).',
       },
       {
         type: 'paragraph',
-        text: 'Di CHESTAADOTCOM, setiap pengerjaan ditangani langsung oleh dua co-founder setara kami: Chesta Azka yang menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success. Kami berbasis di BSD, Tangerang Selatan dan melayani bisnis di Tangerang Selatan serta Jabodetabek melalui kolaborasi harian di WhatsApp dan video call, atau tatap muka langsung di area Tangerang Selatan sesuai kesepakatan.',
+        text: 'Di chestaadotcom, setiap pengerjaan ditangani langsung oleh dua co-founder setara kami: Chesta Azka yang menangani arsitektur, produk, dan teknologi (menulis kode sejak 2021), serta Zeeshan yang menangani operasional dan client success. Kami berbasis di BSD, Tangerang Selatan dan melayani bisnis di Tangerang Selatan serta Jabodetabek melalui kolaborasi harian di WhatsApp dan video call, atau tatap muka langsung di area Tangerang Selatan sesuai kesepakatan.',
       },
       {
         type: 'paragraph',
-        text: 'Untuk layanan pembuatan website dan landing page, harga dimulai dari Rp1.200.000, sedangkan tiga layanan utama kami lainnya—AI agent, software custom, dan otomasi workflow—memiliki harga "mulai dari" yang tertera di halaman Harga dan angka finalnya ditentukan setelah sesi audit gratis 30 menit. Pembayaran dilakukan secara bertahap yaitu DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover); kami tidak memberikan diskon di depan, sehingga bila anggaranmu lebih kecil, ruang lingkup fitur atau bagian halamannya yang kami sesuaikan agar kualitas kecepatan inti tetap terjaga.',
+        text: 'Untuk layanan pembuatan website dan landing page, harga disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan tiga layanan utama kami lainnya—AI agent, software custom, dan otomasi workflow—memiliki harga "mulai dari" yang tertera di halaman Harga dan angka finalnya ditentukan setelah sesi audit gratis 30 menit. Pembayaran dilakukan secara bertahap yaitu DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover); kami tidak memberikan diskon di depan, sehingga bila anggaranmu lebih kecil, ruang lingkup fitur atau bagian halamannya yang kami sesuaikan agar kualitas kecepatan inti tetap terjaga.',
       },
       {
         type: 'paragraph',
@@ -292,14 +292,14 @@ export const BLOG_POSTS_45_ID_RAW: RawBlogPostInput[] = [
       'Menambah anggaran iklan saat pesan WhatsApp sedang sepi hanya akan memperbesar pemborosan apabila halaman tujuanmu masih menampilkan layar putih di peramban aplikasi media sosial.',
       'Langkah pertama yang bisa langsung kamu lakukan hari ini tanpa keluar uang adalah mematikan Wi-Fi di ponselmu, mengirim tautan iklanmu ke pesan langsung Instagram, lalu membukanya menggunakan sinyal seluler biasa.',
       'Periksa apakah kalimat penawaran utama, patokan harga awal, dan tombol WhatsApp sudah langsung terbaca dalam tiga detik pertama tanpa terhalang poster gambar raksasa atau animasi yang macet.',
-      'Jika kamu menemukan halamanmu masih tersendat saat diuji dengan satu ibu jari, jadwalkan sesi audit gratis 30 menit bersama CHESTAADOTCOM untuk menyusun landing page ringan yang siap mengonversi klik iklanmu.',
+      'Jika kamu menemukan halamanmu masih tersendat saat diuji dengan satu ibu jari, jadwalkan sesi audit gratis 30 menit bersama chestaadotcom untuk menyusun landing page ringan yang siap mengonversi klik iklanmu.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Jasa Pembuatan Website & Landing Page Iklan Cepat di HP',
       description:
-        'Rancang halaman tujuan iklan yang ringan di in-app browser media sosial, jelas menyampaikan penawaran, dan langsung mengarahkan prospek ke WhatsApp mulai dari Rp1.200.000.',
-      href: '/layanan/pembuatan-website',
+        'Rancang halaman tujuan iklan yang ringan di in-app browser media sosial, jelas menyampaikan penawaran, dan langsung mengarahkan prospek ke WhatsApp sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis).',
+      href: '/id/jasa/pembuatan-website',
       label: 'Pelajari Layanan Pembuatan Website',
     },
     faq: [
@@ -314,9 +314,9 @@ export const BLOG_POSTS_45_ID_RAW: RawBlogPostInput[] = [
           'Masalah itu umumnya terjadi karena rincian informasi ditempel sebagai file gambar poster utuh, bukan ditulis menggunakan teks HTML yang menyesuaikan lebar layar ponsel. Akibatnya, ponsel harus mengunduh file gambar besar terlebih dahulu dan menampilkan huruf yang menyempit di layar kecil.',
       },
       {
-        question: 'Berapa biaya pembuatan landing page iklan di CHESTAADOTCOM dan bagaimana tahapan pembayarannya?',
+        question: 'Berapa biaya pembuatan landing page iklan di chestaadotcom dan bagaimana tahapan pembayarannya?',
         answer:
-          'Pembuatan website dan landing page di CHESTAADOTCOM dimulai dari Rp1.200.000, sedangkan angka pastinya ditentukan setelah sesi audit gratis 30 menit sesuai ruang lingkup yang disepakati. Pembayaran dibagi menjadi DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover).',
+          'Pembuatan website dan landing page di chestaadotcom disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan angka pastinya ditentukan setelah sesi audit gratis 30 menit sesuai ruang lingkup yang disepakati. Pembayaran dibagi menjadi DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover).',
       },
       {
         question: 'Apakah ada diskon jika anggaran promosi bisnis saya saat ini masih terbatas?',

@@ -17,7 +17,7 @@ export const BLOG_POSTS_71_EN_RAW: RawBlogPostInput[] = [
     keyPoints: [
       'Heavy page-builder templates regularly take 4–6 seconds to render B2B catalogs on mobile 4G networks due to stacked JavaScript bundles, unused CSS, and unoptimized hero assets.',
       'Sub-2-second B2B web architecture combines server-side or static pre-rendering, modern AVIF/WebP image pipelines, and validated Schema.org JSON-LD so prospects convert faster and AI search engines cite your firm accurately.',
-      'At CHESTAADOTCOM, every web architecture engagement begins with a free 30-minute audit, follows a Tailored to Business Scale commercial model, and guarantees 100% client ownership of code, domain, and servers.',
+      'At chestaadotcom, every web architecture engagement begins with a free 30-minute audit, follows a Tailored to Business Scale commercial model, and guarantees 100% client ownership of code, domain, and servers.',
     ],
     sources: [
       {
@@ -74,7 +74,7 @@ export const BLOG_POSTS_71_EN_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Technical comparison of sub-2-second SSR B2B web architecture versus heavy template websites across Core Web Vitals',
     beforeIntroSnapshot:
-      'Many B2B firms, design-build contractors, and commercial equipment distributors across BSD City, Alam Sutera, Bintaro, and South Jakarta invest consistently in digital campaigns yet struggle with flat WhatsApp inquiry volume. When audited technically, the root cause is rarely weak demand—it is a slow 4–6 second page-builder template dropping mobile buyers before the offer even renders. This engineering breakdown examines **sub-2-second b2b web architecture vs templates** so leadership teams can make grounded infrastructure decisions with [CHESTAADOTCOM B2B web development services](/en/services/web-development).',
+      'Many B2B firms, design-build contractors, and commercial equipment distributors across BSD City, Alam Sutera, Bintaro, and South Jakarta invest consistently in digital campaigns yet struggle with flat WhatsApp inquiry volume. When audited technically, the root cause is rarely weak demand—it is a slow 4–6 second page-builder template dropping mobile buyers before the offer even renders. This engineering breakdown examines **sub-2-second b2b web architecture vs templates** so leadership teams can make grounded infrastructure decisions with [chestaadotcom B2B web development services](/en/services/website-development).',
     content: [
       {
         type: 'ul',
@@ -245,7 +245,7 @@ export const BLOG_POSTS_71_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'This same disciplined engineering standard underpins our broader production delivery track record at CHESTAADOTCOM, where client confidentiality is strictly respected:',
+        text: 'This same disciplined engineering standard underpins our broader production delivery track record at chestaadotcom, where client confidentiality is strictly respected:',
       },
       {
         type: 'ul',
@@ -278,15 +278,15 @@ export const BLOG_POSTS_71_EN_RAW: RawBlogPostInput[] = [
       {
         type: 'h2',
         id: 'how-to-scope-a-sub-2-second-b2b-website-with-chestaadotcom',
-        text: 'How do you scope a sub-2-second B2B website with CHESTAADOTCOM?',
+        text: 'How do you scope a sub-2-second B2B website with chestaadotcom?',
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, every sub-2-second B2B web architecture project starts with a free 30-minute technical audit directly with Co-Founders Chesta Azka and Zeeshan in BSD, South Tangerang. Engagement pricing is Tailored to Business Scale—scoped after a free 30-minute audit—with 100% code, domain, and server ownership registered to your company.',
+        text: 'At chestaadotcom, every sub-2-second B2B web architecture project starts with a free 30-minute technical audit directly with Co-Founders Chesta Azka and Zeeshan in BSD, South Tangerang. Engagement pricing is Tailored to Business Scale—scoped after a free 30-minute audit—with 100% code, domain, and server ownership registered to your company.',
       },
       {
         type: 'paragraph',
-        text: 'Every B2B organization has distinct catalog depth, multilingual needs, and operational integrations. Through [CHESTAADOTCOM web development services](/en/services/web-development), we avoid bloated one-size-fits-all template packages and instead engineer the exact fast infrastructure required to support your commercial pipeline.',
+        text: 'Every B2B organization has distinct catalog depth, multilingual needs, and operational integrations. Through [chestaadotcom web development services](/en/services/website-development), we avoid bloated one-size-fits-all template packages and instead engineer the exact fast infrastructure required to support your commercial pipeline.',
       },
       {
         type: 'paragraph',
@@ -294,18 +294,18 @@ export const BLOG_POSTS_71_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Serving B2B teams across [BSD City](/en/areas/bsd-city), Alam Sutera, Bintaro, Serpong, Pamulang, Jurang Mangu, Lebak Bulus, and Greater Jakarta, we collaborate smoothly via WhatsApp and video calls with scheduled on-site South Tangerang meetings available by arrangement. Reach out via [official CHESTAADOTCOM WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232) or email `chestacode@gmail.com` to book your audit.',
+        text: 'Serving B2B teams across [BSD City](/en/areas/bsd-city), Alam Sutera, Bintaro, Serpong, Pamulang, Jurang Mangu, Lebak Bulus, and Greater Jakarta, we collaborate smoothly via WhatsApp and video calls with scheduled on-site South Tangerang meetings available by arrangement. Reach out via [official chestaadotcom WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232) or email `chestacode@gmail.com` to book your audit.',
       },
     ],
     conclusion: [
-      'Running corporate lead acquisition on a 4–6 second heavy template website silently drains paid advertising budgets and undermines technical credibility before prospects ever read your value proposition. Transitioning to a sub-2-second B2B web architecture built with pre-rendered semantic HTML, dynamic image optimization, OWASP-conscious lean code, and validated Schema.org markup equips your firm to convert mobile buyers faster and earn consistent Google and AI citations. Schedule a free 30-minute audit with Chesta Azka and Zeeshan at CHESTAADOTCOM to plan a migration tailored to your business scale with 100% ownership retained by your company.',
+      'Running corporate lead acquisition on a 4–6 second heavy template website silently drains paid advertising budgets and undermines technical credibility before prospects ever read your value proposition. Transitioning to a sub-2-second B2B web architecture built with pre-rendered semantic HTML, dynamic image optimization, OWASP-conscious lean code, and validated Schema.org markup equips your firm to convert mobile buyers faster and earn consistent Google and AI citations. Schedule a free 30-minute audit with Chesta Azka and Zeeshan at chestaadotcom to plan a migration tailored to your business scale with 100% ownership retained by your company.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Sub-2-Second B2B Web Architecture & Structured SEO/GEO',
       description:
         'Tailored to Business Scale: fast sub-2-second B2B websites and visual catalogs built on modern SSR architecture, validated Schema.org markup, structured WhatsApp funnels, and 100% client asset ownership.',
-      href: '/en/services/web-development',
+      href: '/en/services/website-development',
       label: 'Explore B2B Web Development Services',
     },
     faq: [
@@ -329,7 +329,7 @@ export const BLOG_POSTS_71_EN_RAW: RawBlogPostInput[] = [
       },
       {
         question:
-          'How does CHESTAADOTCOM scope timelines and investment for a sub-2-second B2B website?',
+          'How does chestaadotcom scope timelines and investment for a sub-2-second B2B website?',
         answer:
           'Every project is Tailored to Business Scale and scoped after a free 30-minute audit directly with Co-Founders Chesta Azka and Zeeshan. Scope reflects your page count, visual catalog complexity, bilingual needs, and CRM or WhatsApp workflow integrations, delivered with a transparent 50% upfront deposit and 50% balance prior to final handover.',
       },

@@ -7,17 +7,17 @@ export const BLOG_POSTS_57_EN_RAW: RawBlogPostInput[] = [
     alternateSlug: 'bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta',
     locale: 'en',
     clusterId: 'biaya-dan-memilih-vendor',
-    title: 'Rp1.2M vs Rp15M Business Websites: What Are You Paying For?',
-    seoTitle: 'Rp1.2M vs Rp15M Business Website Pricing | CHESTAADOTCOM',
+    title: 'Starter vs Enterprise Business Websites: What Are You Paying For?',
+    seoTitle: 'Starter vs Enterprise Website Scope & Cost | chestaadotcom',
     primaryKeyword: 'business website pricing comparison',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
     coverIdea:
-      'Schematic diagram comparing three business website scope tiers from a focused Rp1.2M conversion landing page and a multi-page SEO/GEO/AEO website up to custom operational software with 100% client domain ownership indicators.',
+      'Schematic diagram comparing three business website scope tiers from a focused nilai terukurM conversion landing page and a multi-page SEO/GEO/AEO website up to custom operational software with 100% client domain ownership indicators.',
     keyPoints: [
-      'A website starting from Rp1,200,000 does not mean low quality, and a multi-million-rupiah website does not automatically guarantee sales; an honest price difference comes down to page scope, interactive flows, and back-end data integration.',
+      'A website scoped transparently as Tailored to Business Scale does not mean low quality, and a high-investment website does not automatically guarantee sales; an honest price difference comes down to page scope, interactive flows, and back-end data integration.',
       'Many business owners waste budget on multi-page company history sections or heavy opening animations that stall mobile phones, whereas actual WhatsApp inquiries come from a fast mobile page with a clear offer, starting prices, and search-ready structure.',
-      'At CHESTAADOTCOM we never offer upfront discounts that force technical corners to be cut; if your initial budget is smaller, we trim the feature scope to what generates customers fastest first while keeping domain and hosting 100% under your name.',
+      'At chestaadotcom we never offer upfront discounts that force technical corners to be cut; if your initial budget is smaller, we trim the feature scope to what generates customers fastest first while keeping domain and hosting 100% under your name.',
     ],
     sources: [
       {
@@ -45,9 +45,9 @@ export const BLOG_POSTS_57_EN_RAW: RawBlogPostInput[] = [
       ],
     },
     excerpt:
-      'An honest breakdown of business website pricing in South Tangerang from Rp1.2M upward so you can match scope to budget and avoid paying for unused features.',
+      'An honest breakdown of business website scoping in South Tangerang by deliverables so you can match Phase 1 scope to budget without paying for unused bloat.',
     metaDescription:
-      'An honest breakdown of business website pricing in South Tangerang from Rp1.2M upward so you can match scope to budget and avoid paying for unused features.',
+      'An honest breakdown of business website scoping in South Tangerang by deliverables so you can match Phase 1 scope to budget without paying for unused bloat.',
     category: 'Costs & Vendor Guide',
     categorySlug: 'biaya-dan-memilih-vendor',
     tags: [
@@ -65,21 +65,21 @@ export const BLOG_POSTS_57_EN_RAW: RawBlogPostInput[] = [
     coverImageKey: 'clusterCostVendor',
     cover: SITE_IMAGES.clusterCostVendor.src,
     coverAlt:
-      'Diagram of business website pricing comparison from Rp1.2M starter pages to custom systems in South Tangerang',
+      'Diagram of business website scope comparison from starter pages to custom operational systems in South Tangerang',
     beforeIntroSnapshot:
-      'A business owner requests website quotes from three different vendors on the exact same day and receives three wildly different numbers: one quotes a few hundred thousand rupiah, one starts from Rp1,200,000, and another immediately pitches fifteen million rupiah.',
+      'A business owner requests website quotes from three different vendors on the exact same day and receives three wildly different numbers: one quotes a ultra-low template fee, one is scoped transparently as Tailored to Business Scale, and another immediately pitches enterprise-level.',
     content: [
       {
         type: 'paragraph',
-        text: 'A business owner requests website quotes from three different vendors on the exact same day and receives three wildly different numbers: one quotes a few hundred thousand rupiah, one starts from Rp1,200,000, and another immediately pitches fifteen million rupiah. Without a clear **business website pricing comparison** grounded in the actual scope of work behind those numbers, you risk overpaying for decorative features customers never open or getting trapped in a cheap package that holds your domain name hostage. In this guide, we break down what you actually pay for across [business website development services](/en/services/web-development) in [South Tangerang](/en/areas/south-tangerang) and Greater Jakarta.',
+        text: 'A business owner requests website quotes from three different vendors on the exact same day and receives three wildly different numbers: one quotes a ultra-low template fee, one is scoped transparently as Tailored to Business Scale, and another immediately pitches enterprise-level. Without a clear **business website pricing comparison** grounded in the actual scope of work behind those numbers, you risk overpaying for decorative features customers never open or getting trapped in a cheap package that holds your domain name hostage. In this guide, we break down what you actually pay for across [business website development services](/en/services/website-development) in [South Tangerang](/en/areas/tangerang-selatan) and Greater Jakarta.',
       },
       {
         type: 'ul',
         title: 'Key takeaways',
         items: [
-          'A website starting from Rp1,200,000 does not mean low quality, and a multi-million-rupiah website does not automatically guarantee sales; an honest price difference comes down to page scope, interactive flows, and back-end data integration.',
+          'A website scoped transparently as Tailored to Business Scale does not mean low quality, and a high-investment website does not automatically guarantee sales; an honest price difference comes down to page scope, interactive flows, and back-end data integration.',
           'Many business owners waste budget on multi-page company history sections or heavy opening animations that stall mobile phones, whereas actual WhatsApp inquiries come from a fast mobile page with a clear offer, starting prices, and search-ready structure.',
-          'At CHESTAADOTCOM we never offer upfront discounts that force technical corners to be cut; if your initial budget is smaller, we trim the feature scope to what generates customers fastest first while keeping domain and hosting 100% under your name.',
+          'At chestaadotcom we never offer upfront discounts that force technical corners to be cut; if your initial budget is smaller, we trim the feature scope to what generates customers fastest first while keeping domain and hosting 100% under your name.',
         ],
       },
       {
@@ -105,16 +105,16 @@ export const BLOG_POSTS_57_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'what-should-you-get-in-a-business-website-starting-from-rp1200000',
-        text: 'What should you get in a business website starting from Rp1,200,000?',
+        id: 'what-should-you-get-in-a-business-website-starting-from-nilai terukur',
+        text: 'What should you get in a business website scoped transparently as Tailored to Business Scale?',
       },
       {
         type: 'paragraph',
-        text: 'In a starter business website budget starting from Rp1,200,000, you should receive an official single-page website that loads rapidly on mobile phones, presents your core services and starting prices in plain HTML, includes foundational Google and AI search structure, and registers the domain under your own name.',
+        text: 'In a starter business website budget scoped transparently as Tailored to Business Scale, you should receive an official single-page website that loads rapidly on mobile phones, presents your core services and starting prices in plain HTML, includes foundational Google and AI search structure, and registers the domain under your own name.',
       },
       {
         type: 'paragraph',
-        text: 'Many clinic owners, specialist workshops, and catering businesses in BSD and Pamulang assume a one-million-rupiah budget only buys a generic link-in-bio directory. In reality, when you focus the scope on one well-structured service landing page, a starting budget of Rp1,200,000 at CHESTAADOTCOM gives you a complete commercial foundation for both paid ads and local organic search.',
+        text: 'Many clinic owners, specialist workshops, and catering businesses in BSD and Pamulang assume a one-million-rupiah budget only buys a generic link-in-bio directory. In reality, when you focus the scope on one well-structured service landing page, a starting budget of a tailored starter scope at chestaadotcom gives you a complete commercial foundation for both paid ads and local organic search.',
       },
       {
         type: 'paragraph',
@@ -147,12 +147,12 @@ export const BLOG_POSTS_57_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'honest-scope-comparison-rp12m-starter-website-multi-page-site-and-custom-systems',
-        text: 'Honest scope comparison: Rp1.2M starter website, multi-page site, and custom systems',
+        id: 'honest-scope-comparison-nilai terukurm-starter-website-multi-page-site-and-custom-systems',
+        text: 'Honest scope comparison: nilai terukurM starter website, multi-page site, and custom systems',
       },
       {
         type: 'paragraph',
-        text: 'Comparing website scope tiers side by side helps business owners see the exact functional boundary between a Rp1,200,000 conversion page, a multi-page organic search website, and a custom operational software system so you only fund the tier your current business stage actually requires.',
+        text: 'Comparing website scope tiers side by side helps business owners see the exact functional boundary between a a tailored starter scope conversion page, a multi-page organic search website, and a custom operational software system so you only fund the tier your current business stage actually requires.',
       },
       {
         type: 'paragraph',
@@ -162,7 +162,7 @@ export const BLOG_POSTS_57_EN_RAW: RawBlogPostInput[] = [
         type: 'table',
         headers: [
           'Work Component',
-          'Starter Scope (From Rp1.2M)',
+          'Starter Scope (From nilai terukurM)',
           'Multi-Page & Conversion Website',
           'Custom Software & Automation',
         ],
@@ -199,7 +199,7 @@ export const BLOG_POSTS_57_EN_RAW: RawBlogPostInput[] = [
           ],
         ],
         caption:
-          'Side-by-side scope comparison across a Rp1,200,000 starter business website, a multi-page conversion website, and custom operational software.',
+          'Side-by-side scope comparison across a a tailored starter scope starter business website, a multi-page conversion website, and custom operational software.',
       },
       {
         type: 'paragraph',
@@ -237,7 +237,7 @@ export const BLOG_POSTS_57_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Whenever you see a website package advertised for a few hundred thousand rupiah claiming "free domain and hosting included", you must verify whose legal identity is listed as the registrant. Many business owners only discover that their official `.com` or `.id` domain is registered under the freelancer’s personal email when they attempt to upgrade or switch vendors a year later.',
+        text: 'Whenever you see a website package advertised for a ultra-low template fee claiming "free domain and hosting included", you must verify whose legal identity is listed as the registrant. Many business owners only discover that their official `.com` or `.id` domain is registered under the freelancer’s personal email when they attempt to upgrade or switch vendors a year later.',
       },
       {
         type: 'paragraph',
@@ -264,15 +264,15 @@ export const BLOG_POSTS_57_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Scenario example:** Imagine the owner of a residential air-conditioning maintenance and electrical installation service operating across Pamulang and BSD, South Tangerang. While looking to professionalize his online presence, he receives two contrasting quotes. The first quote asks for over twelve million rupiah to build a multi-page corporate portal with company history pages, animated image sliders, and an internal news blog. The second option is a focused starter scope starting from Rp1,200,000 centered on a single mobile-fast service page, explicit coverage details across South Tangerang neighborhoods, transparent baseline service rates (for example, routine AC cleaning and inspection starting from Rp85,000 per unit as an illustrative figure), and a pre-filled WhatsApp booking button.',
+        text: '**Scenario example:** Imagine the owner of a residential air-conditioning maintenance and electrical installation service operating across Pamulang and BSD, South Tangerang. While looking to professionalize his online presence, he receives two contrasting quotes. The first quote asks for over twelve million rupiah to build a multi-page corporate portal with company history pages, animated image sliders, and an internal news blog. The second option is a focused starter scope scoped transparently as Tailored to Business Scale centered on a single mobile-fast service page, explicit coverage details across South Tangerang neighborhoods, transparent baseline service rates (for example, routine AC cleaning and inspection starting from a clear per-unit base rate as an illustrative figure), and a pre-filled WhatsApp booking button.',
       },
       {
         type: 'paragraph',
-        text: 'During a 30-minute audit session examining how homeowners actually book urgent repairs, the decision becomes clear: a resident in BSD whose AC stops cooling at noon never reads a "Corporate Vision" page. They only want to confirm that technicians cover their neighborhood, check the starting service fee, and tap WhatsApp immediately. The business owner chose the focused Rp1,200,000 starter scope and used his remaining budget to run local search ads that immediately filled his technicians’ daily schedule.',
+        text: 'During a 30-minute audit session examining how homeowners actually book urgent repairs, the decision becomes clear: a resident in BSD whose AC stops cooling at noon never reads a "Corporate Vision" page. They only want to confirm that technicians cover their neighborhood, check the starting service fee, and tap WhatsApp immediately. The business owner chose the focused a tailored starter scope starter scope and used his remaining budget to run local search ads that immediately filled his technicians’ daily schedule.',
       },
       {
         type: 'paragraph',
-        text: 'This discipline of prioritizing working utility over decorative bloat is shared by both equal co-founders at CHESTAADOTCOM: Chesta Azka (who leads architecture, product, and technology, and has been writing code since 2021) and Zeeshan (who leads operations and client success). Across our real projects with confidential clients, including a temperature, inventory, and defective goods logging system for a beverage brand, an internal management system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse, starting with a sharp, high-utility scope always outperforms buying bloated features nobody uses.',
+        text: 'This discipline of prioritizing working utility over decorative bloat is shared by both equal co-founders at chestaadotcom: Chesta Azka (who leads architecture, product, and technology, and has been writing code since 2021) and Zeeshan (who leads operations and client success). Across our real projects with confidential clients, including a temperature, inventory, and defective goods logging system for a beverage brand, an internal management system for an Islamic boarding school (pondok pesantren), and an operational system for a logistics warehouse, starting with a sharp, high-utility scope always outperforms buying bloated features nobody uses.',
       },
       {
         type: 'h2',
@@ -306,15 +306,15 @@ export const BLOG_POSTS_57_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Locking in the right website scope and budget at CHESTAADOTCOM starts with a free 30-minute audit session with co-founders Chesta Azka and Zeeshan, where we map your customer acquisition bottleneck before finalizing deliverables and exact project pricing.',
+        text: 'Locking in the right website scope and budget at chestaadotcom starts with a free 30-minute audit session with co-founders Chesta Azka and Zeeshan, where we map your customer acquisition bottleneck before finalizing deliverables and exact project pricing.',
       },
       {
         type: 'paragraph',
-        text: 'Based in BSD, South Tangerang, we work with business owners across South Tangerang and Greater Jakarta. Day-to-day collaboration happens quickly over WhatsApp and video calls, with in-person sessions available in the South Tangerang area by agreement. Before you spend a single rupiah, we use the free 30-minute audit to determine whether your business is best served by a focused website starting from Rp1,200,000 or requires an AI agent, custom software, or workflow automation whose starting prices are listed on our Pricing page.',
+        text: 'Based in BSD, South Tangerang, we work with business owners across South Tangerang and Greater Jakarta. Day-to-day collaboration happens quickly over WhatsApp and video calls, with in-person sessions available in the South Tangerang area by agreement. Before you spend a single rupiah, we use the free 30-minute audit to determine whether your business is best served by a focused website scoped transparently as Tailored to Business Scale or requires an AI agent, custom software, or workflow automation whose starting prices are listed on our Pricing page.',
       },
       {
         type: 'paragraph',
-        text: 'One commercial rule we never compromise on is our no-upfront-discount policy. Many vendors inflate their initial quote just to offer an artificial discount that later forces them to cut engineering corners. At CHESTAADOTCOM, there are no upfront discounts; if your budget is smaller, we reduce the feature scope to the core components that generate customers fastest so foundational speed and code quality stay intact.',
+        text: 'One commercial rule we never compromise on is our no-upfront-discount policy. Many vendors inflate their initial quote just to offer an artificial discount that later forces them to cut engineering corners. At chestaadotcom, there are no upfront discounts; if your budget is smaller, we reduce the feature scope to the core components that generate customers fastest so foundational speed and code quality stay intact.',
       },
       {
         type: 'paragraph',
@@ -323,21 +323,21 @@ export const BLOG_POSTS_57_EN_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Running an honest **business website pricing comparison** shifts your perspective from buying digital decoration to investing in a customer acquisition asset that pays for itself through qualified WhatsApp inquiries. The simplest first step you can take today without spending any money is writing down the top three questions buyers ask your WhatsApp admin every week and checking whether a stranger searching Google on a mobile phone can find those answers from your business in under three seconds.',
-      'If you do not yet have an official website or want a second opinion on a vendor proposal you are currently evaluating, book a free 30-minute audit session with CHESTAADOTCOM on WhatsApp today. We will help you map the leanest, highest-impact scope for your business in South Tangerang or Greater Jakarta with full asset ownership from day one.',
+      'If you do not yet have an official website or want a second opinion on a vendor proposal you are currently evaluating, book a free 30-minute audit session with chestaadotcom on WhatsApp today. We will help you map the leanest, highest-impact scope for your business in South Tangerang or Greater Jakarta with full asset ownership from day one.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Business Website & Landing Page Development',
       description:
-        'Build a mobile-fast business website starting from Rp1,200,000 structured for SEO, GEO, and AEO with 100% client domain and hosting ownership.',
-      href: '/layanan/pembuatan-website',
+        'Build a mobile-fast business website scoped transparently as Tailored to Business Scale structured for SEO, GEO, and AEO with 100% client domain and hosting ownership.',
+      href: '/en/services/website-development',
       label: 'Explore Website Development Services',
     },
     faq: [
       {
-        question: 'Is a website starting from Rp1,200,000 enough for running paid ads and ranking on Google?',
+        question: 'Is a website scoped transparently as Tailored to Business Scale enough for running paid ads and ranking on Google?',
         answer:
-          'Yes, it is more than enough for an initial customer acquisition foundation. At CHESTAADOTCOM, a website starting from Rp1,200,000 delivers a focused, mobile-fast service page built with clean HTML text, foundational Schema.org LocalBusiness markup for Google and AI search readability, and a pre-filled WhatsApp message CTA.',
+          'Yes, it is more than enough for an initial customer acquisition foundation. At chestaadotcom, a website scoped transparently as Tailored to Business Scale delivers a focused, mobile-fast service page built with clean HTML text, foundational Schema.org LocalBusiness markup for Google and AI search readability, and a pre-filled WhatsApp message CTA.',
       },
       {
         question: 'Why does chestaadotcom adjust project scope instead of offering upfront discounts?',
@@ -352,7 +352,7 @@ export const BLOG_POSTS_57_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How does the website development payment schedule work at chestaadotcom?',
         answer:
-          'Every project at CHESTAADOTCOM follows a transparent two-step payment structure: a 50% down payment before development begins and the remaining 50% payment after the website is built and tested together right before final handover.',
+          'Every project at chestaadotcom follows a transparent two-step payment structure: a 50% down payment before development begins and the remaining 50% payment after the website is built and tested together right before final handover.',
       },
       {
         question: 'Who owns the domain name, hosting account, and customer data after the project is completed?',

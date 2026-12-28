@@ -1,7 +1,7 @@
 import { CoverSpec, CoverHeroId, fnv1a32 } from '../data/blog-cover-specs';
 
 /**
- * Locked Design Tokens for CHESTAADOTCOM Generative Cover Engine
+ * Locked Design Tokens for chestaadotcom Generative Cover Engine
  * Tokens only: white, lavender, purple scale, ink.
  * No filters, no blur, no gradients beyond the single soft purple glow.
  */
@@ -1247,6 +1247,78 @@ function renderHeroScene(spec: CoverSpec): string {
       </g>`;
     }
 
+    case 'agentic-wa-handover': {
+      // Diagonal Dual-Track Comparison: Legacy 1-2-3 FAQ Bot Dead End (Top-Right) vs Active SOP-Locked Agentic AI Funnel -> CRM Tool-Calling -> Human Handover (Bottom-Left to Center/Right)
+      return `<g>
+        <!-- Left Tall Vertical WhatsApp Intake & Context Engine Column -->
+        <rect x="210" y="168" width="336" height="568" rx="30" fill="${COVER_TOKENS.purple600}" stroke="${COVER_TOKENS.ink}" stroke-width="4" />
+        <rect x="242" y="204" width="272" height="82" rx="18" fill="${COVER_TOKENS.ink}" />
+        <circle cx="290" cy="245" r="24" fill="${COVER_TOKENS.purple400}" />
+        <rect x="330" y="228" width="154" height="16" rx="5" fill="${COVER_TOKENS.white}" />
+        <rect x="330" y="254" width="108" height="12" rx="4" fill="${COVER_TOKENS.purple300}" />
+
+        <!-- Incoming Natural B2B Chat Bubbles -->
+        <rect x="242" y="314" width="240" height="84" rx="18" fill="${COVER_TOKENS.white}" />
+        <rect x="266" y="336" width="186" height="16" rx="5" fill="${COVER_TOKENS.ink}" />
+        <rect x="266" y="362" width="132" height="14" rx="5" fill="${COVER_TOKENS.purple600}" />
+
+        <rect x="274" y="420" width="240" height="84" rx="18" fill="${COVER_TOKENS.purple900}" />
+        <rect x="298" y="442" width="186" height="16" rx="5" fill="${COVER_TOKENS.purple200}" />
+        <rect x="298" y="468" width="144" height="14" rx="5" fill="${COVER_TOKENS.white}" />
+
+        <!-- SOP Guardrail Pill Anchor -->
+        <rect x="242" y="534" width="272" height="168" rx="20" fill="${COVER_TOKENS.bgTint}" />
+        <polygon points="304,564 344,582 344,620 304,644 264,620 264,582" fill="${COVER_TOKENS.ink}" />
+        <circle cx="304" cy="602" r="14" fill="${COVER_TOKENS.purple400}" />
+        <rect x="364" y="572" width="126" height="20" rx="6" fill="${COVER_TOKENS.ink}" />
+        <rect x="364" y="604" width="98" height="14" rx="5" fill="${COVER_TOKENS.purple700}" />
+        <rect x="268" y="660" width="220" height="22" rx="7" fill="${COVER_TOKENS.purple600}" />
+
+        <!-- Center Routing Hub & Two Divergent Outcome Pipes -->
+        <path d="M 546 310 L 634 310 L 634 252 L 730 252" fill="none" stroke="${COVER_TOKENS.lineStrong}" stroke-width="8" stroke-dasharray="10 8" />
+        <path d="M 546 530 L 650 530 L 730 530" fill="none" stroke="${COVER_TOKENS.purple600}" stroke-width="12" stroke-linecap="round" />
+        <circle cx="634" cy="530" r="24" fill="${COVER_TOKENS.ink}" stroke="${COVER_TOKENS.white}" stroke-width="5" />
+        <circle cx="634" cy="530" r="9" fill="${COVER_TOKENS.purple300}" />
+
+        <!-- Top Right: Legacy Menu 1-2-3 Dead-End Loop (Muted Dashed Zone) -->
+        <rect x="730" y="168" width="656" height="176" rx="24" fill="${COVER_TOKENS.white}" stroke="${COVER_TOKENS.lineStrong}" stroke-width="3" stroke-dasharray="12 8" />
+        <circle cx="808" cy="256" r="38" fill="${COVER_TOKENS.bgTint}" stroke="${COVER_TOKENS.ink}" stroke-width="5" />
+        <line x1="784" y1="232" x2="832" y2="280" stroke="${COVER_TOKENS.purple700}" stroke-width="7" stroke-linecap="round" />
+        <line x1="832" y1="232" x2="784" y2="280" stroke="${COVER_TOKENS.purple700}" stroke-width="7" stroke-linecap="round" />
+        <rect x="874" y="206" width="144" height="44" rx="12" fill="${COVER_TOKENS.bgTint}" />
+        <rect x="1036" y="206" width="144" height="44" rx="12" fill="${COVER_TOKENS.bgTint}" />
+        <rect x="1198" y="206" width="144" height="44" rx="12" fill="${COVER_TOKENS.bgTint}" />
+        <rect x="874" y="270" width="320" height="24" rx="7" fill="${COVER_TOKENS.ink}" fill-opacity="0.22" />
+        <rect x="1212" y="270" width="130" height="24" rx="7" fill="${COVER_TOKENS.purple400}" />
+
+        <!-- Bottom Right: SOP-Locked Tool-Calling + Human Handover Console (High Contrast Dark & White Split) -->
+        <rect x="730" y="376" width="656" height="360" rx="28" fill="${COVER_TOKENS.ink}" stroke="${COVER_TOKENS.purple600}" stroke-width="4" />
+
+        <!-- Card 1: CRM & Calendar Tool-Calling -->
+        <rect x="764" y="410" width="286" height="206" rx="20" fill="${COVER_TOKENS.white}" />
+        <rect x="790" y="436" width="234" height="42" rx="10" fill="${COVER_TOKENS.purple600}" />
+        <circle cx="816" cy="457" r="10" fill="${COVER_TOKENS.white}" />
+        <rect x="838" y="449" width="150" height="16" rx="5" fill="${COVER_TOKENS.white}" />
+        <rect x="790" y="498" width="234" height="22" rx="6" fill="${COVER_TOKENS.bgTint}" />
+        <rect x="790" y="532" width="182" height="22" rx="6" fill="${COVER_TOKENS.purple300}" />
+        <rect x="790" y="566" width="138" height="26" rx="8" fill="${COVER_TOKENS.ink}" />
+
+        <!-- Card 2: Clean Human Handover Escalation -->
+        <rect x="1074" y="410" width="278" height="206" rx="20" fill="${COVER_TOKENS.purple900}" stroke="${COVER_TOKENS.purple400}" stroke-width="2" />
+        <circle cx="1136" cy="472" r="30" fill="${COVER_TOKENS.purple400}" />
+        <path d="M 1122 472 L 1132 482 L 1152 460" fill="none" stroke="${COVER_TOKENS.white}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+        <rect x="1182" y="452" width="140" height="20" rx="6" fill="${COVER_TOKENS.white}" />
+        <rect x="1182" y="482" width="106" height="16" rx="5" fill="${COVER_TOKENS.purple200}" />
+        <rect x="1102" y="528" width="222" height="62" rx="14" fill="${COVER_TOKENS.purple600}" />
+        <rect x="1126" y="548" width="142" height="22" rx="6" fill="${COVER_TOKENS.white}" />
+
+        <!-- Bottom Verified Meta Cloud API & 100% Ownership Bar -->
+        <rect x="764" y="640" width="588" height="64" rx="16" fill="${COVER_TOKENS.purple300}" />
+        <rect x="792" y="658" width="320" height="28" rx="8" fill="${COVER_TOKENS.ink}" />
+        <rect x="1142" y="656" width="184" height="32" rx="10" fill="${COVER_TOKENS.purple600}" />
+      </g>`;
+    }
+
     case 'vendor-matrix':
     default: {
       // Automation / Vendor Decision Matrix (4 quadrant comparison)
@@ -1421,13 +1493,13 @@ export function buildOgCardSvg(options: {
 }): string {
   const { title, category, locale, spec } = options;
   const cleanTitle = (title || '')
-    .replace(/\s*\|\s*CHESTAADOTCOM\s*$/i, '')
-    .replace(/\s*—\s*CHESTAADOTCOM\s*$/i, '')
+    .replace(/\s*\|\s*chestaadotcom\s*$/i, '')
+    .replace(/\s*—\s*chestaadotcom\s*$/i, '')
     .trim();
   const titleLines = wrapTitleLines(cleanTitle, 27, 2);
   const heroSvg = renderHeroScene(spec);
   const altText = locale === 'en' ? spec.altEn : spec.alt;
-  const catText = escapeXml((category || 'CHESTAADOTCOM').toUpperCase().slice(0, 32));
+  const catText = escapeXml((category || 'chestaadotcom').toUpperCase().slice(0, 32));
   const catWidth = Math.max(120, catText.length * 8.5 + 32);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none" role="img" aria-label="${escapeXml(
@@ -1485,7 +1557,7 @@ export function buildOgCardSvg(options: {
     <g transform="translate(0, 425)">
       <rect width="38" height="38" rx="10" fill="${COVER_TOKENS.purple600}" />
       <text x="19" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="${COVER_TOKENS.white}">C</text>
-      <text x="52" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="0.08em" fill="${COVER_TOKENS.ink}">CHESTAADOTCOM</text>
+      <text x="52" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="0.08em" fill="${COVER_TOKENS.ink}">chestaadotcom</text>
       <text x="52" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="${COVER_TOKENS.inkMuted}">chestaa.com · ${
         locale === 'en' ? 'BSD &amp; South Tangerang' : 'BSD &amp; Tangerang Selatan'
       }</text>
@@ -1530,8 +1602,8 @@ export function buildGenericPageOgCardSvg(options: {
     motif: 'node-graph',
     accentToken: 'violet',
     labels: labels || defaultLabels,
-    alt: `${title} — CHESTAADOTCOM`,
-    altEn: `${title} — CHESTAADOTCOM`,
+    alt: `${title} — chestaadotcom`,
+    altEn: `${title} — chestaadotcom`,
   };
 
   return buildOgCardSvg({

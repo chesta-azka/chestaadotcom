@@ -120,12 +120,12 @@ export default function AboutPage() {
   const indexableAreas = useMemo(() => getIndexableAreas(), []);
 
   const pageTitle = isEn
-    ? 'About CHESTAADOTCOM: Software & AI Partner in Tangsel'
-    : 'Tentang CHESTAADOTCOM: Partner Software dan AI di Tangsel';
+    ? 'About chestaadotcom: Software & AI Partner in Tangsel'
+    : 'Tentang chestaadotcom: Partner Software dan AI di Tangsel';
 
   const pageDescription = isEn
-    ? 'Meet CHESTAADOTCOM: two founders, software building experience since 2021, and how we work. Software and AI partner for businesses in South Tangerang.'
-    : 'Kenali CHESTAADOTCOM: dua pendiri, pengalaman membangun sistem sejak 2021, dan cara kami bekerja. Partner software dan AI untuk bisnis di Tangerang Selatan.';
+    ? 'Meet chestaadotcom: two founders, software building experience since 2021, and how we work. Software and AI partner for businesses in South Tangerang.'
+    : 'Kenali chestaadotcom: dua pendiri, pengalaman membangun sistem sejak 2021, dan cara kami bekerja. Partner software dan AI untuk bisnis di Tangerang Selatan.';
 
   const chestaBlogHref = toLocalizedHref('/blog?author=Chesta+Azka', locale, prefixMode);
   const zeeshanBlogHref = toLocalizedHref('/blog?author=Zeeshan', locale, prefixMode);
@@ -141,12 +141,13 @@ export default function AboutPage() {
           url: `https://www.chestaa.com${location.pathname}`,
           name: pageTitle,
           description: pageDescription,
-          inLanguage: isEn ? 'en' : 'id',
+          inLanguage: isEn ? 'en' : 'id-ID',
         },
         {
           '@type': 'ProfessionalService',
-          '@id': 'https://www.chestaa.com/#org',
-          name: 'CHESTAADOTCOM',
+          '@id': 'https://www.chestaa.com/#organization',
+          name: 'chestaadotcom',
+          alternateName: ['CHESTAADOTCOM', 'chestaa.com'],
           url: 'https://www.chestaa.com',
           telephone: '+62-821-2544-7232',
           email: 'chestacode@gmail.com',
@@ -163,20 +164,20 @@ export default function AboutPage() {
               '@id': 'https://www.chestaa.com/#founder-chesta-azka',
               name: 'Chesta Azka',
               jobTitle: 'Co-founder',
-              worksFor: { '@id': 'https://www.chestaa.com/#org' },
+              worksFor: { '@id': 'https://www.chestaa.com/#organization' },
               description: isEn
-                ? 'Co-founder of CHESTAADOTCOM (architecture, product, technology). Writing code since 2021 with experience building real operational systems.'
-                : 'Co-founder CHESTAADOTCOM (arsitektur, produk, teknologi). Menulis kode sejak 2021 dan berpengalaman membangun sistem operasional nyata.',
+                ? 'Co-founder of chestaadotcom (architecture, product, technology). Writing code since 2021 with experience building real operational systems.'
+                : 'Co-founder chestaadotcom (arsitektur, produk, teknologi). Menulis kode sejak 2021 dan berpengalaman membangun sistem operasional nyata.',
             },
             {
               '@type': 'Person',
               '@id': 'https://www.chestaa.com/#founder-zeeshan',
               name: 'Zeeshan',
               jobTitle: 'Co-founder',
-              worksFor: { '@id': 'https://www.chestaa.com/#org' },
+              worksFor: { '@id': 'https://www.chestaa.com/#organization' },
               description: isEn
-                ? 'Co-founder of CHESTAADOTCOM (operations and client success). Leading communication, workflow planning, and client success.'
-                : 'Co-founder CHESTAADOTCOM (operasional dan client success). Memimpin komunikasi, alur kerja, dan kepuasan klien.',
+                ? 'Co-founder of chestaadotcom (operations and client success). Leading communication, workflow planning, and client success.'
+                : 'Co-founder chestaadotcom (operasional dan client success). Memimpin komunikasi, alur kerja, dan kepuasan klien.',
             },
           ],
         },
@@ -290,8 +291,8 @@ export default function AboutPage() {
             </h1>
             <p className="mt-4 text-[16px] sm:text-[18px] text-[#5B5675] leading-[1.6] max-w-2xl">
               {isEn
-                ? 'CHESTAADOTCOM is a technology and AI partner for business owners in South Tangerang and Greater Jakarta. We help turn repetitive work into self-running websites and systems.'
-                : 'CHESTAADOTCOM adalah partner teknologi dan AI untuk pemilik bisnis di Tangerang Selatan dan Jabodetabek. Kami bantu merapikan kerjaan berulang jadi website dan sistem yang berjalan sendiri.'}
+                ? 'chestaadotcom is a technology and AI partner for business owners in South Tangerang and Greater Jakarta. We help turn repetitive work into self-running websites and systems.'
+                : 'chestaadotcom adalah partner teknologi dan AI untuk pemilik bisnis di Tangerang Selatan dan Jabodetabek. Kami bantu merapikan kerjaan berulang jadi website dan sistem yang berjalan sendiri.'}
             </p>
 
             <div className="pt-6 flex flex-wrap items-center gap-3.5">
@@ -336,21 +337,21 @@ export default function AboutPage() {
               </h2>
               <p className="text-[15px] sm:text-[16px] text-[#17122B] leading-[1.7] max-w-3xl">
                 {isEn
-                  ? 'CHESTAADOTCOM is run by two people with clear division of work. Chesta Azka handles architecture, product, and technology. Zeeshan handles operations and client success. Both are equal, and you always know whom to contact for what.'
-                  : 'CHESTAADOTCOM dijalankan dua orang dengan pembagian yang jelas. Chesta Azka memegang arsitektur, produk, dan teknologi. Zeeshan memegang operasional dan client success. Keduanya setara, dan kamu selalu tahu siapa yang dihubungi untuk apa.'}
+                  ? 'chestaadotcom is run by two people with clear division of work. Chesta Azka handles architecture, product, and technology. Zeeshan handles operations and client success. Both are equal, and you always know whom to contact for what.'
+                  : 'chestaadotcom dijalankan dua orang dengan pembagian yang jelas. Chesta Azka memegang arsitektur, produk, dan teknologi. Zeeshan memegang operasional dan client success. Keduanya setara, dan kamu selalu tahu siapa yang dihubungi untuk apa.'}
               </p>
             </div>
           </Reveal>
         </section>
 
-        {/* 4. PENGALAMAN DI BALIK CHESTAADOTCOM */}
+        {/* 4. PENGALAMAN DI BALIK chestaadotcom */}
         <section className="my-16">
           <SectionHeading
             eyebrow={isEn ? 'EXPERIENCE' : 'PENGALAMAN'}
             title={
               isEn
-                ? 'Experience behind CHESTAADOTCOM'
-                : 'Pengalaman di balik CHESTAADOTCOM'
+                ? 'Experience behind chestaadotcom'
+                : 'Pengalaman di balik chestaadotcom'
             }
           />
 
@@ -473,6 +474,10 @@ export default function AboutPage() {
                       <img
                         src="/favicon.svg"
                         alt="Chesta Azka"
+                        width={56}
+                        height={56}
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover"
                         onError={(e) => {
                           e.currentTarget.style.display = 'none';
@@ -518,6 +523,10 @@ export default function AboutPage() {
                       <img
                         src="/zeeshan.png"
                         alt="Zeeshan"
+                        width={56}
+                        height={56}
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover"
                         onError={(e) => {
                           e.currentTarget.style.display = 'none';

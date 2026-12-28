@@ -3,7 +3,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio" />
     <image:image>
@@ -13,7 +13,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio" />
     <image:image>
@@ -23,7 +23,7 @@
   <url>
     <loc>https://www.chestaa.com/id/studi-kasus</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus" />
     <image:image>
@@ -33,7 +33,7 @@
   <url>
     <loc>https://www.chestaa.com/en/case-studies</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus" />
     <image:image>
@@ -41,9 +41,29 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.chestaa.com/id/portfolio/rumah-tropis</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/rumah-tropis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/rumah-tropis" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/rumah-tropis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/portfolio/rumah-tropis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/portfolio/rumah-tropis</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/rumah-tropis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/rumah-tropis" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/rumah-tropis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/portfolio/rumah-tropis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman" />
     <image:image>
@@ -52,8 +72,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/beverage-cold-chain-temperature-inventory-defect-tracking" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/sistem-pencatatan-suhu-stok-barang-gagal-brand-minuman" />
     <image:image>
@@ -62,8 +82,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/islamic-boarding-school-system" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren" />
     <image:image>
@@ -72,8 +92,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/portfolio/islamic-boarding-school-system</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/islamic-boarding-school-system" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/sistem-pondok-pesantren" />
     <image:image>
@@ -82,8 +102,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/sistem-operasional-gudang-logistik" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik" />
     <image:image>
@@ -92,8 +112,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/portfolio/sistem-operasional-gudang-logistik</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/sistem-operasional-gudang-logistik" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/sistem-operasional-gudang-logistik" />
     <image:image>
@@ -103,7 +123,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio/wa-concierge-klinik</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/wa-concierge-klinik" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/wa-concierge-klinik" />
     <image:image>
@@ -113,7 +133,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio/wa-concierge-klinik</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/wa-concierge-klinik" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/wa-concierge-klinik" />
     <image:image>
@@ -123,7 +143,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio/dashboard-kafe</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/dashboard-kafe" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/dashboard-kafe" />
     <image:image>
@@ -133,7 +153,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio/dashboard-kafe</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/dashboard-kafe" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/dashboard-kafe" />
     <image:image>
@@ -143,7 +163,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio/lead-properti</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/lead-properti" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/lead-properti" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/lead-properti" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/lead-properti" />
     <image:image>
@@ -153,7 +173,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio/lead-properti</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/lead-properti" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/lead-properti" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/lead-properti" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/lead-properti" />
     <image:image>
@@ -163,7 +183,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio/landing-klinik-estetika</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/landing-klinik-estetika" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/landing-klinik-estetika" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/landing-klinik-estetika" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/landing-klinik-estetika" />
     <image:image>
@@ -173,7 +193,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio/landing-klinik-estetika</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/landing-klinik-estetika" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/landing-klinik-estetika" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/landing-klinik-estetika" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/landing-klinik-estetika" />
     <image:image>
@@ -183,7 +203,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio/chestaa-v2</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/chestaa-v2" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/chestaa-v2" />
     <image:image>
@@ -193,7 +213,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio/chestaa-v2</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/chestaa-v2" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/chestaa-v2" />
     <image:image>
@@ -203,7 +223,7 @@
   <url>
     <loc>https://www.chestaa.com/id/portfolio/pemroses-dokumen</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/pemroses-dokumen" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/pemroses-dokumen" />
     <image:image>
@@ -213,7 +233,7 @@
   <url>
     <loc>https://www.chestaa.com/en/portfolio/pemroses-dokumen</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/portfolio/pemroses-dokumen" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/portfolio/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/portfolio/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/portfolio/pemroses-dokumen" />
     <image:image>
@@ -223,7 +243,7 @@
   <url>
     <loc>https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik" />
     <image:image>
@@ -233,7 +253,7 @@
   <url>
     <loc>https://www.chestaa.com/en/case-studies/wa-concierge-klinik</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/wa-concierge-klinik" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/wa-concierge-klinik" />
     <image:image>
@@ -243,7 +263,7 @@
   <url>
     <loc>https://www.chestaa.com/id/studi-kasus/chestaa-v2</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/chestaa-v2" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/chestaa-v2" />
     <image:image>
@@ -253,7 +273,7 @@
   <url>
     <loc>https://www.chestaa.com/en/case-studies/chestaa-v2</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/chestaa-v2" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/chestaa-v2" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/chestaa-v2" />
     <image:image>
@@ -263,7 +283,7 @@
   <url>
     <loc>https://www.chestaa.com/id/studi-kasus/lead-properti</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/lead-properti" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/lead-properti" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/lead-properti" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/lead-properti" />
     <image:image>
@@ -273,7 +293,7 @@
   <url>
     <loc>https://www.chestaa.com/en/case-studies/lead-properti</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/lead-properti" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/lead-properti" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/lead-properti" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/lead-properti" />
     <image:image>
@@ -283,7 +303,7 @@
   <url>
     <loc>https://www.chestaa.com/id/studi-kasus/dashboard-kafe</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/dashboard-kafe" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/dashboard-kafe" />
     <image:image>
@@ -293,7 +313,7 @@
   <url>
     <loc>https://www.chestaa.com/en/case-studies/dashboard-kafe</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/dashboard-kafe" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/dashboard-kafe" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/dashboard-kafe" />
     <image:image>
@@ -303,7 +323,7 @@
   <url>
     <loc>https://www.chestaa.com/id/studi-kasus/pemroses-dokumen</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/pemroses-dokumen" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/pemroses-dokumen" />
     <image:image>
@@ -313,7 +333,7 @@
   <url>
     <loc>https://www.chestaa.com/en/case-studies/pemroses-dokumen</loc>
     <lastmod>2026-03-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/studi-kasus/pemroses-dokumen" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/studi-kasus/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/case-studies/pemroses-dokumen" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/studi-kasus/pemroses-dokumen" />
     <image:image>

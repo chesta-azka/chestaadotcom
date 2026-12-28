@@ -51,7 +51,7 @@ export default function PrivacyPage() {
           id: 'data-dikumpulkan',
           title: '2. Information You Share With Us',
           paragraphs: [
-            'When you contact CHESTAADOTCOM via WhatsApp or email, we only receive the information you voluntarily send in that conversation—such as your name, your business name, your phone number or email address, and the operational problem you want to discuss.',
+            'When you contact chestaadotcom via WhatsApp or email, we only receive the information you voluntarily send in that conversation—such as your name, your business name, your phone number or email address, and the operational problem you want to discuss.',
             'If you use the summary composer on the Free Audit (/en/free-audit) page, your text is formatted directly in your browser into a WhatsApp link (wa.me) and is never stored on our web server.',
           ],
         },
@@ -78,7 +78,7 @@ export default function PrivacyPage() {
           title: '5. Data Storage & Third-Party Services',
           paragraphs: [
             'Conversations conducted via WhatsApp or email are governed by the encryption and security infrastructure of those communication providers (WhatsApp / Meta and Google Workspace).',
-            'When you share sample workflows or sample business spreadsheets for an audit, we recommend redacting sensitive customer details beforehand. Consultation notes are restricted strictly to the CHESTAADOTCOM founding team.',
+            'When you share sample workflows or sample business spreadsheets for an audit, we recommend redacting sensitive customer details beforehand. Consultation notes are restricted strictly to the chestaadotcom founding team.',
           ],
         },
         {
@@ -104,7 +104,7 @@ export default function PrivacyPage() {
           id: 'data-dikumpulkan',
           title: '2. Informasi yang Kamu Bagikan',
           paragraphs: [
-            'Saat kamu menghubungi CHESTAADOTCOM melalui WhatsApp atau email, kami hanya menerima informasi yang kamu kirimkan secara sukarela di dalam percakapan tersebut—seperti nama panggilan, nama usaha, nomor telepon atau alamat email, serta gambaran kendala operasional yang ingin kamu diskusikan.',
+            'Saat kamu menghubungi chestaadotcom melalui WhatsApp atau email, kami hanya menerima informasi yang kamu kirimkan secara sukarela di dalam percakapan tersebut—seperti nama panggilan, nama usaha, nomor telepon atau alamat email, serta gambaran kendala operasional yang ingin kamu diskusikan.',
             'Jika kamu mengisi penyusun pesan di halaman Audit Gratis (/id/audit-gratis), teks yang kamu ketik hanya dirangkai di dalam browser menjadi tautan WhatsApp (wa.me) dan tidak pernah disimpan di server website kami.',
           ],
         },
@@ -131,7 +131,7 @@ export default function PrivacyPage() {
           title: '5. Penyimpanan Data & Layanan Pihak Ketiga',
           paragraphs: [
             'Percakapan yang berlangsung melalui WhatsApp atau email dilindungi oleh infrastruktur enkripsi dan keamanan masing-masing penyedia layanan (WhatsApp / Meta serta Google Workspace).',
-            'Saat kamu membagikan contoh data atau tangkapan layar alur kerja untuk keperluan audit, kami selalu menyarankan agar informasi sensitif pelanggan disamarkan terlebih dahulu. Catatan hasil diskusi hanya dapat diakses oleh tim inti CHESTAADOTCOM.',
+            'Saat kamu membagikan contoh data atau tangkapan layar alur kerja untuk keperluan audit, kami selalu menyarankan agar informasi sensitif pelanggan disamarkan terlebih dahulu. Catatan hasil diskusi hanya dapat diakses oleh tim inti chestaadotcom.',
           ],
         },
         {
@@ -148,12 +148,12 @@ export default function PrivacyPage() {
     <PageShell>
       <SEO
         title={t(
-          'Kebijakan Privasi & Pelindungan Data (UU PDP) | CHESTAADOTCOM',
-          'Privacy Policy & Data Protection (UU PDP) | CHESTAADOTCOM'
+          'Kebijakan Privasi & Pelindungan Data (UU PDP) | chestaadotcom',
+          'Privacy Policy & Data Protection (UU PDP) | chestaadotcom'
         )}
         description={t(
-          'Kebijakan privasi CHESTAADOTCOM dalam bahasa lugas sesuai UU PDP No. 27 Tahun 2022. Tanpa cookie iklan, tanpa jual data, dan transparan.',
-          'Plain-language privacy policy of CHESTAADOTCOM aligned with Indonesian Data Protection Law (UU PDP No. 27/2022). Cookieless analytics and zero data selling.'
+          'Kebijakan privasi chestaadotcom dalam bahasa lugas sesuai UU PDP No. 27 Tahun 2022. Tanpa cookie iklan, tanpa jual data, dan transparan.',
+          'Plain-language privacy policy of chestaadotcom aligned with Indonesian Data Protection Law (UU PDP No. 27/2022). Cookieless analytics and zero data selling.'
         )}
         path={isEn ? '/en/privacy' : '/id/privasi'}
         breadcrumbs={[
@@ -186,8 +186,8 @@ export default function PrivacyPage() {
           <div className="max-w-[65ch] space-y-10 text-[16px] leading-[1.75] text-[var(--ink)]">
             <p className="text-[17px] text-[var(--ink-muted)] leading-relaxed">
               {t(
-                'Kami menulis kebijakan privasi ini dengan bahasa sehari-hari yang jelas—bukan istilah hukum yang berbelit-belit—supaya kamu tahu persis bagaimana CHESTAADOTCOM menghormati privasi dan data bisnismu.',
-                'We wrote this privacy policy in plain, everyday language—not dense legal jargon—so you know regulated and transparent facts about how CHESTAADOTCOM respects your privacy and business data.'
+                'Kami menulis kebijakan privasi ini dengan bahasa sehari-hari yang jelas—bukan istilah hukum yang berbelit-belit—supaya kamu tahu persis bagaimana chestaadotcom menghormati privasi dan data bisnismu.',
+                'We wrote this privacy policy in plain, everyday language—not dense legal jargon—so you know regulated and transparent facts about how chestaadotcom respects your privacy and business data.'
               )}
             </p>
 
@@ -264,7 +264,7 @@ export default function PrivacyPage() {
                   to={localizePath('/about')}
                   className="text-[14px] font-medium text-[#6A3FD0] hover:underline"
                 >
-                  {t('Tentang CHESTAADOTCOM', 'About CHESTAADOTCOM')}
+                  {t('Tentang chestaadotcom', 'About chestaadotcom')}
                 </Link>
               </div>
             </div>

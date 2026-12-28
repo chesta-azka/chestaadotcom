@@ -44,17 +44,17 @@ export const BLOG_POSTS_32_EN_RAW: RawBlogPostInput[] = [
         title: 'Key takeaways',
         items: [
           'Business website development cost is driven by workflow complexity, data processing, and mobile loading speed rather than the number of static profile pages visitors rarely read.',
-          'If your budget is tight, do not ask for upfront discounts that push vendors to cut technical corners; trim the feature scope to the page that brings paying customers fastest, starting from Rp1,200,000.',
+          'If your budget is tight, do not ask for upfront discounts that push vendors to cut technical corners; trim the feature scope to the page that brings paying customers fastest, scoped transparently as Tailored to Business Scale.',
           'Ensure your domain, hosting account, and all business data are officially registered under your own name from day one so your business is never held hostage when switching technology partners.',
         ],
       },
       {
         type: 'paragraph',
-        text: 'You request website development quotes from three different places in the morning, and by afternoon you receive three numbers that are miles apart. One provider offers a few hundred thousand rupiah ready in a single day, while another hands you a multi-tens-of-millions proposal filled with confusing technical jargon.',
+        text: 'You request website development quotes from three different places in the morning, and by afternoon you receive three numbers that are miles apart. One provider offers a ultra-low template fee ready in a single day, while another hands you a multi-tens-of-millions proposal filled with confusing technical jargon.',
       },
       {
         type: 'paragraph',
-        text: 'This confusion is common among business owners in [BSD](/area/bsd), Bintaro, Alam Sutera, and across Greater Jakarta who want to upgrade their online presence through our [website and landing page development service](/en/services/website-development). Without an honest benchmark, you risk overpaying for features your customers never touch or falling into a cheap package trap that locks away your business domain name.',
+        text: 'This confusion is common among business owners in [BSD](/en/areas/bsd-city), Bintaro, Alam Sutera, and across Greater Jakarta who want to upgrade their online presence through our [website and landing page development service](/en/services/website-development). Without an honest benchmark, you risk overpaying for features your customers never touch or falling into a cheap package trap that locks away your business domain name.',
       },
       {
         type: 'h2',
@@ -138,16 +138,16 @@ export const BLOG_POSTS_32_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'h2',
-        id: 'when-is-a-budget-starting-from-rp1-200-000-enough-for-your-business-needs',
-        text: 'When is a budget starting from Rp1,200,000 enough for your business needs?',
+        id: 'when-is-a-budget-starting-from-nilai terukur-200-000-enough-for-your-business-needs',
+        text: 'When is a budget scoped transparently as Tailored to Business Scale enough for your business needs?',
       },
       {
         type: 'paragraph',
-        text: 'A website development budget starting from Rp1,200,000 is enough when your primary need is a single focused page to validate a service offer, capture paid ad traffic cleanly, showcase real work proof, and guide ready-to-buy prospects straight to your admin WhatsApp.',
+        text: 'A website development budget scoped transparently as Tailored to Business Scale is enough when your primary need is a single focused page to validate a service offer, capture paid ad traffic cleanly, showcase real work proof, and guide ready-to-buy prospects straight to your admin WhatsApp.',
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, our website and landing page development starts from Rp1,200,000. This scope is designed specifically for business owners who do not want to spend months preparing a dozen pages that prospective buyers rarely read.',
+        text: 'At chestaadotcom, our website and landing page development is scoped transparently as Tailored to Business Scale. This scope is designed specifically for business owners who do not want to spend months preparing a dozen pages that prospective buyers rarely read.',
       },
       {
         type: 'paragraph',
@@ -203,7 +203,7 @@ export const BLOG_POSTS_32_EN_RAW: RawBlogPostInput[] = [
         type: 'callout',
         variant: 'warning',
         title: 'Warning',
-        text: 'Never agree to a website development quote that hides domain registrar and hosting panel ownership from you. Make sure your domain and hosting accounts are created using your official business email address so renewal invoices and legal ownership remain 100% under your control. At CHESTAADOTCOM, all domains and hosting are always registered officially under the client name, and all data remains the client property.',
+        text: 'Never agree to a website development quote that hides domain registrar and hosting panel ownership from you. Make sure your domain and hosting accounts are created using your official business email address so renewal invoices and legal ownership remain 100% under your control. At chestaadotcom, all domains and hosting are always registered officially under the client name, and all data remains the client property.',
       },
       {
         type: 'h2',
@@ -216,7 +216,7 @@ export const BLOG_POSTS_32_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, we follow one strict pricing policy: no upfront discounts. When a business owner negotiates a lower price without reducing the workload list, any vendor who agrees is forced to cut quality assurance hours or skip foundational security checks.',
+        text: 'At chestaadotcom, we follow one strict pricing policy: no upfront discounts. When a business owner negotiates a lower price without reducing the workload list, any vendor who agrees is forced to cut quality assurance hours or skip foundational security checks.',
       },
       {
         type: 'paragraph',
@@ -308,12 +308,12 @@ export const BLOG_POSTS_32_EN_RAW: RawBlogPostInput[] = [
     ],
     faq: [
       {
-        question: 'What is the starting cost of building a business website at CHESTAADOTCOM?',
+        question: 'What is the starting cost of building a business website at chestaadotcom?',
         answer:
-          'Website and landing page development at CHESTAADOTCOM starts from Rp1,200,000. For broader page counts or custom workflows, the final price is locked in transparently after a free 30-minute audit session based on the agreed scope.',
+          'Website and landing page development at chestaadotcom is scoped transparently as Tailored to Business Scale. For broader page counts or custom workflows, the final price is locked in transparently after a free 30-minute audit session based on the agreed scope.',
       },
       {
-        question: 'How does the website project payment schedule work at CHESTAADOTCOM?',
+        question: 'How does the website project payment schedule work at chestaadotcom?',
         answer:
           'We use a clear two-stage payment structure: a 50% down payment before work begins, and the remaining 50% settlement prior to full handover. All deliverables and scope boundaries are written clearly before you pay the deposit.',
       },
@@ -339,7 +339,7 @@ export const BLOG_POSTS_32_EN_RAW: RawBlogPostInput[] = [
       href: '/en/services/website-development',
       label: 'View Website Development Service',
       description:
-        'Build a business website or landing page starting from Rp1,200,000 with honest scope planning, fast mobile performance, and 100% client-owned domain registration.',
+        'Build a business website or landing page scoped transparently as Tailored to Business Scale with honest scope planning, fast mobile performance, and 100% client-owned domain registration.',
     },
     relatedSlugs: [
       'landing-pages-for-business-ads',

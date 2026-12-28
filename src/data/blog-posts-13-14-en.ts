@@ -13,7 +13,7 @@ export const BLOG_POSTS_13_14_EN_RAW: RawBlogPostInput[] = [
     title:
       'RAG for Business Owners: How AI Answers from Your Documents Without Making Things Up',
     seoTitle:
-      'What Is RAG for Business: AI Answering from Documents | CHESTAADOTCOM',
+      'What Is RAG for Business: AI Answering from Documents | chestaadotcom',
     excerpt:
       'A practical explanation of Retrieval-Augmented Generation (RAG) for business owners: how AI searches your official SOPs and price lists before replying so it does not invent facts.',
     metaDescription:
@@ -179,7 +179,7 @@ export const BLOG_POSTS_13_14_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'The garbage-in, garbage-out rule applies strictly here. Suppose a single company folder holds both "Shipping_Policy_2024.pdf" stating free delivery starts at IDR 500,000 and "New_Shipping_Revision.docx" stating free delivery starts at IDR 1,000,000. When a customer asks, the search engine may pull both files and confuse the AI.',
+        text: 'The garbage-in, garbage-out rule applies strictly here. Suppose a single company folder holds both "Shipping_Policy_2024.pdf" stating free delivery starts at scoped budget and "New_Shipping_Revision.docx" stating free delivery starts at scoped budget When a customer asks, the search engine may pull both files and confuse the AI.',
       },
       {
         type: 'paragraph',
@@ -294,7 +294,7 @@ export const BLOG_POSTS_13_14_EN_RAW: RawBlogPostInput[] = [
       title: 'Build an AI Agent That Answers Strictly from Your Official Business Documents',
       description:
         'We design AI agents and document knowledge bases with strict access boundaries and clear human handoff rules. Start with a free 30-minute audit.',
-      href: '/jasa/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'View AI Agent Service',
     },
     faq: [
@@ -353,7 +353,7 @@ export const BLOG_POSTS_13_14_EN_RAW: RawBlogPostInput[] = [
     title:
       'Evaluating AI Agents: How to Measure Whether Your Business Agent Actually Works',
     seoTitle:
-      'How to Evaluate Business AI Agents: Metrics & Test Sets | CHESTAADOTCOM',
+      'How to Evaluate Business AI Agents: Metrics & Test Sets | chestaadotcom',
     excerpt:
       'Do not judge an AI agent based on three polite demo chats that look smooth. Learn how to build a test set from real conversations, track 4 core metrics, and monitor post-launch performance.',
     metaDescription:
@@ -638,7 +638,7 @@ export const BLOG_POSTS_13_14_EN_RAW: RawBlogPostInput[] = [
       title: 'Build and Test Your Business AI Agent with Clear Evaluation Standards',
       description:
         'We design AI agents complete with real-scenario test sets, human handoff rules, and inspectable activity logs for business owners. Start with a free 30-minute audit.',
-      href: '/jasa/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'View AI Agent Service',
     },
     faq: [

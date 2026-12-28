@@ -8,14 +8,14 @@ export const BLOG_POSTS_58_EN_RAW: RawBlogPostInput[] = [
     locale: 'en',
     clusterId: 'agentic-ai',
     title: 'AI Agents for Local Businesses: What Works vs What Wastes',
-    seoTitle: 'Practical AI Agents for Local Businesses | CHESTAADOTCOM',
+    seoTitle: 'Practical AI Agents for Local Businesses | chestaadotcom',
     primaryKeyword: 'ai agents for local businesses',
     datePublished: '2026-11-29',
     dateModified: '2026-11-29',
     coverIdea:
-      'Decision matrix diagram separating daily customer and operational tasks across an SOP-grounded WhatsApp AI agent, standard workflow automation, a Rp1.2M conversion website, and human admin handover for complaints and negotiations.',
+      'Decision matrix diagram separating daily customer and operational tasks across an SOP-grounded WhatsApp AI agent, standard workflow automation, a nilai terukurM conversion website, and human admin handover for complaints and negotiations.',
     keyPoints: [
-      'Not every business bottleneck needs an AI agent; if incoming chat volume is still low or your primary issue is a slow website that hides starting prices, fix your website first (starting from Rp1,200,000) rather than rushing into an AI system.',
+      'Not every business bottleneck needs an AI agent; if incoming chat volume is still low or your primary issue is a slow website that hides starting prices, fix your website first (scoped transparently as Tailored to Business Scale) rather than rushing into an AI system.',
       'AI agents deliver real commercial return in three specific workflows: answering repetitive after-hours WhatsApp questions from written SOP documents, triaging and summarizing initial lead details before human handover, and helping staff search internal SOP rules.',
       'Deploying an AI agent while your internal pricing and operating rules still change every week without written documentation is the fastest way to waste budget and confuse customers.',
     ],
@@ -71,13 +71,13 @@ export const BLOG_POSTS_58_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'Many business owners rush to install AI out of fear of falling behind, only to shut the system down two months later because its replies drift off-script or their staff quietly revert to typing everything manually. Evaluating **ai agents for local businesses** honestly is essential because an automated agent only generates commercial return when attached to a disciplined data workflow rather than used as a bandage over chaotic operations. In this guide, we break down how to scope [business AI agent services](/en/services/ai-agent) for companies across [BSD](/en/areas/bsd), South Tangerang, and Greater Jakarta so your technology investment actually saves team hours every day.',
+        text: 'Many business owners rush to install AI out of fear of falling behind, only to shut the system down two months later because its replies drift off-script or their staff quietly revert to typing everything manually. Evaluating **ai agents for local businesses** honestly is essential because an automated agent only generates commercial return when attached to a disciplined data workflow rather than used as a bandage over chaotic operations. In this guide, we break down how to scope [business AI agent services](/en/services/ai-agents) for companies across [BSD](/en/areas/bsd-city), South Tangerang, and Greater Jakarta so your technology investment actually saves team hours every day.',
       },
       {
         type: 'ul',
         title: 'Key takeaways',
         items: [
-          'Not every business bottleneck needs an AI agent; if incoming chat volume is still low or your primary issue is a slow website that hides starting prices, fix your website first (starting from Rp1,200,000) rather than rushing into an AI system.',
+          'Not every business bottleneck needs an AI agent; if incoming chat volume is still low or your primary issue is a slow website that hides starting prices, fix your website first (scoped transparently as Tailored to Business Scale) rather than rushing into an AI system.',
           'AI agents deliver real commercial return in three specific workflows: answering repetitive after-hours WhatsApp questions from written SOP documents, triaging and summarizing initial lead details before human handover, and helping staff search internal SOP rules.',
           'Deploying an AI agent while your internal pricing and operating rules still change every week without written documentation is the fastest way to waste budget and confuse customers.',
         ],
@@ -118,7 +118,7 @@ export const BLOG_POSTS_58_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'The second scenario where you should postpone AI is when your real bottleneck is a missing or sluggish front-end website. Many business owners complain that their admin spends all day answering basic questions, yet their business has no official web page or hides baseline prices. In that case, launching a fast website starting from Rp1,200,000 as detailed in our [business website pricing comparison from Rp1.2M to Rp15M](/en/blog/business-website-pricing-1-million-vs-10-million-rupiah) solves the problem at a fraction of the cost.',
+        text: 'The second scenario where you should postpone AI is when your real bottleneck is a missing or sluggish front-end website. Many business owners complain that their admin spends all day answering basic questions, yet their business has no official web page or hides baseline prices. In that case, launching a fast website scoped transparently as Tailored to Business Scale as detailed in our [business website pricing comparison starting with a focused Phase 1 scope to nilai terukurM](/en/blog/business-website-pricing-1-million-vs-10-million-rupiah) solves the problem at a fraction of the cost.',
       },
       {
         type: 'paragraph',
@@ -152,7 +152,7 @@ export const BLOG_POSTS_58_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Separating daily tasks across an SOP-grounded AI agent, standard rule-based workflow automation, a fast Rp1,200,000 website, custom operational software, and human admins prevents business owners from paying for expensive AI reasoning on fixed tasks or losing customers during sensitive conversations.',
+        text: 'Separating daily tasks across an SOP-grounded AI agent, standard rule-based workflow automation, a fast a tailored starter scope website, custom operational software, and human admins prevents business owners from paying for expensive AI reasoning on fixed tasks or losing customers during sensitive conversations.',
       },
       {
         type: 'paragraph',
@@ -187,7 +187,7 @@ export const BLOG_POSTS_58_EN_RAW: RawBlogPostInput[] = [
           ],
           [
             'Displaying service catalogs, project photos, & baseline prices',
-            'Lightweight Website (From Rp1.2M)',
+            'Lightweight Website (From nilai terukurM)',
             'Loads fast on mobile phones and ranks on Google & AI search',
             'Admin burns out acting as a human brochure on WhatsApp',
           ],
@@ -216,7 +216,7 @@ export const BLOG_POSTS_58_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, both equal co-founders, Chesta Azka (who leads architecture, product, and technology, and has been writing code since 2021) and Zeeshan (who leads operations and client success), evaluate source data hygiene before recommending any automation layer. Many business owners assume their reporting is slow because they lack AI, when the real culprit is staff typing unstructured notes into busy WhatsApp groups.',
+        text: 'At chestaadotcom, both equal co-founders, Chesta Azka (who leads architecture, product, and technology, and has been writing code since 2021) and Zeeshan (who leads operations and client success), evaluate source data hygiene before recommending any automation layer. Many business owners assume their reporting is slow because they lack AI, when the real culprit is staff typing unstructured notes into busy WhatsApp groups.',
       },
       {
         type: 'paragraph',
@@ -268,7 +268,7 @@ export const BLOG_POSTS_58_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Before building anything, we audited thirty days of the clinic’s actual WhatsApp chat history during a free 30-minute audit session. The field data revealed a much simpler bottleneck: the vast majority of missed leads arrived between eight and ten at night, and prospective patients almost always asked three repetitive questions: dentist practice hours at the BSD or Bintaro branch, parking directions, and baseline starting prices for routine procedures (for example, basic teeth scaling starting from Rp250,000 as an illustrative figure).',
+        text: 'Before building anything, we audited thirty days of the clinic’s actual WhatsApp chat history during a free 30-minute audit session. The field data revealed a much simpler bottleneck: the vast majority of missed leads arrived between eight and ten at night, and prospective patients almost always asked three repetitive questions: dentist practice hours at the BSD or Bintaro branch, parking directions, and baseline starting prices for routine procedures (for example, basic teeth scaling starting from nilai terukur as an illustrative figure).',
       },
       {
         type: 'paragraph',
@@ -306,11 +306,11 @@ export const BLOG_POSTS_58_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Mapping the right AI agent scope for your budget at CHESTAADOTCOM begins with a free 30-minute audit session with co-founders Chesta Azka and Zeeshan to determine whether your bottleneck is best solved by a fast website, workflow automation, or a custom AI agent.',
+        text: 'Mapping the right AI agent scope for your budget at chestaadotcom begins with a free 30-minute audit session with co-founders Chesta Azka and Zeeshan to determine whether your bottleneck is best solved by a fast website, workflow automation, or a custom AI agent.',
       },
       {
         type: 'paragraph',
-        text: 'We are based in BSD, South Tangerang, and serve business owners across South Tangerang and Greater Jakarta via WhatsApp, video calls, and in-person meetings in the South Tangerang area by agreement. During the free 30-minute audit, we look at your real chat and operational bottleneck honestly: if you will get faster returns by launching or fixing a conversion website first (starting from Rp1,200,000), we will tell you straight upfront.',
+        text: 'We are based in BSD, South Tangerang, and serve business owners across South Tangerang and Greater Jakarta via WhatsApp, video calls, and in-person meetings in the South Tangerang area by agreement. During the free 30-minute audit, we look at your real chat and operational bottleneck honestly: if you will get faster returns by launching or fixing a conversion website first (scoped transparently as Tailored to Business Scale), we will tell you straight upfront.',
       },
       {
         type: 'paragraph',
@@ -323,21 +323,21 @@ export const BLOG_POSTS_58_EN_RAW: RawBlogPostInput[] = [
     ],
     conclusion: [
       'Approaching **ai agents for local businesses** with practical discipline protects your cash flow from hype-driven experiments and focuses your budget on workflows that genuinely free up your team. The simplest action you can take today without spending a single rupiah is reviewing the last fifty WhatsApp conversations on your admin phone and counting how many prospective buyers went cold simply because their evening inquiry sat unanswered until the next afternoon.',
-      'If you want an honest assessment of whether your daily chat and operational workload is best served by a fast mobile website, standard workflow automation, or an SOP-grounded AI agent, book a free 30-minute audit session with Chesta Azka and Zeeshan at CHESTAADOTCOM on WhatsApp today.',
+      'If you want an honest assessment of whether your daily chat and operational workload is best served by a fast mobile website, standard workflow automation, or an SOP-grounded AI agent, book a free 30-minute audit session with Chesta Azka and Zeeshan at chestaadotcom on WhatsApp today.',
     ],
     serviceLink: {
       slug: 'ai-agent',
       title: 'WhatsApp AI Agent & Internal SOP Assistant Services',
       description:
         'Deploy an SOP-grounded WhatsApp AI agent with reliable human-admin handover rules and 100% client data ownership.',
-      href: '/layanan/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'Explore AI Agent Services',
     },
     faq: [
       {
         question: 'Does every small or medium local business need to use an AI agent right now?',
         answer:
-          'No. If your daily WhatsApp inquiry volume is still modest or your primary challenge is that prospective buyers cannot find your service details and starting prices online, building or upgrading a fast business website (starting from Rp1,200,000) delivers far higher immediate return than installing an AI agent.',
+          'No. If your daily WhatsApp inquiry volume is still modest or your primary challenge is that prospective buyers cannot find your service details and starting prices online, building or upgrading a fast business website (scoped transparently as Tailored to Business Scale) delivers far higher immediate return than installing an AI agent.',
       },
       {
         question: 'How do you prevent an AI agent from inventing wrong prices or unauthorized promises to customers?',

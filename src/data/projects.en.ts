@@ -67,7 +67,7 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
       },
     ],
     summaryParagraphs: [
-      'WA Concierge is a CHESTAADOTCOM sample project designed to show how an AI agent handles incoming treatment inquiries on WhatsApp, checks therapist calendar availability, creates bookings, logs patient details into a CRM, and sends day-before reminders.',
+      'WA Concierge is a chestaadotcom sample project designed to show how an AI agent handles incoming treatment inquiries on WhatsApp, checks therapist calendar availability, creates bookings, logs patient details into a CRM, and sends day-before reminders.',
       'The system includes clear action boundaries and human handover: sensitive questions or special requests outside standard rules are forwarded to clinic staff together with a concise conversation summary, and every action is recorded in an inspectable log.',
     ],
     features: [
@@ -114,9 +114,9 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
     draft: false,
     updatedAt: '2026-03-20',
     seo: {
-      title: 'WA Concierge Clinic Booking — Sample Project | CHESTAADOTCOM',
+      title: 'WA Concierge Clinic Booking — Sample Project | chestaadotcom',
       description:
-        'CHESTAADOTCOM sample project: WhatsApp booking AI agent for clinics that answers treatment questions, checks therapist slots, and creates bookings.',
+        'chestaadotcom sample project: WhatsApp booking AI agent for clinics that answers treatment questions, checks therapist slots, and creates bookings.',
     },
   },
 
@@ -167,7 +167,7 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
       },
     ],
     summaryParagraphs: [
-      'Cafe Operations Dashboard is a CHESTAADOTCOM sample project showing how custom web software replaces heavy, error-prone spreadsheets for F&B businesses managing multiple branches.',
+      'Cafe Operations Dashboard is a chestaadotcom sample project showing how custom web software replaces heavy, error-prone spreadsheets for F&B businesses managing multiple branches.',
       'Branch staff record daily stock counts and sales from mobile or desktop screens with role-based permissions, while the owner views consolidated daily reports and low-ingredient alerts from the same data source.',
     ],
     features: [
@@ -214,9 +214,9 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
     draft: false,
     updatedAt: '2026-03-24',
     seo: {
-      title: 'Cafe Operations Dashboard — Sample Project | CHESTAADOTCOM',
+      title: 'Cafe Operations Dashboard — Sample Project | chestaadotcom',
       description:
-        'CHESTAADOTCOM sample project: custom web dashboard for F&B businesses combining ingredient inventory, daily sales, and multi-branch reporting.',
+        'chestaadotcom sample project: custom web dashboard for F&B businesses combining ingredient inventory, daily sales, and multi-branch reporting.',
     },
   },
 
@@ -267,7 +267,7 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
       },
     ],
     summaryParagraphs: [
-      'Property Lead Flow is a CHESTAADOTCOM sample project built to demonstrate workflow automation connecting property inquiry forms directly to a CRM, Google Sheets, and WhatsApp notifications for sales agents.',
+      'Property Lead Flow is a chestaadotcom sample project built to demonstrate workflow automation connecting property inquiry forms directly to a CRM, Google Sheets, and WhatsApp notifications for sales agents.',
       'Instead of copying buyer data manually between apps, every incoming inquiry is logged, the assigned agent is notified immediately, follow-up reminders are scheduled, and any failed step triggers an alert with an inspectable execution log.',
     ],
     features: [
@@ -307,9 +307,9 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
     draft: false,
     updatedAt: '2026-03-20',
     seo: {
-      title: 'Property Lead Flow Automation — Sample Project | CHESTAADOTCOM',
+      title: 'Property Lead Flow Automation — Sample Project | chestaadotcom',
       description:
-        'CHESTAADOTCOM sample project: workflow automation routing property ad form leads into CRM records, notifying agents, and scheduling follow-ups.',
+        'chestaadotcom sample project: workflow automation routing property ad form leads into CRM records, notifying agents, and scheduling follow-ups.',
     },
   },
 
@@ -360,7 +360,7 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
       },
     ],
     summaryParagraphs: [
-      'Aesthetic Clinic Landing Page is a CHESTAADOTCOM sample project demonstrating a fast, mobile-friendly landing page structure for clinics running ads or local search campaigns.',
+      'Aesthetic Clinic Landing Page is a chestaadotcom sample project demonstrating a fast, mobile-friendly landing page structure for clinics running ads or local search campaigns.',
       'Each treatment page answers common prospective patient questions upfront—what the treatment is, starting prices, practice hours, and location—paired with a direct WhatsApp booking button so visitors can book without extra steps.',
     ],
     features: [
@@ -400,9 +400,9 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
     draft: false,
     updatedAt: '2026-03-20',
     seo: {
-      title: 'Aesthetic Clinic Landing Page — Sample Project | CHESTAADOTCOM',
+      title: 'Aesthetic Clinic Landing Page — Sample Project | chestaadotcom',
       description:
-        'CHESTAADOTCOM sample project: fast clinic landing page per treatment with transparent starting prices, practice hours, and WhatsApp booking.',
+        'chestaadotcom sample project: fast clinic landing page per treatment with transparent starting prices, practice hours, and WhatsApp booking.',
     },
   },
 
@@ -453,7 +453,7 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
       },
     ],
     summaryParagraphs: [
-      'Rebuilding chestaa.com is our own sample website project at CHESTAADOTCOM, engineered as a fast, static bilingual (/id and /en) site focused on website development, AI agents, custom software, and workflow automation.',
+      'Rebuilding chestaa.com is our own sample website project at chestaadotcom, engineered as a fast, static bilingual (/id and /en) site focused on website development, AI agents, custom software, and workflow automation.',
       'Every service and local area page leads with a direct 40–60 word summary, complete structured data (@graph JSON-LD), reciprocal hreflang links, and restrained motion that respects reduced-motion and low-spec devices.',
     ],
     features: [
@@ -494,9 +494,9 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
     draft: false,
     updatedAt: '2026-03-20',
     seo: {
-      title: 'Rebuilding chestaa.com — Sample Project | CHESTAADOTCOM',
+      title: 'Rebuilding chestaa.com — Sample Project | chestaadotcom',
       description:
-        'CHESTAADOTCOM sample project: rebuilding chestaa.com as a fast, static bilingual website focused on custom software, web apps, and AI agents.',
+        'chestaadotcom sample project: rebuilding chestaa.com as a fast, static bilingual website focused on custom software, web apps, and AI agents.',
     },
   },
 
@@ -547,7 +547,7 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
       },
     ],
     summaryParagraphs: [
-      'AI Document Processor is a CHESTAADOTCOM sample project combining an AI extraction pipeline with a custom web review table for professional service teams that process incoming invoices, forms, or supporting documents.',
+      'AI Document Processor is a chestaadotcom sample project combining an AI extraction pipeline with a custom web review table for professional service teams that process incoming invoices, forms, or supporting documents.',
       'Instead of writing extracted fields straight into production records, the system places extracted values into a staging table where a staff member reviews, edits if needed, and approves the row before the data is used.',
     ],
     features: [
@@ -587,9 +587,9 @@ const RAW_PORTFOLIO_PROJECTS_EN: PortfolioProjectRaw[] = [
     draft: false,
     updatedAt: '2026-03-24',
     seo: {
-      title: 'AI Document Processor — Sample Project | CHESTAADOTCOM',
+      title: 'AI Document Processor — Sample Project | chestaadotcom',
       description:
-        'CHESTAADOTCOM sample project: AI document processor and custom web review interface that extracts document data into tables with human review.',
+        'chestaadotcom sample project: AI document processor and custom web review interface that extracts document data into tables with human review.',
     },
   },
 ];

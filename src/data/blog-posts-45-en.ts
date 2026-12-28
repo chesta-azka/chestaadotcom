@@ -36,7 +36,7 @@ export const BLOG_POSTS_45_EN_RAW: RawBlogPostInput[] = [
     content: [
       {
         type: 'paragraph',
-        text: 'On your office laptop screen, the promotional page delivered by your web builder moves smoothly with background videos and polished slide effects. Yet the moment your ad campaign goes live, hundreds of clicks recorded in your ad manager produce only a trickle of WhatsApp messages because real prospects in the field are staring at a blank white screen on their phones. Plugging this leak requires [lightweight website and landing page development](/en/services/web-development) so every paid click from prospective buyers in the [BSD area](/en/areas/bsd) and surrounding neighborhoods connects straight to your admin team on WhatsApp.',
+        text: 'On your office laptop screen, the promotional page delivered by your web builder moves smoothly with background videos and polished slide effects. Yet the moment your ad campaign goes live, hundreds of clicks recorded in your ad manager produce only a trickle of WhatsApp messages because real prospects in the field are staring at a blank white screen on their phones. Plugging this leak requires [lightweight website and landing page development](/en/services/website-development) so every paid click from prospective buyers in the [BSD area](/en/areas/bsd-city) and surrounding neighborhoods connects straight to your admin team on WhatsApp.',
       },
       {
         type: 'ul',
@@ -44,7 +44,7 @@ export const BLOG_POSTS_45_EN_RAW: RawBlogPostInput[] = [
         items: [
           'Prospective customers who tap ads from Instagram or TikTok open your page inside a built-in mini browser (in-app browser) with constrained memory and fluctuating mobile reception.',
           'Opening animations, stacked high-resolution poster images, and extra tracking scripts are the primary reasons a smartphone screen displays a blank white page during the first few seconds.',
-          'Landing pages that generate consistent WhatsApp chats rely on immediately readable HTML text, an honest starting price benchmark, and a sticky bottom contact button, and can start from Rp1,200,000.',
+          'Landing pages that generate consistent WhatsApp chats rely on immediately readable HTML text, an honest starting price benchmark, and a sticky bottom contact button, and can start from a tailored starter scope.',
         ],
       },
       {
@@ -62,11 +62,11 @@ export const BLOG_POSTS_45_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'The real bottleneck hides in the time gap between a finger touching the ad button and the moment the destination page finishes rendering on the phone screen. Let us calculate this with illustrative numbers: for example, suppose you spend a daily ad budget of Rp250,000 at Rp2,500 per click to get 100 link clicks, but 55 of those people close the page because their phone screen stays blank white for five seconds.',
+        text: 'The real bottleneck hides in the time gap between a finger touching the ad button and the moment the destination page finishes rendering on the phone screen. Let us calculate this with illustrative numbers: for example, suppose you spend a daily ad budget of nilai terukur at nilai terukur per click to get 100 link clicks, but 55 of those people close the page because their phone screen stays blank white for five seconds.',
       },
       {
         type: 'paragraph',
-        text: 'In that illustrative calculation, you lose Rp137,500 every single day paying for visitors who never even saw your offer headline. The decision rule is clear: when your ad click ratio looks healthy but incoming chats are scarce, inspect the loading speed of your destination page before replacing your ad creatives.',
+        text: 'In that illustrative calculation, you lose nilai terukur every single day paying for visitors who never even saw your offer headline. The decision rule is clear: when your ad click ratio looks healthy but incoming chats are scarce, inspect the loading speed of your destination page before replacing your ad creatives.',
       },
       {
         type: 'h2',
@@ -202,7 +202,7 @@ export const BLOG_POSTS_45_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, we have seen the value of lightweight screens repeatedly while building real operational systems in the field. When we built a temperature, inventory, and defective goods recording system for a beverage brand, production staff had to input figures on smartphones inside humid work areas with uneven cellular signal; if the screen had been weighed down by heavy graphics, daily logging would have stalled.',
+        text: 'At chestaadotcom, we have seen the value of lightweight screens repeatedly while building real operational systems in the field. When we built a temperature, inventory, and defective goods recording system for a beverage brand, production staff had to input figures on smartphones inside humid work areas with uneven cellular signal; if the screen had been weighed down by heavy graphics, daily logging would have stalled.',
       },
       {
         type: 'paragraph',
@@ -214,7 +214,7 @@ export const BLOG_POSTS_45_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: '**Scenario example:** Imagine a skincare and aesthetics clinic in BSD, South Tangerang running short video ads for a weekend treatment promotion. Their ad reports recorded many people clicking the website button, yet the clinic admin in BSD received very few WhatsApp messages. When inspected on a smartphone, the ad destination page was loading three large poster image files and an opening animation effect that froze when opened inside social media in-app browsers. Once that page was replaced with a lightweight HTML text page displaying the treatment breakdown, a starting price benchmark of Rp300,000 (as an illustrative base package figure), and a WhatsApp button anchored directly to the bottom of the screen, the page opened rapidly on regular cellular data and prospective patients could message the admin without friction.',
+        text: '**Scenario example:** Imagine a skincare and aesthetics clinic in BSD, South Tangerang running short video ads for a weekend treatment promotion. Their ad reports recorded many people clicking the website button, yet the clinic admin in BSD received very few WhatsApp messages. When inspected on a smartphone, the ad destination page was loading three large poster image files and an opening animation effect that froze when opened inside social media in-app browsers. Once that page was replaced with a lightweight HTML text page displaying the treatment breakdown, a starting price benchmark of nilai terukur (as an illustrative base package figure), and a WhatsApp button anchored directly to the bottom of the screen, the page opened rapidly on regular cellular data and prospective patients could message the admin without friction.',
       },
       {
         type: 'h2',
@@ -269,7 +269,7 @@ export const BLOG_POSTS_45_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Cleaning up or building a fast ad landing page does not require rebuilding your entire company website for tens of millions of rupiah. At CHESTAADOTCOM, website and campaign landing page builds start from Rp1,200,000 with a clearly defined work scope agreed upfront during a free 30-minute audit session with our team.',
+        text: 'Cleaning up or building a fast ad landing page does not require rebuilding your entire company website for tens of millions of rupiah. At chestaadotcom, website and campaign landing page builds start from a tailored starter scope with a clearly defined work scope agreed upfront during a free 30-minute audit session with our team.',
       },
       {
         type: 'paragraph',
@@ -277,11 +277,11 @@ export const BLOG_POSTS_45_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'At CHESTAADOTCOM, every project is handled directly by our two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success. We are based in BSD, South Tangerang and serve businesses across South Tangerang and Greater Jakarta through daily collaboration on WhatsApp and video calls, or in-person meetings in the South Tangerang area by agreement.',
+        text: 'At chestaadotcom, every project is handled directly by our two equal co-founders: Chesta Azka, who leads architecture, product, and technology (writing code since 2021), and Zeeshan, who leads operations and client success. We are based in BSD, South Tangerang and serve businesses across South Tangerang and Greater Jakarta through daily collaboration on WhatsApp and video calls, or in-person meetings in the South Tangerang area by agreement.',
       },
       {
         type: 'paragraph',
-        text: 'For website and landing page development, pricing starts from Rp1,200,000, while our other three core services—AI agents, custom software, and workflow automation—list "starting from" prices on our Pricing page with the final figure determined after a free 30-minute audit session. Payment follows a clear two-stage structure: a 50% down payment before work begins and 50% settlement before handover; we do not give upfront discounts, so if your budget is smaller, we reduce the feature or page scope so core speed and quality remain intact.',
+        text: 'For website and landing page development, pricing is scoped transparently as Tailored to Business Scale, while our other three core services—AI agents, custom software, and workflow automation—list "starting from" prices on our Pricing page with the final figure determined after a free 30-minute audit session. Payment follows a clear two-stage structure: a 50% down payment before work begins and 50% settlement before handover; we do not give upfront discounts, so if your budget is smaller, we reduce the feature or page scope so core speed and quality remain intact.',
       },
       {
         type: 'paragraph',
@@ -292,14 +292,14 @@ export const BLOG_POSTS_45_EN_RAW: RawBlogPostInput[] = [
       'Increasing your ad spend when WhatsApp inquiries are slow will only magnify waste if your destination page still renders a blank white screen inside social media in-app browsers.',
       'The first step you can take right now without spending any money is turning off Wi-Fi on your phone, sending your ad link to an Instagram direct message, and opening it over regular mobile data.',
       'Check whether your primary offer headline, starting price benchmark, and WhatsApp button are immediately readable within the first three seconds without being blocked by giant poster images or freezing animations.',
-      'If your page still stutters when tested with one thumb, schedule a free 30-minute audit with CHESTAADOTCOM to structure a lightweight landing page built to convert your ad clicks.',
+      'If your page still stutters when tested with one thumb, schedule a free 30-minute audit with chestaadotcom to structure a lightweight landing page built to convert your ad clicks.',
     ],
     serviceLink: {
       slug: 'pembuatan-website',
       title: 'Fast Mobile Website & Ad Landing Page Development',
       description:
-        'Build lightweight ad landing pages engineered for social media in-app browsers, clear offer presentation, and instant WhatsApp conversion starting from Rp1,200,000.',
-      href: '/en/services/web-development',
+        'Build lightweight ad landing pages engineered for social media in-app browsers, clear offer presentation, and instant WhatsApp conversion scoped transparently as Tailored to Business Scale.',
+      href: '/en/services/website-development',
       label: 'Explore Website Development Services',
     },
     faq: [
@@ -314,9 +314,9 @@ export const BLOG_POSTS_45_EN_RAW: RawBlogPostInput[] = [
           'That issue usually happens because your offer information is pasted as full-page graphic poster images rather than written in HTML text that adapts to mobile screen widths. As a result, phones must download large image files first and shrink the baked-in text onto a small screen.',
       },
       {
-        question: 'How much does an ad landing page cost at CHESTAADOTCOM and how are payments structured?',
+        question: 'How much does an ad landing page cost at chestaadotcom and how are payments structured?',
         answer:
-          'Website and landing page builds at CHESTAADOTCOM start from Rp1,200,000, with the final figure set after a free 30-minute audit based on the agreed scope. Payments are split into a 50% down payment before work begins and 50% settlement before handover.',
+          'Website and landing page builds at chestaadotcom start from a tailored starter scope, with the final figure set after a free 30-minute audit based on the agreed scope. Payments are split into a 50% down payment before work begins and 50% settlement before handover.',
       },
       {
         question: 'Is there a discount if my promotional budget is currently tight?',

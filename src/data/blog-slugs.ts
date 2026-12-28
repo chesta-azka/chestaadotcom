@@ -83,7 +83,8 @@ export const BLOG_SLUGS_ID: readonly string[] = [
   "sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi",
   "sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b",
   "era-zero-click-search-ai-overviews-strategi-geo-web-b2b",
-  "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan"
+  "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan",
+  "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b"
 ] as const;
 
 export const BLOG_SLUGS_EN: readonly string[] = [
@@ -166,7 +167,8 @@ export const BLOG_SLUGS_EN: readonly string[] = [
   "cold-chain-temperature-inventory-defect-tracking-system-b2b",
   "b2b-warehouse-operations-stock-delivery-note-web-system",
   "zero-click-search-ai-overviews-b2b-geo-web-strategy",
-  "shadow-ai-data-privacy-compliance-private-internal-ai-b2b"
+  "shadow-ai-data-privacy-compliance-private-internal-ai-b2b",
+  "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation"
 ] as const;
 
 export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
@@ -251,7 +253,8 @@ export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
   "sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi": "cold-chain-temperature-inventory-defect-tracking-system-b2b",
   "sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b": "b2b-warehouse-operations-stock-delivery-note-web-system",
   "era-zero-click-search-ai-overviews-strategi-geo-web-b2b": "zero-click-search-ai-overviews-b2b-geo-web-strategy",
-  "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan": "shadow-ai-data-privacy-compliance-private-internal-ai-b2b"
+  "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan": "shadow-ai-data-privacy-compliance-private-internal-ai-b2b",
+  "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b": "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation"
 };
 
 export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
@@ -336,7 +339,8 @@ export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
   "cold-chain-temperature-inventory-defect-tracking-system-b2b": "sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi",
   "b2b-warehouse-operations-stock-delivery-note-web-system": "sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b",
   "zero-click-search-ai-overviews-b2b-geo-web-strategy": "era-zero-click-search-ai-overviews-strategi-geo-web-b2b",
-  "shadow-ai-data-privacy-compliance-private-internal-ai-b2b": "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan"
+  "shadow-ai-data-privacy-compliance-private-internal-ai-b2b": "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan",
+  "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation": "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b"
 };
 
 export function isValidBlogSlug(slug: string): boolean {

@@ -588,7 +588,7 @@ export default function BotAdminDashboard() {
         <div className="w-full max-w-md bg-slate-900 border border-slate-800 rounded-2xl p-8 space-y-6">
           <div className="flex items-center justify-between border-b border-slate-800 pb-5">
             <div>
-              <p className="text-xs font-mono text-slate-400">CHESTAADOTCOM · INTERNAL CONSOLE</p>
+              <p className="text-xs font-mono text-slate-400">chestaadotcom · INTERNAL CONSOLE</p>
               <h1 className="text-xl font-bold text-white mt-1">Bot WhatsApp Admin Panel</h1>
             </div>
             <div className="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400 shrink-0">
@@ -673,7 +673,7 @@ export default function BotAdminDashboard() {
               <div>
                 <div className="flex items-center gap-2">
                   <span className="font-bold text-base text-white tracking-tight whitespace-nowrap">
-                    CHESTAADOTCOM Bot Console
+                    chestaadotcom Bot Console
                   </span>
                   <span className="text-slate-600" aria-hidden="true">
                     ·
@@ -947,7 +947,7 @@ export default function BotAdminDashboard() {
                   rows={5}
                   value={qaAnswer}
                   onChange={(e) => setQaAnswer(e.target.value)}
-                  placeholder="Contoh: Pembuatan website dan landing page di CHESTAADOTCOM dirancang sebagai solusi terukur sesuai skala bisnis dengan domain atas nama klien..."
+                  placeholder="Contoh: Pembuatan website dan landing page di chestaadotcom dirancang sebagai solusi terukur sesuai skala bisnis dengan domain atas nama klien..."
                   className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white focus:outline-none focus:border-indigo-500 leading-relaxed"
                 />
               </div>
@@ -1058,7 +1058,7 @@ export default function BotAdminDashboard() {
                   rows={5}
                   value={factInput}
                   onChange={(e) => setFactInput(e.target.value)}
-                  placeholder="Contoh: CHESTAADOTCOM berbasis di BSD, Tangerang Selatan dan menerapkan skema pembayaran DP 50% di awal serta pelunasan 50% sebelum handover."
+                  placeholder="Contoh: chestaadotcom berbasis di BSD, Tangerang Selatan dan menerapkan skema pembayaran DP 50% di awal serta pelunasan 50% sebelum handover."
                   className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white focus:outline-none focus:border-indigo-500 leading-relaxed"
                 />
               </div>
@@ -1168,7 +1168,7 @@ export default function BotAdminDashboard() {
                 rows={12}
                 value={batchText}
                 onChange={(e) => setBatchText(e.target.value)}
-                placeholder={`/train Bagaimana estimasi biaya pembuatan website? | Pembuatan website dan landing page dihitung sebagai solusi terukur sesuai skala bisnis setelah sesi audit gratis 30 menit.\n/train Bagaimana sistem pembayarannya? | DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover).\n/learn Domain dan hosting didaftarkan penuh atas nama klien.\n/learn Co-founder CHESTAADOTCOM adalah Chesta Azka (arsitektur, produk, teknologi) dan Zeeshan (operasional & client success).`}
+                placeholder={`/train Bagaimana estimasi biaya pembuatan website? | Pembuatan website dan landing page dihitung sebagai solusi terukur sesuai skala bisnis setelah sesi audit gratis 30 menit.\n/train Bagaimana sistem pembayarannya? | DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover).\n/learn Domain dan hosting didaftarkan penuh atas nama klien.\n/learn Co-founder chestaadotcom adalah Chesta Azka (arsitektur, produk, teknologi) dan Zeeshan (operasional & client success).`}
                 className="w-full p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-slate-200 focus:outline-none focus:border-indigo-500 leading-relaxed"
               />
 

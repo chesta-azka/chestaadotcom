@@ -20,10 +20,15 @@ import LocationGeoFaqSection, {
 import FlowIllustration from '../components/atoms/FlowIllustration';
 import MobileDefectStockSimulator from '../components/blog/MobileDefectStockSimulator';
 import B2BProofSandbox from '../components/organisms/B2BProofSandbox';
+import CommercialProofAndDiagram, {
+  ArchitectureDiagramVariant,
+} from '../components/seo/CommercialProofAndDiagram';
 import WhatsAppDesktopBridge, {
   extractBriefFromWaUrl,
   isDesktopViewport,
 } from '../components/molecules/WhatsAppDesktopBridge';
+import TechnicalFactSheet from '../components/molecules/TechnicalFactSheet';
+import QuickScanJumpBar from '../components/molecules/QuickScanJumpBar';
 import {
   getAdjacentServices,
   getServicePath,
@@ -176,8 +181,8 @@ export default function ServiceDetailPage() {
         <SEOMetadata
           title={
             isEn
-              ? 'Service Page Not Found — CHESTAADOTCOM | BSD'
-              : 'Halaman Layanan Tidak Ditemukan | CHESTAADOTCOM'
+              ? 'Service Page Not Found — chestaadotcom | BSD'
+              : 'Halaman Layanan Tidak Ditemukan | chestaadotcom'
           }
           description={
             isEn
@@ -333,66 +338,49 @@ export default function ServiceDetailPage() {
     })),
   ];
 
-  const localBusinessJsonLd = {
+  const serviceJsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'LocalBusiness',
-        '@id': `https://www.chestaa.com${location.pathname}#localbusiness`,
-        name: `CHESTAADOTCOM — ${service.title}`,
+        '@type': 'WebPage',
+        '@id': `https://www.chestaa.com${location.pathname}#webpage`,
         url: `https://www.chestaa.com${location.pathname}`,
-        telephone: '+62-821-2544-7232',
-        email: 'chestacode@gmail.com',
-        sameAs: ['https://instagram.com/chestaadotcom'],
+        name: service.seo.title,
         description: service.seo.description,
-        address: {
-          '@type': 'PostalAddress',
-          addressLocality: 'BSD, Tangerang Selatan',
-          addressRegion: 'Banten',
-          addressCountry: 'ID',
+        inLanguage: isEn ? 'en' : 'id-ID',
+        dateModified: [
+          'pembuatan-website',
+          'ai-agent',
+          'software-custom',
+          'otomasi-workflow',
+        ].includes(service.slug)
+          ? '2026-12-24'
+          : '2026-03-20',
+        publisher: { '@id': 'https://www.chestaa.com/#organization' },
+        about: { '@id': `https://www.chestaa.com${location.pathname}#service` },
+        speakable: {
+          '@type': 'SpeakableSpecification',
+          cssSelector: ['.aeo-answer-capsule', 'h1'],
         },
-        location: [
-          {
-            '@type': 'Place',
-            name: 'BSD (BSD City), Tangerang Selatan',
-            address: {
-              '@type': 'PostalAddress',
-              addressLocality: 'BSD',
-              addressRegion: 'Tangerang Selatan, Banten',
-              addressCountry: 'ID',
-            },
-          },
-          {
-            '@type': 'Place',
-            name: 'Tangerang Selatan (Tangsel)',
-            address: {
-              '@type': 'PostalAddress',
-              addressLocality: 'Tangerang Selatan',
-              addressRegion: 'Banten',
-              addressCountry: 'ID',
-            },
-          },
-          {
-            '@type': 'Place',
-            name: 'Bintaro, Tangerang Selatan',
-            address: {
-              '@type': 'PostalAddress',
-              addressLocality: 'Bintaro',
-              addressRegion: 'Tangerang Selatan, Banten',
-              addressCountry: 'ID',
-            },
-          },
-        ],
+      },
+      {
+        '@type': 'Service',
+        '@id': `https://www.chestaa.com${location.pathname}#service`,
+        name: service.title,
+        serviceType: service.shortTitle,
+        description: service.summary,
+        url: `https://www.chestaa.com${location.pathname}`,
+        provider: { '@id': 'https://www.chestaa.com/#organization' },
         areaServed: [
-          { '@type': 'Place', name: 'BSD' },
-          { '@type': 'Place', name: 'Tangsel' },
-          { '@type': 'Place', name: 'Tangerang Selatan' },
+          { '@type': 'Place', name: 'BSD City' },
+          { '@type': 'City', name: 'Tangerang Selatan' },
           { '@type': 'Place', name: 'Bintaro' },
           { '@type': 'Place', name: 'Alam Sutera' },
           { '@type': 'Place', name: 'Pamulang' },
           { '@type': 'Place', name: 'Jurang Mangu' },
           { '@type': 'Place', name: 'Lebak Bulus' },
-          { '@type': 'Place', name: 'Jabodetabek' },
+          { '@type': 'City', name: 'Jakarta Selatan' },
+          { '@type': 'AdministrativeArea', name: 'Jabodetabek' },
         ],
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
@@ -430,7 +418,7 @@ export default function ServiceDetailPage() {
         description={service.seo.description}
         path={location.pathname}
         image={SITE_IMAGES[service.imageKey as keyof typeof SITE_IMAGES]?.src}
-        jsonLd={localBusinessJsonLd}
+        jsonLd={serviceJsonLd}
       />
 
       {/* =====================================================
@@ -463,7 +451,10 @@ export default function ServiceDetailPage() {
               <h1>{service.h1}</h1>
 
               {/* Ringkasan singkat (40–60 words direct AEO/GEO answer) */}
-              <div className="p-5 rounded-[20px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.16)] border-l-4 border-l-[#6A3FD0]">
+              <div
+                data-aeo-capsule="true"
+                className="aeo-answer-capsule p-5 rounded-[20px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.16)] border-l-4 border-l-[#6A3FD0]"
+              >
                 <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold mb-1.5">
                   {isEn ? 'Quick summary' : 'Ringkasan singkat'}
                 </p>
@@ -492,6 +483,12 @@ export default function ServiceDetailPage() {
                   <ArrowRight size={15} className="text-[#6A3FD0]" />
                 </Button>
               </div>
+
+              <p className="text-[12.5px] text-[#5B5675] font-medium">
+                {isEn
+                  ? 'Directly connected to Co-Founders Chesta Azka & Zeeshan · No sales team · No contract obligation'
+                  : 'Langsung terhubung dengan Co-Founder Chesta Azka & Zeeshan · Tanpa tenaga sales · Tanpa ikatan kontrak'}
+              </p>
             </div>
 
             <div className="lg:col-span-5">
@@ -502,38 +499,25 @@ export default function ServiceDetailPage() {
       </section>
 
       {/* =====================================================
-          3. STICKY SECTION ANCHOR NAV (DESKTOP ONLY)
+          3. STATIC QUICK-SCAN JUMP BAR + TECHNICAL FACT SHEET
           ===================================================== */}
-      <div className="hidden md:block sticky top-16 z-30 bg-[#FFFFFF]/90 backdrop-blur-md border-b border-[rgba(91,60,196,0.14)]">
-        <Container className="py-2.5 flex items-center justify-between gap-4">
-          <nav
-            aria-label={isEn ? 'Page section navigation' : 'Navigasi bagian halaman'}
-            className="flex items-center gap-1 overflow-x-auto"
-          >
-            {inPageLinks.map((item) => (
-              <a
-                key={item.id}
-                href={`#${item.id}`}
-                onClick={scrollToSection(item.id)}
-                className="px-3.5 py-1.5 rounded-full text-[13px] font-medium text-[#5B5675] hover:text-[#6A3FD0] hover:bg-[#F8F6FE] transition-colors whitespace-nowrap"
-              >
-                {item.label}
-              </a>
-            ))}
-          </nav>
+      <QuickScanJumpBar
+        locale={locale}
+        items={[
+          ...inPageLinks.slice(0, 1),
+          {
+            id: 'ringkasan-fakta',
+            label: isEn ? 'Fact sheet' : 'Lembar fakta',
+          },
+          ...inPageLinks.slice(1),
+        ]}
+      />
 
-          <a
-            href={primaryWaUrl}
-            target="_blank"
-            rel="noopener"
-            onClick={handlePrimaryWaClick('service_sticky_bar')}
-            className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.08em] font-semibold text-[#6A3FD0] hover:underline shrink-0"
-          >
-            <span>{waCtaLabel}</span>
-            <ArrowUpRight size={13} />
-          </a>
+      <section className="py-8 bg-[#FFFFFF] border-b border-[rgba(91,60,196,0.14)]">
+        <Container>
+          <TechnicalFactSheet locale={locale} />
         </Container>
-      </div>
+      </section>
 
       {/* =====================================================
           4 & 5. CEK CEPAT (3-BULLET GLASS BOX, MAX-W 760PX) +
@@ -678,6 +662,11 @@ export default function ServiceDetailPage() {
 
               <div className="overflow-x-auto rounded-[24px] border border-[rgba(91,60,196,0.16)] bg-[#FFFFFF]">
                 <table className="w-full text-left border-collapse min-w-[680px]">
+                  <caption className="sr-only">
+                    {isEn
+                      ? 'Comparison between Landing Page, Company Profile, and Custom Web architecture'
+                      : 'Perbandingan arsitektur Landing Page, Company Profile, dan Web Custom'}
+                  </caption>
                   <thead>
                     <tr className="bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)]">
                       {service.comparisonTable.headers.map((header, idx) => {
@@ -686,6 +675,7 @@ export default function ServiceDetailPage() {
                         return (
                           <th
                             key={header}
+                            scope="col"
                             className={`p-4 md:p-5 text-[13px] font-mono uppercase tracking-[0.06em] ${
                               isLastCol
                                 ? 'text-[#6A3FD0] font-bold bg-[#EFEAFB]/60'
@@ -701,9 +691,12 @@ export default function ServiceDetailPage() {
                   <tbody className="divide-y divide-[rgba(91,60,196,0.12)] text-[14px] md:text-[15px]">
                     {service.comparisonTable.rows.map((row) => (
                       <tr key={row.feature} className="hover:bg-[#F8F6FE]/50">
-                        <td className="p-4 md:p-5 font-semibold text-[#17122B] align-top">
+                        <th
+                          scope="row"
+                          className="p-4 md:p-5 font-semibold text-[#17122B] align-top"
+                        >
                           {row.feature}
-                        </td>
+                        </th>
                         <td className="p-4 md:p-5 text-[#5B5675] align-top">
                           {row.landingPage}
                         </td>
@@ -735,15 +728,29 @@ export default function ServiceDetailPage() {
 
               <div className="overflow-x-auto rounded-[24px] border border-[rgba(91,60,196,0.16)] bg-[#FFFFFF]">
                 <table className="w-full text-left border-collapse min-w-[640px]">
+                  <caption className="sr-only">
+                    {isEn
+                      ? 'Comparison between Standard Chatbot and Guardrailed AI Agent'
+                      : 'Perbandingan antara Chatbot Biasa dan AI Agent dengan Guardrails'}
+                  </caption>
                   <thead>
                     <tr className="bg-[#F8F6FE] border-b border-[rgba(91,60,196,0.14)]">
-                      <th className="p-4 md:p-5 text-[13px] font-mono uppercase tracking-[0.06em] text-[#5B5675] font-semibold">
+                      <th
+                        scope="col"
+                        className="p-4 md:p-5 text-[13px] font-mono uppercase tracking-[0.06em] text-[#5B5675] font-semibold"
+                      >
                         {service.chatbotVsAgentTable.headers[0]}
                       </th>
-                      <th className="p-4 md:p-5 text-[13px] font-mono uppercase tracking-[0.06em] text-[#5B5675] font-semibold">
+                      <th
+                        scope="col"
+                        className="p-4 md:p-5 text-[13px] font-mono uppercase tracking-[0.06em] text-[#5B5675] font-semibold"
+                      >
                         {service.chatbotVsAgentTable.headers[1]}
                       </th>
-                      <th className="p-4 md:p-5 text-[13px] font-mono uppercase tracking-[0.06em] text-[#6A3FD0] font-bold bg-[#EFEAFB]/60">
+                      <th
+                        scope="col"
+                        className="p-4 md:p-5 text-[13px] font-mono uppercase tracking-[0.06em] text-[#6A3FD0] font-bold bg-[#EFEAFB]/60"
+                      >
                         {service.chatbotVsAgentTable.headers[2]}
                       </th>
                     </tr>
@@ -751,9 +758,12 @@ export default function ServiceDetailPage() {
                   <tbody className="divide-y divide-[rgba(91,60,196,0.12)] text-[14px] md:text-[15px]">
                     {service.chatbotVsAgentTable.rows.map((row) => (
                       <tr key={row.aspect} className="hover:bg-[#F8F6FE]/50">
-                        <td className="p-4 md:p-5 font-semibold text-[#17122B] align-top">
+                        <th
+                          scope="row"
+                          className="p-4 md:p-5 font-semibold text-[#17122B] align-top"
+                        >
                           {row.aspect}
-                        </td>
+                        </th>
                         <td className="p-4 md:p-5 text-[#5B5675] align-top">
                           {row.chatbot}
                         </td>
@@ -998,8 +1008,7 @@ export default function ServiceDetailPage() {
                   id={panelId}
                   role="tabpanel"
                   aria-labelledby={tabId}
-                  hidden={jsTabsReady && activeIndustryTab !== idx}
-                  className={isVisible ? 'block' : 'hidden'}
+                  className={isVisible ? 'block' : 'sr-only'}
                 >
                   <Card variant="soft" padding="lg">
                     <div className="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-[rgba(91,60,196,0.14)]">
@@ -1091,6 +1100,25 @@ export default function ServiceDetailPage() {
               </Card>
             </div>
           </Reveal>
+
+          {(service.slug === 'pembuatan-website' ||
+            service.slug === 'ai-agent' ||
+            service.slug === 'software-custom' ||
+            service.slug === 'otomasi-workflow') && (
+            <CommercialProofAndDiagram
+              variant={
+                (service.slug === 'pembuatan-website'
+                  ? 'website-geo'
+                  : service.slug === 'ai-agent'
+                  ? 'ai-guardrails'
+                  : service.slug === 'otomasi-workflow'
+                  ? 'workflow-automation'
+                  : 'software-rbac') as ArchitectureDiagramVariant
+              }
+              locale={locale}
+              showProofCards
+            />
+          )}
 
           {service.slug === 'software-custom' && (
             <MobileDefectStockSimulator isEn={isEn} />
@@ -1204,9 +1232,9 @@ export default function ServiceDetailPage() {
                       <ImageWithFallback
                         src={coverAsset.src}
                         alt={
-                          isEn && coverAsset.altEn
-                            ? coverAsset.altEn
-                            : coverAsset.alt
+                          isEn
+                            ? `${proj.title} — ${coverAsset.altEn || coverAsset.alt} by chestaadotcom`
+                            : `${proj.title} — ${coverAsset.alt} oleh chestaadotcom`
                         }
                         width={coverAsset.width}
                         height={coverAsset.height}
@@ -1295,7 +1323,11 @@ export default function ServiceDetailPage() {
               </div>
 
               <div className="pt-4 border-t border-[rgba(91,60,196,0.14)] flex flex-wrap items-center justify-between gap-4">
-                <Button href={primaryWaUrl} variant="primary">
+                <Button
+                  href={primaryWaUrl}
+                  onClick={handlePrimaryWaClick('service_pricing')}
+                  variant="primary"
+                >
                   <MessageCircle size={16} />
                   <span>
                     {isEn

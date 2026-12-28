@@ -36,7 +36,7 @@ export interface B2BServiceContent {
 
 export const DEFAULT_AI_SERVICE: B2BServiceContent = {
   slug: 'ai-integration',
-  metaTitle: 'Jasa Integrasi AI & Otomasi Alur Kerja Bisnis B2B Enterprise & UMKM | CHESTAADOTCOM',
+  metaTitle: 'Jasa Integrasi AI & Otomasi Alur Kerja Bisnis B2B Enterprise & UMKM | chestaadotcom',
   metaDescription: 'Jasa integrasi AI praktis untuk B2B Enterprise dan UMKM komersial. Otomasi alur kerja, chatbot WhatsApp 24/7, knowledge base operasional, dan rekomendasi hemat ratusan jam kerja tanpa vendor lock-in.',
   commercialKeywords: 'jasa integrasi AI, chatbot customer service B2B, automasi workflow UMKM, AI korporasi, konsultan AI enterprise, efisiensi operasional AI',
   tagline: 'Konsultasi Gratis',
@@ -127,7 +127,7 @@ export const B2B_SERVICES_MAP: Record<string, B2BServiceContent> = {
   'web-development-nextjs': {
     ...DEFAULT_AI_SERVICE,
     slug: 'web-development-nextjs',
-    metaTitle: 'Jasa Pembuatan Website Next.js 15 Enterprise & UMKM Komersial | CHESTAADOTCOM',
+    metaTitle: 'Jasa Pembuatan Website Next.js 15 Enterprise & UMKM Komersial | chestaadotcom',
     metaDescription: 'Jasa pembuatan website modern berbasis Next.js 15 App Router & Edge Caching untuk korporasi B2B Enterprise dan UMKM komersial. Loading sub-detik, Core Web Vitals 100, dan dominasi SEO Google.',
     commercialKeywords: 'jasa pembuatan website nextjs, web development enterprise b2b, website umkm cepat, developer react nextjs tangerang bsd, bikin website profesional',
     h1: 'Jasa Pembuatan Website Next.js 15 Enterprise & UMKM Komersial',
@@ -169,7 +169,7 @@ export const B2B_SERVICES_MAP: Record<string, B2BServiceContent> = {
   'website-mesin-konversi': {
     ...DEFAULT_AI_SERVICE,
     slug: 'website-mesin-konversi',
-    metaTitle: 'Jasa Pembuatan Website Mesin Konversi B2B Enterprise & UMKM | CHESTAADOTCOM',
+    metaTitle: 'Jasa Pembuatan Website Mesin Konversi B2B Enterprise & UMKM | chestaadotcom',
     metaDescription: 'Ubah pengunjung menjadi klien loyal dengan website mesin konversi B2B Enterprise dan UMKM komersial. Dioptimalkan dengan psikologi penawaran, kecepatan sub-detik, dan pelacakan funnel presisi.',
     commercialKeywords: 'website mesin konversi, jasa bikin website sales b2b, funnel landing page umkm, optimasi conversion rate website, arsitektur penjualan digital',
     h1: 'Jasa Pembuatan Website Mesin Penjualan & Konversi (B2B Enterprise & UMKM)',
@@ -204,7 +204,7 @@ export const B2B_SERVICES_MAP: Record<string, B2BServiceContent> = {
   'karyawan-digital-ai': {
     ...DEFAULT_AI_SERVICE,
     slug: 'karyawan-digital-ai',
-    metaTitle: 'Vendor Karyawan Digital AI Otonom 24/7 B2B Enterprise & UMKM | CHESTAADOTCOM',
+    metaTitle: 'Vendor Karyawan Digital AI Otonom 24/7 B2B Enterprise & UMKM | chestaadotcom',
     metaDescription: 'Solusi karyawan digital AI cerdas yang bekerja 24 jam nonstop menjawab pelanggan, memproses pesanan, dan menyinkronkan data operasional tanpa risiko human error untuk B2B Enterprise dan UMKM.',
     commercialKeywords: 'karyawan digital ai, agen ai otonom bisnis, chatbot ai whatsapp 24 jam, customer service otomatis ai, vendor ai indonesia, efisiensi gaji admin b2b',
     h1: 'Vendor Karyawan Digital AI Otonom 24/7 (B2B Enterprise & UMKM Komersial)',
@@ -239,7 +239,7 @@ export const B2B_SERVICES_MAP: Record<string, B2BServiceContent> = {
   'toko-online-otonom': {
     ...DEFAULT_AI_SERVICE,
     slug: 'toko-online-otonom',
-    metaTitle: 'Jasa Pembuatan Toko Online Headless & E-Commerce Otonom B2B & UMKM | CHESTAADOTCOM',
+    metaTitle: 'Jasa Pembuatan Toko Online Headless & E-Commerce Otonom B2B & UMKM | chestaadotcom',
     metaDescription: 'Bangun platform e-commerce mandiri tanpa komisi marketplace untuk B2B Enterprise dan UMKM komersial. Dilengkapi checkout kilat sub-detik, integrasi payment gateway otomatis, dan sinkronisasi stok real-time.',
     commercialKeywords: 'jasa pembuatan toko online, headless ecommerce indonesia, website toko online b2b, sistem e-commerce tanpa komisi, web toko online cepat',
     h1: 'Jasa Pembuatan Toko Online Headless & E-Commerce Otonom (B2B & UMKM)',
@@ -265,7 +265,7 @@ export const B2B_SERVICES_MAP: Record<string, B2BServiceContent> = {
         a: 'Sangat bisa. Kami membangun sinkronisasi stok dua arah secara real-time agar inventaris toko fisik dan toko online selalu akurat.',
       },
       {
-        q: 'Apakah ada biaya langganan bulanan dari CHESTAADOTCOM?',
+        q: 'Apakah ada biaya langganan bulanan dari chestaadotcom?',
         a: 'Tidak ada. Sistem e-commerce diserahkan sebagai aset milik Anda seutuhnya tanpa biaya lisensi bulanan.',
       },
     ],
@@ -274,7 +274,7 @@ export const B2B_SERVICES_MAP: Record<string, B2BServiceContent> = {
   'landing-page-konversi': {
     ...DEFAULT_AI_SERVICE,
     slug: 'landing-page-konversi',
-    metaTitle: 'Jasa Pembuatan Landing Page Konversi Tinggi B2B & UMKM | CHESTAADOTCOM',
+    metaTitle: 'Jasa Pembuatan Landing Page Konversi Tinggi B2B & UMKM | chestaadotcom',
     metaDescription: 'Tingkatkan ROAS iklan Google & Meta Ads dengan landing page konversi tinggi berkecepatan sub-detik untuk B2B Enterprise dan UMKM komersial. Dirancang dengan formula copywriting persuasif dan tracking pixel presisi.',
     commercialKeywords: 'jasa pembuatan landing page, landing page konversi tinggi, landing page iklan google ads, jasa landing page murah berkualitas, bikin landing page bsd',
     h1: 'Jasa Pembuatan Landing Page Konversi Tinggi (B2B Enterprise & UMKM)',
@@ -309,7 +309,7 @@ export const B2B_SERVICES_MAP: Record<string, B2BServiceContent> = {
   'dominasi-pencarian-seo-aeo': {
     ...DEFAULT_AI_SERVICE,
     slug: 'dominasi-pencarian-seo-aeo',
-    metaTitle: 'Jasa Dominasi Pencarian SEO & AEO (AI Engine Optimization) B2B & UMKM | CHESTAADOTCOM',
+    metaTitle: 'Jasa Dominasi Pencarian SEO & AEO (AI Engine Optimization) B2B & UMKM | chestaadotcom',
     metaDescription: 'Jasa optimasi SEO & AEO generatif untuk B2B Enterprise dan UMKM komersial. Dominasi ranking Google organik, Google Maps lokal, dan jawaban AI (ChatGPT, Perplexity, Gemini).',
     commercialKeywords: 'jasa seo bsd tangerang, answer engine optimization aeo, dominasi pencarian chatgpt gemini, programmatic seo indonesia, optimasi google ai overviews',
     h1: 'Jasa Dominasi Pencarian SEO & AEO Generatif (B2B Enterprise & UMKM)',
@@ -344,7 +344,7 @@ export const B2B_SERVICES_MAP: Record<string, B2BServiceContent> = {
   'jasa-pembuatan-website-bsd-cisauk': {
     ...DEFAULT_AI_SERVICE,
     slug: 'jasa-pembuatan-website-bsd-cisauk',
-    metaTitle: 'Jasa Pembuatan Website BSD City, Cisauk & Tangerang Selatan B2B & UMKM | CHESTAADOTCOM',
+    metaTitle: 'Jasa Pembuatan Website BSD City, Cisauk & Tangerang Selatan B2B & UMKM | chestaadotcom',
     metaDescription: 'Jasa pembuatan website profesional dan SEO Google Maps lokal untuk B2B Enterprise, ruko komersial, dan UMKM di BSD City, Cisauk, Serpong, dan Tangerang Selatan. Siap konsultasi tatap muka langsung.',
     commercialKeywords: 'jasa pembuatan website bsd city, web developer cisauk, bikin website tangerang selatan, jasa seo lokal bsd, web designer serpong',
     h1: 'Jasa Pembuatan Website BSD City, Cisauk & Tangerang (B2B & UMKM)',
@@ -354,7 +354,7 @@ export const B2B_SERVICES_MAP: Record<string, B2BServiceContent> = {
     faqHeading: 'Pertanyaan seputar Jasa Website BSD City & Cisauk.',
     faqs: [
       {
-        q: 'Apakah tim CHESTAADOTCOM dapat diajak meeting tatap muka di area BSD dan Cisauk?',
+        q: 'Apakah tim chestaadotcom dapat diajak meeting tatap muka di area BSD dan Cisauk?',
         a: 'Tentu saja. Basecamp kami berada di Cisauk & BSD City, siap bertemu langsung di Digital Hub, Intermoda, BSD Green Office Park, atau kantor Anda untuk diskusi mendalam.',
       },
       {
@@ -379,7 +379,7 @@ export const B2B_SERVICES_MAP: Record<string, B2BServiceContent> = {
   'infrastruktur-digital-enterprise': {
     ...DEFAULT_AI_SERVICE,
     slug: 'infrastruktur-digital-enterprise',
-    metaTitle: 'Jasa Implementasi ERP Kustom & Infrastruktur Digital B2B & UMKM | CHESTAADOTCOM',
+    metaTitle: 'Jasa Implementasi ERP Kustom & Infrastruktur Digital B2B & UMKM | chestaadotcom',
     metaDescription: 'Arsitektur ERP modern dan private cloud tanpa biaya lisensi per user untuk B2B Enterprise dan UMKM komersial. Integrasi multi-divisi, keamanan isolasi data, dan efisiensi operasional 60%.',
     commercialKeywords: 'implementasi erp kustom, sistem informasi enterprise b2b, software operasional umkm, private cloud database, konsolidasi aplikasi bisnis',
     h1: 'Jasa Implementasi ERP Kustom & Infrastruktur Digital (B2B & UMKM)',
@@ -410,7 +410,7 @@ export const B2B_SERVICES_MAP: Record<string, B2BServiceContent> = {
   'security-audit': {
     ...DEFAULT_AI_SERVICE,
     slug: 'security-audit',
-    metaTitle: 'Jasa Audit Keamanan Siber & Proteksi Aset Digital B2B & UMKM | CHESTAADOTCOM',
+    metaTitle: 'Jasa Audit Keamanan Siber & Proteksi Aset Digital B2B & UMKM | chestaadotcom',
     metaDescription: 'Lindungi aset digital dan data sensitif pelanggan perusahaan dari ancaman siber untuk B2B Enterprise dan UMKM komersial. Audit penetrasi, enkripsi database, dan kepatuhan regulasi.',
     commercialKeywords: 'jasa audit keamanan website, cybersecurity b2b indonesia, proteksi aset digital umkm, penetration testing korporat, enkripsi database cloud',
     h1: 'Jasa Audit Keamanan Siber & Proteksi Aset Digital (B2B Enterprise & UMKM)',
@@ -441,7 +441,7 @@ export const B2B_SERVICES_MAP: Record<string, B2BServiceContent> = {
   'fractional-cto': {
     ...DEFAULT_AI_SERVICE,
     slug: 'fractional-cto',
-    metaTitle: 'Jasa Fractional CTO & Arsitek Teknologi Strategis B2B & UMKM | CHESTAADOTCOM',
+    metaTitle: 'Jasa Fractional CTO & Arsitek Teknologi Strategis B2B & UMKM | chestaadotcom',
     metaDescription: 'Dapatkan arahan kepemimpinan teknologi level direksi tanpa biaya gaji penuh untuk B2B Enterprise dan UMKM bertumbuh. Roadmap teknologi 5 tahun, audit vendor, dan efisiensi belanja IT.',
     commercialKeywords: 'jasa fractional cto indonesia, konsultan teknologi eksekutif b2b, strategic tech leadership, audit vendor software, arsitek sistem korporat',
     h1: 'Jasa Fractional CTO & Kepemimpinan Teknologi Strategis (B2B & UMKM)',

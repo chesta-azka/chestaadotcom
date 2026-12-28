@@ -73,7 +73,7 @@ export const BLOG_POSTS_70_EN_RAW: RawBlogPostInput[] = [
     coverAlt:
       'B2B Internal AI architecture diagram with RBAC security guardrails, invoice extraction, SOP retrieval, and HITL review',
     beforeIntroSnapshot:
-      'Mid-sized B2B companies across BSD City, Alam Sutera, Bintaro, Serpong, and South Jakarta rarely stall from low demand; they hit a ceiling because staff still retype invoices, match delivery notes, and hunt for SOP files in WhatsApp groups daily. This guide explains how deploying **internal ai for admin and sop automation** via [chestaadotcom AI Agent and workflow automation services](/en/services/ai-agent) cuts repetitive admin drag safely.',
+      'Mid-sized B2B companies across BSD City, Alam Sutera, Bintaro, Serpong, and South Jakarta rarely stall from low demand; they hit a ceiling because staff still retype invoices, match delivery notes, and hunt for SOP files in WhatsApp groups daily. This guide explains how deploying **internal ai for admin and sop automation** via [chestaadotcom AI Agent and workflow automation services](/en/services/ai-agents) cuts repetitive admin drag safely.',
     content: [
       {
         type: 'ul',
@@ -422,7 +422,7 @@ export const BLOG_POSTS_70_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Many B2B leaders delay operational automation to avoid bloated retainers or vendor lock-in. Our [AI Agent & Business Automation service](/en/services/ai-agent) follows a disciplined, transparent engineering model designed for mid-sized teams:',
+        text: 'Many B2B leaders delay operational automation to avoid bloated retainers or vendor lock-in. Our [AI Agent & Business Automation service](/en/services/ai-agents) follows a disciplined, transparent engineering model designed for mid-sized teams:',
       },
       {
         type: 'ul',
@@ -435,7 +435,7 @@ export const BLOG_POSTS_70_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ready to audit repetitive administrative bottlenecks and architect a governed proprietary operational system with deterministic guardrails and human-in-the-loop verification? Schedule your free 30-minute audit directly via [CHESTAADOTCOM Official WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232).',
+        text: 'Ready to audit repetitive administrative bottlenecks and architect a governed proprietary operational system with deterministic guardrails and human-in-the-loop verification? Schedule your free 30-minute audit directly via [chestaadotcom Official WhatsApp (+62 821-2544-7232)](https://wa.me/6282125447232).',
       },
     ],
     conclusion: [
@@ -446,7 +446,7 @@ export const BLOG_POSTS_70_EN_RAW: RawBlogPostInput[] = [
       title: 'Internal AI, Guardrails & B2B Admin Workflow Automation',
       description:
         'Tailored to Business Scale and Scoped after a free 30-minute audit: automated invoice extraction with human-in-the-loop sign-off, RBAC-protected in-house SOP assistants, and structured WhatsApp automation with 100% client ownership.',
-      href: '/en/services/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'Explore AI Agent & B2B Automation Services',
     },
     faq: [

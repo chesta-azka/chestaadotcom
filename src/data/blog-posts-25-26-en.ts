@@ -123,28 +123,28 @@ export const BLOG_POSTS_25_26_EN_RAW: RawBlogPostInput[] = [
           [
             'Input Prompt (System SOP + Chat History)',
             '2,500 input tokens',
-            'Rp15,000 - Rp45,000',
+            'nilai terukur - nilai terukur',
           ],
           [
             'Output Response (Agent Replies)',
             '350 output tokens',
-            'Rp18,000 - Rp60,000',
+            'nilai terukur - nilai terukur',
           ],
           [
             'Tool Calling Payload (Database Checks)',
             '600 parameter & JSON tokens',
-            'Rp8,000 - Rp20,000',
+            'nilai terukur - nilai terukur',
           ],
           [
             'Total LLM Compute Consumption',
             '3,450 total tokens',
-            'Rp41,000 - Rp125,000',
+            'nilai terukur - nilai terukur',
           ],
         ],
       },
       {
         type: 'paragraph',
-        text: 'The figures above demonstrate that modern language model inference is highly affordable for small businesses. A complete four-turn customer conversation typically costs less than Rp150 in model compute.',
+        text: 'The figures above demonstrate that modern language model inference is highly affordable for small businesses. A complete four-turn customer conversation typically costs less than nilai terukur in model compute.',
       },
       {
         type: 'h2',
@@ -193,7 +193,7 @@ export const BLOG_POSTS_25_26_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'A managed small-scale PostgreSQL database typically costs between Rp150,000 and Rp350,000 per month, and enabling the built-in `pgvector` extension inside that same database eliminates the need to pay for a separate vector database vendor.',
+        text: 'A managed small-scale PostgreSQL database typically costs between nilai terukur and ultra-low template per month, and enabling the built-in `pgvector` extension inside that same database eliminates the need to pay for a separate vector database vendor.',
       },
       {
         type: 'paragraph',
@@ -210,7 +210,7 @@ export const BLOG_POSTS_25_26_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'The shop ships an average of 450 orders per month with an average order value of Rp180,000. Before deploying the agent, the owner paid two evening-shift admin staff a combined Rp5,000,000 per month to answer late-night stock and sizing questions.',
+        text: 'The shop ships an average of 450 orders per month with an average order value of nilai terukur Before deploying the agent, the owner paid two evening-shift admin staff a combined nilai terukur per month to answer late-night stock and sizing questions.',
       },
       {
         type: 'paragraph',
@@ -224,37 +224,37 @@ export const BLOG_POSTS_25_26_EN_RAW: RawBlogPostInput[] = [
           [
             'WhatsApp Cloud API (Service & Utility)',
             '1,800 customer conversation sessions',
-            'Rp650,000 - Rp850,000',
+            'nilai terukur - nilai terukur',
           ],
           [
             'Language Model Tokens (Gemini / Claude)',
             '1,800 sessions x 3,200 average tokens',
-            'Rp180,000 - Rp280,000',
+            'nilai terukur - nilai terukur',
           ],
           [
             'Serverless Backend (Cloud Run)',
             '25,000 webhook requests & tool calls',
-            'Rp85,000 - Rp150,000',
+            'nilai terukur - nilai terukur',
           ],
           [
             'PostgreSQL & pgvector Database',
             'Order records, stock table, and session state',
-            'Rp220,000 - Rp350,000',
+            'nilai terukur - ultra-low template',
           ],
           [
             'Total Monthly Operating Cost',
             '1,800 completed customer sessions',
-            'Rp1,135,000 - Rp1,630,000',
+            'nilai terukur - nilai terukur',
           ],
         ],
       },
       {
         type: 'paragraph',
-        text: 'With a total monthly operating cost of roughly Rp1.4 million, the Jurang Mangu shop reduced overnight admin payroll expenses by over 65 percent while replying to every late-night buyer in under 3 seconds.',
+        text: 'With a total monthly operating cost of roughly nilai terukur, the Jurang Mangu shop reduced overnight admin payroll expenses by over 65 percent while replying to every late-night buyer in under 3 seconds.',
       },
       {
         type: 'paragraph',
-        text: 'Explore how we design cost-efficient automation systems on our [AI agent service](/en/services/ai-agent) page, review our [clinic WhatsApp concierge case study](/en/case-studies/wa-concierge-klinik), and check our local presence in [Jurang Mangu](/en/area/jurang-mangu).',
+        text: 'Explore how we design cost-efficient automation systems on our [AI agent service](/en/services/ai-agents) page, review our [clinic WhatsApp concierge case study](/en/case-studies/wa-concierge-klinik), and check our local presence in [Jurang Mangu](/en/areas/jurang-mangu).',
       },
       {
         type: 'h2',
@@ -309,10 +309,10 @@ export const BLOG_POSTS_25_26_EN_RAW: RawBlogPostInput[] = [
     ],
     serviceLink: {
       slug: 'ai-agent',
-      title: 'Estimate and Optimize Your AI Agent Operating Budget with CHESTAADOTCOM',
+      title: 'Estimate and Optimize Your AI Agent Operating Budget with chestaadotcom',
       description:
         'We help business owners calculate transparent unit economics, eliminate token waste, and deploy official WhatsApp Cloud API integrations.',
-      href: '/en/services/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'Consult on AI Cost Efficiency',
     },
     faq: [
@@ -339,7 +339,7 @@ export const BLOG_POSTS_25_26_EN_RAW: RawBlogPostInput[] = [
       {
         question: 'How much initial credit balance do I need to test a pilot AI agent?',
         answer:
-          'For an initial pilot handling under 200 test conversations, your combined language model API credit and cloud hosting outlay is typically under Rp150,000 ($10 USD).',
+          'For an initial pilot handling under 200 test conversations, your combined language model API credit and cloud hosting outlay is typically under nilai terukur ($10 USD).',
       },
       {
         question: 'Where can I look up technical terms like webhook, payload, and rate limiting?',
@@ -570,7 +570,7 @@ export const BLOG_POSTS_25_26_EN_RAW: RawBlogPostInput[] = [
         title: 'Guided booking conversation flow at the Lebak Bulus clinic',
         items: [
           'Patient messages: "Good afternoon, how much is acne treatment?"',
-          'Agent replies concisely: "Good afternoon! For active acne, our dermatologist recommends an initial consultation starting at Rp200,000 or the complete Acne Care package at Rp450,000. Would you like me to check the nearest doctor schedule?"',
+          'Agent replies concisely: "Good afternoon! For active acne, our dermatologist recommends an initial consultation starting at nilai terukur or the complete Acne Care package at nilai terukur Would you like me to check the nearest doctor schedule?"',
           'Patient replies: "Yes please, what times are open this Saturday afternoon?"',
           'Agent calls the schedule database tool and offers 2 specific slots: "This Saturday, Dr. Maya is available at 11:30 AM or 2:00 PM. Which time suits you best?"',
           'Patient selects: "2:00 PM please."',
@@ -579,7 +579,7 @@ export const BLOG_POSTS_25_26_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'You can study the full technical architecture behind this workflow in our [clinic WhatsApp concierge case study](/en/case-studies/wa-concierge-klinik), explore our [AI agent development services](/en/services/ai-agent), and see our local support for [Lebak Bulus](/en/area/lebak-bulus).',
+        text: 'You can study the full technical architecture behind this workflow in our [clinic WhatsApp concierge case study](/en/case-studies/wa-concierge-klinik), explore our [AI agent development services](/en/services/ai-agents), and see our local support for [Lebak Bulus](/en/areas/lebak-bulus).',
       },
       {
         type: 'h2',
@@ -635,7 +635,7 @@ export const BLOG_POSTS_25_26_EN_RAW: RawBlogPostInput[] = [
       title: 'Design a Warm, High-Converting WhatsApp AI Agent for Your Business',
       description:
         'We design structured WhatsApp conversation scripts, live booking integrations, and smooth human staff handoff workflows for service businesses.',
-      href: '/en/services/ai-agent',
+      href: '/en/services/ai-agents',
       label: 'Consult on WhatsApp Flow Design',
     },
     faq: [

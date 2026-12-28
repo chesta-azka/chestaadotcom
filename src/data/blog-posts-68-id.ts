@@ -13,9 +13,9 @@ export const BLOG_POSTS_68_ID_RAW: RawBlogPostInput[] = [
     datePublished: '2026-12-02',
     dateModified: '2026-12-02',
     coverIdea:
-      'Diagram tahapan investasi sistem bisnis lokal di Tangerang Selatan yang dimulai dari website cepat di HP mulai Rp1.200.000, berlanjut ke AI agent WhatsApp, otomasi workflow, hingga software custom dengan kepemilikan domain dan data 100% di tangan klien.',
+      'Diagram tahapan investasi sistem bisnis lokal di Tangerang Selatan yang dimulai dari website cepat di HP sesuai skala bisnis, berlanjut ke AI agent WhatsApp, otomasi workflow, hingga software custom dengan kepemilikan domain dan data 100% di tangan klien.',
     keyPoints: [
-      'Bisnis lokal di Tangerang Selatan tidak perlu langsung membeli paket sistem besar; langkah paling sehat adalah membenahi pintu depan lewat website cepat di HP mulai Rp1.200.000 yang terbaca Google dan asisten AI, baru menyambungkan AI agent atau otomasi saat volume chat menuntutnya.',
+      'Bisnis lokal di Tangerang Selatan tidak perlu langsung membeli paket sistem besar; langkah paling sehat adalah membenahi pintu depan lewat website cepat di HP sesuai skala bisnis yang terbaca Google dan asisten AI, baru menyambungkan AI agent atau otomasi saat volume chat menuntutnya.',
       'Banyak pemilik usaha kecewa bekerja sama dengan vendor jauh atau agensi berlapis karena komunikasi terhambat banyak perantara, revisi lambat, serta akses domain dan hosting dikunci oleh pihak vendor.',
       'Di chestaadotcom yang berbasis di BSD, Tangerang Selatan, kamu berdiskusi langsung dengan kedua co-founder (Chesta Azka dan Zeeshan), diawali audit gratis 30 menit, tanpa diskon di depan (anggaran lebih kecil disesuaikan lewat pemangkasan ruang lingkup), dan 100% domain, hosting, serta data menjadi milikmu.',
     ],
@@ -55,9 +55,9 @@ export const BLOG_POSTS_68_ID_RAW: RawBlogPostInput[] = [
       ],
     },
     excerpt:
-      'Panduan memilih jasa pembuatan website mulai Rp1,2 juta, AI agent WhatsApp, dan otomasi workflow untuk bisnis lokal di BSD, Bintaro, Alam Sutera, Pamulang.',
+      'Panduan memilih jasa pembuatan website cepat, AI agent WhatsApp, dan otomasi workflow terukur sesuai skala bisnis di BSD, Bintaro, Alam Sutera, dan Pamulang.',
     metaDescription:
-      'Panduan memilih jasa pembuatan website mulai Rp1,2 juta, AI agent WhatsApp, dan otomasi workflow untuk bisnis lokal di BSD, Bintaro, Alam Sutera, Pamulang.',
+      'Panduan memilih jasa pembuatan website cepat, AI agent WhatsApp, dan otomasi workflow terukur sesuai skala bisnis di BSD, Bintaro, Alam Sutera, dan Pamulang.',
     category: 'Biaya & Memilih Vendor',
     categorySlug: 'biaya-dan-memilih-vendor',
     tags: [
@@ -76,15 +76,15 @@ export const BLOG_POSTS_68_ID_RAW: RawBlogPostInput[] = [
     coverImageKey: 'cover-68-web-ai-automation-tangsel',
     cover: SITE_IMAGES.clusterCostVendor.src,
     coverAlt:
-      'Diagram tahapan memilih jasa website mulai Rp1,2 juta, AI agent WhatsApp, dan otomasi bisnis di Tangerang Selatan',
+      'Diagram tahapan memilih jasa website terukur, AI agent WhatsApp, dan otomasi bisnis di Tangerang Selatan',
     beforeIntroSnapshot:
-      'Pemilik bisnis di Tangerang Selatan sering kali bingung menentukan urutan investasi sistem: apakah harus merapikan website dulu, memasang AI agent penjawab WhatsApp malam hari, atau langsung memesan software operasional custom, sementara banyak penawaran vendor tidak membuka rincian ruang lingkup dan hak milik aset sejak awal. Urutan paling aman untuk usaha di [kawasan Tangerang Selatan](/area/tangerang-selatan) justru dimulai dari membenahi pintu depan lewat [layanan pembuatan website bisnis yang cepat di HP](/layanan/pembuatan-website) dengan anggaran terukur, sehingga setiap rupiah yang kamu keluarkan langsung berdampak pada masuknya prospek atau penghematan jam kerja tim.',
+      'Pemilik bisnis di Tangerang Selatan sering kali bingung menentukan urutan investasi sistem: apakah harus merapikan website dulu, memasang AI agent penjawab WhatsApp malam hari, atau langsung memesan software operasional custom, sementara banyak penawaran vendor tidak membuka rincian ruang lingkup dan hak milik aset sejak awal. Urutan paling aman untuk usaha di [kawasan Tangerang Selatan](/id/area/tangerang-selatan) justru dimulai dari membenahi pintu depan lewat [layanan pembuatan website bisnis yang cepat di HP](/id/jasa/pembuatan-website) dengan anggaran terukur, sehingga setiap rupiah yang kamu keluarkan langsung berdampak pada masuknya prospek atau penghematan jam kerja tim.',
     content: [
       {
         type: 'ul',
         title: 'Poin utama',
         items: [
-          'Bisnis lokal di Tangerang Selatan tidak perlu langsung membeli paket sistem besar; langkah paling sehat adalah membenahi pintu depan lewat website cepat di HP mulai Rp1.200.000 yang terbaca Google dan asisten AI, baru menyambungkan AI agent atau otomasi saat volume chat menuntutnya.',
+          'Bisnis lokal di Tangerang Selatan tidak perlu langsung membeli paket sistem besar; langkah paling sehat adalah membenahi pintu depan lewat website cepat di HP sesuai skala bisnis yang terbaca Google dan asisten AI, baru menyambungkan AI agent atau otomasi saat volume chat menuntutnya.',
           'Banyak pemilik usaha kecewa bekerja sama dengan vendor jauh atau agensi berlapis karena komunikasi terhambat banyak perantara, revisi lambat, serta akses domain dan hosting dikunci oleh pihak vendor.',
           'Di chestaadotcom yang berbasis di BSD, Tangerang Selatan, kamu berdiskusi langsung dengan kedua co-founder (Chesta Azka dan Zeeshan), diawali audit gratis 30 menit, tanpa diskon di depan (anggaran lebih kecil disesuaikan lewat pemangkasan ruang lingkup), dan 100% domain, hosting, serta data menjadi milikmu.',
         ],
@@ -100,7 +100,7 @@ export const BLOG_POSTS_68_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Di lapangan, kami sering bertemu pemilik klinik, studio interior, atau bengkel spesialis yang tergiur membeli sistem kasir dan manajemen pelanggan berbiaya belasan juta rupiah di bulan pertama. Padahal, ketika calon pembeli mencari nama usaha mereka di Google dari layar HP, yang muncul hanyalah tautan media sosial yang berantakan tanpa daftar layanan yang utuh.',
+        text: 'Di lapangan, kami sering bertemu pemilik klinik, studio interior, atau bengkel spesialis yang tergiur membeli sistem kasir dan manajemen pelanggan berbiaya skala investasi menengah-besar di bulan pertama. Padahal, ketika calon pembeli mencari nama usaha mereka di Google dari layar HP, yang muncul hanyalah tautan media sosial yang berantakan tanpa daftar layanan yang utuh.',
       },
       {
         type: 'paragraph',
@@ -112,24 +112,24 @@ export const BLOG_POSTS_68_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ketika halaman depanmu sudah ringan, terstruktur rapi, dan menerapkan [strategi SEO, GEO, dan AEO agar bisnis tidak bergantung iklan](/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal), barulah setiap pengunjung yang masuk dari pencarian Google maupun rujukan asisten AI berubah menjadi percakapan WhatsApp yang siap ditindaklanjuti.',
+        text: 'Ketika halaman depanmu sudah ringan, terstruktur rapi, dan menerapkan [strategi SEO, GEO, dan AEO agar bisnis tidak bergantung iklan](/id/blog/strategi-seo-geo-aeo-untuk-bisnis-lokal), barulah setiap pengunjung yang masuk dari pencarian Google maupun rujukan asisten AI berubah menjadi percakapan WhatsApp yang siap ditindaklanjuti.',
       },
       {
         type: 'h2',
-        id: 'kapan-bisnis-di-tangerang-selatan-cukup-mulai-dari-website-rp1200000-dan-kapan-butuh-ai-atau-software-custom',
-        text: 'Kapan bisnis di Tangerang Selatan cukup mulai dari website Rp1.200.000, dan kapan butuh AI atau software custom?',
+        id: 'kapan-bisnis-di-tangerang-selatan-cukup-mulai-dari-website-nilai terukur-dan-kapan-butuh-ai-atau-software-custom',
+        text: 'Kapan bisnis di Tangerang Selatan cukup mulai dari website skala awal terukur, dan kapan butuh AI atau software custom?',
       },
       {
         type: 'paragraph',
-        text: 'Bisnis di Tangerang Selatan cukup memulai dari website Rp1.200.000 saat fokus utamanya adalah merapikan profil layanan, menampilkan kisaran harga, dan menangkap prospek dari Google atau iklan. Penambahan AI agent WhatsApp, otomasi workflow, atau software custom baru diperlukan ketika volume chat harian, tagihan admin, atau kontrol stok multi-cabang mulai kewalahan.',
+        text: 'Bisnis di Tangerang Selatan cukup memulai dari website skala awal terukur saat fokus utamanya adalah merapikan profil layanan, menampilkan kisaran harga, dan menangkap prospek dari Google atau iklan. Penambahan AI agent WhatsApp, otomasi workflow, atau software custom baru diperlukan ketika volume chat harian, tagihan admin, atau kontrol stok multi-cabang mulai kewalahan.',
       },
       {
         type: 'paragraph',
-        text: 'Agar kamu tidak membuang anggaran untuk fitur yang belum dipakai tim, bagi perjalanan sistem bisnismu ke dalam empat tahap yang jelas. Tahap pertama adalah membangun website atau landing page cepat mulai dari Rp1.200.000 sebagai pintu masuk resmi dari pencarian Google, Google Maps, asisten AI, dan kampanye iklan.',
+        text: 'Agar kamu tidak membuang anggaran untuk fitur yang belum dipakai tim, bagi perjalanan sistem bisnismu ke dalam empat tahap yang jelas. Tahap pertama adalah membangun website atau landing page cepat sesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis) sebagai pintu masuk resmi dari pencarian Google, Google Maps, asisten AI, dan kampanye iklan.',
       },
       {
         type: 'paragraph',
-        text: 'Pada tahap pertama ini, targetmu adalah memastikan calon pelanggan paham dalam tiga puluh detik mengenai apa yang kamu jual, di mana lokasi layananmu, berapa kisaran biaya awalnya, dan tombol WhatsApp mana yang harus ditekan. Kamu bisa membaca rincian perbedaan cakupan kerja ini pada ulasan [website bisnis Rp1 jutaan vs belasan juta](/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta).',
+        text: 'Pada tahap pertama ini, targetmu adalah memastikan calon pelanggan paham dalam tiga puluh detik mengenai apa yang kamu jual, di mana lokasi layananmu, berapa kisaran biaya awalnya, dan tombol WhatsApp mana yang harus ditekan. Kamu bisa membaca rincian perbedaan cakupan kerja ini pada ulasan [website bisnis paket awal vs skala kustom](/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta).',
       },
       {
         type: 'paragraph',
@@ -161,7 +161,7 @@ export const BLOG_POSTS_68_ID_RAW: RawBlogPostInput[] = [
             'Pembuatan Website & Landing Page',
             'Sepi chat serius dari iklan, Google, & Maps',
             'Tahap awal merapikan profil, penawaran, & harga awal',
-            'Mulai Rp1.200.000; domain & hosting 100% milik klien',
+            'Mulai skala awal terukur; domain & hosting 100% milik klien',
           ],
           [
             'AI Agent WhatsApp & Internal',
@@ -202,19 +202,19 @@ export const BLOG_POSTS_68_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Ketika kami menangani proyek melalui [layanan website dan AI di BSD](/area/bsd), banyak pemilik usaha bergerak di sektor klinik spesialis, agensi jasa profesional, pemasok B2B, hingga ruang komersial yang melayani klien korporat. Calon pelanggan di koridor ini terbiasa membandingkan tiga vendor sekaligus melalui HP dan mengharapkan halaman profil yang memuat portofolio nyata, spesifikasi teknis, serta jawaban WhatsApp yang cepat.',
+        text: 'Ketika kami menangani proyek melalui [layanan website dan AI di BSD](/id/area/bsd-city), banyak pemilik usaha bergerak di sektor klinik spesialis, agensi jasa profesional, pemasok B2B, hingga ruang komersial yang melayani klien korporat. Calon pelanggan di koridor ini terbiasa membandingkan tiga vendor sekaligus melalui HP dan mengharapkan halaman profil yang memuat portofolio nyata, spesifikasi teknis, serta jawaban WhatsApp yang cepat.',
       },
       {
         type: 'paragraph',
-        text: 'Bergeser ke koridor timur dan tengah, permintaan [solusi digital untuk bisnis di Bintaro](/area/bintaro) serta Jurang Mangu hingga Lebak Bulus sangat didominasi oleh klinik kecantikan dan gigi, studio desain interior, bengkel spesialis otomotif, serta katering keluarga. Pelanggan di area hunian matang ini jarang mau menelepon; mereka lebih suka membaca daftar paket layanan di web pada malam hari lalu langsung menekan tombol chat untuk mengunci slot jadwal.',
+        text: 'Bergeser ke koridor timur dan tengah, permintaan [solusi digital untuk bisnis di Bintaro](/id/area/bintaro) serta Jurang Mangu hingga Lebak Bulus sangat didominasi oleh klinik kecantikan dan gigi, studio desain interior, bengkel spesialis otomotif, serta katering keluarga. Pelanggan di area hunian matang ini jarang mau menelepon; mereka lebih suka membaca daftar paket layanan di web pada malam hari lalu langsung menekan tombol chat untuk mengunci slot jadwal.',
       },
       {
         type: 'paragraph',
-        text: 'Sementara itu, pengalaman kami menyiapkan [pengembangan sistem di Alam Sutera](/area/alam-sutera) memperlihatkan tingginya kebutuhan integrasi antara halaman katalog depan dengan pencatatan stok gudang, ruang pamer (showroom), dan pengiriman harian. Di sini, keterlambatan informasi stok antara staf gudang dan admin penjualan WhatsApp bisa langsung menggagalkan transaksi bernilai besar.',
+        text: 'Sementara itu, pengalaman kami menyiapkan [pengembangan sistem di Alam Sutera](/id/area/alam-sutera) memperlihatkan tingginya kebutuhan integrasi antara halaman katalog depan dengan pencatatan stok gudang, ruang pamer (showroom), dan pengiriman harian. Di sini, keterlambatan informasi stok antara staf gudang dan admin penjualan WhatsApp bisa langsung menggagalkan transaksi bernilai besar.',
       },
       {
         type: 'paragraph',
-        text: 'Adapun untuk koridor selatan yang padat penduduk dan dekat kawasan pendidikan, fokus [pembuatan website dan otomasi di Pamulang](/area/pamulang) umumnya berkisar pada efisiensi operasional kos-kosan multi-pintu, lembaga pendidikan, jasa teknisi panggilan, serta gerai kuliner multi-cabang. Di area ini, halaman web yang hemat kuota dan pengingat tagihan atau laporan shift otomatis di HP jauh lebih berguna daripada animasi website yang berat.',
+        text: 'Adapun untuk koridor selatan yang padat penduduk dan dekat kawasan pendidikan, fokus [pembuatan website dan otomasi di Pamulang](/id/area/pamulang) umumnya berkisar pada efisiensi operasional kos-kosan multi-pintu, lembaga pendidikan, jasa teknisi panggilan, serta gerai kuliner multi-cabang. Di area ini, halaman web yang hemat kuota dan pengingat tagihan atau laporan shift otomatis di HP jauh lebih berguna daripada animasi website yang berat.',
       },
       {
         type: 'h2',
@@ -279,7 +279,7 @@ export const BLOG_POSTS_68_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Membangun sistem bisnis secara bertahap memungkinkan kas dari tahap pertama membiayai tahap berikutnya tanpa membebani arus kas bulanan. Simulasi berikut menggambarkan bagaimana sebuah usaha jasa lokal di Tangerang Selatan memulai dari website Rp1.200.000 lalu bertumbuh menambahkan AI agent WhatsApp dan pemantauan harian di HP.',
+        text: 'Membangun sistem bisnis secara bertahap memungkinkan kas dari tahap pertama membiayai tahap berikutnya tanpa membebani arus kas bulanan. Simulasi berikut menggambarkan bagaimana sebuah usaha jasa lokal di Tangerang Selatan memulai dari website skala awal terukur lalu bertumbuh menambahkan AI agent WhatsApp dan pemantauan harian di HP.',
       },
       {
         type: 'paragraph',
@@ -287,7 +287,7 @@ export const BLOG_POSTS_68_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Mereka memulai langkah pertama dengan membuat satu website ringan mulai Rp1.200.000 yang memuat daftar jelas jenis terapi, profil terapis, kisaran biaya per sesi, peta lokasi, dan struktur tanya-jawab agar mudah ditemukan pencari lokal di Google serta asisten AI. Website ini langsung menyaring pertanyaan harga dasar sehingga admin resepsionis hanya melayani calon pasien yang sudah siap menjadwalkan kedatangan.',
+        text: 'Mereka memulai langkah pertama dengan membuat satu website ringan sesuai skala bisnis yang memuat daftar jelas jenis terapi, profil terapis, kisaran biaya per sesi, peta lokasi, dan struktur tanya-jawab agar mudah ditemukan pencari lokal di Google serta asisten AI. Website ini langsung menyaring pertanyaan harga dasar sehingga admin resepsionis hanya melayani calon pasien yang sudah siap menjadwalkan kedatangan.',
       },
       {
         type: 'paragraph',
@@ -340,7 +340,7 @@ export const BLOG_POSTS_68_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Dari sisi komersial, seluruh titik awal investasi bisa kamu ukur sejak hari pertama. Layanan pembuatan website dan landing page dimulai dari Rp1.200.000, sementara layanan AI agent, otomasi workflow, dan software custom masing-masing memiliki harga mulai dari yang tercantum terbuka di halaman Harga kami, dengan angka final yang ditetapkan setelah audit gratis 30 menit.',
+        text: 'Dari sisi komersial, seluruh titik awal investasi bisa kamu ukur sejak hari pertama. Layanan pembuatan website dan landing page disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sementara layanan AI agent, otomasi workflow, dan software custom masing-masing memiliki harga mulai dari yang tercantum terbuka di halaman Harga kami, dengan angka final yang ditetapkan setelah audit gratis 30 menit.',
       },
       {
         type: 'paragraph',
@@ -354,8 +354,8 @@ export const BLOG_POSTS_68_ID_RAW: RawBlogPostInput[] = [
       slug: 'pembuatan-website',
       title: 'Jasa Pembuatan Website Cepat di HP, AI Agent & Otomasi Tangerang Selatan',
       description:
-        'Bangun website bisnis mulai Rp1.200.000 yang cepat di layar HP dan siap terbaca Google serta asisten AI, lengkap dengan opsi pengembangan bertahap ke AI agent WhatsApp dan software custom milikmu sendiri.',
-      href: '/layanan/pembuatan-website',
+        'Bangun website bisnis sesuai skala bisnis yang cepat di layar HP dan siap terbaca Google serta asisten AI, lengkap dengan opsi pengembangan bertahap ke AI agent WhatsApp dan software custom milikmu sendiri.',
+      href: '/id/jasa/pembuatan-website',
       label: 'Lihat Layanan Pembuatan Website',
     },
     faq: [
@@ -375,7 +375,7 @@ export const BLOG_POSTS_68_ID_RAW: RawBlogPostInput[] = [
         question:
           'Bagaimana skema pembayaran proyek website, AI agent, atau software custom di chestaadotcom?',
         answer:
-          'Pembuatan website dimulai dari Rp1.200.000, sedangkan layanan AI agent, otomasi workflow, dan software custom memiliki harga mulai dari di halaman Harga yang angka finalnya dikunci setelah sesi audit gratis 30 menit. Pembayaran seluruh proyek dibagi menjadi dua tahap: DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover).',
+          'Pembuatan website disesuai skala bisnis (Solusi Terukur Sesuai Skala Bisnis), sedangkan layanan AI agent, otomasi workflow, dan software custom memiliki harga mulai dari di halaman Harga yang angka finalnya dikunci setelah sesi audit gratis 30 menit. Pembayaran seluruh proyek dibagi menjadi dua tahap: DP 50% sebelum pengerjaan dimulai dan pelunasan 50% sebelum serah terima (handover).',
       },
       {
         question:

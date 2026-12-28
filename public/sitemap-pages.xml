@@ -3,7 +3,7 @@
   <url>
     <loc>https://www.chestaa.com/id</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id" />
     <image:image>
@@ -13,7 +13,7 @@
   <url>
     <loc>https://www.chestaa.com/en</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id" />
     <image:image>
@@ -22,8 +22,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/audit-gratis</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/audit-gratis" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/audit-gratis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/free-audit" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/audit-gratis" />
     <image:image>
@@ -32,8 +32,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/free-audit</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/audit-gratis" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/audit-gratis" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/free-audit" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/audit-gratis" />
     <image:image>
@@ -43,7 +43,7 @@
   <url>
     <loc>https://www.chestaa.com/id/tentang</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/tentang" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/tentang" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/about" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/tentang" />
     <image:image>
@@ -53,7 +53,7 @@
   <url>
     <loc>https://www.chestaa.com/en/about</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/tentang" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/tentang" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/about" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/tentang" />
     <image:image>
@@ -62,8 +62,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/harga</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/harga" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/harga" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/pricing" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/harga" />
     <image:image>
@@ -72,8 +72,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/pricing</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/harga" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/harga" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/pricing" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/harga" />
     <image:image>
@@ -83,7 +83,7 @@
   <url>
     <loc>https://www.chestaa.com/id/cara-kerja</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/cara-kerja" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/cara-kerja" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/how-it-works" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/cara-kerja" />
     <image:image>
@@ -93,7 +93,7 @@
   <url>
     <loc>https://www.chestaa.com/en/how-it-works</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/cara-kerja" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/cara-kerja" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/how-it-works" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/cara-kerja" />
     <image:image>
@@ -102,8 +102,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/faq</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/faq" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/faq" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/faq" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/faq" />
     <image:image>
@@ -112,8 +112,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/faq</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/faq" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/faq" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/faq" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/faq" />
     <image:image>
@@ -123,7 +123,7 @@
   <url>
     <loc>https://www.chestaa.com/id/privasi</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/privasi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/privasi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/privasi" />
     <image:image>
@@ -133,7 +133,7 @@
   <url>
     <loc>https://www.chestaa.com/en/privacy</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/privasi" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/privasi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/privacy" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/privasi" />
     <image:image>
@@ -143,7 +143,7 @@
   <url>
     <loc>https://www.chestaa.com/id/workflow</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/workflow" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/workflow" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/workflow" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/workflow" />
     <image:image>
@@ -153,7 +153,7 @@
   <url>
     <loc>https://www.chestaa.com/en/workflow</loc>
     <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/workflow" />
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/workflow" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/workflow" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/workflow" />
     <image:image>
@@ -162,8 +162,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/jasa/pembuatan-website</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
     <image:image>
@@ -172,8 +172,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/services/website-development</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
     <image:image>
@@ -182,8 +182,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/jasa/ai-agent</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent" />
     <image:image>
@@ -192,8 +192,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/services/ai-agents</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/ai-agent" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent" />
     <image:image>
@@ -202,8 +202,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/jasa/software-custom</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/software-custom" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/software-custom" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/custom-software" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/software-custom" />
     <image:image>
@@ -212,8 +212,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/services/custom-software</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/software-custom" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/software-custom" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/custom-software" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/software-custom" />
     <image:image>
@@ -222,8 +222,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/jasa/otomasi-workflow</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/workflow-automation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
     <image:image>
@@ -232,8 +232,8 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/services/workflow-automation</loc>
-    <lastmod>2026-03-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/workflow-automation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
     <image:image>

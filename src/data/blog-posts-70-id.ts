@@ -73,7 +73,7 @@ export const BLOG_POSTS_70_ID_RAW: RawBlogPostInput[] = [
     coverAlt:
       'Diagram arsitektur Internal AI B2B dengan guardrails RBAC, ekstraksi invoice, asisten SOP, dan tinjauan human-in-the-loop',
     beforeIntroSnapshot:
-      'Banyak perusahaan UMKM menengah dan bisnis B2B di BSD City, Alam Sutera, Bintaro, Serpong, hingga Jakarta Selatan sebenarnya tidak kekurangan permintaan pelanggan, melainkan kehabisan kapasitas operasional karena staf administrasi masih menyalin invoice pemasok, mencocokkan surat jalan, dan mencari dokumen SOP secara manual di tengah puluhan grup WhatsApp setiap hari. Ketika volume pesanan meningkat, pekerjaan berulang tersebut memicu keterlambatan penagihan, salah ketik nominal, serta kebocoran jam kerja yang tidak terlihat di laporan laba rugi. Panduan ini membedah bagaimana penerapan **internal ai untuk otomasi administrasi dan sop bisnis** melalui [layanan AI Agent dan otomasi workflow chestaadotcom](/id/layanan/ai-agent) yang dilengkapi batas tindakan (guardrails) dan tinjauan manusia (human-in-the-loop) membantu perusahaan Anda memangkas beban admin repetitif tanpa mengorbankan kendali data.',
+      'Banyak perusahaan UMKM menengah dan bisnis B2B di BSD City, Alam Sutera, Bintaro, Serpong, hingga Jakarta Selatan sebenarnya tidak kekurangan permintaan pelanggan, melainkan kehabisan kapasitas operasional karena staf administrasi masih menyalin invoice pemasok, mencocokkan surat jalan, dan mencari dokumen SOP secara manual di tengah puluhan grup WhatsApp setiap hari. Ketika volume pesanan meningkat, pekerjaan berulang tersebut memicu keterlambatan penagihan, salah ketik nominal, serta kebocoran jam kerja yang tidak terlihat di laporan laba rugi. Panduan ini membedah bagaimana penerapan **internal ai untuk otomasi administrasi dan sop bisnis** melalui [layanan AI Agent dan otomasi workflow chestaadotcom](/id/jasa/ai-agent) yang dilengkapi batas tindakan (guardrails) dan tinjauan manusia (human-in-the-loop) membantu perusahaan Anda memangkas beban admin repetitif tanpa mengorbankan kendali data.',
     content: [
       {
         type: 'ul',
@@ -386,7 +386,7 @@ export const BLOG_POSTS_70_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Banyak perusahaan ragu melangkah karena khawatir terjebak proyek teknologi yang membengkak ruang lingkupnya atau bergantung terus-menerus pada lisensi vendor pihak ketiga. Karena itu, proses kerja kami di layanan [AI Agent & Otomasi Bisnis chestaadotcom](/id/layanan/ai-agent) disusun secara disiplin dan transparan bagi manajemen B2B:',
+        text: 'Banyak perusahaan ragu melangkah karena khawatir terjebak proyek teknologi yang membengkak ruang lingkupnya atau bergantung terus-menerus pada lisensi vendor pihak ketiga. Karena itu, proses kerja kami di layanan [AI Agent & Otomasi Bisnis chestaadotcom](/id/jasa/ai-agent) disusun secara disiplin dan transparan bagi manajemen B2B:',
       },
       {
         type: 'ul',
@@ -399,7 +399,7 @@ export const BLOG_POSTS_70_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Jika perusahaan Anda di Tangerang Selatan, BSD City, Alam Sutera, Bintaro, atau Jabodetabek siap memetakan beban administrasi manual dan merancang sistem Internal AI yang aman dengan guardrails serta human-in-the-loop, silakan jadwalkan sesi audit gratis 30 menit langsung bersama tim pendiri kami melalui [WhatsApp resmi CHESTAADOTCOM (+62 821-2544-7232)](https://wa.me/6282125447232).',
+        text: 'Jika perusahaan Anda di Tangerang Selatan, BSD City, Alam Sutera, Bintaro, atau Jabodetabek siap memetakan beban administrasi manual dan merancang sistem Internal AI yang aman dengan guardrails serta human-in-the-loop, silakan jadwalkan sesi audit gratis 30 menit langsung bersama tim pendiri kami melalui [WhatsApp resmi chestaadotcom (+62 821-2544-7232)](https://wa.me/6282125447232).',
       },
     ],
     conclusion: [
@@ -410,7 +410,7 @@ export const BLOG_POSTS_70_ID_RAW: RawBlogPostInput[] = [
       title: 'Internal AI, Guardrails & Otomasi Workflow Administrasi B2B',
       description:
         'Solusi Terukur Sesuai Skala Bisnis: ekstraksi otomatis invoice/surat jalan dengan verifikasi human-in-the-loop, asisten SOP privat berbasis RBAC, dan otomasi WhatsApp terstruktur dengan 100% kepemilikan aset klien.',
-      href: '/id/layanan/ai-agent',
+      href: '/id/jasa/ai-agent',
       label: 'Lihat Layanan AI Agent & Otomasi B2B',
     },
     faq: [

@@ -7,26 +7,24 @@ export interface SiteMetadata {
   ogImage: string;
   twitterHandle: string;
   socials: {
-    github: string;
-    linkedin: string;
     instagram: string;
     whatsapp: string;
+    email: string;
   };
 }
 
 export const SITE_METADATA: SiteMetadata = {
-  siteName: 'CHESTAADOTCOM',
+  siteName: 'chestaadotcom',
   siteUrl: 'https://www.chestaa.com',
-  author: 'Chesta Azka Sofyan',
-  defaultTitle: 'Jasa Website, AI Agent, dan Software Custom di Tangsel | CHESTAADOTCOM',
+  author: 'Chesta Azka & Zeeshan (chestaadotcom)',
+  defaultTitle: 'Jasa Website, AI Agent, dan Software Custom di Tangsel | chestaadotcom',
   defaultDescription: 'Infrastruktur website cepat (<2 detik), AI agent WhatsApp, otomasi workflow internal, dan software custom untuk efisiensi bisnis di BSD, Tangsel & Jabodetabek.',
-  ogImage: 'https://www.chestaa.com/og-image.jpg',
+  ogImage: 'https://www.chestaa.com/images/og/id/index.png',
   twitterHandle: '@chestaadotcom',
   socials: {
-    github: 'https://github.com/chestacode',
-    linkedin: 'https://linkedin.com/in/chesta-azka',
     instagram: 'https://instagram.com/chestaadotcom',
-    whatsapp: 'https://wa.me/6282125447232'
+    whatsapp: 'https://wa.me/6282125447232',
+    email: 'chestacode@gmail.com'
   }
 };
 
@@ -35,6 +33,7 @@ export const GLOBAL_JSON_LD = {
   "@type": ["Organization", "ProfessionalService"],
   "@id": "https://www.chestaa.com/#organization",
   "name": SITE_METADATA.siteName,
+  "alternateName": ["CHESTAADOTCOM", "chestaa.com"],
   "url": SITE_METADATA.siteUrl,
   "logo": "https://www.chestaa.com/favicon.svg",
   "email": "chestacode@gmail.com",
@@ -42,11 +41,13 @@ export const GLOBAL_JSON_LD = {
   "founder": [
     {
       "@type": "Person",
+      "@id": "https://www.chestaa.com/#founder-chesta-azka",
       "name": "Chesta Azka",
       "jobTitle": "Co-Founder — Arsitektur, Produk, Teknologi"
     },
     {
       "@type": "Person",
+      "@id": "https://www.chestaa.com/#founder-zeeshan",
       "name": "Zeeshan",
       "jobTitle": "Co-Founder — Operasional & Client Success"
     }
@@ -63,7 +64,7 @@ export const GLOBAL_JSON_LD = {
     "email": "chestacode@gmail.com",
     "contactType": "customer service",
     "areaServed": "ID",
-    "availableLanguage": ["id", "en"]
+    "availableLanguage": ["id-ID", "en"]
   },
   "sameAs": [
     "https://instagram.com/chestaadotcom"
@@ -74,33 +75,31 @@ export const ROUTE_SITE_METADATA: Record<string, { title: string; description: s
   '/': {
     title: SITE_METADATA.defaultTitle,
     description: SITE_METADATA.defaultDescription,
+    ogImage: 'https://www.chestaa.com/images/og/id/index.png',
   },
   '/blog': {
-    title: 'Insights & Artikel Arsitektur Digital | CHESTAADOTCOM',
-    description: 'Kumpulan artikel mendalam seputar optimasi SEO lokal Cisauk/BSD, arsitektur web berperforma tinggi, dan automasi AI bisnis.',
+    title: 'Jurnal Website B2B, AI Agent & Software | chestaadotcom',
+    description: 'Panduan praktis seputar optimasi website cepat (<2 detik), Internal AI guardrails, dan otomasi workflow bisnis di Tangerang Selatan & Jabodetabek.',
+    ogImage: 'https://www.chestaa.com/images/og/id/blog.png',
   },
   '/portfolio': {
-    title: 'Showcase Portofolio Proyek Kustom | CHESTAADOTCOM',
-    description: 'Eksplorasi karya nyata pembuatan website perusahaan, e-commerce, dan aplikasi enterprise berstandar internasional.',
+    title: 'Proyek Nyata & Contoh Arsitektur | chestaadotcom',
+    description: 'Eksplorasi studi kasus Rumah Tropis (<2 detik) dan tiga proyek nyata NDA bersama arsitektur contoh buatan chestaadotcom.',
+    ogImage: 'https://www.chestaa.com/images/og/id/portfolio.png',
   },
   '/about': {
-    title: 'Tentang Chesta Azka Sofyan — Founder & Principal Engineer',
-    description: 'Mengenal rekam jejak, visi, dan standar kualitas rekayasa digital di balik CHESTAADOTCOM.',
+    title: 'Tentang Chesta Azka & Zeeshan — Partner Digital | chestaadotcom',
+    description: 'Kenali Chesta Azka dan Zeeshan, rekam jejak membangun sistem operasional sejak 2021, serta prinsip transparansi chestaadotcom.',
+    ogImage: 'https://www.chestaa.com/images/og/id/tentang.png',
   },
-  '/workflow': {
-    title: 'Metodologi & Workflow Pengerjaan Proyek | CHESTAADOTCOM',
-    description: 'Transparansi penuh dari tahap arsitektur, development, stress testing, hingga deployment global di cloud edge.',
-  },
-  '/academy': {
-    title: 'Academy & Masterclass Rekayasa Perangkat Lunak | CHESTAADOTCOM',
-    description: 'Program pembelajaran eksklusif untuk menguasai arsitektur web modern, sistem cloud terpadu, dan AI integration.',
-  },
-  '/quiz': {
-    title: 'Kuis & Uji Kompetensi Arsitektur Web | CHESTAADOTCOM',
-    description: 'Uji kemampuan teknis Anda seputar pengembangan web, arsitektur frontend, dan optimasi performa digital.',
+  '/cara-kerja': {
+    title: 'Cara Kerja & Tahap Audit 30 Menit | chestaadotcom',
+    description: 'Alur kerja 4 tahap dari Audit Gratis 30 Menit, prototipe, pembangunan terstruktur, hingga serah terima 100% hak milik klien.',
+    ogImage: 'https://www.chestaa.com/images/og/id/cara-kerja.png',
   },
   '/case-studies': {
-    title: 'Studi Kasus & Kenaikan ROI Klien | CHESTAADOTCOM',
-    description: 'Bukti terukur bagaimana website cepat dan sistem otomatisasi AI melipatgandakan konversi bisnis klien.',
+    title: 'Studi Kasus Contoh & Arsitektur Sistem | chestaadotcom',
+    description: 'Analisis teknis masalah operasional dan target desain arsitektur web cepat serta AI guardrails untuk perusahaan B2B.',
+    ogImage: 'https://www.chestaa.com/images/og/id/studi-kasus.png',
   }
 };

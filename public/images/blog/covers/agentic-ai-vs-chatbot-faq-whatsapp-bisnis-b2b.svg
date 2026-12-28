@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none" role="img" aria-label="Diagram arsitektur Agentic AI WhatsApp B2B berpagar SOP, tool-calling CRM, cek kalender, dan human handover chestaadotcom">
+  <defs>
+    <pattern id="grid64" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#17122B" stroke-width="1" stroke-opacity="0.04" />
+    </pattern>
+    <radialGradient id="purpleGlow" cx="1240" cy="660" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B9A2F2" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#EFEAFB" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#F8F6FE" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#F8F6FE" />
+  <rect width="1600" height="900" fill="url(#purpleGlow)" />
+  <rect width="1600" height="900" fill="url(#grid64)" />
+  <g key="anchor-0">
+        <rect x="1194" y="544" width="260" height="165" rx="14" fill="#17122B" stroke="#DED8F2" stroke-width="1" />
+        <rect x="1212" y="564" width="200" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="1212" y="584" width="160" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<g key="anchor-1">
+        <rect x="134" y="130" width="230" height="145" rx="14" fill="#6A3FD0" stroke="#DED8F2" stroke-width="1" />
+        <rect x="152" y="150" width="170" height="10" rx="5" fill="#5230B0" />
+             <rect x="152" y="170" width="130" height="8" rx="4" fill="#17122B" fill-opacity="0.25" />
+      </g>
+<g key="anchor-2">
+        <rect x="689" y="788" width="360" height="48" rx="14" fill="#17122B" stroke="#DED8F2" stroke-width="1" />
+        <rect x="707" y="808" width="300" height="10" rx="5" fill="#B9A2F2" />
+             <rect x="707" y="828" width="260" height="8" rx="4" fill="#EFEAFB" fill-opacity="0.45" />
+      </g>
+<line x1="1315" y1="131" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="319" y1="781" x2="1040" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<line x1="1316" y1="734" x2="560" y2="330" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="4 4" />
+<line x1="200" y1="265" x2="1040" y2="570" stroke="#C5B8EC" stroke-width="1" stroke-dasharray="none" />
+<g>
+        <circle cx="1315" cy="131" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="1315" cy="131" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="319" cy="781" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="319" cy="781" r="4" fill="#6A3FD0" />
+      </g>
+<g>
+        <circle cx="1316" cy="734" r="20" fill="#6A3FD0" stroke="#17122B" stroke-width="1" />
+        <circle cx="1316" cy="734" r="4" fill="#FFFFFF" />
+      </g>
+<g>
+        <circle cx="200" cy="265" r="14" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+        <circle cx="200" cy="265" r="4" fill="#6A3FD0" />
+      </g>
+  <g transform="translate(1600, 0) scale(-1, 1) rotate(-2 800 450)">
+    <g>
+        <!-- Left Tall Vertical WhatsApp Intake & Context Engine Column -->
+        <rect x="210" y="168" width="336" height="568" rx="30" fill="#6A3FD0" stroke="#17122B" stroke-width="4" />
+        <rect x="242" y="204" width="272" height="82" rx="18" fill="#17122B" />
+        <circle cx="290" cy="245" r="24" fill="#9E7BF0" />
+        <rect x="330" y="228" width="154" height="16" rx="5" fill="#FFFFFF" />
+        <rect x="330" y="254" width="108" height="12" rx="4" fill="#B9A2F2" />
+
+        <!-- Incoming Natural B2B Chat Bubbles -->
+        <rect x="242" y="314" width="240" height="84" rx="18" fill="#FFFFFF" />
+        <rect x="266" y="336" width="186" height="16" rx="5" fill="#17122B" />
+        <rect x="266" y="362" width="132" height="14" rx="5" fill="#6A3FD0" />
+
+        <rect x="274" y="420" width="240" height="84" rx="18" fill="#2B1763" />
+        <rect x="298" y="442" width="186" height="16" rx="5" fill="#D8C8FF" />
+        <rect x="298" y="468" width="144" height="14" rx="5" fill="#FFFFFF" />
+
+        <!-- SOP Guardrail Pill Anchor -->
+        <rect x="242" y="534" width="272" height="168" rx="20" fill="#EFEAFB" />
+        <polygon points="304,564 344,582 344,620 304,644 264,620 264,582" fill="#17122B" />
+        <circle cx="304" cy="602" r="14" fill="#9E7BF0" />
+        <rect x="364" y="572" width="126" height="20" rx="6" fill="#17122B" />
+        <rect x="364" y="604" width="98" height="14" rx="5" fill="#5230B0" />
+        <rect x="268" y="660" width="220" height="22" rx="7" fill="#6A3FD0" />
+
+        <!-- Center Routing Hub & Two Divergent Outcome Pipes -->
+        <path d="M 546 310 L 634 310 L 634 252 L 730 252" fill="none" stroke="#C5B8EC" stroke-width="8" stroke-dasharray="10 8" />
+        <path d="M 546 530 L 650 530 L 730 530" fill="none" stroke="#6A3FD0" stroke-width="12" stroke-linecap="round" />
+        <circle cx="634" cy="530" r="24" fill="#17122B" stroke="#FFFFFF" stroke-width="5" />
+        <circle cx="634" cy="530" r="9" fill="#B9A2F2" />
+
+        <!-- Top Right: Legacy Menu 1-2-3 Dead-End Loop (Muted Dashed Zone) -->
+        <rect x="730" y="168" width="656" height="176" rx="24" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="3" stroke-dasharray="12 8" />
+        <circle cx="808" cy="256" r="38" fill="#EFEAFB" stroke="#17122B" stroke-width="5" />
+        <line x1="784" y1="232" x2="832" y2="280" stroke="#5230B0" stroke-width="7" stroke-linecap="round" />
+        <line x1="832" y1="232" x2="784" y2="280" stroke="#5230B0" stroke-width="7" stroke-linecap="round" />
+        <rect x="874" y="206" width="144" height="44" rx="12" fill="#EFEAFB" />
+        <rect x="1036" y="206" width="144" height="44" rx="12" fill="#EFEAFB" />
+        <rect x="1198" y="206" width="144" height="44" rx="12" fill="#EFEAFB" />
+        <rect x="874" y="270" width="320" height="24" rx="7" fill="#17122B" fill-opacity="0.22" />
+        <rect x="1212" y="270" width="130" height="24" rx="7" fill="#9E7BF0" />
+
+        <!-- Bottom Right: SOP-Locked Tool-Calling + Human Handover Console (High Contrast Dark & White Split) -->
+        <rect x="730" y="376" width="656" height="360" rx="28" fill="#17122B" stroke="#6A3FD0" stroke-width="4" />
+
+        <!-- Card 1: CRM & Calendar Tool-Calling -->
+        <rect x="764" y="410" width="286" height="206" rx="20" fill="#FFFFFF" />
+        <rect x="790" y="436" width="234" height="42" rx="10" fill="#6A3FD0" />
+        <circle cx="816" cy="457" r="10" fill="#FFFFFF" />
+        <rect x="838" y="449" width="150" height="16" rx="5" fill="#FFFFFF" />
+        <rect x="790" y="498" width="234" height="22" rx="6" fill="#EFEAFB" />
+        <rect x="790" y="532" width="182" height="22" rx="6" fill="#B9A2F2" />
+        <rect x="790" y="566" width="138" height="26" rx="8" fill="#17122B" />
+
+        <!-- Card 2: Clean Human Handover Escalation -->
+        <rect x="1074" y="410" width="278" height="206" rx="20" fill="#2B1763" stroke="#9E7BF0" stroke-width="2" />
+        <circle cx="1136" cy="472" r="30" fill="#9E7BF0" />
+        <path d="M 1122 472 L 1132 482 L 1152 460" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+        <rect x="1182" y="452" width="140" height="20" rx="6" fill="#FFFFFF" />
+        <rect x="1182" y="482" width="106" height="16" rx="5" fill="#D8C8FF" />
+        <rect x="1102" y="528" width="222" height="62" rx="14" fill="#6A3FD0" />
+        <rect x="1126" y="548" width="142" height="22" rx="6" fill="#FFFFFF" />
+
+        <!-- Bottom Verified Meta Cloud API & 100% Ownership Bar -->
+        <rect x="764" y="640" width="588" height="64" rx="16" fill="#B9A2F2" />
+        <rect x="792" y="658" width="320" height="28" rx="8" fill="#17122B" />
+        <rect x="1142" y="656" width="184" height="32" rx="10" fill="#6A3FD0" />
+      </g>
+  </g>
+  <g transform="translate(408, 112)">
+    <rect width="122" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="61" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">WHATSAPP OPS</text>
+  </g>
+<g transform="translate(739, 802)">
+    <rect width="122" height="26" rx="6" fill="#FFFFFF" stroke="#C5B8EC" stroke-width="1" />
+    <text x="61" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#17122B">TOOL-CALLING</text>
+  </g>
+<g transform="translate(1086, 112)">
+    <rect width="90" height="26" rx="6" fill="#2B1763" stroke="#6A3FD0" stroke-width="1" />
+    <text x="45" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#FFFFFF">HANDOVER</text>
+  </g>
+</svg>
