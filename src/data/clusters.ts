@@ -240,6 +240,15 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'aturan-meta-ai-whatsapp-business-api-2026-aman-sop': 'agentic-ai',
   'meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop': 'agentic-ai',
 
+  'ai-agent-whatsapp-vs-chatbot-faq-bisnis': 'agentic-ai',
+  'whatsapp-ai-agent-vs-faq-chatbot-business': 'agentic-ai',
+
+  'alur-ai-agent-whatsapp-klinik-gigi-estetika': 'agentic-ai',
+  'whatsapp-ai-agent-workflow-dental-aesthetic-clinics': 'agentic-ai',
+
+  'ai-agent-developer-agen-properti-meta-ads': 'agentic-ai',
+  'ai-agent-property-developers-meta-ads-leads': 'agentic-ai',
+
   // ============================================================================
   // CLUSTER 2: website-dan-performa
   // ============================================================================
@@ -391,6 +400,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b': 'otomasi-dan-software',
   'b2b-warehouse-operations-stock-delivery-note-web-system': 'otomasi-dan-software',
 
+  'n8n-vs-custom-ai-agent-bisnis-indonesia': 'otomasi-dan-software',
+  'n8n-vs-custom-ai-agent-indonesian-business': 'otomasi-dan-software',
+
   // ============================================================================
   // CLUSTER 5: biaya-dan-memilih-vendor
   // ============================================================================
@@ -425,6 +437,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
 
   'panduan-jasa-website-ai-agent-otomasi-tangerang-selatan': 'biaya-dan-memilih-vendor',
   'web-development-ai-agent-automation-south-tangerang': 'biaya-dan-memilih-vendor',
+
+  'biaya-tersembunyi-saas-per-user-vs-software-custom': 'biaya-dan-memilih-vendor',
+  'hidden-cost-per-user-saas-vs-custom-software': 'biaya-dan-memilih-vendor',
 };
 
 export function getTopicClusterById(clusterId: string): TopicCluster | undefined {

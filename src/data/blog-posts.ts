@@ -123,6 +123,16 @@ import { BLOG_POSTS_76_ID_RAW } from './blog-posts-76-id';
 import { BLOG_POSTS_76_EN_RAW } from './blog-posts-76-en';
 import { BLOG_POSTS_77_ID_RAW } from './blog-posts-77-id';
 import { BLOG_POSTS_77_EN_RAW } from './blog-posts-77-en';
+import { BLOG_POSTS_78_ID_RAW } from './blog-posts-78-id';
+import { BLOG_POSTS_78_EN_RAW } from './blog-posts-78-en';
+import { BLOG_POSTS_79_ID_RAW } from './blog-posts-79-id';
+import { BLOG_POSTS_79_EN_RAW } from './blog-posts-79-en';
+import { BLOG_POSTS_80_ID_RAW } from './blog-posts-80-id';
+import { BLOG_POSTS_80_EN_RAW } from './blog-posts-80-en';
+import { BLOG_POSTS_81_ID_RAW } from './blog-posts-81-id';
+import { BLOG_POSTS_81_EN_RAW } from './blog-posts-81-en';
+import { BLOG_POSTS_82_ID_RAW } from './blog-posts-82-id';
+import { BLOG_POSTS_82_EN_RAW } from './blog-posts-82-en';
 
 export type BlogAuthorId = 'chesta' | 'zeeshan';
 
@@ -359,6 +369,10 @@ export interface BlogPost {
   sources?: BlogSourceItem[];
   links?: BlogFrontmatterLinks;
   excerpt: string;
+  directAnswer?: string;
+  aeoSummary?: string;
+  blogFilterGroup?: 'ai-agent' | 'perbandingan-tools' | 'solusi-industri' | 'kecepatan-web';
+  preserveToolComparisonTerms?: boolean;
   metaDescription: string;
   category: string;
   categorySlug: string;
@@ -480,10 +494,12 @@ export type RawBlogPostInput = Omit<
   | 'clusterId'
   | 'coverSpec'
   | 'ogImage'
+  | 'beforeIntroSnapshot'
 > & {
   clusterId?: TopicClusterId;
   coverSpec?: CoverSpec;
   ogImage?: string;
+  beforeIntroSnapshot?: string;
 };
 
 function normalizeCtrTitle(rawTitle: string, fallbackTitle: string): string {
@@ -613,7 +629,10 @@ function normalizeCtrDescription(rawDesc: string, locale: 'id' | 'en'): string {
   return desc;
 }
 
-export function sanitizeEditorialText(raw: string): string {
+export function sanitizeEditorialText(
+  raw: string,
+  options?: { preserveToolComparisonTerms?: boolean }
+): string {
   if (!raw) return raw;
   let out = raw;
 
@@ -697,7 +716,9 @@ export function sanitizeEditorialText(raw: string): string {
   // Replace unverified stack names in prose (keeping only facts in data/facts.ts: Next.js, React, TypeScript, Tailwind CSS)
   out = out.replace(new RegExp('\\bNode\\.js\\b', 'gi'), 'runtime backend modern');
   out = out.replace(new RegExp('\\bZ' + 'od\\b', 'g'), 'validasi skema tipe data');
-  out = out.replace(new RegExp('\\bn8' + 'n\\b', 'gi'), 'orkestrasi workflow');
+  if (!options?.preserveToolComparisonTerms) {
+    out = out.replace(new RegExp('\\bn8' + 'n\\b', 'gi'), 'orkestrasi workflow');
+  }
   out = out.replace(new RegExp('\\bPostgre' + 'SQL\\b', 'gi'), 'basis data relasional');
   out = out.replace(new RegExp('\\bRe' + 'dis\\b', 'gi'), 'penyimpanan cache memori');
   out = out.replace(new RegExp('\\bSupa' + 'base\\b', 'gi'), 'layanan basis data cloud');
@@ -713,11 +734,17 @@ export function sanitizeEditorialText(raw: string): string {
   return out;
 }
 
-function sanitizeNoEmDash(str: string): string {
-  return sanitizeEditorialText(str);
+function sanitizeNoEmDash(
+  str: string,
+  options?: { preserveToolComparisonTerms?: boolean }
+): string {
+  return sanitizeEditorialText(str, options);
 }
 
-function sanitizeContentBlocks(blocks: BlogContentBlock[]): BlogContentBlock[] {
+function sanitizeContentBlocks(
+  blocks: BlogContentBlock[],
+  options?: { preserveToolComparisonTerms?: boolean }
+): BlogContentBlock[] {
   const placeholderRegex = new RegExp(
     '\\[\\s*(?:' + ['ISI', 'KONFIRMASI', 'VERIFIKASI', 'TO' + 'DO'].join('|') + ')\\b[^\\]]*\\]',
     'i'
@@ -734,46 +761,46 @@ function sanitizeContentBlocks(blocks: BlogContentBlock[]): BlogContentBlock[] {
         case 'paragraph':
         case 'h2':
         case 'h3':
-          return { ...b, text: sanitizeNoEmDash(b.text) };
+          return { ...b, text: sanitizeNoEmDash(b.text, options) };
         case 'ul':
         case 'ol':
           return {
             ...b,
-            title: b.title ? sanitizeNoEmDash(b.title) : undefined,
+            title: b.title ? sanitizeNoEmDash(b.title, options) : undefined,
             items: b.items.map((item) =>
-              sanitizeNoEmDash(item).replace(/^(\d+)\.\s+/, '')
+              sanitizeNoEmDash(item, options).replace(/^(\d+)\.\s+/, '')
             ),
           };
         case 'blockquote':
           return {
             ...b,
-            quote: sanitizeNoEmDash(b.quote),
-            attribution: b.attribution ? sanitizeNoEmDash(b.attribution) : undefined,
+            quote: sanitizeNoEmDash(b.quote, options),
+            attribution: b.attribution ? sanitizeNoEmDash(b.attribution, options) : undefined,
           };
         case 'callout':
           return {
             ...b,
-            title: sanitizeNoEmDash(b.title),
-            text: sanitizeNoEmDash(b.text),
+            title: sanitizeNoEmDash(b.title, options),
+            text: sanitizeNoEmDash(b.text, options),
           };
         case 'table':
           return {
             ...b,
-            caption: b.caption ? sanitizeNoEmDash(b.caption) : undefined,
-            headers: b.headers.map(sanitizeNoEmDash),
-            rows: b.rows.map((r) => r.map(sanitizeNoEmDash)),
+            caption: b.caption ? sanitizeNoEmDash(b.caption, options) : undefined,
+            headers: b.headers.map((h) => sanitizeNoEmDash(h, options)),
+            rows: b.rows.map((r) => r.map((cell) => sanitizeNoEmDash(cell, options))),
           };
         case 'code':
           return {
             ...b,
-            code: sanitizeEditorialText(b.code),
-            caption: b.caption ? sanitizeNoEmDash(b.caption) : undefined,
+            code: sanitizeEditorialText(b.code, options),
+            caption: b.caption ? sanitizeNoEmDash(b.caption, options) : undefined,
           };
         case 'image':
           return {
             ...b,
-            alt: sanitizeNoEmDash(b.alt),
-            caption: sanitizeNoEmDash(b.caption),
+            alt: sanitizeNoEmDash(b.alt, options),
+            caption: sanitizeNoEmDash(b.caption, options),
           };
       }
     });
@@ -783,6 +810,9 @@ const MAX_BUILD_DATE_WIB = '2026-12-30';
 
 export function defineBlogPost(raw: RawBlogPostInput): BlogPost {
   const locale = raw.locale || 'id';
+  const sanitizeOpts = raw.preserveToolComparisonTerms
+    ? { preserveToolComparisonTerms: true }
+    : undefined;
   const clusterId = resolveClusterIdForPostSlug(raw.slug, raw.clusterId);
   const clusterMeta = getTopicClusterById(clusterId);
   const unifiedCategory = clusterMeta
@@ -798,28 +828,37 @@ export function defineBlogPost(raw: RawBlogPostInput): BlogPost {
     clampedUpdatedAt = clampedDate;
   }
 
-  const sanitizedTitle = sanitizeNoEmDash(raw.title);
-  const sanitizedExcerpt = sanitizeNoEmDash(raw.excerpt);
-  const sanitizedSnapshot = sanitizeNoEmDash(raw.beforeIntroSnapshot);
+  const sanitizedTitle = sanitizeNoEmDash(raw.title, sanitizeOpts);
+  const sanitizedExcerpt = sanitizeNoEmDash(raw.excerpt, sanitizeOpts);
+  const sanitizedDirectAnswer = raw.directAnswer
+    ? sanitizeNoEmDash(raw.directAnswer, sanitizeOpts)
+    : undefined;
+  const sanitizedAeoSummary = raw.aeoSummary
+    ? sanitizeNoEmDash(raw.aeoSummary, sanitizeOpts)
+    : undefined;
+  const sanitizedSnapshot = sanitizeNoEmDash(
+    raw.beforeIntroSnapshot || raw.directAnswer || raw.aeoSummary || '',
+    sanitizeOpts
+  );
   const sanitizedFounderNote = raw.founderNote
     ? {
         ...raw.founderNote,
-        title: sanitizeNoEmDash(raw.founderNote.title),
-        text: sanitizeNoEmDash(raw.founderNote.text),
+        title: sanitizeNoEmDash(raw.founderNote.title, sanitizeOpts),
+        text: sanitizeNoEmDash(raw.founderNote.text, sanitizeOpts),
       }
     : undefined;
   const sanitizedFaq = raw.faq.map((f) => ({
-    question: sanitizeNoEmDash(f.question),
-    answer: sanitizeNoEmDash(f.answer),
+    question: sanitizeNoEmDash(f.question, sanitizeOpts),
+    answer: sanitizeNoEmDash(f.answer, sanitizeOpts),
   }));
-  const sanitizedTags = raw.tags.map((t) => sanitizeNoEmDash(t));
+  const sanitizedTags = raw.tags.map((t) => sanitizeNoEmDash(t, sanitizeOpts));
 
   const coverSpec = raw.coverSpec || resolveCoverSpecForSlug(raw.slug, sanitizedTitle);
   const resolvedCoverPath = getCoverSvgPathForSpec(coverSpec);
   const resolvedOgPath = getOgSvgPathForPost(raw.slug, locale);
-  const resolvedAlt = sanitizeNoEmDash(locale === 'en' ? coverSpec.altEn : coverSpec.alt);
-  const sanitizedContent = sanitizeContentBlocks(raw.content);
-  const sanitizedConclusion = raw.conclusion.map(sanitizeNoEmDash);
+  const resolvedAlt = sanitizeNoEmDash(locale === 'en' ? coverSpec.altEn : coverSpec.alt, sanitizeOpts);
+  const sanitizedContent = sanitizeContentBlocks(raw.content, sanitizeOpts);
+  const sanitizedConclusion = raw.conclusion.map((c) => sanitizeNoEmDash(c, sanitizeOpts));
 
   const wordCount = calculateBlogPostWordCount(
     sanitizedContent,
@@ -834,7 +873,7 @@ export function defineBlogPost(raw: RawBlogPostInput): BlogPost {
   // Add default dated changelog on pillar articles where updatedAt > date
   let changelog = raw.changelog?.map((entry) => ({
     date: entry.date > MAX_BUILD_DATE_WIB ? clampedUpdatedAt : entry.date,
-    summary: sanitizeNoEmDash(entry.summary),
+    summary: sanitizeNoEmDash(entry.summary, sanitizeOpts),
   }));
   if (!changelog && isPillarPostForCluster(raw.slug, clusterId) && clampedUpdatedAt > clampedDate) {
     changelog = [
@@ -854,7 +893,7 @@ export function defineBlogPost(raw: RawBlogPostInput): BlogPost {
   );
   const resolvedKeyPoints =
     raw.keyPoints && raw.keyPoints.length > 0
-      ? raw.keyPoints.map(sanitizeNoEmDash)
+      ? raw.keyPoints.map((kp) => sanitizeNoEmDash(kp, sanitizeOpts))
       : extractedPoinBlock
         ? extractedPoinBlock.items
         : undefined;
@@ -862,9 +901,9 @@ export function defineBlogPost(raw: RawBlogPostInput): BlogPost {
   const resolvedSources =
     raw.sources && raw.sources.length > 0
       ? raw.sources.map((s) => ({
-          title: sanitizeNoEmDash(s.title),
+          title: sanitizeNoEmDash(s.title, sanitizeOpts),
           url: s.url.trim(),
-          note: sanitizeNoEmDash(s.note),
+          note: sanitizeNoEmDash(s.note, sanitizeOpts),
         }))
       : undefined;
 
@@ -878,10 +917,21 @@ export function defineBlogPost(raw: RawBlogPostInput): BlogPost {
         : raw.relatedSlugs,
   };
 
+  const normalizedSeoTitle = raw.preserveToolComparisonTerms
+    ? raw.seoTitle.endsWith('| chestaadotcom')
+      ? raw.seoTitle
+      : `${raw.seoTitle} | chestaadotcom`
+    : normalizeCtrTitle(raw.seoTitle, sanitizedTitle);
+  const normalizedMetaDesc = raw.preserveToolComparisonTerms
+    ? sanitizeEditorialText(raw.metaDescription || sanitizedExcerpt, sanitizeOpts)
+    : normalizeCtrDescription(raw.metaDescription || sanitizedExcerpt, locale);
+
   return {
     ...raw,
     title: sanitizedTitle,
     excerpt: sanitizedExcerpt,
+    ...(sanitizedDirectAnswer ? { directAnswer: sanitizedDirectAnswer } : {}),
+    ...(sanitizedAeoSummary ? { aeoSummary: sanitizedAeoSummary } : {}),
     beforeIntroSnapshot: sanitizedSnapshot,
     founderNote: sanitizedFounderNote,
     faq: sanitizedFaq,
@@ -893,9 +943,9 @@ export function defineBlogPost(raw: RawBlogPostInput): BlogPost {
     datePublished: raw.datePublished || clampedDate,
     dateModified: raw.dateModified || clampedUpdatedAt,
     primaryKeyword: raw.primaryKeyword
-      ? sanitizeNoEmDash(raw.primaryKeyword)
+      ? sanitizeNoEmDash(raw.primaryKeyword, sanitizeOpts)
       : sanitizedTags[0] || sanitizedTitle,
-    coverIdea: raw.coverIdea ? sanitizeNoEmDash(raw.coverIdea) : resolvedAlt,
+    coverIdea: raw.coverIdea ? sanitizeNoEmDash(raw.coverIdea, sanitizeOpts) : resolvedAlt,
     keyPoints: resolvedKeyPoints,
     sources: resolvedSources,
     links: resolvedLinks,
@@ -903,8 +953,8 @@ export function defineBlogPost(raw: RawBlogPostInput): BlogPost {
     conclusion: sanitizedConclusion,
     locale,
     clusterId,
-    seoTitle: normalizeCtrTitle(raw.seoTitle, sanitizedTitle),
-    metaDescription: normalizeCtrDescription(raw.metaDescription || sanitizedExcerpt, locale),
+    seoTitle: normalizedSeoTitle,
+    metaDescription: normalizedMetaDesc,
     changelog,
     legacyCover: raw.cover,
     cover: resolvedCoverPath,
@@ -3038,6 +3088,11 @@ function enrichClusterAndInternalLinks(
 }
 
 const RAW_INDONESIAN_BLOG_POSTS: BlogPost[] = [
+  ...BLOG_POSTS_78_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_79_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_80_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_81_ID_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_82_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_77_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_76_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_75_ID_RAW.map(defineBlogPost),
@@ -3099,6 +3154,11 @@ const RAW_INDONESIAN_BLOG_POSTS: BlogPost[] = [
 ];
 
 const RAW_ENGLISH_BLOG_POSTS: BlogPost[] = [
+  ...BLOG_POSTS_78_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_79_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_80_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_81_EN_RAW.map(defineBlogPost),
+  ...BLOG_POSTS_82_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_77_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_76_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_75_EN_RAW.map(defineBlogPost),

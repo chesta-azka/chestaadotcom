@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
 import SEOMetadata from '../components/atoms/SEOMetadata';
-import { getBlogPaginationSlice } from '../data/blog-posts';
+import { getBlogPaginationSlice, getPublishedBlogPosts } from '../data/blog-posts';
 import { TopicClusterId, getClusterHubPath } from '../data/clusters';
 import { Reveal } from '../components/ui/DesignSystem';
 import { parseLocalizedPath, toLocalizedHref } from '../lib/i18n';
@@ -117,6 +117,41 @@ export default function BlogHubPage() {
   const { locale, prefixMode } = parseLocalizedPath(location.pathname);
   const isEn = locale === 'en';
 
+  const [activeFilter, setActiveFilter] = React.useState<
+    'all' | 'ai-agent' | 'perbandingan-tools' | 'solusi-industri' | 'kecepatan-web'
+  >('all');
+
+  const allPublishedPosts = React.useMemo(
+    () => getPublishedBlogPosts(locale),
+    [locale]
+  );
+
+  const filteredPosts = React.useMemo(() => {
+    if (activeFilter === 'all') return null;
+    return allPublishedPosts.filter((post) => {
+      if (post.blogFilterGroup) return post.blogFilterGroup === activeFilter;
+      if (activeFilter === 'ai-agent') return post.clusterId === 'agentic-ai';
+      if (activeFilter === 'perbandingan-tools') {
+        return (
+          post.clusterId === 'biaya-dan-memilih-vendor' ||
+          /vs|perbandingan|n8n|saas|chatbot/i.test(`${post.slug} ${post.title}`)
+        );
+      }
+      if (activeFilter === 'solusi-industri') {
+        return /klinik|properti|fnb|kafe|logistik|gudang|pesantren|sekolah|kontraktor|arsitek|clinic|property|warehouse|school/i.test(
+          `${post.slug} ${post.title}`
+        );
+      }
+      if (activeFilter === 'kecepatan-web') {
+        return (
+          post.clusterId === 'website-dan-performa' ||
+          post.clusterId === 'seo-lokal-dan-geo'
+        );
+      }
+      return true;
+    });
+  }, [activeFilter, allPublishedPosts]);
+
   // Legacy category route redirect -> matching topic cluster hub
   if (categoryParam) {
     const categoryToCluster: Record<string, TopicClusterId> = {
@@ -152,6 +187,29 @@ export default function BlogHubPage() {
   ) {
     return <Navigate to={slice.canonicalPath} replace />;
   }
+
+  const filterOptions: Array<{
+    id: 'all' | 'ai-agent' | 'perbandingan-tools' | 'solusi-industri' | 'kecepatan-web';
+    labelId: string;
+    labelEn: string;
+  }> = [
+    { id: 'all', labelId: 'Semua', labelEn: 'All' },
+    { id: 'ai-agent', labelId: 'AI Agent & WhatsApp', labelEn: 'AI Agent & WhatsApp' },
+    {
+      id: 'perbandingan-tools',
+      labelId: 'Perbandingan & Tools',
+      labelEn: 'Comparisons & Tools',
+    },
+    { id: 'solusi-industri', labelId: 'Solusi Industri', labelEn: 'Industry Solutions' },
+    { id: 'kecepatan-web', labelId: 'Kecepatan Web & ROAS', labelEn: 'Web Speed & ROAS' },
+  ];
+
+  const displayedFeaturedPost =
+    activeFilter === 'all' ? slice.featuredPost : filteredPosts?.[0];
+  const displayedGridPosts =
+    activeFilter === 'all'
+      ? slice.gridPosts
+      : (filteredPosts || []).slice(1, 25);
 
   const blogIndexHref = isEn ? '/en/blog' : '/id/blog';
   const getPageHref = (pageNumber: number) => {
@@ -242,8 +300,34 @@ export default function BlogHubPage() {
           />
         </div>
 
+        {/* 2B. QUICK CATEGORY FILTER PILLS */}
+        <div
+          role="group"
+          aria-label={isEn ? 'Filter articles by intent' : 'Filter kategori artikel'}
+          className="mt-5 flex flex-wrap items-center gap-2"
+        >
+          {filterOptions.map((opt) => {
+            const selected = activeFilter === opt.id;
+            return (
+              <button
+                key={opt.id}
+                type="button"
+                aria-pressed={selected}
+                onClick={() => setActiveFilter(opt.id)}
+                className={`px-3.5 py-1.5 rounded-full text-[13px] font-medium transition-colors cursor-pointer border ${
+                  selected
+                    ? 'bg-[#6A3FD0] text-[#FFFFFF] border-[#6A3FD0]'
+                    : 'bg-[#F8F6FE] text-[#5B5675] border-[#EFEAFB] hover:border-[#6A3FD0] hover:text-[#17122B]'
+                }`}
+              >
+                {isEn ? opt.labelEn : opt.labelId}
+              </button>
+            );
+          })}
+        </div>
+
         {/* 3. FEATURED POST (Latest Published Post — Page 1 Only) */}
-        {slice.featuredPost && (
+        {displayedFeaturedPost && (
           <Reveal>
             <section
               aria-label={isEn ? 'Latest article' : 'Artikel terbaru'}
@@ -252,15 +336,15 @@ export default function BlogHubPage() {
               <article className="grid grid-cols-1 lg:grid-cols-12 gap-[24px] lg:gap-[40px] items-center group">
                 <Link
                   to={toLocalizedHref(
-                    `/blog/${slice.featuredPost.slug}`,
+                    `/blog/${displayedFeaturedPost.slug}`,
                     locale,
                     prefixMode
                   )}
                   className="lg:col-span-7 block aspect-video rounded-[20px] border border-[var(--line)] overflow-hidden bg-[var(--bg-soft)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--purple-600)]"
                 >
                   <img
-                    src={slice.featuredPost.coverImage}
-                    alt={slice.featuredPost.coverAlt}
+                    src={displayedFeaturedPost.coverImage}
+                    alt={displayedFeaturedPost.coverAlt}
                     width={1600}
                     height={900}
                     loading="eager"
@@ -272,40 +356,40 @@ export default function BlogHubPage() {
 
                 <div className="lg:col-span-5 flex flex-col justify-center">
                   <p className="text-[13px] text-[var(--ink-muted)] leading-[1.4]">
-                    <span>{getTopicLabel(slice.featuredPost.clusterId)}</span>
+                    <span>{getTopicLabel(displayedFeaturedPost.clusterId)}</span>
                     <span className="mx-1.5" aria-hidden="true">
                       ·
                     </span>
-                    <time dateTime={slice.featuredPost.date}>
-                      {formatEditorialDate(slice.featuredPost.date, locale)}
+                    <time dateTime={displayedFeaturedPost.date}>
+                      {formatEditorialDate(displayedFeaturedPost.date, locale)}
                     </time>
                     <span className="mx-1.5" aria-hidden="true">
                       ·
                     </span>
-                    <span>{slice.featuredPost.readTime}</span>
+                    <span>{displayedFeaturedPost.readTime}</span>
                   </p>
 
                   <h2 className="mt-3 text-[28px] md:text-[32px] font-semibold leading-[1.2] tracking-[-0.02em] text-[var(--ink)]">
                     <Link
                       to={toLocalizedHref(
-                        `/blog/${slice.featuredPost.slug}`,
+                        `/blog/${displayedFeaturedPost.slug}`,
                         locale,
                         prefixMode
                       )}
                       className="lg:group-hover:text-[var(--purple-700)] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--purple-600)] rounded-sm"
                     >
-                      {slice.featuredPost.title}
+                      {displayedFeaturedPost.title}
                     </Link>
                   </h2>
 
                   <p className="mt-3 text-[16px] text-[var(--ink-muted)] leading-[1.6] line-clamp-3">
-                    {slice.featuredPost.excerpt}
+                    {displayedFeaturedPost.excerpt}
                   </p>
 
                   <div className="mt-5">
                     <Link
                       to={toLocalizedHref(
-                        `/blog/${slice.featuredPost.slug}`,
+                        `/blog/${displayedFeaturedPost.slug}`,
                         locale,
                         prefixMode
                       )}
@@ -325,10 +409,10 @@ export default function BlogHubPage() {
         <Reveal>
           <section
             aria-label={isEn ? 'All articles' : 'Daftar artikel'}
-            className={slice.featuredPost ? '' : 'mt-[48px]'}
+            className={displayedFeaturedPost ? '' : 'mt-[48px]'}
           >
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[32px]">
-              {slice.gridPosts.map((post) => {
+              {displayedGridPosts.map((post) => {
                 const postHref = toLocalizedHref(
                   `/blog/${post.slug}`,
                   locale,
@@ -378,7 +462,7 @@ export default function BlogHubPage() {
         </Reveal>
 
         {/* 5. PAGINATION */}
-        {slice.totalPages > 1 && (
+        {activeFilter === 'all' && slice.totalPages > 1 && (
           <nav
             aria-label={isEn ? 'Blog pagination' : 'Navigasi halaman blog'}
             className="mt-[64px] pt-[32px] border-t border-[var(--line)] flex items-center justify-center gap-[24px] text-[14px]"

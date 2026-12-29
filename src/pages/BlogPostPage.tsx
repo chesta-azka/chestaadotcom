@@ -5,8 +5,6 @@ import {
   ArrowRight,
   Clock,
   Calendar,
-  ChevronDown,
-  List,
   MessageCircle,
   BookOpen,
   Copy,
@@ -47,6 +45,10 @@ import {
   ImageWithFallback,
 } from '../components/ui/DesignSystem';
 import FAQSchema from '../components/seo/FAQSchema';
+import { AeoDirectAnswerBox } from '../components/molecules/aeoDirectAnswerBox';
+import { ArticleTableOfContents } from '../components/molecules/articleTableOfContents';
+import { AuthorEeatCard } from '../components/molecules/authorEeatCard';
+import { ArticleContextualCta } from '../components/molecules/articleContextualCta';
 import LocationGeoFaqSection, {
   getLocationGeoFaqItems,
 } from '../components/seo/LocationGeoFaqSection';
@@ -408,7 +410,6 @@ export default function BlogPostPage() {
   const isEn = effectiveLocale === 'en';
 
   const [readingProgress, setReadingProgress] = useState(0);
-  const [mobileTocOpen, setMobileTocOpen] = useState(false);
   const [activeHeadingId, setActiveHeadingId] = useState<string>('');
   const [linkCopied, setLinkCopied] = useState(false);
 
@@ -475,6 +476,14 @@ export default function BlogPostPage() {
           )
         : [],
     [post, bodyBlocks, hasSumberSection, isEn]
+  );
+
+  const h2TocItems = useMemo(
+    () =>
+      tocItems
+        .filter((item) => item.level === 2)
+        .map((item) => ({ id: item.id, text: item.text })),
+    [tocItems]
   );
 
   // Compute the exact block index where H2 #8 ends (right before H2 #9, or at the end of bodyBlocks if H2 #8 is the last H2)
@@ -895,15 +904,23 @@ export default function BlogPostPage() {
 
           <WordRevealHeading as="h1" priority text={post.title} />
 
-          {/* Quick Summary Box (40-60 words direct answer for AEO & busy readers) */}
-          <div className="mt-5 p-5 md:p-6 rounded-[22px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.16)] space-y-1.5">
-            <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
-              {isEn ? 'QUICK SUMMARY (TL;DR)' : 'RINGKASAN SINGKAT'}
-            </p>
-            <p className="text-[16px] md:text-[17px] text-[#17122B] font-medium leading-[1.62]">
-              {post.excerpt}
-            </p>
-          </div>
+          {/* AEO Direct Answer Box (renders new executive summary capsule when available; backward compatible fallback) */}
+          {post.directAnswer || post.aeoSummary ? (
+            <AeoDirectAnswerBox
+              directAnswer={post.directAnswer}
+              aeoSummary={post.aeoSummary}
+              locale={effectiveLocale}
+            />
+          ) : (
+            <div className="mt-5 p-5 md:p-6 rounded-[22px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.16)] space-y-1.5">
+              <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold">
+                {isEn ? 'QUICK SUMMARY (TL;DR)' : 'RINGKASAN SINGKAT'}
+              </p>
+              <p className="text-[16px] md:text-[17px] text-[#17122B] font-medium leading-[1.62]">
+                {post.excerpt}
+              </p>
+            </div>
+          )}
 
           {/* Author Chip & Quick Share Row */}
           <div className="mt-6 pt-6 border-t border-[rgba(91,60,196,0.14)] flex flex-wrap items-center justify-between gap-4">
@@ -1004,50 +1021,15 @@ export default function BlogPostPage() {
         )}
 
         {/* 5. MOBILE COLLAPSIBLE TABLE OF CONTENTS */}
-        {tocItems.length > 0 && (
-          <div className="lg:hidden mb-8 rounded-[20px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.14)] overflow-hidden">
-            <button
-              type="button"
-              onClick={() => setMobileTocOpen((prev) => !prev)}
-              aria-expanded={mobileTocOpen}
-              className="w-full min-h-[48px] px-5 py-3.5 flex items-center justify-between text-left font-mono text-[11px] uppercase tracking-[0.08em] text-[#17122B] font-semibold cursor-pointer"
-            >
-              <span className="inline-flex items-center gap-2">
-                <List size={15} className="text-[#6A3FD0]" />
-                <span>
-                  {isEn
-                    ? `Table of Contents (${tocItems.length} sections)`
-                    : `Daftar Isi Artikel (${tocItems.length} bagian)`}
-                </span>
-              </span>
-              <ChevronDown
-                size={16}
-                className={`text-[#6A3FD0] transition-transform ${
-                  mobileTocOpen ? 'rotate-180' : ''
-                }`}
-              />
-            </button>
-            {mobileTocOpen && (
-              <nav
-                aria-label={isEn ? 'Mobile Table of Contents' : 'Daftar Isi Mobile'}
-                className="px-5 pb-4 pt-2 border-t border-[rgba(91,60,196,0.14)] space-y-1.5"
-              >
-                {tocItems.map((item) => (
-                  <a
-                    key={item.id}
-                    href={`#${item.id}`}
-                    onClick={() => setMobileTocOpen(false)}
-                    className={`block py-1.5 text-[13px] hover:text-[#6A3FD0] transition-colors ${
-                      item.level === 3
-                        ? 'pl-4 text-[#5B5675]'
-                        : 'text-[#17122B] font-medium'
-                    }`}
-                  >
-                    {item.text}
-                  </a>
-                ))}
-              </nav>
-            )}
+        {h2TocItems.length > 0 && (
+          <div className="mb-8">
+            <ArticleTableOfContents
+              headings={h2TocItems}
+              activeId={activeHeadingId}
+              locale={effectiveLocale}
+              variant="mobile"
+              onSelectHeading={setActiveHeadingId}
+            />
           </div>
         )}
 
@@ -1411,103 +1393,48 @@ export default function BlogPostPage() {
               </section>
             )}
 
-            {/* 9. AUTHOR BOX */}
-            <Card
-              variant="soft"
-              className="mt-10 flex flex-col sm:flex-row items-start gap-4"
-            >
-              {authorProfile.avatar ? (
-                <img
-                  src={authorProfile.avatar}
-                  alt={authorProfile.name}
-                  width={56}
-                  height={56}
-                  loading="lazy"
-                  className="w-14 h-14 rounded-[16px] object-cover object-top bg-[#EFEAFB] border border-[rgba(91,60,196,0.16)] shrink-0"
-                />
-              ) : (
-                <div className="w-14 h-14 rounded-[16px] bg-[#EFEAFB] border border-[rgba(91,60,196,0.16)] flex items-center justify-center font-mono font-semibold text-[16px] text-[#6A3FD0] shrink-0">
-                  {authorProfile.initials}
-                </div>
-              )}
-              <div className="space-y-1.5">
-                <Tag>{isEn ? 'ABOUT THE AUTHOR' : 'TENTANG PENULIS'}</Tag>
-                <h3 className="text-[18px] font-semibold text-[#17122B]">
-                  <a
-                    href={authorTeamHref}
-                    rel="author"
-                    className="hover:text-[#6A3FD0] transition-colors"
-                  >
-                    {authorProfile.name}
-                  </a>
-                </h3>
-                <p className="font-mono text-[11px] text-[#6A3FD0]">
-                  {authorProfile.role}
-                </p>
-                <p className="text-[14px] text-[#5B5675] leading-[1.65]">
-                  {authorProfile.bio}
-                </p>
-                <p className="pt-1 font-mono text-[12px] text-[#6A3FD0] inline-flex items-center gap-1.5 select-all">
-                  <Mail size={13} />
-                  <span>{['chesta', 'code', '@', 'gmail.com'].join('')}</span>
-                </p>
-              </div>
-            </Card>
+            {/* 9. AUTHOR E-E-A-T CARD (Chesta Azka + Operational Reviewer Zeeshan) */}
+            <AuthorEeatCard
+              authorProfile={authorProfile}
+              reviewerProfile={
+                post.reviewedBy
+                  ? getAuthorProfile(post.reviewedBy, effectiveLocale)
+                  : getAuthorProfile('zeeshan', effectiveLocale)
+              }
+              authorTeamHref={authorTeamHref}
+              locale={effectiveLocale}
+            />
 
-            {/* 10. RELEVANT SERVICE CTA CARD & FRONTMATTER ECOSYSTEM LINKS (#baca-juga) */}
-            <section id="baca-juga" className="scroll-mt-28 mt-8 space-y-5">
-              <Card
-                variant="highlighted"
-                className="flex flex-col sm:flex-row sm:items-center justify-between gap-5"
-              >
-                <div className="space-y-1.5">
-                  <Badge variant="tint">
-                    {isEn
-                      ? 'RELATED chestaadotcom SERVICE'
-                      : 'LAYANAN TERKAIT chestaadotcom'}
-                  </Badge>
-                  <h3 className="text-[19px] md:text-[21px] font-semibold text-[#17122B]">
-                    {post.serviceLink.title}
-                  </h3>
-                  <p className="text-[14px] text-[#5B5675] leading-[1.65]">
-                    {post.serviceLink.description}
-                  </p>
-                  <div className="pt-2 flex flex-wrap items-center gap-3 text-[13px]">
-                    <Link
-                      to={ecosystemAreaPath}
-                      className="text-[#6A3FD0] font-medium underline underline-offset-4 hover:text-[#5230B0]"
-                    >
-                      {isEn
-                        ? `Service Area: ${ecosystemAreaSlug.replace(/-/g, ' ').toUpperCase()}`
-                        : `Area Layanan: ${ecosystemAreaSlug.replace(/-/g, ' ').toUpperCase()}`}
-                    </Link>
-                    {ecosystemCaseStudyPath && (
-                      <>
-                        <span aria-hidden="true" className="text-[#5B5675]">·</span>
-                        <Link
-                          to={ecosystemCaseStudyPath}
-                          className="text-[#6A3FD0] font-medium underline underline-offset-4 hover:text-[#5230B0]"
-                        >
-                          {isEn ? 'Related Case Study' : 'Studi Kasus Terkait'}
-                        </Link>
-                      </>
-                    )}
-                  </div>
-                </div>
-                <Button
-                  to={toLocalizedHref(
-                    post.serviceLink.href,
-                    effectiveLocale,
-                    prefixMode
-                  )}
-                  variant="primary"
-                  className="shrink-0"
-                >
-                  <span>{post.serviceLink.label}</span>
-                  <ArrowRight size={15} />
-                </Button>
-              </Card>
-            </section>
+            {/* 10. CONTEXTUAL SERVICE & AUDIT CTA (#baca-juga) */}
+            <ArticleContextualCta
+              articleTitle={post.title}
+              canonicalUrl={canonicalUrl}
+              locale={effectiveLocale}
+              serviceTitle={post.serviceLink.title}
+              serviceDescription={post.serviceLink.description}
+              serviceHref={toLocalizedHref(
+                post.serviceLink.href,
+                effectiveLocale,
+                prefixMode
+              )}
+              serviceLabel={post.serviceLink.label}
+              secondaryLinks={[
+                {
+                  href: ecosystemAreaPath,
+                  label: isEn
+                    ? `Service Area: ${ecosystemAreaSlug.replace(/-/g, ' ').toUpperCase()}`
+                    : `Area Layanan: ${ecosystemAreaSlug.replace(/-/g, ' ').toUpperCase()}`,
+                },
+                ...(ecosystemCaseStudyPath
+                  ? [
+                      {
+                        href: ecosystemCaseStudyPath,
+                        label: isEn ? 'Related Case Study' : 'Studi Kasus Terkait',
+                      },
+                    ]
+                  : []),
+              ]}
+            />
 
             {/* 10A. STRUCTURED LOCAL CONTEXT & FLAGSHIP CASE STUDY MESH */}
             <RelatedLocalContextBlock
@@ -1609,36 +1536,14 @@ export default function BlogPostPage() {
 
           {/* Right Sticky Desktop TOC + Consultation Card */}
           <aside className="hidden lg:block lg:col-span-4 sticky top-24 space-y-6">
-            {tocItems.length > 0 && (
-              <Card variant="soft">
-                <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold mb-4 flex items-center gap-2">
-                  <List size={14} />
-                  <span>{isEn ? 'Table of Contents' : 'Daftar Isi Artikel'}</span>
-                </p>
-                <nav
-                  aria-label={isEn ? 'Desktop Table of Contents' : 'Daftar Isi Desktop'}
-                  className="space-y-1.5 max-h-[55vh] overflow-y-auto pr-1"
-                >
-                  {tocItems.map((item) => {
-                    const isActive = activeHeadingId === item.id;
-                    return (
-                      <a
-                        key={item.id}
-                        href={`#${item.id}`}
-                        className={`block py-1.5 text-[13px] leading-snug transition-colors rounded-lg px-2.5 ${
-                          item.level === 3 ? 'ml-3 text-[12.5px]' : ''
-                        } ${
-                          isActive
-                            ? 'bg-[#EFEAFB] text-[#6A3FD0] font-semibold border-l-2 border-[#6A3FD0]'
-                            : 'text-[#5B5675] hover:text-[#17122B] hover:bg-[#FFFFFF]/70'
-                        }`}
-                      >
-                        {item.text}
-                      </a>
-                    );
-                  })}
-                </nav>
-              </Card>
+            {h2TocItems.length > 0 && (
+              <ArticleTableOfContents
+                headings={h2TocItems}
+                activeId={activeHeadingId}
+                locale={effectiveLocale}
+                variant="desktop"
+                onSelectHeading={setActiveHeadingId}
+              />
             )}
 
             <Card variant="soft" className="space-y-4">

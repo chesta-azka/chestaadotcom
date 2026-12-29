@@ -85,7 +85,12 @@ export const BLOG_SLUGS_ID: readonly string[] = [
   "era-zero-click-search-ai-overviews-strategi-geo-web-b2b",
   "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan",
   "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b",
-  "aturan-meta-ai-whatsapp-business-api-2026-aman-sop"
+  "aturan-meta-ai-whatsapp-business-api-2026-aman-sop",
+  "ai-agent-whatsapp-vs-chatbot-faq-bisnis",
+  "n8n-vs-custom-ai-agent-bisnis-indonesia",
+  "biaya-tersembunyi-saas-per-user-vs-software-custom",
+  "alur-ai-agent-whatsapp-klinik-gigi-estetika",
+  "ai-agent-developer-agen-properti-meta-ads"
 ] as const;
 
 export const BLOG_SLUGS_EN: readonly string[] = [
@@ -170,7 +175,12 @@ export const BLOG_SLUGS_EN: readonly string[] = [
   "zero-click-search-ai-overviews-b2b-geo-web-strategy",
   "shadow-ai-data-privacy-compliance-private-internal-ai-b2b",
   "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation",
-  "meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop"
+  "meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop",
+  "whatsapp-ai-agent-vs-faq-chatbot-business",
+  "n8n-vs-custom-ai-agent-indonesian-business",
+  "hidden-cost-per-user-saas-vs-custom-software",
+  "whatsapp-ai-agent-workflow-dental-aesthetic-clinics",
+  "ai-agent-property-developers-meta-ads-leads"
 ] as const;
 
 export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
@@ -257,7 +267,12 @@ export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
   "era-zero-click-search-ai-overviews-strategi-geo-web-b2b": "zero-click-search-ai-overviews-b2b-geo-web-strategy",
   "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan": "shadow-ai-data-privacy-compliance-private-internal-ai-b2b",
   "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b": "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation",
-  "aturan-meta-ai-whatsapp-business-api-2026-aman-sop": "meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop"
+  "aturan-meta-ai-whatsapp-business-api-2026-aman-sop": "meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop",
+  "ai-agent-whatsapp-vs-chatbot-faq-bisnis": "whatsapp-ai-agent-vs-faq-chatbot-business",
+  "n8n-vs-custom-ai-agent-bisnis-indonesia": "n8n-vs-custom-ai-agent-indonesian-business",
+  "biaya-tersembunyi-saas-per-user-vs-software-custom": "hidden-cost-per-user-saas-vs-custom-software",
+  "alur-ai-agent-whatsapp-klinik-gigi-estetika": "whatsapp-ai-agent-workflow-dental-aesthetic-clinics",
+  "ai-agent-developer-agen-properti-meta-ads": "ai-agent-property-developers-meta-ads-leads"
 };
 
 export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
@@ -344,7 +359,12 @@ export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
   "zero-click-search-ai-overviews-b2b-geo-web-strategy": "era-zero-click-search-ai-overviews-strategi-geo-web-b2b",
   "shadow-ai-data-privacy-compliance-private-internal-ai-b2b": "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan",
   "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation": "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b",
-  "meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop": "aturan-meta-ai-whatsapp-business-api-2026-aman-sop"
+  "meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop": "aturan-meta-ai-whatsapp-business-api-2026-aman-sop",
+  "whatsapp-ai-agent-vs-faq-chatbot-business": "ai-agent-whatsapp-vs-chatbot-faq-bisnis",
+  "n8n-vs-custom-ai-agent-indonesian-business": "n8n-vs-custom-ai-agent-bisnis-indonesia",
+  "hidden-cost-per-user-saas-vs-custom-software": "biaya-tersembunyi-saas-per-user-vs-software-custom",
+  "whatsapp-ai-agent-workflow-dental-aesthetic-clinics": "alur-ai-agent-whatsapp-klinik-gigi-estetika",
+  "ai-agent-property-developers-meta-ads-leads": "ai-agent-developer-agen-properti-meta-ads"
 };
 
 export function isValidBlogSlug(slug: string): boolean {

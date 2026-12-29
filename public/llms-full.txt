@@ -1042,6 +1042,16 @@ Scoped transparently under our Tailored to Business Scale model after a Free 30-
 ## 11. Panduan & Artikel Teknis Terbaru (Blog ID & EN)
 
 ### Bahasa Indonesia (/id/blog/*)
+- **AI Agent WhatsApp vs Chatbot FAQ (Qontak, Wati, Bot Menu): Mana yang Menghemat Kerja Admin?** (2026-12-30) — https://www.chestaa.com/id/blog/ai-agent-whatsapp-vs-chatbot-faq-bisnis
+  Bandingkan chatbot FAQ berbasis menu dan lisensi per-agent melawan AI Agent WhatsApp terkunci SOP plus human-in-the-loop untuk menghemat kerja admin harian.
+- **n8n vs Custom AI Agent untuk Bisnis Indonesia: Kapan Cukup No-Code dan Kapan Harus Custom?** (2026-12-30) — https://www.chestaa.com/id/blog/n8n-vs-custom-ai-agent-bisnis-indonesia
+  Kapan bisnis Indonesia cukup memakai otomasi visual n8n dan kapan harus membangun custom AI Agent dengan validasi ketat, hard stop, serta audit log penuh.
+- **Biaya Tersembunyi Software SaaS Per-User: Kapan Bisnis Menengah Lebih Efisien Bangun Sistem Custom?** (2026-12-30) — https://www.chestaa.com/id/blog/biaya-tersembunyi-saas-per-user-vs-software-custom
+  Bedah biaya tersembunyi software SaaS per-user dan forced AI bundling saat tim bertambah, serta kapan bisnis menengah lebih efisien membangun sistem custom.
+- **Alur AI Agent WhatsApp untuk Klinik Gigi dan Estetika: Booking Jadwal 24 Jam + Reminder Pasien** (2026-12-30) — https://www.chestaa.com/id/blog/alur-ai-agent-whatsapp-klinik-gigi-estetika
+  Panduan alur AI Agent WhatsApp untuk klinik gigi dan estetika: booking jadwal 24 jam, sinkronisasi kalender dokter, reminder pasien, serta eskalasi medis.
+- **Cara Developer dan Agen Properti Menyaring Prospek Iklan Meta Ads Otomatis dengan AI Agent** (2026-12-30) — https://www.chestaa.com/id/blog/ai-agent-developer-agen-properti-meta-ads
+  Cara developer dan agen properti menutup kebocoran iklan Meta Ads memakai web di bawah 2 detik dan AI Agent WhatsApp untuk kualifikasi prospek dan survei.
 - **Aturan AI WhatsApp Business API 2026: Mana yang Boleh & Aman?** (2026-12-30) — https://www.chestaa.com/id/blog/aturan-meta-ai-whatsapp-business-api-2026-aman-sop
   Aturan Meta soal general-purpose AI di WhatsApp Business API berlaku sejak Januari 2026 dan kini ditegakkan. Cek batasannya & syarat arsitektur AI aman.
 - **Agentic AI vs Chatbot FAQ untuk WhatsApp Operasional B2B** (2026-12-23) — https://www.chestaa.com/id/blog/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b
@@ -1056,18 +1066,18 @@ Scoped transparently under our Tailored to Business Scale model after a Free 30-
   Cara bisnis F&B, brand minuman, dan gudang di Tangerang Selatan mencegah selisih stok serta kerusakan produk lewat sistem web mobile tanpa biaya per-user.
 - **Arsitektur Website B2B <2 Detik vs Template Berat: Bedah Teknis** (2026-12-12) — https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template
   Perbandingan teknis arsitektur website B2B sub-2 detik melawan website template berat untuk perusahaan di Tangerang Selatan agar mudah dikutip AI dan Google.
-- **Internal AI untuk Otomasi Administrasi, Invoice & SOP B2B** (2026-12-11) — https://www.chestaa.com/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis
-  Cara perusahaan UMKM menengah dan B2B di Tangerang Selatan memakai Internal AI dengan guardrails dan human-in-the-loop untuk memangkas kerja admin repetitif.
-- **Website Katalog Visual Cepat <2 Detik untuk Bisnis B2B** (2026-12-11) — https://www.chestaa.com/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b
-  Cara perusahaan properti, kontraktor, dan bisnis B2B di Tangerang Selatan menjaga kecepatan web di bawah 2 detik tanpa mengorbankan kualitas foto proyek.
-- **Jasa Website, AI Agent & Otomasi Bisnis Tangerang Selatan** (2026-12-02) — https://www.chestaa.com/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan
-  Panduan memilih jasa pembuatan website cepat, AI agent WhatsApp, dan otomasi workflow terukur sesuai skala bisnis di BSD, Bintaro, Alam Sutera, dan Pamulang.
-- **AI Agent untuk Bisnis Lokal: Mana yang Benar-Benar Berguna?** (2026-11-29) — https://www.chestaa.com/id/blog/ai-agent-untuk-bisnis-lokal-yang-benar-benar-berguna
-  Bedah jujur penerapan AI agent untuk bisnis di Tangerang Selatan dan Jabodetabek: mana yang benar-benar membantu tim dan mana yang cuma buang anggaran.
-- **Website Bisnis Starter vs Skala Kustom: Apa Bedanya?** (2026-11-29) — https://www.chestaa.com/id/blog/bedah-harga-website-bisnis-1-jutaan-vs-belasan-juta
-  Perbandingan jujur ruang lingkup website bisnis dari paket awal hingga sistem kustom di Tangerang Selatan agar Anda tidak membayar fitur yang tidak terpakai.
 
 ### English (/en/blog/*)
+- **WhatsApp AI Agent vs FAQ Chatbot (Qontak, Wati, Menu Bots): Which Cuts Admin Workload?** (2026-12-30) — https://www.chestaa.com/en/blog/whatsapp-ai-agent-vs-faq-chatbot-business
+  Compare menu-based FAQ chatbots and per-agent SaaS pricing against SOP-locked WhatsApp AI Agents with human handover to cut repetitive daily admin workload.
+- **n8n vs Custom AI Agent for Indonesian Businesses: When No-Code Works vs Custom Engineering** (2026-12-30) — https://www.chestaa.com/en/blog/n8n-vs-custom-ai-agent-indonesian-business
+  Learn when Indonesian businesses can start with visual n8n workflows and when growing operations need custom AI Agents with strict validation and logging.
+- **Hidden Costs of Per-User SaaS: When Mid-Sized Businesses Save by Building Custom Software** (2026-12-30) — https://www.chestaa.com/en/blog/hidden-cost-per-user-saas-vs-custom-software
+  Examine hidden per-user SaaS license costs and forced AI bundles as teams scale, and learn when mid-sized businesses save by building owned custom software.
+- **WhatsApp AI Agent Workflow for Dental & Aesthetic Clinics: 24/7 Booking & Patient Reminders** (2026-12-30) — https://www.chestaa.com/en/blog/whatsapp-ai-agent-workflow-dental-aesthetic-clinics
+  Practical WhatsApp AI Agent workflow for dental and aesthetic clinics: 24/7 appointment booking, doctor calendar sync, reminders, and medical staff handoff.
+- **How Property Developers & Agencies Qualify Meta Ads Leads Automatically with an AI Agent** (2026-12-30) — https://www.chestaa.com/en/blog/ai-agent-property-developers-meta-ads-leads
+  How property developers and agencies stop Meta Ads lead leaks using sub-2-second websites and WhatsApp AI Agents that qualify budgets and book site visits.
 - **Meta WhatsApp Business API AI Policy 2026: What Is Allowed & Safe?** (2026-12-30) — https://www.chestaa.com/en/blog/meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop
   Meta WhatsApp Business API rules barring general-purpose AI took effect January 2026 and are actively enforced. Check compliance limits and safe SOP setup.
 - **Agentic AI vs Legacy FAQ Chatbot for B2B WhatsApp Ops** (2026-12-23) — https://www.chestaa.com/en/blog/agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation
@@ -1082,16 +1092,6 @@ Scoped transparently under our Tailored to Business Scale model after a Free 30-
   How F&B brands and warehouses in South Tangerang stop stock variance and spoilage using a mobile-first custom web system with zero per-user SaaS fees.
 - **Sub-2-Second B2B Web Architecture vs Heavy Templates** (2026-12-12) — https://www.chestaa.com/en/blog/fast-sub-2-second-b2b-web-architecture-vs-heavy-templates
   Technical comparison of sub-2-second B2B web architecture vs heavy page-builder templates for firms in South Tangerang to win search and AI citations.
-- **Internal AI for Admin, Invoice & SOP Workflow Automation** (2026-12-11) — https://www.chestaa.com/en/blog/internal-ai-for-admin-invoice-and-sop-automation
-  How mid-sized businesses and B2B teams in South Tangerang deploy Internal AI with strict guardrails and human-in-the-loop review to cut repetitive admin work.
-- **Fast Sub-2-Second Visual Catalog Websites for B2B Firms** (2026-12-11) — https://www.chestaa.com/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b
-  How property developers, contractors, and B2B firms in South Tangerang keep mobile page loads under 2 seconds without sacrificing high-res project photos.
-- **Web Development, AI Agents & Automation in South Tangerang** (2026-12-02) — https://www.chestaa.com/en/blog/web-development-ai-agent-automation-south-tangerang
-  How businesses in BSD, Bintaro, Alam Sutera, and Pamulang choose tailored fast websites, WhatsApp AI agents, and workflow automation with full client ownership.
-- **AI Agents for Local Businesses: What Works vs What Wastes** (2026-11-29) — https://www.chestaa.com/en/blog/practical-ai-agents-for-local-businesses-what-actually-works
-  An honest breakdown of AI agents for businesses in South Tangerang and Greater Jakarta: which workflows actually save team time and which waste budget.
-- **Starter vs Enterprise Business Websites: What Are You Paying For?** (2026-11-29) — https://www.chestaa.com/en/blog/business-website-pricing-1-million-vs-10-million-rupiah
-  An honest breakdown of business website scoping in South Tangerang by deliverables so you can match Phase 1 scope to budget without paying for unused bloat.
 
 ---
 

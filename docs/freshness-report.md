@@ -6,6 +6,11 @@ Laporan ini memantau tanggal `updatedAt` pada seluruh 70 artikel blog bilingual 
 
 | Bahasa | Slug Artikel | Klaster Topik | Peran | Terbit (`date`) | Diperbarui (`updatedAt`) | Usia (Hari) | Blok Pembaruan (`changelog`) | Status 180 Hari |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| ID | `ai-agent-whatsapp-vs-chatbot-faq-bisnis` | `agentic-ai` | Spoke | 2026-12-30 | 2026-12-30 | 0 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
+| ID | `n8n-vs-custom-ai-agent-bisnis-indonesia` | `otomasi-dan-software` | Spoke | 2026-12-30 | 2026-12-30 | 0 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
+| ID | `biaya-tersembunyi-saas-per-user-vs-software-custom` | `biaya-dan-memilih-vendor` | Spoke | 2026-12-30 | 2026-12-30 | 0 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
+| ID | `alur-ai-agent-whatsapp-klinik-gigi-estetika` | `agentic-ai` | Spoke | 2026-12-30 | 2026-12-30 | 0 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
+| ID | `ai-agent-developer-agen-properti-meta-ads` | `agentic-ai` | Spoke | 2026-12-30 | 2026-12-30 | 0 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
 | ID | `aturan-meta-ai-whatsapp-business-api-2026-aman-sop` | `agentic-ai` | Spoke | 2026-12-30 | 2026-12-30 | 0 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
 | ID | `agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b` | `agentic-ai` | Spoke | 2026-12-23 | 2026-12-23 | 7 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
 | ID | `bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan` | `agentic-ai` | Spoke | 2026-12-23 | 2026-12-23 | 7 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
@@ -88,6 +93,11 @@ Laporan ini memantau tanggal `updatedAt` pada seluruh 70 artikel blog bilingual 
 | ID | `otomasi-whatsapp-ai-klinik-fnb-alur-kerja` | `otomasi-dan-software` | Pillar | 2026-10-18 | 2026-10-29 | 62 | Aktif (1 entri) | SEGAR (<=180h) |
 | ID | `checklist-landing-page-konversi-tinggi-bisnis-jasa` | `website-dan-performa` | Spoke | 2026-10-19 | 2026-10-23 | 68 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
 | ID | `seo-lokal-bisnis-bsd-tangerang-selatan-google-maps` | `seo-lokal-dan-geo` | Pillar | 2026-10-20 | 2026-10-23 | 68 | Aktif (1 entri) | SEGAR (<=180h) |
+| EN | `whatsapp-ai-agent-vs-faq-chatbot-business` | `agentic-ai` | Spoke | 2026-12-30 | 2026-12-30 | 0 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
+| EN | `n8n-vs-custom-ai-agent-indonesian-business` | `otomasi-dan-software` | Spoke | 2026-12-30 | 2026-12-30 | 0 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
+| EN | `hidden-cost-per-user-saas-vs-custom-software` | `biaya-dan-memilih-vendor` | Spoke | 2026-12-30 | 2026-12-30 | 0 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
+| EN | `whatsapp-ai-agent-workflow-dental-aesthetic-clinics` | `agentic-ai` | Spoke | 2026-12-30 | 2026-12-30 | 0 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
+| EN | `ai-agent-property-developers-meta-ads-leads` | `agentic-ai` | Spoke | 2026-12-30 | 2026-12-30 | 0 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
 | EN | `meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop` | `agentic-ai` | Spoke | 2026-12-30 | 2026-12-30 | 0 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
 | EN | `agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation` | `agentic-ai` | Spoke | 2026-12-23 | 2026-12-23 | 7 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |
 | EN | `shadow-ai-data-privacy-compliance-private-internal-ai-b2b` | `agentic-ai` | Spoke | 2026-12-23 | 2026-12-23 | 7 | Tidak ditampilkan (0 edit) | SEGAR (<=180h) |

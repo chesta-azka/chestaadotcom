@@ -1322,7 +1322,7 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/blog/topik/otomasi-dan-software</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/otomasi-dan-software" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
@@ -1332,7 +1332,7 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/blog/topic/otomasi-dan-software</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/otomasi-dan-software" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/otomasi-dan-software" />
@@ -1342,7 +1342,7 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/biaya-dan-memilih-vendor" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
@@ -1352,12 +1352,62 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/blog/topic/biaya-dan-memilih-vendor</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/biaya-dan-memilih-vendor" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
     <image:image>
       <image:loc>https://www.chestaa.com/images/og/en/blog/topic/biaya-dan-memilih-vendor.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/ai-agent-whatsapp-vs-chatbot-faq-bisnis</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/ai-agent-whatsapp-vs-chatbot-faq-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/whatsapp-ai-agent-vs-faq-chatbot-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-agent-whatsapp-vs-chatbot-faq-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/ai-agent-whatsapp-vs-chatbot-faq-bisnis.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/n8n-vs-custom-ai-agent-bisnis-indonesia</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/n8n-vs-custom-ai-agent-bisnis-indonesia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/n8n-vs-custom-ai-agent-indonesian-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/n8n-vs-custom-ai-agent-bisnis-indonesia" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/n8n-vs-custom-ai-agent-bisnis-indonesia.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/biaya-tersembunyi-saas-per-user-vs-software-custom</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/biaya-tersembunyi-saas-per-user-vs-software-custom" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/hidden-cost-per-user-saas-vs-custom-software" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-tersembunyi-saas-per-user-vs-software-custom" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/biaya-tersembunyi-saas-per-user-vs-software-custom.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/alur-ai-agent-whatsapp-klinik-gigi-estetika</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/alur-ai-agent-whatsapp-klinik-gigi-estetika" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/whatsapp-ai-agent-workflow-dental-aesthetic-clinics" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/alur-ai-agent-whatsapp-klinik-gigi-estetika" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/alur-ai-agent-whatsapp-klinik-gigi-estetika.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/ai-agent-developer-agen-properti-meta-ads</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/ai-agent-developer-agen-properti-meta-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-property-developers-meta-ads-leads" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-agent-developer-agen-properti-meta-ads" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/ai-agent-developer-agen-properti-meta-ads.png</image:loc>
     </image:image>
   </url>
   <url>
@@ -2178,6 +2228,56 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
     <image:image>
       <image:loc>https://www.chestaa.com/images/og/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/whatsapp-ai-agent-vs-faq-chatbot-business</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/ai-agent-whatsapp-vs-chatbot-faq-bisnis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/whatsapp-ai-agent-vs-faq-chatbot-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-agent-whatsapp-vs-chatbot-faq-bisnis" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/whatsapp-ai-agent-vs-faq-chatbot-business.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/n8n-vs-custom-ai-agent-indonesian-business</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/n8n-vs-custom-ai-agent-bisnis-indonesia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/n8n-vs-custom-ai-agent-indonesian-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/n8n-vs-custom-ai-agent-bisnis-indonesia" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/n8n-vs-custom-ai-agent-indonesian-business.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/hidden-cost-per-user-saas-vs-custom-software</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/biaya-tersembunyi-saas-per-user-vs-software-custom" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/hidden-cost-per-user-saas-vs-custom-software" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/biaya-tersembunyi-saas-per-user-vs-software-custom" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/hidden-cost-per-user-saas-vs-custom-software.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/whatsapp-ai-agent-workflow-dental-aesthetic-clinics</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/alur-ai-agent-whatsapp-klinik-gigi-estetika" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/whatsapp-ai-agent-workflow-dental-aesthetic-clinics" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/alur-ai-agent-whatsapp-klinik-gigi-estetika" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/whatsapp-ai-agent-workflow-dental-aesthetic-clinics.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/ai-agent-property-developers-meta-ads-leads</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/ai-agent-developer-agen-properti-meta-ads" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/ai-agent-property-developers-meta-ads-leads" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/ai-agent-developer-agen-properti-meta-ads" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/ai-agent-property-developers-meta-ads-leads.png</image:loc>
     </image:image>
   </url>
   <url>

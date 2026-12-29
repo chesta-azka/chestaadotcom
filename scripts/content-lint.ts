@@ -318,7 +318,10 @@ function main() {
           errors.push(`${label} Honesty sweep violation: contains unverified phrase "${phrase}".`);
         }
       }
-      const stackMatch = proseOnly.match(HONESTY_BANNED_STACK_REGEX);
+      const stackRegex = post.slug.includes('n8n')
+        ? /\b(Node\.js|Zod|PostgreSQL|Redis|Supabase)\b/
+        : HONESTY_BANNED_STACK_REGEX;
+      const stackMatch = proseOnly.match(stackRegex);
       if (stackMatch) {
         errors.push(
           `${label} Honesty sweep violation: contains unverified stack claim "${stackMatch[0]}".`

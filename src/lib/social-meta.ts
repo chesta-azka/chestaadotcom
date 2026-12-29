@@ -3658,6 +3658,27 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
               )
               .join('')}</ul></section>`
           : '';
+      const directAnswerText = (post.directAnswer || post.aeoSummary || '').trim();
+      const aeoDirectAnswerHtml = directAnswerText
+        ? `<section data-aeo-direct-answer="true" class="mt-5 p-5 rounded-2xl bg-[#F8F6FE] border border-[#EFEAFB]">
+            <p class="font-mono text-xs uppercase text-[#6A3FD0] font-semibold">${
+              isEnPost
+                ? 'EXECUTIVE SUMMARY · DIRECT ANSWER'
+                : 'RINGKASAN EKSEKUTIF · JAWABAN LANGSUNG'
+            }</p>
+            <p class="text-base text-[#17122B] font-medium mt-2">${escapeHtmlAttr(
+              directAnswerText
+            )}</p>
+          </section>`
+        : '';
+      const reviewerProfile = post.reviewedBy
+        ? getAuthorProfile(post.reviewedBy, postLocale)
+        : undefined;
+      const reviewerText = reviewerProfile
+        ? ` · ${isEnPost ? 'Reviewed by' : 'Ditinjau oleh'} ${escapeHtmlAttr(
+            reviewerProfile.name
+          )} (${escapeHtmlAttr(reviewerProfile.role)})`
+        : '';
       return `
         <main class="bg-[#FFFFFF] text-[#17122B] min-h-screen">
           <article class="max-w-4xl mx-auto px-6 py-8">
@@ -3668,13 +3689,16 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
         post.category
       )} · ${escapeHtmlAttr(post.readTime)}</span>
               <h1 class="text-3xl sm:text-5xl font-bold mt-3">${escapeHtmlAttr(post.title)}</h1>
-              <p class="text-base text-[#17122B] mt-3">${escapeHtmlAttr(post.excerpt)}</p>
+              ${
+                aeoDirectAnswerHtml ||
+                `<p class="text-base text-[#17122B] mt-3">${escapeHtmlAttr(post.excerpt)}</p>`
+              }
               <div class="mt-4 pt-4 border-t border-[rgba(91,60,196,0.1)] text-xs text-[#5B5675]">
                 <span>${isEnPost ? 'By' : 'Oleh'} <a href="${escapeHtmlAttr(
         teamHref
       )}" rel="author" class="text-[#6A3FD0] underline">${escapeHtmlAttr(
         authorProfile.name
-      )}</a> (${escapeHtmlAttr(authorProfile.role)}) · ${
+      )}</a> (${escapeHtmlAttr(authorProfile.role)})${reviewerText} · ${
         isEnPost ? 'Updated' : 'Diperbarui'
       } ${escapeHtmlAttr(post.updatedAt)}</span>
               </div>
