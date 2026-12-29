@@ -1788,8 +1788,8 @@
     "sha256": "c61d240b6d39",
     "dHashHex": "71754e0a1a3d394c",
     "byteSize": 5066,
-    "nearestNeighborSlug": "uu-pdp-bisnis-whatsapp-ai-panduan-praktis",
-    "nearestHammingDistance": 16
+    "nearestNeighborSlug": "aturan-meta-ai-whatsapp-business-api-2026-aman-sop",
+    "nearestHammingDistance": 14
   },
   {
     "index": 65,
@@ -2098,5 +2098,33 @@
     "byteSize": 8965,
     "nearestNeighborSlug": "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan",
     "nearestHammingDistance": 14
+  },
+  {
+    "index": 76,
+    "coverId": "cover-77-meta-wa-ai-policy-2026",
+    "canonicalSlug": "aturan-meta-ai-whatsapp-business-api-2026-aman-sop",
+    "enSlug": "meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop",
+    "cluster": "agentic-ai",
+    "hero": "guardrail-gate",
+    "variant": "A",
+    "motif": "security-shield",
+    "layoutVariant": "D",
+    "accentToken": "emerald",
+    "seed": 4007537702,
+    "labels": [
+      "META AI POLICY",
+      "SOP-LOCKED",
+      "HITL SAFE"
+    ],
+    "alt": "Diagram gerbang kepatuhan aturan AI Providers Meta WhatsApp Business API 2026 dengan AI Agent terkunci SOP chestaadotcom",
+    "altEn": "Meta WhatsApp Business API 2026 AI Providers compliance architecture diagram with SOP-locked guardrails and human handover",
+    "coverPath": "/images/blog/covers/aturan-meta-ai-whatsapp-business-api-2026-aman-sop.svg",
+    "ogIdPath": "/images/og/id/blog/aturan-meta-ai-whatsapp-business-api-2026-aman-sop.png",
+    "ogEnPath": "/images/og/en/blog/meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop.png",
+    "sha256": "be4858c71913",
+    "dHashHex": "7071523a1e273d7c",
+    "byteSize": 5490,
+    "nearestNeighborSlug": "keamanan-ai-agent-prompt-injection-data-pelanggan",
+    "nearestHammingDistance": 11
   }
 ]

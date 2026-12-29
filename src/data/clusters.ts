@@ -237,6 +237,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b': 'agentic-ai',
   'agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation': 'agentic-ai',
 
+  'aturan-meta-ai-whatsapp-business-api-2026-aman-sop': 'agentic-ai',
+  'meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop': 'agentic-ai',
+
   // ============================================================================
   // CLUSTER 2: website-dan-performa
   // ============================================================================

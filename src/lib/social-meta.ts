@@ -1008,6 +1008,19 @@ export function buildStructuredDataGraph(rawPathname: string): object {
           jobTitle: authorProfile.role,
           url: teamUrl,
         },
+        ...(post.reviewedBy
+          ? (() => {
+              const reviewerProfile = getAuthorProfile(post.reviewedBy, postLocale);
+              return {
+                editor: {
+                  '@type': 'Person',
+                  name: reviewerProfile.name,
+                  jobTitle: reviewerProfile.role,
+                  url: teamUrl,
+                },
+              };
+            })()
+          : {}),
         publisher: { '@id': `${SITE_URL}/#organization` },
         datePublished: post.date,
         dateModified: post.updatedAt || post.date,

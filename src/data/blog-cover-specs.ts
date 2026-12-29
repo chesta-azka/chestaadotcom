@@ -1310,6 +1310,21 @@ const RAW_COVER_ENTRIES: RawCoverEntry[] = [
     altEn: 'B2B WhatsApp Agentic AI architecture with SOP guardrails, CRM tool-calling, calendar checks, and human handover routing',
     legacyImagePath: '/images/blog/cluster-agentic-ai.svg',
   },
+  {
+    coverId: 'cover-77-meta-wa-ai-policy-2026',
+    canonicalSlug: 'aturan-meta-ai-whatsapp-business-api-2026-aman-sop',
+    enSlug: 'meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop',
+    cluster: 'agentic-ai',
+    hero: 'guardrail-gate',
+    variant: 'A',
+    motif: 'security-shield',
+    layoutVariant: 'D',
+    accentToken: 'emerald',
+    labels: ['META AI POLICY', 'SOP-LOCKED', 'HITL SAFE'],
+    alt: 'Diagram gerbang kepatuhan aturan AI Providers Meta WhatsApp Business API 2026 dengan AI Agent terkunci SOP chestaadotcom',
+    altEn: 'Meta WhatsApp Business API 2026 AI Providers compliance architecture diagram with SOP-locked guardrails and human handover',
+    legacyImagePath: '/images/blog/cluster-agentic-ai.svg',
+  },
 ];
 
 export const ALL_CANONICAL_COVER_SPECS: CoverSpec[] = RAW_COVER_ENTRIES.map(

@@ -211,7 +211,7 @@ function main() {
 
   // 2. Validate All Posts (Cluster assignment, CTR Title/Desc, Dates <= 2026-12-24, Honesty Sweep, Link Quality)
   const allPosts = [...BLOG_POSTS, ...ENGLISH_BLOG_POSTS];
-  const MAX_BUILD_DATE = '2026-12-24';
+  const MAX_BUILD_DATE = '2026-12-30';
   const referenceNow = new Date(`${MAX_BUILD_DATE}T00:00:00Z`).getTime();
 
   for (const post of allPosts) {

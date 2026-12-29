@@ -84,7 +84,8 @@ export const BLOG_SLUGS_ID: readonly string[] = [
   "sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b",
   "era-zero-click-search-ai-overviews-strategi-geo-web-b2b",
   "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan",
-  "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b"
+  "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b",
+  "aturan-meta-ai-whatsapp-business-api-2026-aman-sop"
 ] as const;
 
 export const BLOG_SLUGS_EN: readonly string[] = [
@@ -168,7 +169,8 @@ export const BLOG_SLUGS_EN: readonly string[] = [
   "b2b-warehouse-operations-stock-delivery-note-web-system",
   "zero-click-search-ai-overviews-b2b-geo-web-strategy",
   "shadow-ai-data-privacy-compliance-private-internal-ai-b2b",
-  "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation"
+  "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation",
+  "meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop"
 ] as const;
 
 export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
@@ -254,7 +256,8 @@ export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
   "sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b": "b2b-warehouse-operations-stock-delivery-note-web-system",
   "era-zero-click-search-ai-overviews-strategi-geo-web-b2b": "zero-click-search-ai-overviews-b2b-geo-web-strategy",
   "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan": "shadow-ai-data-privacy-compliance-private-internal-ai-b2b",
-  "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b": "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation"
+  "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b": "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation",
+  "aturan-meta-ai-whatsapp-business-api-2026-aman-sop": "meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop"
 };
 
 export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
@@ -340,7 +343,8 @@ export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
   "b2b-warehouse-operations-stock-delivery-note-web-system": "sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b",
   "zero-click-search-ai-overviews-b2b-geo-web-strategy": "era-zero-click-search-ai-overviews-strategi-geo-web-b2b",
   "shadow-ai-data-privacy-compliance-private-internal-ai-b2b": "bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan",
-  "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation": "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b"
+  "agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation": "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b",
+  "meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop": "aturan-meta-ai-whatsapp-business-api-2026-aman-sop"
 };
 
 export function isValidBlogSlug(slug: string): boolean {

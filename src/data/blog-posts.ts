@@ -121,6 +121,8 @@ import { BLOG_POSTS_75_ID_RAW } from './blog-posts-75-id';
 import { BLOG_POSTS_75_EN_RAW } from './blog-posts-75-en';
 import { BLOG_POSTS_76_ID_RAW } from './blog-posts-76-id';
 import { BLOG_POSTS_76_EN_RAW } from './blog-posts-76-en';
+import { BLOG_POSTS_77_ID_RAW } from './blog-posts-77-id';
+import { BLOG_POSTS_77_EN_RAW } from './blog-posts-77-en';
 
 export type BlogAuthorId = 'chesta' | 'zeeshan';
 
@@ -362,6 +364,7 @@ export interface BlogPost {
   categorySlug: string;
   tags: string[];
   author: BlogAuthorId;
+  reviewedBy?: BlogAuthorId;
   date: string;
   updatedAt: string;
   changelog?: BlogChangelogEntry[];
@@ -776,7 +779,7 @@ function sanitizeContentBlocks(blocks: BlogContentBlock[]): BlogContentBlock[] {
     });
 }
 
-const MAX_BUILD_DATE_WIB = '2026-10-29';
+const MAX_BUILD_DATE_WIB = '2026-12-30';
 
 export function defineBlogPost(raw: RawBlogPostInput): BlogPost {
   const locale = raw.locale || 'id';
@@ -3035,6 +3038,7 @@ function enrichClusterAndInternalLinks(
 }
 
 const RAW_INDONESIAN_BLOG_POSTS: BlogPost[] = [
+  ...BLOG_POSTS_77_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_76_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_75_ID_RAW.map(defineBlogPost),
   ...BLOG_POSTS_74_ID_RAW.map(defineBlogPost),
@@ -3095,6 +3099,7 @@ const RAW_INDONESIAN_BLOG_POSTS: BlogPost[] = [
 ];
 
 const RAW_ENGLISH_BLOG_POSTS: BlogPost[] = [
+  ...BLOG_POSTS_77_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_76_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_75_EN_RAW.map(defineBlogPost),
   ...BLOG_POSTS_74_EN_RAW.map(defineBlogPost),

@@ -727,6 +727,19 @@ export default function BlogPostPage() {
           jobTitle: authorProfile.role,
           url: `https://www.chestaa.com${authorTeamHref}`,
         },
+        ...(post.reviewedBy
+          ? (() => {
+              const reviewerProfile = getAuthorProfile(post.reviewedBy, effectiveLocale);
+              return {
+                editor: {
+                  '@type': 'Person',
+                  name: reviewerProfile.name,
+                  jobTitle: reviewerProfile.role,
+                  url: `https://www.chestaa.com${authorTeamHref}`,
+                },
+              };
+            })()
+          : {}),
         publisher: {
           '@type': 'Organization',
           '@id': 'https://www.chestaa.com/#organization',

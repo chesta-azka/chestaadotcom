@@ -32,7 +32,7 @@ export const SITE_URL = (
   'https://www.chestaa.com'
 ).replace(/\/+$/, '');
 
-const MAX_BUILD_DATE = '2026-12-24';
+const MAX_BUILD_DATE = '2026-12-30';
 const AREA_WAVE_DATE = '2026-10-29';
 
 export interface SitemapRouteEntry {
@@ -1145,6 +1145,26 @@ export function generateLlmsFullTxt(baseUrl: string = SITE_URL): string {
     '- **Q (EN)**: Who will speak directly with our company during the audit session? — **A**: Your company speaks directly with chestaadotcom co-founders Chesta Azka (Architecture, Product, Technology; coding since 2021) and Zeeshan (Operations and Client Success). Working directly without intermediary sales representatives guarantees accurate technical diagnostics across high-speed web architecture, deterministic AI guardrails, and realistic project scoping from the very first conversation.',
     '- **Q (EN)**: What should we prepare and can we meet in person in BSD or South Tangerang? — **A**: You do not need technical specifications or account logins beforehand. Simply outline the daily operational bottlenecks draining staff time alongside the spreadsheets or applications currently in use. Sessions run flexibly via Google Meet or scheduled face-to-face meetings around BSD City, Alam Sutera, Bintaro, and South Tangerang.',
     '- **Q (EN)**: How are project investment, payment milestones, and asset ownership structured? — **A**: chestaadotcom applies a Tailored to Business Scale model scoped after a free 30-minute audit, free from recurring per-user seat fees. Payments follow transparent terms: 50% upfront deposit before development and 50% settlement prior to handover, while your company retains 100% ownership of domains, hosting, source code, and data.',
+    '',
+    '---',
+    '',
+    '## 11. Panduan & Artikel Teknis Terbaru (Blog ID & EN)',
+    '',
+    '### Bahasa Indonesia (/id/blog/*)',
+    ...getPublishedBlogPosts('id')
+      .slice(0, 12)
+      .map(
+        (post) =>
+          `- **${post.title}** (${post.date}) — ${cleanBase}/id/blog/${post.slug}\n  ${post.metaDescription}`
+      ),
+    '',
+    '### English (/en/blog/*)',
+    ...getPublishedBlogPosts('en')
+      .slice(0, 12)
+      .map(
+        (post) =>
+          `- **${post.title}** (${post.date}) — ${cleanBase}/en/blog/${post.slug}\n  ${post.metaDescription}`
+      ),
     '',
   ].join('\n'));
 }

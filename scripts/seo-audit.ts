@@ -28,7 +28,7 @@ import {
   getUnifiedAreaPath,
 } from '../src/data/unified-areas';
 
-const MAX_BUILD_DATE = '2026-12-24';
+const MAX_BUILD_DATE = '2026-12-30';
 const AREA_WAVE_DATE = '2026-10-29';
 const PLACEHOLDER_REGEX = /\[(ISI|KONFIRMASI|VERIFIKASI|TODO)[^\]]*\]/i;
 const TRAILING_CONNECTOR_REGEX =

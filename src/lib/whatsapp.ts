@@ -230,6 +230,10 @@ export function buildWhatsAppMessage(
     }
   }
 
+  if (type === 'custom' && context.message?.trim()) {
+    return context.message.trim();
+  }
+
   return locale === 'en'
     ? 'Hello chestaadotcom team, I would like to discuss website development / business automation systems for our company.'
     : 'Halo tim chestaadotcom, saya tertarik berdiskusi mengenai pembuatan website / sistem otomasi bisnis untuk perusahaan kami.';
