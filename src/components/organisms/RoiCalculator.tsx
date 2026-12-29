@@ -1,244 +1,263 @@
-'use client';
+import React, { useMemo, useState } from 'react';
+import { ArrowUpRight, Calculator, Clock, MessageCircle, ShieldCheck, Users } from 'lucide-react';
+import { buildWhatsAppLink } from '../../lib/whatsapp';
+import { trackWaClick } from '../../lib/analytics';
 
-import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
-import { ArrowRight, ShieldAlert, CheckCircle2, X } from 'lucide-react';
+export interface RoiCalculatorProps {
+  locale?: 'id' | 'en';
+  id?: string;
+}
 
-export default function RoiCalculator() {
-  const [monthlyClicks, setMonthlyClicks] = useState<number>(2000); // monthly ad visitors (500 to 10000)
-  const [loadSpeed, setLoadSpeed] = useState<number>(4.0); // in seconds (1 to 10)
-  const [isModalOpen, setIsModalOpen] = useState<boolean>(false);
-  const [email, setEmail] = useState<string>('');
-  const [whatsapp, setWhatsapp] = useState<string>('');
-  const [submitted, setSubmitted] = useState<boolean>(false);
+const WORKING_DAYS_PER_MONTH = 22;
 
-  // Reactive Logic: Every second above 1.5s raises mobile visitor bounce drop
-  const excessSeconds = Math.max(0, loadSpeed - 1.5);
-  const dropPercentage = Math.min(0.75, excessSeconds * 0.12);
-  const lostVisitorsMonthly = Math.round(monthlyClicks * dropPercentage);
-  const rescuedVisitorsMonthly = Math.round(lostVisitorsMonthly * 0.85);
+export function RoiCalculator({
+  locale = 'id',
+  id = 'kalkulator-jam-admin',
+}: RoiCalculatorProps): React.ReactElement {
+  const isEn = locale === 'en';
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!email && !whatsapp) return;
-    setSubmitted(true);
-    setTimeout(() => {
-      setIsModalOpen(false);
-      setSubmitted(false);
-      setEmail('');
-      setWhatsapp('');
-    }, 2500);
-  };
+  const [dailyChats, setDailyChats] = useState<number>(60);
+  const [minutesPerChat, setMinutesPerChat] = useState<number>(6);
+  const [adminCount, setAdminCount] = useState<number>(3);
+
+  const dailyMinutesTotal = dailyChats * minutesPerChat;
+  const monthlyHoursTotal = Math.round((dailyMinutesTotal * WORKING_DAYS_PER_MONTH) / 60);
+  const dailyHoursTotal = Math.round((dailyMinutesTotal / 60) * 10) / 10;
+  const monthlyHoursPerAdmin = Math.round((monthlyHoursTotal / Math.max(1, adminCount)) * 10) / 10;
+
+  const waMessage = useMemo(() => {
+    if (isEn) {
+      return [
+        'Hello Chesta & Zeeshan (chestaadotcom),',
+        'I just used the Admin Workload Estimator on chestaa.com and would like to bring this estimate to a Free 30-Minute Audit:',
+        `- Incoming WhatsApp chats / requests per day: ${dailyChats}`,
+        `- Average manual reply & recap time per chat: ${minutesPerChat} minutes`,
+        `- Admin staff handling inquiries: ${adminCount} people`,
+        `- Calculated repetitive admin workload: ~${monthlyHoursTotal} hours/month (~${monthlyHoursPerAdmin} hours/staff across ${WORKING_DAYS_PER_MONTH} working days).`,
+        'Could we review which parts of this workflow are best suited for an SOP-locked AI Agent or workflow automation?',
+      ].join('\n');
+    }
+
+    return [
+      'Halo Chesta & Zeeshan (chestaadotcom),',
+      'Saya baru menghitung estimasi jam kerja admin di chestaa.com dan ingin membawa angka ini ke sesi Audit Gratis 30 Menit:',
+      `- Jumlah chat WA / permintaan masuk per hari: ${dailyChats}`,
+      `- Rata-rata waktu balas & rekap manual per chat: ${minutesPerChat} menit`,
+      `- Jumlah staf admin yang menangani: ${adminCount} orang`,
+      `- Estimasi beban kerja repetitif: ~${monthlyHoursTotal} jam/bulan (~${monthlyHoursPerAdmin} jam/staf untuk ${WORKING_DAYS_PER_MONTH} hari kerja).`,
+      'Mohon bantuannya untuk membedah bagian mana yang tepat diotomasi dengan AI Agent terkunci SOP atau otomasi workflow.',
+    ].join('\n');
+  }, [adminCount, dailyChats, isEn, minutesPerChat, monthlyHoursPerAdmin, monthlyHoursTotal]);
+
+  const waUrl = useMemo(
+    () =>
+      buildWhatsAppLink(
+        {
+          type: 'custom',
+          message: waMessage,
+        },
+        locale
+      ),
+    [locale, waMessage]
+  );
 
   return (
-    <div className="w-full my-16 p-6 sm:p-10 rounded-3xl bg-gradient-to-br from-indigo-950/40 via-[#0d0d12] to-purple-950/40 border border-indigo-500/30 backdrop-blur-2xl shadow-[0_0_50px_rgba(99,102,241,0.15)] relative overflow-hidden">
-      {/* Background glow animation */}
-      <motion.div
-        animate={{
-          opacity: [0.1, 0.25, 0.1],
-          scale: [1, 1.05, 1],
-        }}
-        transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute top-0 right-0 w-96 h-96 bg-red-600/10 rounded-full blur-[120px] pointer-events-none"
-      />
-
-      <div className="relative z-10 max-w-4xl mx-auto space-y-10">
-        <div className="text-center space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-red-950/80 border border-red-500/30 text-red-400 text-xs font-mono uppercase tracking-wider">
-            <ShieldAlert size={13} className="animate-pulse" />
-            <span>Simulasi Kebocoran Konversi Mobile B2B</span>
+    <section
+      id={id}
+      aria-label={
+        isEn
+          ? 'Transparent Admin Workload Estimator'
+          : 'Kalkulator Transparan Estimasi Jam Kerja Admin'
+      }
+      className="w-full my-10 p-6 sm:p-8 md:p-10 rounded-[24px] bg-[#FFFFFF] border border-[#EFEAFB] shadow-[0_12px_32px_rgba(23,18,43,0.05)]"
+    >
+      <div className="max-w-4xl mx-auto space-y-8">
+        <div className="space-y-2.5 max-w-2xl">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EFEAFB] text-[#6A3FD0] font-mono text-[11px] uppercase tracking-[0.08em] font-semibold">
+            <Calculator size={13} />
+            <span>
+              {isEn
+                ? 'TRANSPARENT ADMIN HOURS ESTIMATOR'
+                : 'KALKULATOR TRANSPARAN JAM KERJA ADMIN'}
+            </span>
           </div>
-          <h2 className="text-2xl sm:text-4xl font-bold tracking-tight text-white">
-            Berapa Banyak Prospek Terbuang Karena Website Lambat?
-          </h2>
-          <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed">
-            Geser parameter di bawah ini untuk memperkirakan potensi penurunan prospek akibat kecepatan muat halaman seluler di atas 2 detik.
+          <h3 className="text-[22px] sm:text-[26px] font-display font-bold text-[#17122B] leading-[1.25]">
+            {isEn
+              ? 'How many repetitive admin hours go into manual WhatsApp replies each month?'
+              : 'Berapa Jam Kerja Admin yang Habis untuk Balas & Rekap WhatsApp Manual Tiap Bulan?'}
+          </h3>
+          <p className="text-[14.5px] sm:text-[15px] text-[#5B5675] leading-[1.65]">
+            {isEn
+              ? 'Adjust the three inputs below to see the raw monthly hours spent on manual replies and data recaps before deciding what to automate.'
+              : 'Geser tiga parameter di bawah sesuai kondisi harian tim Anda untuk melihat beban jam kerja repetitif bulanan sebelum menentukan bagian mana yang perlu diotomasi.'}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-          {/* Sliders Input Column */}
-          <div className="space-y-8 p-6 sm:p-8 rounded-2xl bg-white/[0.02] border border-white/10 backdrop-blur-md">
-            {/* Input 1: Monthly Visitors */}
-            <div className="space-y-3">
-              <div className="flex justify-between items-center">
-                <label className="text-sm font-medium text-slate-200">
-                  Jumlah Klik / Kunjungan Bulanan Anda
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          {/* 3 User-Controlled Sliders */}
+          <div className="lg:col-span-7 p-6 rounded-[20px] bg-[#F8F6FE] border border-[#EFEAFB] space-y-6">
+            {/* Slider 1: Daily WA Chats */}
+            <div className="space-y-2.5">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <label
+                  htmlFor={`${id}-daily-chats`}
+                  className="text-[14px] font-semibold text-[#17122B]"
+                >
+                  {isEn
+                    ? '1. Incoming WhatsApp chats / requests per day'
+                    : '1. Jumlah chat WA / permintaan masuk per hari'}
                 </label>
-                <span className="text-base font-bold text-indigo-400 font-mono">
-                  {monthlyClicks.toLocaleString('id-ID')} kunjungan / bln
+                <span className="px-2.5 py-0.5 rounded-md bg-[#EFEAFB] text-[#6A3FD0] font-mono text-[13px] font-bold">
+                  {dailyChats} {isEn ? 'chats/day' : 'chat/hari'}
                 </span>
               </div>
               <input
+                id={`${id}-daily-chats`}
                 type="range"
-                min={500}
-                max={10000}
-                step={250}
-                value={monthlyClicks}
-                onChange={(e) => setMonthlyClicks(Number(e.target.value))}
-                className="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-indigo-500"
+                min={10}
+                max={300}
+                step={5}
+                value={dailyChats}
+                onChange={(e) => setDailyChats(Number(e.target.value))}
+                className="w-full h-2 bg-[#EFEAFB] rounded-lg appearance-none cursor-pointer accent-[#6A3FD0]"
               />
-              <div className="flex justify-between text-xs text-slate-500 font-mono">
-                <span>500 klik</span>
-                <span>5.000 klik</span>
-                <span>10.000 klik</span>
+              <div className="flex justify-between text-[11px] font-mono text-[#5B5675]">
+                <span>10</span>
+                <span>150</span>
+                <span>300</span>
               </div>
             </div>
 
-            {/* Input 2: Load Speed */}
-            <div className="space-y-3">
-              <div className="flex justify-between items-center">
-                <label className="text-sm font-medium text-slate-200">
-                  Kecepatan Loading Web Anda Sekarang
+            {/* Slider 2: Avg minutes per chat */}
+            <div className="space-y-2.5">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <label
+                  htmlFor={`${id}-minutes-per-chat`}
+                  className="text-[14px] font-semibold text-[#17122B]"
+                >
+                  {isEn
+                    ? '2. Average minutes to reply & recap manually per chat'
+                    : '2. Rata-rata menit balas & rekap manual per chat'}
                 </label>
-                <span className="text-base font-bold text-red-400 font-mono">
-                  {loadSpeed.toFixed(1)} Detik
+                <span className="px-2.5 py-0.5 rounded-md bg-[#EFEAFB] text-[#6A3FD0] font-mono text-[13px] font-bold">
+                  {minutesPerChat} {isEn ? 'min/chat' : 'menit/chat'}
                 </span>
               </div>
               <input
+                id={`${id}-minutes-per-chat`}
                 type="range"
-                min={1.0}
-                max={10.0}
-                step={0.5}
-                value={loadSpeed}
-                onChange={(e) => setLoadSpeed(Number(e.target.value))}
-                className="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-red-500"
+                min={1}
+                max={20}
+                step={1}
+                value={minutesPerChat}
+                onChange={(e) => setMinutesPerChat(Number(e.target.value))}
+                className="w-full h-2 bg-[#EFEAFB] rounded-lg appearance-none cursor-pointer accent-[#6A3FD0]"
               />
-              <div className="flex justify-between text-xs text-slate-500 font-mono">
-                <span>1.0s (&lt;2 Detik)</span>
-                <span>5.0s (Standar)</span>
-                <span>10.0s (Sangat Lambat)</span>
+              <div className="flex justify-between text-[11px] font-mono text-[#5B5675]">
+                <span>1 {isEn ? 'min' : 'mnt'}</span>
+                <span>10 {isEn ? 'min' : 'mnt'}</span>
+                <span>20 {isEn ? 'min' : 'mnt'}</span>
+              </div>
+            </div>
+
+            {/* Slider 3: Number of admin staff */}
+            <div className="space-y-2.5">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <label
+                  htmlFor={`${id}-admin-count`}
+                  className="text-[14px] font-semibold text-[#17122B]"
+                >
+                  {isEn
+                    ? '3. Number of admin staff handling chats'
+                    : '3. Jumlah staf admin yang menangani'}
+                </label>
+                <span className="px-2.5 py-0.5 rounded-md bg-[#EFEAFB] text-[#6A3FD0] font-mono text-[13px] font-bold">
+                  {adminCount} {isEn ? 'staff' : 'orang'}
+                </span>
+              </div>
+              <input
+                id={`${id}-admin-count`}
+                type="range"
+                min={1}
+                max={25}
+                step={1}
+                value={adminCount}
+                onChange={(e) => setAdminCount(Number(e.target.value))}
+                className="w-full h-2 bg-[#EFEAFB] rounded-lg appearance-none cursor-pointer accent-[#6A3FD0]"
+              />
+              <div className="flex justify-between text-[11px] font-mono text-[#5B5675]">
+                <span>1</span>
+                <span>12</span>
+                <span>25</span>
               </div>
             </div>
           </div>
 
-          {/* Reactive Outputs Column */}
-          <motion.div
-            animate={lostVisitorsMonthly > 2500 ? { x: [0, -2, 2, -2, 2, 0] } : { x: 0 }}
-            transition={{
-              duration: 0.4,
-              repeat: lostVisitorsMonthly > 2500 ? Infinity : 0,
-              repeatDelay: 2,
-            }}
-            className="p-6 sm:p-8 rounded-2xl bg-red-950/20 border border-red-500/30 backdrop-blur-xl flex flex-col justify-between space-y-6 shadow-2xl"
-          >
-            {/* Output Display 1: Lost Visits */}
-            <div className="space-y-2">
-              <span className="text-xs font-mono text-red-400 uppercase tracking-widest">
-                [ Estimasi Kebocoran Kunjungan ]
-              </span>
-              <div className="text-3xl sm:text-5xl font-extrabold text-red-400 tracking-tight font-mono drop-shadow-[0_0_20px_rgba(248,113,113,0.4)]">
-                {lostVisitorsMonthly.toLocaleString('id-ID')}{' '}
-                <span className="text-xs text-slate-400 font-sans font-normal">
-                  prospek / bulan pergi sebelum konten tampil
-                </span>
-              </div>
-              <p className="text-xs text-slate-400">
-                Pengunjung mobile meninggalkan halaman sebelum informasi produk atau tombol WhatsApp terbuka.
-              </p>
-            </div>
-
-            {/* Technical Note */}
-            <div className="p-4 rounded-xl bg-black/40 border border-red-500/20 text-xs text-slate-300">
-              Optimasi kecepatan muat &lt;2 detik menjaga efisiensi kampanye iklan dan kredibilitas B2B perusahaan Anda.
-            </div>
-
-            {/* Output Display 2: Projected Rescue */}
-            <div className="space-y-1 pt-4 border-t border-white/10">
-              <span className="text-xs font-mono text-emerald-400 uppercase tracking-widest">
-                [ Proyeksi Arsitektur chestaadotcom &lt;2 Detik ]
-              </span>
-              <div className="text-2xl sm:text-3xl font-extrabold text-emerald-400 tracking-tight font-mono">
-                +{rescuedVisitorsMonthly.toLocaleString('id-ID')}{' '}
-                <span className="text-xs text-slate-400 font-sans font-normal">
-                  kunjungan tertahan untuk konversi WhatsApp
-                </span>
-              </div>
-            </div>
-
-            {/* CTA Button */}
-            <button
-              onClick={() => setIsModalOpen(true)}
-              className="w-full py-4 rounded-full bg-gradient-to-r from-red-600 to-indigo-600 hover:from-red-700 hover:to-indigo-700 text-white font-bold text-sm transition-all shadow-[0_0_30px_rgba(239,68,68,0.4)] cursor-pointer flex items-center justify-center gap-2"
-            >
-              <span>Jadwalkan Audit Gratis 30 Menit</span>
-              <ArrowRight size={16} />
-            </button>
-          </motion.div>
-        </div>
-      </div>
-
-      {/* LEAD CAPTURE MODAL */}
-      <AnimatePresence>
-        {isModalOpen && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center px-4 bg-black/80 backdrop-blur-md">
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95, y: 20 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.95, y: 20 }}
-              className="relative w-full max-w-lg p-8 rounded-3xl bg-[#0f0f17] border border-indigo-500/40 shadow-2xl space-y-6"
-            >
-              <button
-                onClick={() => setIsModalOpen(false)}
-                className="absolute top-6 right-6 text-slate-400 hover:text-white"
-              >
-                <X size={20} />
-              </button>
-
-              <div className="space-y-2">
-                <span className="text-xs font-mono text-indigo-400 uppercase tracking-wider">
-                  [ Audit Kecepatan &amp; Arsitektur ]
-                </span>
-                <h3 className="text-2xl font-bold text-white">Audit Gratis 30 Menit</h3>
-                <p className="text-sm text-slate-300">
-                  Masukkan email perusahaan dan nomor WhatsApp Anda. Tim co-founder chestaadotcom akan membedah potensi perbaikan kecepatan website Anda secara transparan.
+          {/* Transparent Pure-Hours Output Panel */}
+          <div className="lg:col-span-5 p-6 rounded-[20px] bg-[#F8F6FE] border-2 border-[#6A3FD0]/25 flex flex-col justify-between gap-5">
+            <div className="space-y-4">
+              <div className="space-y-1">
+                <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold flex items-center gap-1.5">
+                  <Clock size={13} />
+                  <span>
+                    {isEn ? 'REPETITIVE ADMIN HOURS / MONTH' : 'ESTIMASI JAM KERJA REPETITIF / BULAN'}
+                  </span>
+                </p>
+                <div className="flex items-baseline gap-2 pt-1">
+                  <span className="text-[38px] sm:text-[42px] font-display font-bold tracking-tight text-[#17122B] leading-none">
+                    {monthlyHoursTotal.toLocaleString(isEn ? 'en-US' : 'id-ID')}
+                  </span>
+                  <span className="text-[16px] font-semibold text-[#6A3FD0]">
+                    {isEn ? 'hours / month' : 'jam / bulan'}
+                  </span>
+                </div>
+                <p className="text-[13px] text-[#5B5675] pt-1 leading-[1.6]">
+                  {isEn
+                    ? `Calculated directly: ${dailyChats} chats × ${minutesPerChat} min × ${WORKING_DAYS_PER_MONTH} working days ÷ 60 (~${dailyHoursTotal} hours/day total).`
+                    : `Rumus transparan: ${dailyChats} chat × ${minutesPerChat} menit × ${WORKING_DAYS_PER_MONTH} hari kerja ÷ 60 (~${dailyHoursTotal} jam/hari total).`}
                 </p>
               </div>
 
-              {submitted ? (
-                <div className="p-6 rounded-2xl bg-emerald-950/40 border border-emerald-500/30 text-center space-y-3">
-                  <CheckCircle2 size={40} className="mx-auto text-emerald-400 animate-bounce" />
-                  <h4 className="text-lg font-bold text-white">Permintaan Audit Diterima!</h4>
-                  <p className="text-xs text-slate-300">
-                    Tim kami akan menghubungi Anda melalui saluran resmi dalam waktu singkat.
-                  </p>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit} className="space-y-4">
-                  <div className="space-y-2">
-                    <label className="text-xs font-mono text-slate-300">Email Perusahaan</label>
-                    <input
-                      type="email"
-                      required
-                      placeholder="nama@perusahaan.com"
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm focus:outline-none focus:border-indigo-500"
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <label className="text-xs font-mono text-slate-300">Nomor WhatsApp Aktif</label>
-                    <input
-                      type="tel"
-                      required
-                      placeholder="08xxxxxxxxxx"
-                      value={whatsapp}
-                      onChange={(e) => setWhatsapp(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white text-sm focus:outline-none focus:border-indigo-500"
-                    />
-                  </div>
-                  <button
-                    type="submit"
-                    className="w-full py-4 rounded-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition-all shadow-lg cursor-pointer"
-                  >
-                    Kirim Permintaan Audit
-                  </button>
-                </form>
-              )}
-            </motion.div>
+              <div className="p-3.5 rounded-[14px] bg-[#FFFFFF] border border-[#EFEAFB] flex items-center justify-between gap-3">
+                <span className="text-[13px] text-[#5B5675] inline-flex items-center gap-1.5">
+                  <Users size={14} className="text-[#6A3FD0]" />
+                  <span>{isEn ? 'Average load per admin' : 'Rata-rata beban per staf'}</span>
+                </span>
+                <span className="font-mono text-[13.5px] font-bold text-[#17122B]">
+                  ~{monthlyHoursPerAdmin} {isEn ? 'hrs/mo' : 'jam/bln'}
+                </span>
+              </div>
+
+              <div className="p-3.5 rounded-[14px] bg-[#FFFFFF] border border-[#EFEAFB] flex items-start gap-2 text-[12px] text-[#5B5675] leading-[1.55]">
+                <ShieldCheck size={15} className="text-[#6A3FD0] shrink-0 mt-0.5" />
+                <span>
+                  {isEn
+                    ? 'Estimate is calculated directly from your input numbers, not a guaranteed fixed outcome. Scope is determined transparently after a Free 30-Minute Audit.'
+                    : 'Estimasi dihitung langsung dari angka input Anda, bukan jaminan hasil tetap. Ruang lingkup dan kebutuhan sistem ditentukan transparan setelah Audit Gratis 30 Menit.'}
+                </span>
+              </div>
+            </div>
+
+            <a
+              href={waUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackWaClick('calculator', 'admin_hours_estimator', locale)}
+              className="w-full inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded-full bg-[#6A3FD0] hover:bg-[#5230B0] text-[#FFFFFF] text-[14px] font-semibold shadow-[0_6px_18px_-4px_rgba(106,63,208,0.28)] transition-colors text-center"
+            >
+              <MessageCircle size={16} />
+              <span>
+                {isEn
+                  ? 'Bring This Estimate to a Free 30-Minute Audit'
+                  : 'Bawa Estimasi Ini ke Audit Gratis 30 Menit'}
+              </span>
+              <ArrowUpRight size={15} />
+            </a>
           </div>
-        )}
-      </AnimatePresence>
-    </div>
+        </div>
+      </div>
+    </section>
   );
 }
+
+export default RoiCalculator;

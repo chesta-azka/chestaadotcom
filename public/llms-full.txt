@@ -1042,6 +1042,16 @@ Scoped transparently under our Tailored to Business Scale model after a Free 30-
 ## 11. Panduan & Artikel Teknis Terbaru (Blog ID & EN)
 
 ### Bahasa Indonesia (/id/blog/*)
+- **Sistem Operasional Brand F&B Multi-Cabang: Pencatatan Suhu, Stok, dan Barang Gagal Real-Time** (2026-12-30) — https://www.chestaa.com/id/blog/sistem-operasional-fnb-multi-cabang-suhu-stok
+  Sistem operasional brand F&B multi-cabang untuk mencatat suhu penyimpanan, stok harian, dan barang gagal real-time dari HP tanpa biaya lisensi per-user.
+- **Otomasi Gudang Logistik dan Distributor: Memangkas Kesalahan Input Manual Surat Jalan dan Rekap Stok** (2026-12-30) — https://www.chestaa.com/id/blog/otomasi-gudang-logistik-distributor-surat-jalan
+  Cara gudang logistik dan distributor memangkas kesalahan input manual surat jalan serta selisih rekap stok harian lewat database terpusat tanpa input ganda.
+- **Takut AI Halusinasi Salah Memberikan Harga? Begini Cara Kerja Guardrails SOP dan Human-in-the-Loop** (2026-12-30) — https://www.chestaa.com/id/blog/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop
+  Cara mencegah AI Agent halusinasi salah memberi harga atau janji layanan lewat SOP grounding, validasi skema ketat, hard stop, dan human-in-the-loop.
+- **Studi Kasus Rumah Tropis: Bagaimana Katalog Arsitektur Resolusi Tinggi Dibuka di Bawah 2 Detik** (2026-12-30) — https://www.chestaa.com/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik
+  Bedah arsitektur studi kasus Rumah Tropis: cara membuka katalog arsitektur beresolusi tinggi di bawah 2 detik pada jaringan seluler tanpa mengorbankan foto.
+- **Iklan Meta dan Google Ads Jalan Terus Tapi Sepi Closing? Cek Kebocoran Loading Web dan Respon WA** (2026-12-30) — https://www.chestaa.com/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa
+  Iklan Meta dan Google Ads terus berjalan tapi sepi closing? Bedah kebocoran di halaman landing lambat seluler dan respons chat WhatsApp yang terlambat.
 - **AI Agent WhatsApp vs Chatbot FAQ (Qontak, Wati, Bot Menu): Mana yang Menghemat Kerja Admin?** (2026-12-30) — https://www.chestaa.com/id/blog/ai-agent-whatsapp-vs-chatbot-faq-bisnis
   Bandingkan chatbot FAQ berbasis menu dan lisensi per-agent melawan AI Agent WhatsApp terkunci SOP plus human-in-the-loop untuk menghemat kerja admin harian.
 - **n8n vs Custom AI Agent untuk Bisnis Indonesia: Kapan Cukup No-Code dan Kapan Harus Custom?** (2026-12-30) — https://www.chestaa.com/id/blog/n8n-vs-custom-ai-agent-bisnis-indonesia
@@ -1056,18 +1066,18 @@ Scoped transparently under our Tailored to Business Scale model after a Free 30-
   Aturan Meta soal general-purpose AI di WhatsApp Business API berlaku sejak Januari 2026 dan kini ditegakkan. Cek batasannya & syarat arsitektur AI aman.
 - **Agentic AI vs Chatbot FAQ untuk WhatsApp Operasional B2B** (2026-12-23) — https://www.chestaa.com/id/blog/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b
   Alasan chatbot menu kaku membuat prospek B2B kabur, serta cara Agentic AI berpagar SOP mengkualifikasi lead WhatsApp, memanggil CRM, dan eskalasi ke staf.
-- **Bahaya Shadow AI & UU PDP: Solusi Internal AI Perusahaan** (2026-12-23) — https://www.chestaa.com/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan
-  Risiko staf mengunggah invoice dan data klien ke AI publik di era UU PDP, serta cara membangun Internal AI privat berpagar RBAC dan audit milik perusahaan.
-- **Era Zero-Click Search & AI Overviews: Strategi GEO Web B2B** (2026-12-23) — https://www.chestaa.com/id/blog/era-zero-click-search-ai-overviews-strategi-geo-web-b2b
-  Mengapa trafik website bisnis turun di era Google AI Overviews, serta cara menerapkan struktur web <2 detik, AEO, JSON-LD, dan llms.txt agar dikutip AI.
-- **Sistem Operasional Gudang Logistik & Surat Jalan B2B** (2026-12-23) — https://www.chestaa.com/id/blog/sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b
-  Cara perusahaan gudang dan distributor di Tangerang Selatan mengatasi selisih stok serta surat jalan manual lewat sistem web mobile tanpa biaya per-user.
-- **Sistem Pencatatan Suhu, Stok & Barang Gagal Bisnis F&B** (2026-12-21) — https://www.chestaa.com/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi
-  Cara bisnis F&B, brand minuman, dan gudang di Tangerang Selatan mencegah selisih stok serta kerusakan produk lewat sistem web mobile tanpa biaya per-user.
-- **Arsitektur Website B2B <2 Detik vs Template Berat: Bedah Teknis** (2026-12-12) — https://www.chestaa.com/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template
-  Perbandingan teknis arsitektur website B2B sub-2 detik melawan website template berat untuk perusahaan di Tangerang Selatan agar mudah dikutip AI dan Google.
 
 ### English (/en/blog/*)
+- **Multi-Branch F&B Operations System: Real-Time Temperature, Stock & Defect Logging** (2026-12-30) — https://www.chestaa.com/en/blog/multi-branch-fnb-operations-temperature-stock-system
+  Multi-branch F&B operations web system for logging cold-storage temperatures, daily stock, and defect items in real time from smartphones with no seat fees.
+- **Warehouse Logistics & Distributor Automation: Cutting Manual Delivery-Note and Stock Errors** (2026-12-30) — https://www.chestaa.com/en/blog/warehouse-logistics-automation-delivery-notes-stock
+  How logistics warehouses and distributors cut manual delivery-note errors and daily stock discrepancies through centralized databases without double entry.
+- **Worried About AI Hallucinating Wrong Prices? How SOP Guardrails & Human-in-the-Loop Work** (2026-12-30) — https://www.chestaa.com/en/blog/preventing-ai-hallucination-sop-guardrails-human-in-the-loop
+  Learn how SOP grounding, strict schema validation, deterministic hard stops, and human-in-the-loop controls stop business AI Agents from hallucinating.
+- **Rumah Tropis Case Study: How a High-Resolution Architecture Catalog Loads Under 2 Seconds** (2026-12-30) — https://www.chestaa.com/en/blog/rumah-tropis-case-study-sub-2-second-architecture-catalog
+  Technical breakdown of the Rumah Tropis case study: how high-resolution architectural catalogs load under 2 seconds on mobile networks without blurry photos.
+- **Meta & Google Ads Running Continuously with Low Closings? Audit Web Speed & WhatsApp Response** (2026-12-30) — https://www.chestaa.com/en/blog/meta-google-ads-low-closing-slow-website-whatsapp-response
+  Running Meta and Google Ads with low closing rates? Diagnose the two biggest post-click leaks: sluggish mobile landing pages and delayed WhatsApp replies.
 - **WhatsApp AI Agent vs FAQ Chatbot (Qontak, Wati, Menu Bots): Which Cuts Admin Workload?** (2026-12-30) — https://www.chestaa.com/en/blog/whatsapp-ai-agent-vs-faq-chatbot-business
   Compare menu-based FAQ chatbots and per-agent SaaS pricing against SOP-locked WhatsApp AI Agents with human handover to cut repetitive daily admin workload.
 - **n8n vs Custom AI Agent for Indonesian Businesses: When No-Code Works vs Custom Engineering** (2026-12-30) — https://www.chestaa.com/en/blog/n8n-vs-custom-ai-agent-indonesian-business
@@ -1082,16 +1092,6 @@ Scoped transparently under our Tailored to Business Scale model after a Free 30-
   Meta WhatsApp Business API rules barring general-purpose AI took effect January 2026 and are actively enforced. Check compliance limits and safe SOP setup.
 - **Agentic AI vs Legacy FAQ Chatbot for B2B WhatsApp Ops** (2026-12-23) — https://www.chestaa.com/en/blog/agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation
   Why rigid menu chatbots drive B2B buyers away, and how SOP-locked Agentic AI qualifies WhatsApp leads, calls CRM tools, and hands over cleanly to staff.
-- **Shadow AI & Privacy Compliance: Private Internal AI B2B** (2026-12-23) — https://www.chestaa.com/en/blog/shadow-ai-data-privacy-compliance-private-internal-ai-b2b
-  Risks of staff pasting invoices and client data into public AI under privacy laws, plus how to build private Internal AI with RBAC and human-in-the-loop.
-- **Zero-Click Search & AI Overviews: B2B GEO Web Strategy** (2026-12-23) — https://www.chestaa.com/en/blog/zero-click-search-ai-overviews-b2b-geo-web-strategy
-  Why B2B website traffic drops under Google AI Overviews, and how to deploy sub-2-second web architecture, AEO, JSON-LD, and llms.txt to earn AI citations.
-- **B2B Warehouse Ops, Stock & Delivery Note Web System** (2026-12-23) — https://www.chestaa.com/en/blog/b2b-warehouse-operations-stock-delivery-note-web-system
-  How B2B warehouses and distributors in South Tangerang fix stock variance and paper delivery notes using a mobile-first web system with zero per-user fees.
-- **Cold-Chain Temperature, Stock & Defect Tracking for B2B** (2026-12-21) — https://www.chestaa.com/en/blog/cold-chain-temperature-inventory-defect-tracking-system-b2b
-  How F&B brands and warehouses in South Tangerang stop stock variance and spoilage using a mobile-first custom web system with zero per-user SaaS fees.
-- **Sub-2-Second B2B Web Architecture vs Heavy Templates** (2026-12-12) — https://www.chestaa.com/en/blog/fast-sub-2-second-b2b-web-architecture-vs-heavy-templates
-  Technical comparison of sub-2-second B2B web architecture vs heavy page-builder templates for firms in South Tangerang to win search and AI citations.
 
 ---
 

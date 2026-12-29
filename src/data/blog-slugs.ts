@@ -90,7 +90,12 @@ export const BLOG_SLUGS_ID: readonly string[] = [
   "n8n-vs-custom-ai-agent-bisnis-indonesia",
   "biaya-tersembunyi-saas-per-user-vs-software-custom",
   "alur-ai-agent-whatsapp-klinik-gigi-estetika",
-  "ai-agent-developer-agen-properti-meta-ads"
+  "ai-agent-developer-agen-properti-meta-ads",
+  "sistem-operasional-fnb-multi-cabang-suhu-stok",
+  "otomasi-gudang-logistik-distributor-surat-jalan",
+  "mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop",
+  "studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik",
+  "iklan-meta-google-ads-sepi-closing-loading-web-respon-wa"
 ] as const;
 
 export const BLOG_SLUGS_EN: readonly string[] = [
@@ -180,7 +185,12 @@ export const BLOG_SLUGS_EN: readonly string[] = [
   "n8n-vs-custom-ai-agent-indonesian-business",
   "hidden-cost-per-user-saas-vs-custom-software",
   "whatsapp-ai-agent-workflow-dental-aesthetic-clinics",
-  "ai-agent-property-developers-meta-ads-leads"
+  "ai-agent-property-developers-meta-ads-leads",
+  "multi-branch-fnb-operations-temperature-stock-system",
+  "warehouse-logistics-automation-delivery-notes-stock",
+  "preventing-ai-hallucination-sop-guardrails-human-in-the-loop",
+  "rumah-tropis-case-study-sub-2-second-architecture-catalog",
+  "meta-google-ads-low-closing-slow-website-whatsapp-response"
 ] as const;
 
 export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
@@ -272,7 +282,12 @@ export const BLOG_SLUG_ID_TO_EN: Record<string, string> = {
   "n8n-vs-custom-ai-agent-bisnis-indonesia": "n8n-vs-custom-ai-agent-indonesian-business",
   "biaya-tersembunyi-saas-per-user-vs-software-custom": "hidden-cost-per-user-saas-vs-custom-software",
   "alur-ai-agent-whatsapp-klinik-gigi-estetika": "whatsapp-ai-agent-workflow-dental-aesthetic-clinics",
-  "ai-agent-developer-agen-properti-meta-ads": "ai-agent-property-developers-meta-ads-leads"
+  "ai-agent-developer-agen-properti-meta-ads": "ai-agent-property-developers-meta-ads-leads",
+  "sistem-operasional-fnb-multi-cabang-suhu-stok": "multi-branch-fnb-operations-temperature-stock-system",
+  "otomasi-gudang-logistik-distributor-surat-jalan": "warehouse-logistics-automation-delivery-notes-stock",
+  "mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop": "preventing-ai-hallucination-sop-guardrails-human-in-the-loop",
+  "studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik": "rumah-tropis-case-study-sub-2-second-architecture-catalog",
+  "iklan-meta-google-ads-sepi-closing-loading-web-respon-wa": "meta-google-ads-low-closing-slow-website-whatsapp-response"
 };
 
 export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
@@ -364,7 +379,12 @@ export const BLOG_SLUG_EN_TO_ID: Record<string, string> = {
   "n8n-vs-custom-ai-agent-indonesian-business": "n8n-vs-custom-ai-agent-bisnis-indonesia",
   "hidden-cost-per-user-saas-vs-custom-software": "biaya-tersembunyi-saas-per-user-vs-software-custom",
   "whatsapp-ai-agent-workflow-dental-aesthetic-clinics": "alur-ai-agent-whatsapp-klinik-gigi-estetika",
-  "ai-agent-property-developers-meta-ads-leads": "ai-agent-developer-agen-properti-meta-ads"
+  "ai-agent-property-developers-meta-ads-leads": "ai-agent-developer-agen-properti-meta-ads",
+  "multi-branch-fnb-operations-temperature-stock-system": "sistem-operasional-fnb-multi-cabang-suhu-stok",
+  "warehouse-logistics-automation-delivery-notes-stock": "otomasi-gudang-logistik-distributor-surat-jalan",
+  "preventing-ai-hallucination-sop-guardrails-human-in-the-loop": "mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop",
+  "rumah-tropis-case-study-sub-2-second-architecture-catalog": "studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik",
+  "meta-google-ads-low-closing-slow-website-whatsapp-response": "iklan-meta-google-ads-sepi-closing-loading-web-respon-wa"
 };
 
 export function isValidBlogSlug(slug: string): boolean {

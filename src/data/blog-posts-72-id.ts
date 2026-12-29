@@ -8,7 +8,7 @@ export const BLOG_POSTS_72_ID_RAW: RawBlogPostInput[] = [
     locale: 'id',
     clusterId: 'otomasi-dan-software',
     title: 'Sistem Pencatatan Suhu, Stok & Barang Gagal Bisnis F&B',
-    seoTitle: 'Sistem Pencatatan Suhu, Stok & Barang Gagal Bisnis F&B',
+    seoTitle: 'Sistem Suhu, Stok & Barang Gagal F&B B2B | chestaadotcom',
     primaryKeyword: 'sistem pencatatan stok suhu dan barang gagal',
     datePublished: '2026-12-21',
     dateModified: '2026-12-21',

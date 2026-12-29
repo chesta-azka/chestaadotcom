@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/blog/topik/website-dan-performa</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/website-dan-performa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
@@ -52,7 +52,7 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/blog/topic/website-dan-performa</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/topic/website-dan-performa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/website-dan-performa" />
@@ -118,6 +118,56 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/topik/biaya-dan-memilih-vendor" />
     <image:image>
       <image:loc>https://www.chestaa.com/images/og/en/blog/topic/biaya-dan-memilih-vendor.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/sistem-operasional-fnb-multi-cabang-suhu-stok</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-operasional-fnb-multi-cabang-suhu-stok" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/multi-branch-fnb-operations-temperature-stock-system" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-operasional-fnb-multi-cabang-suhu-stok" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/sistem-operasional-fnb-multi-cabang-suhu-stok.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/otomasi-gudang-logistik-distributor-surat-jalan</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/otomasi-gudang-logistik-distributor-surat-jalan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/warehouse-logistics-automation-delivery-notes-stock" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-gudang-logistik-distributor-surat-jalan" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/otomasi-gudang-logistik-distributor-surat-jalan.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/preventing-ai-hallucination-sop-guardrails-human-in-the-loop" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/rumah-tropis-case-study-sub-2-second-architecture-catalog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/meta-google-ads-low-closing-slow-website-whatsapp-response" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa.png</image:loc>
     </image:image>
   </url>
   <url>
@@ -988,6 +1038,56 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos" />
     <image:image>
       <image:loc>https://www.chestaa.com/images/og/id/blog/kenapa-landing-page-lambat-bikin-iklan-boncos.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/multi-branch-fnb-operations-temperature-stock-system</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/sistem-operasional-fnb-multi-cabang-suhu-stok" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/multi-branch-fnb-operations-temperature-stock-system" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/sistem-operasional-fnb-multi-cabang-suhu-stok" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/multi-branch-fnb-operations-temperature-stock-system.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/warehouse-logistics-automation-delivery-notes-stock</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/otomasi-gudang-logistik-distributor-surat-jalan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/warehouse-logistics-automation-delivery-notes-stock" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/otomasi-gudang-logistik-distributor-surat-jalan" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/warehouse-logistics-automation-delivery-notes-stock.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/preventing-ai-hallucination-sop-guardrails-human-in-the-loop</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/preventing-ai-hallucination-sop-guardrails-human-in-the-loop" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/preventing-ai-hallucination-sop-guardrails-human-in-the-loop.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/rumah-tropis-case-study-sub-2-second-architecture-catalog</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/rumah-tropis-case-study-sub-2-second-architecture-catalog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/rumah-tropis-case-study-sub-2-second-architecture-catalog.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/blog/meta-google-ads-low-closing-slow-website-whatsapp-response</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/blog/meta-google-ads-low-closing-slow-website-whatsapp-response" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/blog/meta-google-ads-low-closing-slow-website-whatsapp-response.png</image:loc>
     </image:image>
   </url>
   <url>

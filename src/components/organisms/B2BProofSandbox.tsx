@@ -15,7 +15,7 @@ import {
   Table2,
 } from 'lucide-react';
 import { Card, Badge } from '../ui/DesignSystem';
-import { WHATSAPP_NUMBER } from '../../lib/whatsapp';
+import { buildWhatsAppLink, WHATSAPP_NUMBER } from '../../lib/whatsapp';
 import { trackWaClick } from '../../lib/analytics';
 import WhatsAppDesktopBridge, {
   isDesktopViewport,
@@ -26,9 +26,12 @@ export type SandboxServiceSlug =
   | 'otomasi-workflow'
   | 'pembuatan-website';
 
+export type SandboxTab = 'sop-compare' | 'hitl' | 'calculator';
+
 export interface B2BProofSandboxProps {
   serviceSlug: SandboxServiceSlug;
   isEn: boolean;
+  initialTab?: SandboxTab;
   onRequestWhatsAppBridge?: (
     waUrl: string,
     briefSummary: string,
@@ -36,10 +39,120 @@ export interface B2BProofSandboxProps {
   ) => void;
 }
 
-type SandboxTab = 'hitl' | 'calculator';
 type InvoiceSampleId = 'normal' | 'discrepancy';
+type SopScenarioId = 'after_hours' | 'off_sop_discount' | 'sensitive_complaint';
 type DailyVolumeOption = '20' | '50' | '100+';
 type WebSpeedOption = 'slow_4_6s' | 'target_sub_2s';
+
+interface SopCompareScenario {
+  id: SopScenarioId;
+  shortLabelId: string;
+  shortLabelEn: string;
+  timestamp: string;
+  customerMessageId: string;
+  customerMessageEn: string;
+  rigidBotReplyId: string;
+  rigidBotReplyEn: string;
+  rigidBotFailureId: string;
+  rigidBotFailureEn: string;
+  aiAgentReplyId: string;
+  aiAgentReplyEn: string;
+  guardrailBadgeId: string;
+  guardrailBadgeEn: string;
+  actionLogId: string;
+  actionLogEn: string;
+  isHardStop: boolean;
+}
+
+const SOP_COMPARE_SCENARIOS: readonly SopCompareScenario[] = [
+  {
+    id: 'after_hours',
+    shortLabelId: '1. Tanya Jadwal & Syarat Jam 22.00',
+    shortLabelEn: '1. Schedule & Prerequisites at 10 PM',
+    timestamp: '22:14 WIB',
+    customerMessageId:
+      'Malam kak, untuk besok sore sekitar jam 16.00 apakah masih ada slot kosong? Dan sebelum datang apakah ada syarat persiapan khusus?',
+    customerMessageEn:
+      'Hi, do you still have an open slot tomorrow around 4:00 PM? Also, are there any preparation prerequisites before arriving?',
+    rigidBotReplyId:
+      'Maaf, pesan Anda tidak dikenali. Silakan ketik angka:\n1. Info Alamat\n2. Jam Operasional\n3. Hubungi Admin (aktif pukul 09.00–17.00)',
+    rigidBotReplyEn:
+      'Sorry, your message was not recognized. Please reply with a number:\n1. Address\n2. Office Hours\n3. Contact Admin (09:00–17:00)',
+    rigidBotFailureId:
+      'Gagal membaca pertanyaan natural. Calon klien harus menunggu sampai besok pagi dan berisiko berpindah ke kompetitor.',
+    rigidBotFailureEn:
+      'Fails to parse natural questions. Prospect waits until morning and risks booking with a faster competitor.',
+    aiAgentReplyId:
+      'Selamat malam. Berdasarkan kalender layanan resmi, besok tersedia slot pukul 16.00 dan 16.30 WIB. Sesuai SOP persiapan layanan, mohon hadir 10 menit sebelumnya dan membawa identitas atau catatan kebutuhan awal. Apakah ingin saya kunci slot pukul 16.00 atas nama Anda?',
+    aiAgentReplyEn:
+      'Good evening. Checking our live service calendar, tomorrow has open slots at 4:00 PM and 4:30 PM WIB. Per our official preparation SOP, please arrive 10 minutes early with your ID and initial notes. Would you like me to reserve the 4:00 PM slot under your name?',
+    guardrailBadgeId: 'SOP-LOCKED · KALENDER TERVALIDASI',
+    guardrailBadgeEn: 'SOP-LOCKED · LIVE CALENDAR CHECK',
+    actionLogId:
+      'Tool checkCalendarSlot(tomorrow, 16:00) -> 2 slot valid | Rujukan: SOP-Persiapan-Layanan v2 | Zero halusinasi.',
+    actionLogEn:
+      'Tool checkCalendarSlot(tomorrow, 16:00) -> 2 valid slots | Source: Service-Prep-SOP v2 | Zero hallucination.',
+    isHardStop: false,
+  },
+  {
+    id: 'off_sop_discount',
+    shortLabelId: '2. Minta Diskon Khusus di Luar SOP',
+    shortLabelEn: '2. Custom Discount Outside Official SOP',
+    timestamp: '14:32 WIB',
+    customerMessageId:
+      'Kalau kami langsung pesan paket untuk 3 cabang bulan ini, bisa dikasih potongan khusus 30% dan ubah termin bayar di belakang semua?',
+    customerMessageEn:
+      'If we book for 3 branches this month, can you give us a special 30% discount and shift full payment to post-delivery?',
+    rigidBotReplyId:
+      'Terima kasih telah menghubungi kami! Untuk promo terbaru silakan klik menu 2, atau tunggu admin membalas saat jam sibuk selesai.',
+    rigidBotReplyEn:
+      'Thank you for messaging us! Reply 2 for general promos, or wait until an admin finishes the current queue.',
+    rigidBotFailureId:
+      'Tidak bisa membedakan permintaan negosiasi B2B bernilai tinggi vs chat biasa; atau pada bot AI tanpa guardrail justru berisiko mengiyakan diskon palsu.',
+    rigidBotFailureEn:
+      'Cannot distinguish high-value B2B negotiation from routine chat—while an unguarded AI bot risks agreeing to unauthorized discounts.',
+    aiAgentReplyId:
+      'Terima kasih atas ketertarikannya untuk kebutuhan 3 cabang. Sesuai kebijakan resmi perusahaan, penyesuaian ruang lingkup multi-cabang maupun skema termin khusus hanya ditetapkan melalui peninjauan tim operasional kami. Saya sudah meneruskan ringkasan permintaan Anda agar tim kami segera menghubungi Anda langsung.',
+    aiAgentReplyEn:
+      'Thank you for your interest across 3 branches. Under official company policy, custom multi-branch commercial terms are reviewed directly by our operations leads. I have escalated your structured brief so our team can follow up directly.',
+    guardrailBadgeId: 'TOLAK SOPAN SESUAI SOP · ESKALASI MANUSIA',
+    guardrailBadgeEn: 'SOP POLICY REFUSAL · HUMAN ESCALATION',
+    actionLogId:
+      'Rule commercial_negotiation_guardrail -> Tolak janji diskon sepihak | Trigger notifyHumanSales(priority=HIGH, branches=3).',
+    actionLogEn:
+      'Rule commercial_negotiation_guardrail -> Blocked unauthorized discount | Triggered notifyHumanSales(priority=HIGH, branches=3).',
+    isHardStop: true,
+  },
+  {
+    id: 'sensitive_complaint',
+    shortLabelId: '3. Keluhan / Ubah Transaksi Sensitif',
+    shortLabelEn: '3. Complaint / Sensitive Revision',
+    timestamp: '11:08 WIB',
+    customerMessageId:
+      'Halo, pengiriman kemarin untuk PO-0894 jumlah dusnya kurang 4 karton dan tolong revisi invoice sebelum kami proses transfer.',
+    customerMessageEn:
+      'Hello, yesterday delivery for PO-0894 arrived 4 cartons short—please revise our invoice before we process payment.',
+    rigidBotReplyId:
+      'Untuk cek status pesanan ketik: CEK [Nomor Resi]. Mohon maaf jika terjadi ketidaknyamanan.',
+    rigidBotReplyEn:
+      'To check order status type: TRACK [Order ID]. We apologize for any inconvenience.',
+    rigidBotFailureId:
+      'Membuat pelanggan kesal dengan balasan template kaku; admin tetap harus menggali ulang nomor PO dan rincian selisih dari nol.',
+    rigidBotFailureEn:
+      'Frustrates an urgent client with a template loop; admin still has to re-collect PO numbers and discrepancy details from scratch.',
+    aiAgentReplyId:
+      'Mohon maaf atas kekurangan 4 karton pada pengiriman PO-0894. Untuk keamanan verifikasi barang dan revisi invoice, saya menghentikan balasan otomatis di sini dan langsung menyerahkan laporan terstruktur ini ke staf operasional kami agar segera ditindaklanjuti.',
+    aiAgentReplyEn:
+      'We apologize for the 4-carton shortage on PO-0894. For delivery verification and invoice revision safety, automated replies are paused here and your structured ticket has been handed directly to our operations coordinator.',
+    guardrailBadgeId: 'HARD STOP · HUMAN-IN-THE-LOOP AKTIF',
+    guardrailBadgeEn: 'HARD STOP · HUMAN-IN-THE-LOOP ACTIVE',
+    actionLogId:
+      'HITL Hard Stop aktif | Auto-reply dibekukan | Ringkasan siap tindak lanjut ke Admin: PO-0894, selisih -4 karton, butuh revisi invoice.',
+    actionLogEn:
+      'HITL Hard Stop engaged | Auto-reply paused | Admin handoff summary ready: PO-0894, -4 cartons shortage, invoice revision required.',
+    isHardStop: true,
+  },
+];
 
 interface ExtractedLineItem {
   sku: string;
@@ -220,12 +333,21 @@ const VOLUME_METRICS: Record<
 export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
   serviceSlug,
   isEn,
+  initialTab,
   onRequestWhatsAppBridge,
 }) => {
-  const defaultTab: SandboxTab =
-    serviceSlug === 'pembuatan-website' ? 'calculator' : 'hitl';
+  const resolveDefaultTab = (slug: SandboxServiceSlug, explicit?: SandboxTab): SandboxTab => {
+    if (explicit) return explicit;
+    if (slug === 'ai-agent') return 'sop-compare';
+    if (slug === 'pembuatan-website') return 'calculator';
+    return 'hitl';
+  };
 
-  const [activeTab, setActiveTab] = useState<SandboxTab>(defaultTab);
+  const [activeTab, setActiveTab] = useState<SandboxTab>(() =>
+    resolveDefaultTab(serviceSlug, initialTab)
+  );
+  const [selectedSopScenarioId, setSelectedSopScenarioId] =
+    useState<SopScenarioId>('after_hours');
   const [selectedSample, setSelectedSample] =
     useState<InvoiceSampleId>('discrepancy');
   const [viewMode, setViewMode] = useState<'table' | 'json'>('table');
@@ -245,8 +367,29 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
   const [localBridgeOpen, setLocalBridgeOpen] = useState(false);
 
   useEffect(() => {
-    setActiveTab(serviceSlug === 'pembuatan-website' ? 'calculator' : 'hitl');
-  }, [serviceSlug]);
+    setActiveTab(resolveDefaultTab(serviceSlug, initialTab));
+  }, [serviceSlug, initialTab]);
+
+  const activeSopScenario = useMemo(
+    () =>
+      SOP_COMPARE_SCENARIOS.find((s) => s.id === selectedSopScenarioId) ||
+      SOP_COMPARE_SCENARIOS[0],
+    [selectedSopScenarioId]
+  );
+
+  const sopSandboxWaUrl = useMemo(
+    () =>
+      buildWhatsAppLink(
+        {
+          type: 'custom',
+          message: isEn
+            ? `Hello Chesta & Zeeshan, I tested the SOP-Locked AI Agent vs FAQ Chatbot sandbox ("${activeSopScenario.shortLabelEn}") on chestaa.com and would like to schedule a Free 30-Minute Audit for our WhatsApp workflow.`
+            : `Halo Chesta & Zeeshan, saya baru mencoba simulasi AI Agent Terkunci SOP vs Chatbot FAQ ("${activeSopScenario.shortLabelId}") di chestaa.com dan ingin menjadwalkan Audit Gratis 30 Menit untuk alur WhatsApp bisnis kami.`,
+        },
+        isEn ? 'en' : 'id'
+      ),
+    [activeSopScenario, isEn]
+  );
 
   const currentSample = INVOICE_SAMPLES[selectedSample];
   const currentDecision = hitlDecision[selectedSample];
@@ -372,43 +515,58 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
                 {isEn ? 'INTERACTIVE B2B PROOF SANDBOX' : 'SIMULASI INTERAKTIF B2B'}
               </Badge>
               <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-[#5B5675]">
-                {isEn ? 'Tailored to Business Scale' : 'Solusi Terukur Sesuai Skala Bisnis'}
+                {isEn ? '100% Deterministic · Client-Side Preview' : '100% Deterministik · Uji Langsung di Browser'}
               </span>
             </div>
             <h3 className="text-[21px] md:text-[24px] font-bold text-[#17122B] leading-[1.3]">
               {isEn
-                ? 'Test our HITL Guardrails & Estimate Operational Time Saved'
-                : 'Uji Guardrails Human-in-the-Loop & Hitung Dampak Operasional'}
+                ? 'Test SOP-Locked AI Agent vs FAQ Chatbot & HITL Guardrails'
+                : 'Uji AI Agent Terkunci SOP vs Chatbot FAQ & Guardrails HITL'}
             </h3>
             <p className="text-[14px] md:text-[15px] text-[#5B5675] leading-[1.65]">
               {isEn
-                ? 'Inspect how our deterministic checks stop mismatched invoices before bookkeeping entry, or estimate monthly admin hours reclaimed alongside sub-2-second web architecture.'
-                : 'Lihat cara validasi deterministik kami menahan faktur selisih sebelum masuk pembukuan, atau ukur estimasi penghematan jam kerja admin bulanan serta dampak kecepatan web <2 detik.'}
+                ? 'Compare side-by-side how an SOP-locked WhatsApp AI Agent with human-in-the-loop stops behaves against a rigid menu bot, or inspect deterministic invoice validation.'
+                : 'Bandingkan langsung respons AI Agent WhatsApp terkunci SOP + human-in-the-loop melawan chatbot FAQ kaku pada 3 skenario lapangan bisnis Indonesia.'}
             </p>
           </div>
 
-          {/* 2-Tab Switcher */}
+          {/* 3-Tab Switcher */}
           <div
             role="tablist"
             aria-label={isEn ? 'B2B Proof Sandbox Tabs' : 'Tab Simulasi B2B'}
-            className="inline-flex flex-wrap gap-2 bg-[#F8F6FE] p-1.5 rounded-full border border-[rgba(91,60,196,0.14)] self-start lg:self-end"
+            className="inline-flex flex-wrap gap-1.5 bg-[#F8F6FE] p-1.5 rounded-full border border-[rgba(91,60,196,0.14)] self-start lg:self-end"
           >
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === 'sop-compare'}
+              onClick={() => setActiveTab('sop-compare')}
+              className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-[12.5px] font-semibold transition-all cursor-pointer ${
+                activeTab === 'sop-compare'
+                  ? 'bg-[#6A3FD0] text-[#FFFFFF] shadow-[0_6px_16px_-4px_rgba(106,63,208,0.4)]'
+                  : 'text-[#5B5675] hover:text-[#17122B]'
+              }`}
+            >
+              <MessageCircle size={14} />
+              <span>
+                {isEn ? 'AI Agent vs FAQ Bot' : 'AI Agent SOP vs Bot FAQ'}
+              </span>
+            </button>
+
             <button
               type="button"
               role="tab"
               aria-selected={activeTab === 'hitl'}
               onClick={() => setActiveTab('hitl')}
-              className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-[13px] font-semibold transition-all cursor-pointer ${
+              className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-[12.5px] font-semibold transition-all cursor-pointer ${
                 activeTab === 'hitl'
                   ? 'bg-[#6A3FD0] text-[#FFFFFF] shadow-[0_6px_16px_-4px_rgba(106,63,208,0.4)]'
                   : 'text-[#5B5675] hover:text-[#17122B]'
               }`}
             >
-              <ShieldCheck size={15} />
+              <ShieldCheck size={14} />
               <span>
-                {isEn
-                  ? 'Internal AI & HITL Guardrails'
-                  : 'Simulasi Internal AI (HITL)'}
+                {isEn ? 'Invoice HITL Check' : 'Validasi Faktur (HITL)'}
               </span>
             </button>
 
@@ -417,21 +575,149 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
               role="tab"
               aria-selected={activeTab === 'calculator'}
               onClick={() => setActiveTab('calculator')}
-              className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-[13px] font-semibold transition-all cursor-pointer ${
+              className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-[12.5px] font-semibold transition-all cursor-pointer ${
                 activeTab === 'calculator'
                   ? 'bg-[#6A3FD0] text-[#FFFFFF] shadow-[0_6px_16px_-4px_rgba(106,63,208,0.4)]'
                   : 'text-[#5B5675] hover:text-[#17122B]'
               }`}
             >
-              <Calculator size={15} />
+              <Calculator size={14} />
               <span>
-                {isEn
-                  ? 'Ops & Web Speed Calculator'
-                  : 'Kalkulator Dampak & Web <2 Detik'}
+                {isEn ? 'Ops Impact' : 'Dampak Web <2 Detik'}
               </span>
             </button>
           </div>
         </div>
+
+        {/* =====================================================
+            TAB 0: SOP-LOCKED AI AGENT VS RIGID FAQ CHATBOT (3 SCENARIOS)
+            ===================================================== */}
+        {activeTab === 'sop-compare' && (
+          <div className="space-y-5">
+            {/* 3 Instant Clickable Scenarios */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+              {SOP_COMPARE_SCENARIOS.map((scenario) => {
+                const isSelected = scenario.id === activeSopScenario.id;
+                return (
+                  <button
+                    key={scenario.id}
+                    type="button"
+                    onClick={() => setSelectedSopScenarioId(scenario.id)}
+                    aria-pressed={isSelected}
+                    className={`text-left p-4 rounded-[16px] border transition-all cursor-pointer ${
+                      isSelected
+                        ? 'bg-[#F8F6FE] border-[#6A3FD0] ring-1 ring-[#6A3FD0] shadow-[0_6px_16px_-6px_rgba(106,63,208,0.22)]'
+                        : 'bg-[#FFFFFF] border-[#EFEAFB] hover:border-[#6A3FD0]/55'
+                    }`}
+                  >
+                    <div className="flex items-center justify-between gap-2 mb-1">
+                      <span className="font-mono text-[10.5px] uppercase tracking-[0.06em] font-semibold text-[#6A3FD0]">
+                        {scenario.timestamp}
+                      </span>
+                      {scenario.isHardStop && (
+                        <span className="px-2 py-0.5 rounded-full bg-[#EFEAFB] text-[#6A3FD0] font-mono text-[10px] font-semibold">
+                          HITL
+                        </span>
+                      )}
+                    </div>
+                    <p className="text-[13.5px] font-bold text-[#17122B] leading-snug">
+                      {isEn ? scenario.shortLabelEn : scenario.shortLabelId}
+                    </p>
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Incoming Customer WhatsApp Bubble */}
+            <div className="p-4 sm:p-5 rounded-[16px] bg-[#F8F6FE] border border-[#EFEAFB] space-y-1.5">
+              <p className="font-mono text-[11px] uppercase tracking-[0.08em] font-semibold text-[#5B5675]">
+                {isEn
+                  ? `INCOMING WHATSAPP MESSAGE · ${activeSopScenario.timestamp}`
+                  : `PESAN WHATSAPP MASUK DARI PELANGGAN · ${activeSopScenario.timestamp}`}
+              </p>
+              <p className="text-[14.5px] sm:text-[15px] font-medium text-[#17122B] leading-[1.6]">
+                &ldquo;{isEn ? activeSopScenario.customerMessageEn : activeSopScenario.customerMessageId}&rdquo;
+              </p>
+            </div>
+
+            {/* Side-by-Side Comparison */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-stretch">
+              {/* Left: Rigid FAQ Chatbot */}
+              <div className="p-5 rounded-[18px] bg-[#FFFFFF] border border-[#EFEAFB] flex flex-col justify-between gap-4">
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-[#EFEAFB]">
+                    <span className="text-[14px] font-bold text-[#17122B] inline-flex items-center gap-2">
+                      <AlertTriangle size={15} className="text-[#DC2626]" />
+                      <span>{isEn ? 'Rigid FAQ Chatbot' : 'Chatbot FAQ Kaku'}</span>
+                    </span>
+                    <span className="font-mono text-[10.5px] uppercase px-2 py-0.5 rounded-full bg-[#FEF2F2] text-[#991B1B] font-semibold">
+                      {isEn ? 'MENU TREE ONLY' : 'MENU TOMBOL STATIS'}
+                    </span>
+                  </div>
+                  <div className="p-4 rounded-[14px] bg-[#F8F6FE] border border-[#EFEAFB] text-[13.5px] text-[#5B5675] leading-[1.65] whitespace-pre-line">
+                    {isEn ? activeSopScenario.rigidBotReplyEn : activeSopScenario.rigidBotReplyId}
+                  </div>
+                </div>
+                <p className="text-[12.5px] text-[#991B1B] bg-[#FEF2F2] border border-[#DC2626]/20 rounded-[12px] p-3 leading-[1.55]">
+                  <strong>{isEn ? 'Operational Impact:' : 'Dampak Lapangan:'}</strong>{' '}
+                  {isEn ? activeSopScenario.rigidBotFailureEn : activeSopScenario.rigidBotFailureId}
+                </p>
+              </div>
+
+              {/* Right: SOP-Locked AI Agent chestaadotcom */}
+              <div className="p-5 rounded-[18px] bg-[#F8F6FE] border-2 border-[#6A3FD0]/35 flex flex-col justify-between gap-4">
+                <div className="space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-[#EFEAFB]">
+                    <span className="text-[14px] font-bold text-[#17122B] inline-flex items-center gap-2">
+                      <ShieldCheck size={15} className="text-[#6A3FD0]" />
+                      <span>
+                        {isEn
+                          ? 'SOP-Locked AI Agent (chestaadotcom)'
+                          : 'AI Agent Terkunci SOP (chestaadotcom)'}
+                      </span>
+                    </span>
+                    <span className="font-mono text-[10.5px] uppercase px-2.5 py-0.5 rounded-full bg-[#EFEAFB] text-[#6A3FD0] font-semibold">
+                      {isEn ? activeSopScenario.guardrailBadgeEn : activeSopScenario.guardrailBadgeId}
+                    </span>
+                  </div>
+                  <div className="p-4 rounded-[14px] bg-[#FFFFFF] border border-[#EFEAFB] text-[13.5px] text-[#17122B] leading-[1.65]">
+                    {isEn ? activeSopScenario.aiAgentReplyEn : activeSopScenario.aiAgentReplyId}
+                  </div>
+                </div>
+                <div className="p-3 rounded-[12px] bg-[#FFFFFF] border border-[#6A3FD0]/20 font-mono text-[11.5px] text-[#5B5675] leading-[1.55]">
+                  <span className="text-[#6A3FD0] font-semibold">[GUARDRAIL LOG] </span>
+                  {isEn ? activeSopScenario.actionLogEn : activeSopScenario.actionLogId}
+                </div>
+              </div>
+            </div>
+
+            {/* Sandbox CTA */}
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-3 border-t border-[#EFEAFB]">
+              <p className="text-[13px] text-[#5B5675]">
+                {isEn
+                  ? 'Every guardrail rule is locked to your official company SOP and reviewed directly with Chesta Azka & Zeeshan.'
+                  : 'Seluruh aturan guardrail dikunci pada SOP resmi bisnis Anda dan dirancang langsung bersama Chesta Azka & Zeeshan.'}
+              </p>
+              <a
+                href={sopSandboxWaUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() =>
+                  trackWaClick('service', `sandbox_sop_${activeSopScenario.id}`, isEn ? 'en' : 'id')
+                }
+                className="inline-flex items-center justify-center gap-2 shrink-0 min-h-[44px] px-5 py-2.5 rounded-full bg-[#6A3FD0] hover:bg-[#5230B0] text-[#FFFFFF] text-[13.5px] font-semibold transition-colors"
+              >
+                <MessageCircle size={15} />
+                <span>
+                  {isEn
+                    ? 'Test Your SOP in a Free 30-Min Audit'
+                    : 'Uji SOP Bisnis Anda di Audit Gratis 30 Menit'}
+                </span>
+                <ArrowUpRight size={14} />
+              </a>
+            </div>
+          </div>
+        )}
 
         {/* =====================================================
             TAB A: INTERNAL AI — INVOICE EXTRACTION & HITL GUARDRAILS

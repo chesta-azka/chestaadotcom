@@ -20,7 +20,7 @@ export const BLOG_POSTS_81_EN_RAW: RawBlogPostInput[] = [
     blogFilterGroup: 'solusi-industri',
     title:
       'WhatsApp AI Agent Workflow for Dental & Aesthetic Clinics: 24/7 Booking & Patient Reminders',
-    seoTitle: 'WhatsApp AI Agent for Dental Clinics | chestaadotcom',
+    seoTitle: 'Dental & Aesthetic Clinic AI Agent Flow | chestaadotcom',
     primaryKeyword: 'whatsapp ai agent dental aesthetic clinics',
     datePublished: '2026-12-30',
     dateModified: '2026-12-30',

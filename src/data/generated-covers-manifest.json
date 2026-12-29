@@ -1480,8 +1480,8 @@
     "sha256": "a43a1f20eb2f",
     "dHashHex": "4d3333b333335d0f",
     "byteSize": 6235,
-    "nearestNeighborSlug": "sistem-internal-dan-website-pesantren-sekolah",
-    "nearestHammingDistance": 12
+    "nearestNeighborSlug": "mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop",
+    "nearestHammingDistance": 11
   },
   {
     "index": 54,
@@ -2012,8 +2012,8 @@
     "sha256": "8ea20164c7be",
     "dHashHex": "551377171b6b3903",
     "byteSize": 8264,
-    "nearestNeighborSlug": "penyebab-iklan-meta-dan-google-ads-boncos",
-    "nearestHammingDistance": 18
+    "nearestNeighborSlug": "mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop",
+    "nearestHammingDistance": 17
   },
   {
     "index": 73,
@@ -2152,8 +2152,8 @@
     "sha256": "40bb2107d65b",
     "dHashHex": "705b69213beb297c",
     "byteSize": 9195,
-    "nearestNeighborSlug": "agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b",
-    "nearestHammingDistance": 17
+    "nearestNeighborSlug": "iklan-meta-google-ads-sepi-closing-loading-web-respon-wa",
+    "nearestHammingDistance": 12
   },
   {
     "index": 78,
@@ -2208,8 +2208,8 @@
     "sha256": "9e3060a8d563",
     "dHashHex": "709139172323274c",
     "byteSize": 7969,
-    "nearestNeighborSlug": "cara-merapikan-follow-up-chat-whatsapp-bisnis",
-    "nearestHammingDistance": 18
+    "nearestNeighborSlug": "otomasi-gudang-logistik-distributor-surat-jalan",
+    "nearestHammingDistance": 14
   },
   {
     "index": 80,
@@ -2265,6 +2265,146 @@
     "dHashHex": "7d39f19b3e377d70",
     "byteSize": 6659,
     "nearestNeighborSlug": "ai-agent-vs-chatbot-perbedaan-untuk-bisnis",
+    "nearestHammingDistance": 12
+  },
+  {
+    "index": 82,
+    "coverId": "cover-83-fnb-multi-cabang-suhu-stok",
+    "canonicalSlug": "sistem-operasional-fnb-multi-cabang-suhu-stok",
+    "enSlug": "multi-branch-fnb-operations-temperature-stock-system",
+    "cluster": "automation",
+    "hero": "cold-chain-4stage",
+    "variant": "A",
+    "motif": "pipeline-flow",
+    "layoutVariant": "A",
+    "accentToken": "rose",
+    "seed": 2136680772,
+    "labels": [
+      "F&B MULTI-BRANCH",
+      "TEMP & STOCK",
+      "ZERO SEAT FEE"
+    ],
+    "alt": "Diagram sistem operasional F&B multi-cabang ramah ponsel untuk pencatatan suhu penyimpanan, stok harian, dan barang gagal",
+    "altEn": "Mobile-first multi-branch F&B operations web diagram tracking cold-storage temperatures, daily stock, and defect items",
+    "coverPath": "/images/blog/covers/sistem-operasional-fnb-multi-cabang-suhu-stok.svg",
+    "ogIdPath": "/images/og/id/blog/sistem-operasional-fnb-multi-cabang-suhu-stok.png",
+    "ogEnPath": "/images/og/en/blog/multi-branch-fnb-operations-temperature-stock-system.png",
+    "sha256": "b0bbe365067a",
+    "dHashHex": "1141537b63716115",
+    "byteSize": 6780,
+    "nearestNeighborSlug": "era-zero-click-search-ai-overviews-strategi-geo-web-b2b",
+    "nearestHammingDistance": 17
+  },
+  {
+    "index": 83,
+    "coverId": "cover-84-gudang-logistik-surat-jalan",
+    "canonicalSlug": "otomasi-gudang-logistik-distributor-surat-jalan",
+    "enSlug": "warehouse-logistics-automation-delivery-notes-stock",
+    "cluster": "automation",
+    "hero": "shadow-ai-rbac-vault",
+    "variant": "B",
+    "motif": "architecture-stack",
+    "layoutVariant": "B",
+    "accentToken": "amber",
+    "seed": 2316944690,
+    "labels": [
+      "WAREHOUSE OPS",
+      "DELIVERY NOTE",
+      "LIVE STOCK"
+    ],
+    "alt": "Diagram otomasi gudang logistik dan distributor menghubungkan barang masuk keluar, surat jalan digital, dan rekap stok",
+    "altEn": "Warehouse logistics automation diagram linking inbound and outbound records, digital delivery notes, and live stock sync",
+    "coverPath": "/images/blog/covers/otomasi-gudang-logistik-distributor-surat-jalan.svg",
+    "ogIdPath": "/images/og/id/blog/otomasi-gudang-logistik-distributor-surat-jalan.png",
+    "ogEnPath": "/images/og/en/blog/warehouse-logistics-automation-delivery-notes-stock.png",
+    "sha256": "e8c4ce2df5ea",
+    "dHashHex": "70c169432929377c",
+    "byteSize": 9433,
+    "nearestNeighborSlug": "biaya-tersembunyi-saas-per-user-vs-software-custom",
+    "nearestHammingDistance": 14
+  },
+  {
+    "index": 84,
+    "coverId": "cover-85-guardrails-anti-halusinasi",
+    "canonicalSlug": "mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop",
+    "enSlug": "preventing-ai-hallucination-sop-guardrails-human-in-the-loop",
+    "cluster": "agentic-ai",
+    "hero": "zero-click-geo-stack",
+    "variant": "A",
+    "motif": "security-shield",
+    "layoutVariant": "A",
+    "accentToken": "indigo",
+    "seed": 4018698637,
+    "labels": [
+      "SOP GROUNDING",
+      "HARD STOP",
+      "HITL SAFE"
+    ],
+    "alt": "Diagram empat lapisan guardrails anti-halusinasi AI Agent meliputi SOP grounding, validasi skema ketat, hard stop, dan HITL",
+    "altEn": "Four-layer anti-hallucination architecture diagram showing SOP grounding, strict schema checks, hard stops, and human loop",
+    "coverPath": "/images/blog/covers/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop.svg",
+    "ogIdPath": "/images/og/id/blog/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop.png",
+    "ogEnPath": "/images/og/en/blog/preventing-ai-hallucination-sop-guardrails-human-in-the-loop.png",
+    "sha256": "a4b5403671ee",
+    "dHashHex": "0c3933371373350f",
+    "byteSize": 8396,
+    "nearestNeighborSlug": "penyebab-iklan-meta-dan-google-ads-boncos",
+    "nearestHammingDistance": 11
+  },
+  {
+    "index": 85,
+    "coverId": "cover-86-studi-kasus-rumah-tropis",
+    "canonicalSlug": "studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik",
+    "enSlug": "rumah-tropis-case-study-sub-2-second-architecture-catalog",
+    "cluster": "web-perf",
+    "hero": "vitals-gauges",
+    "variant": "A",
+    "motif": "vitals-gauge",
+    "layoutVariant": "D",
+    "accentToken": "cyan",
+    "seed": 4137343773,
+    "labels": [
+      "RUMAH TROPIS",
+      "SUB-2S LCP",
+      "CRISP CATALOG"
+    ],
+    "alt": "Bedah arsitektur studi kasus Rumah Tropis menampilkan optimasi gambar adaptif, bundle ringan, dan loading seluler sub-2 detik",
+    "altEn": "Rumah Tropis architectural case study diagram illustrating adaptive modern images, lean bundles, and sub-2-second mobile load",
+    "coverPath": "/images/blog/covers/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik.svg",
+    "ogIdPath": "/images/og/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik.png",
+    "ogEnPath": "/images/og/en/blog/rumah-tropis-case-study-sub-2-second-architecture-catalog.png",
+    "sha256": "c6b734f53baa",
+    "dHashHex": "174c070e2f251903",
+    "byteSize": 5890,
+    "nearestNeighborSlug": "chatbot-ai-website-gagal-7-penyebab-solusi",
+    "nearestHammingDistance": 19
+  },
+  {
+    "index": 86,
+    "coverId": "cover-87-iklan-ads-web-respon-wa",
+    "canonicalSlug": "iklan-meta-google-ads-sepi-closing-loading-web-respon-wa",
+    "enSlug": "meta-google-ads-low-closing-slow-website-whatsapp-response",
+    "cluster": "web-perf",
+    "hero": "wa-flow",
+    "variant": "B",
+    "motif": "conversion-funnel",
+    "layoutVariant": "A",
+    "accentToken": "emerald",
+    "seed": 2251102148,
+    "labels": [
+      "META & GOOGLE",
+      "WEB <2S",
+      "24/7 WA AGENT"
+    ],
+    "alt": "Diagram diagnosis kebocoran iklan Meta dan Google Ads akibat loading halaman lambat dan respon WhatsApp terlambat di ponsel",
+    "altEn": "Post-click Meta and Google Ads leak diagnostic diagram contrasting slow mobile pages and late WhatsApp replies against fixes",
+    "coverPath": "/images/blog/covers/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa.svg",
+    "ogIdPath": "/images/og/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa.png",
+    "ogEnPath": "/images/og/en/blog/meta-google-ads-low-closing-slow-website-whatsapp-response.png",
+    "sha256": "dd2244c1b710",
+    "dHashHex": "717321233b29316c",
+    "byteSize": 6276,
+    "nearestNeighborSlug": "ai-agent-whatsapp-vs-chatbot-faq-bisnis",
     "nearestHammingDistance": 12
   }
 ]

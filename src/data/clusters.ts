@@ -249,6 +249,9 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
   'ai-agent-developer-agen-properti-meta-ads': 'agentic-ai',
   'ai-agent-property-developers-meta-ads-leads': 'agentic-ai',
 
+  'mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop': 'agentic-ai',
+  'preventing-ai-hallucination-sop-guardrails-human-in-the-loop': 'agentic-ai',
+
   // ============================================================================
   // CLUSTER 2: website-dan-performa
   // ============================================================================
@@ -296,6 +299,12 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
 
   'website-katalog-visual-cepat-sub-2-detik-bisnis-b2b': 'website-dan-performa',
   'fast-sub-2-second-visual-catalog-websites-for-b2b': 'website-dan-performa',
+
+  'studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik': 'website-dan-performa',
+  'rumah-tropis-case-study-sub-2-second-architecture-catalog': 'website-dan-performa',
+
+  'iklan-meta-google-ads-sepi-closing-loading-web-respon-wa': 'website-dan-performa',
+  'meta-google-ads-low-closing-slow-website-whatsapp-response': 'website-dan-performa',
 
   // ============================================================================
   // CLUSTER 3: seo-lokal-dan-geo
@@ -402,6 +411,12 @@ export const POST_CLUSTER_ASSIGNMENT: Record<string, TopicClusterId> = {
 
   'n8n-vs-custom-ai-agent-bisnis-indonesia': 'otomasi-dan-software',
   'n8n-vs-custom-ai-agent-indonesian-business': 'otomasi-dan-software',
+
+  'sistem-operasional-fnb-multi-cabang-suhu-stok': 'otomasi-dan-software',
+  'multi-branch-fnb-operations-temperature-stock-system': 'otomasi-dan-software',
+
+  'otomasi-gudang-logistik-distributor-surat-jalan': 'otomasi-dan-software',
+  'warehouse-logistics-automation-delivery-notes-stock': 'otomasi-dan-software',
 
   // ============================================================================
   // CLUSTER 5: biaya-dan-memilih-vendor

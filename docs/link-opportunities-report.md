@@ -17,6 +17,29 @@ Laporan otomatis ini memindai tempat di mana sebuah artikel menyebutkan frasa ku
 
 | Artikel Sumber | Bahasa | Frasa / Istilah yang Disebut | Target Tautan yang Disarankan | Jenis Target |
 | :--- | :---: | :--- | :--- | :--- |
+| `/id/blog/sistem-operasional-fnb-multi-cabang-suhu-stok` | ID | "software custom" | `/id/blog/dashboard-pantau-operasional-bisnis-dari-hp` | Artikel Klaster (`otomasi-dan-software`) |
+| `/id/blog/sistem-operasional-fnb-multi-cabang-suhu-stok` | ID | "Software Custom" | `/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional` | Artikel Klaster (`otomasi-dan-software`) |
+| `/id/blog/sistem-operasional-fnb-multi-cabang-suhu-stok` | ID | "AI Agent" | `/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis` | Artikel Klaster (`agentic-ai`) |
+| `/id/blog/sistem-operasional-fnb-multi-cabang-suhu-stok` | ID | "Otomasi Workflow" | `/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif` | Artikel Klaster (`otomasi-dan-software`) |
+| `/id/blog/otomasi-gudang-logistik-distributor-surat-jalan` | ID | "software custom" | `/id/blog/dashboard-pantau-operasional-bisnis-dari-hp` | Artikel Klaster (`otomasi-dan-software`) |
+| `/id/blog/otomasi-gudang-logistik-distributor-surat-jalan` | ID | "ai agent whatsapp" | `/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp` | Artikel Klaster (`agentic-ai`) |
+| `/id/blog/otomasi-gudang-logistik-distributor-surat-jalan` | ID | "Software Custom" | `/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional` | Artikel Klaster (`otomasi-dan-software`) |
+| `/id/blog/otomasi-gudang-logistik-distributor-surat-jalan` | ID | "AI Agent" | `/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis` | Artikel Klaster (`agentic-ai`) |
+| `/id/blog/otomasi-gudang-logistik-distributor-surat-jalan` | ID | "Otomasi Workflow" | `/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif` | Artikel Klaster (`otomasi-dan-software`) |
+| `/id/blog/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop` | ID | "ai agent whatsapp" | `/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp` | Artikel Klaster (`agentic-ai`) |
+| `/id/blog/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop` | ID | "WhatsApp Business API" | `/id/blog/whatsapp-business-app-vs-api-untuk-bisnis` | Artikel Klaster (`agentic-ai`) |
+| `/id/blog/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop` | ID | "AI Agent" | `/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis` | Artikel Klaster (`agentic-ai`) |
+| `/id/blog/mencegah-ai-halusinasi-guardrails-sop-human-in-the-loop` | ID | "Otomasi Workflow" | `/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif` | Artikel Klaster (`otomasi-dan-software`) |
+| `/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik` | ID | "landing page" | `/id/blog/kenapa-landing-page-iklan-lambat-di-hp` | Artikel Klaster (`website-dan-performa`) |
+| `/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik` | ID | "Landing Page" | `/id/blog/landing-page-iklan-meta-google-konversi-tinggi` | Artikel Klaster (`website-dan-performa`) |
+| `/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik` | ID | "Jasa Pembuatan Website" | `/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan` | Artikel Klaster (`biaya-dan-memilih-vendor`) |
+| `/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik` | ID | "AI Agent" | `/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis` | Artikel Klaster (`agentic-ai`) |
+| `/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa` | ID | "studi kasus rumah tropis" | `/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik` | Artikel Klaster (`website-dan-performa`) |
+| `/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa` | ID | "landing page" | `/id/blog/kenapa-landing-page-iklan-lambat-di-hp` | Artikel Klaster (`website-dan-performa`) |
+| `/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa` | ID | "ai agent whatsapp" | `/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp` | Artikel Klaster (`agentic-ai`) |
+| `/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa` | ID | "Landing Page" | `/id/blog/landing-page-iklan-meta-google-konversi-tinggi` | Artikel Klaster (`website-dan-performa`) |
+| `/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa` | ID | "Jasa Pembuatan Website" | `/id/blog/cara-memilih-jasa-pembuatan-website-tangerang-selatan` | Artikel Klaster (`biaya-dan-memilih-vendor`) |
+| `/id/blog/iklan-meta-google-ads-sepi-closing-loading-web-respon-wa` | ID | "AI Agent" | `/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis` | Artikel Klaster (`agentic-ai`) |
 | `/id/blog/ai-agent-whatsapp-vs-chatbot-faq-bisnis` | ID | "ai agent whatsapp" | `/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp` | Artikel Klaster (`agentic-ai`) |
 | `/id/blog/ai-agent-whatsapp-vs-chatbot-faq-bisnis` | ID | "WhatsApp Business API" | `/id/blog/whatsapp-business-app-vs-api-untuk-bisnis` | Artikel Klaster (`agentic-ai`) |
 | `/id/blog/ai-agent-whatsapp-vs-chatbot-faq-bisnis` | ID | "AI Agent" | `/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis` | Artikel Klaster (`agentic-ai`) |
@@ -37,6 +60,7 @@ Laporan otomatis ini memindai tempat di mana sebuah artikel menyebutkan frasa ku
 | `/id/blog/alur-ai-agent-whatsapp-klinik-gigi-estetika` | ID | "ai agent whatsapp" | `/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp` | Artikel Klaster (`agentic-ai`) |
 | `/id/blog/alur-ai-agent-whatsapp-klinik-gigi-estetika` | ID | "AI Agent" | `/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis` | Artikel Klaster (`agentic-ai`) |
 | `/id/blog/alur-ai-agent-whatsapp-klinik-gigi-estetika` | ID | "Otomasi Workflow" | `/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif` | Artikel Klaster (`otomasi-dan-software`) |
+| `/id/blog/ai-agent-developer-agen-properti-meta-ads` | ID | "studi kasus rumah tropis" | `/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik` | Artikel Klaster (`website-dan-performa`) |
 | `/id/blog/ai-agent-developer-agen-properti-meta-ads` | ID | "landing page" | `/id/blog/kenapa-landing-page-iklan-lambat-di-hp` | Artikel Klaster (`website-dan-performa`) |
 | `/id/blog/ai-agent-developer-agen-properti-meta-ads` | ID | "ai agent whatsapp" | `/id/blog/kapan-bisnis-butuh-ai-agent-whatsapp` | Artikel Klaster (`agentic-ai`) |
 | `/id/blog/ai-agent-developer-agen-properti-meta-ads` | ID | "Landing Page" | `/id/blog/landing-page-iklan-meta-google-konversi-tinggi` | Artikel Klaster (`website-dan-performa`) |
@@ -52,30 +76,13 @@ Laporan otomatis ini memindai tempat di mana sebuah artikel menyebutkan frasa ku
 | `/id/blog/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b` | ID | "Core Web Vitals" | `/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
 | `/id/blog/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b` | ID | "Software Custom" | `/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional` | Artikel Klaster (`otomasi-dan-software`) |
 | `/id/blog/agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b` | ID | "Otomasi Workflow" | `/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif` | Artikel Klaster (`otomasi-dan-software`) |
-| `/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan` | ID | "software custom" | `/id/blog/dashboard-pantau-operasional-bisnis-dari-hp` | Artikel Klaster (`otomasi-dan-software`) |
-| `/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan` | ID | "Core Web Vitals" | `/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
-| `/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan` | ID | "Software Custom" | `/id/blog/dashboard-untuk-pemilik-kafe-metrik-operasional` | Artikel Klaster (`otomasi-dan-software`) |
-| `/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan` | ID | "UU PDP" | `/id/blog/uu-pdp-bisnis-whatsapp-ai-panduan-praktis` | Artikel Klaster (`agentic-ai`) |
-| `/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan` | ID | "Otomasi Workflow" | `/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif` | Artikel Klaster (`otomasi-dan-software`) |
+| `/id/blog/bahaya-shadow-ai-uu-pdp-solusi-internal-ai-perusahaan` | ID | "studi kasus rumah tropis" | `/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik` | Artikel Klaster (`website-dan-performa`) |
 | `/id/blog/era-zero-click-search-ai-overviews-strategi-geo-web-b2b` | ID | "seo lokal" | `/id/blog/cara-agar-bisnis-muncul-di-chatgpt-dan-google` | Artikel Klaster (`seo-lokal-dan-geo`) |
-| `/id/blog/era-zero-click-search-ai-overviews-strategi-geo-web-b2b` | ID | "Core Web Vitals" | `/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
-| `/id/blog/era-zero-click-search-ai-overviews-strategi-geo-web-b2b` | ID | "AI Agent" | `/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis` | Artikel Klaster (`agentic-ai`) |
-| `/id/blog/era-zero-click-search-ai-overviews-strategi-geo-web-b2b` | ID | "Otomasi Workflow" | `/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif` | Artikel Klaster (`otomasi-dan-software`) |
 | `/id/blog/sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b` | ID | "Core Web Vitals" | `/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
-| `/id/blog/sistem-manajemen-operasional-gudang-logistik-surat-jalan-b2b` | ID | "Otomasi Workflow" | `/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif` | Artikel Klaster (`otomasi-dan-software`) |
 | `/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi` | ID | "Core Web Vitals" | `/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
-| `/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi` | ID | "Otomasi Workflow" | `/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif` | Artikel Klaster (`otomasi-dan-software`) |
-| `/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template` | ID | "landing page" | `/id/blog/kenapa-landing-page-iklan-lambat-di-hp` | Artikel Klaster (`website-dan-performa`) |
-| `/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template` | ID | "Landing Page" | `/id/blog/landing-page-iklan-meta-google-konversi-tinggi` | Artikel Klaster (`website-dan-performa`) |
-| `/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template` | ID | "Core Web Vitals" | `/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
-| `/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template` | ID | "Next.js" | `/id/blog/nextjs-vs-wordpress-untuk-bisnis-lokal-cara-memilih` | Artikel Klaster (`website-dan-performa`) |
+| `/id/blog/arsitektur-website-b2b-cepat-sub-2-detik-vs-template` | ID | "studi kasus rumah tropis" | `/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik` | Artikel Klaster (`website-dan-performa`) |
 | `/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis` | ID | "Core Web Vitals" | `/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
-| `/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis` | ID | "AI Agent" | `/id/blog/ai-agent-vs-chatbot-perbedaan-untuk-bisnis` | Artikel Klaster (`agentic-ai`) |
-| `/id/blog/internal-ai-untuk-otomasi-administrasi-dan-sop-bisnis` | ID | "Otomasi Workflow" | `/id/blog/otomasi-workflow-bisnis-n8n-make-pekerjaan-repetitif` | Artikel Klaster (`otomasi-dan-software`) |
-| `/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b` | ID | "landing page" | `/id/blog/kenapa-landing-page-iklan-lambat-di-hp` | Artikel Klaster (`website-dan-performa`) |
-| `/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b` | ID | "Alur WhatsApp" | `/id/blog/merancang-alur-percakapan-whatsapp-ai-agent` | Artikel Klaster (`agentic-ai`) |
-| `/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b` | ID | "Landing Page" | `/id/blog/landing-page-iklan-meta-google-konversi-tinggi` | Artikel Klaster (`website-dan-performa`) |
-| `/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b` | ID | "Core Web Vitals" | `/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
+| `/id/blog/website-katalog-visual-cepat-sub-2-detik-bisnis-b2b` | ID | "studi kasus rumah tropis" | `/id/blog/studi-kasus-rumah-tropis-katalog-arsitektur-dibawah-2-detik` | Artikel Klaster (`website-dan-performa`) |
 | `/id/blog/panduan-jasa-website-ai-agent-otomasi-tangerang-selatan` | ID | "pencatatan stok" | `/id/blog/sistem-pencatatan-suhu-stok-barang-gagal-bisnis-fnb-distribusi` | Artikel Klaster (`otomasi-dan-software`) |
 | `/id/blog/sistem-absensi-dan-laporan-shift-staf-lapangan-via-hp` | ID | "Core Web Vitals" | `/id/blog/core-web-vitals-pemilik-bisnis-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
 | `/id/blog/sistem-feedback-otomatis-untuk-naikkan-ulasan-google-maps` | ID | "software custom" | `/id/blog/dashboard-pantau-operasional-bisnis-dari-hp` | Artikel Klaster (`otomasi-dan-software`) |
@@ -149,20 +156,25 @@ Laporan otomatis ini memindai tempat di mana sebuah artikel menyebutkan frasa ku
 | `/id/blog/otomasi-whatsapp-ai-klinik-fnb-alur-kerja` | ID | "software custom" | `/id/blog/dashboard-pantau-operasional-bisnis-dari-hp` | Artikel Klaster (`otomasi-dan-software`) |
 | `/id/blog/checklist-landing-page-konversi-tinggi-bisnis-jasa` | ID | "landing page" | `/id/blog/kenapa-landing-page-iklan-lambat-di-hp` | Artikel Klaster (`website-dan-performa`) |
 | `/id/blog/seo-lokal-bisnis-bsd-tangerang-selatan-google-maps` | ID | "Google Business Profile" | `/id/blog/menghubungkan-google-maps-dengan-website-bisnis` | Artikel Klaster (`seo-lokal-dan-geo`) |
+| `/en/blog/multi-branch-fnb-operations-temperature-stock-system` | EN | "Workflow Automation" | `/en/blog/business-workflow-automation-n8n-make-repetitive-tasks` | Artikel Klaster (`otomasi-dan-software`) |
+| `/en/blog/warehouse-logistics-automation-delivery-notes-stock` | EN | "whatsapp ai agent" | `/en/blog/when-your-business-needs-a-whatsapp-ai-agent` | Artikel Klaster (`agentic-ai`) |
+| `/en/blog/preventing-ai-hallucination-sop-guardrails-human-in-the-loop` | EN | "whatsapp ai agent" | `/en/blog/when-your-business-needs-a-whatsapp-ai-agent` | Artikel Klaster (`agentic-ai`) |
+| `/en/blog/rumah-tropis-case-study-sub-2-second-architecture-catalog` | EN | "landing page" | `/en/blog/why-ad-landing-pages-load-slowly-on-mobile` | Artikel Klaster (`website-dan-performa`) |
+| `/en/blog/meta-google-ads-low-closing-slow-website-whatsapp-response` | EN | "rumah tropis case study" | `/en/blog/rumah-tropis-case-study-sub-2-second-architecture-catalog` | Artikel Klaster (`website-dan-performa`) |
 | `/en/blog/whatsapp-ai-agent-vs-faq-chatbot-business` | EN | "whatsapp ai agent" | `/en/blog/when-your-business-needs-a-whatsapp-ai-agent` | Artikel Klaster (`agentic-ai`) |
 | `/en/blog/n8n-vs-custom-ai-agent-indonesian-business` | EN | "whatsapp ai agent" | `/en/blog/when-your-business-needs-a-whatsapp-ai-agent` | Artikel Klaster (`agentic-ai`) |
 | `/en/blog/hidden-cost-per-user-saas-vs-custom-software` | EN | "custom software" | `/en/blog/track-daily-business-operations-and-reports-on-mobile` | Artikel Klaster (`otomasi-dan-software`) |
 | `/en/blog/whatsapp-ai-agent-workflow-dental-aesthetic-clinics` | EN | "whatsapp ai agent" | `/en/blog/when-your-business-needs-a-whatsapp-ai-agent` | Artikel Klaster (`agentic-ai`) |
-| `/en/blog/ai-agent-property-developers-meta-ads-leads` | EN | "landing page" | `/en/blog/why-ad-landing-pages-load-slowly-on-mobile` | Artikel Klaster (`website-dan-performa`) |
+| `/en/blog/ai-agent-property-developers-meta-ads-leads` | EN | "rumah tropis case study" | `/en/blog/rumah-tropis-case-study-sub-2-second-architecture-catalog` | Artikel Klaster (`website-dan-performa`) |
 | `/en/blog/meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop` | EN | "whatsapp ai agent" | `/en/blog/when-your-business-needs-a-whatsapp-ai-agent` | Artikel Klaster (`agentic-ai`) |
 | `/en/blog/agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation` | EN | "custom software" | `/en/blog/track-daily-business-operations-and-reports-on-mobile` | Artikel Klaster (`otomasi-dan-software`) |
 | `/en/blog/shadow-ai-data-privacy-compliance-private-internal-ai-b2b` | EN | "Core Web Vitals" | `/en/blog/core-web-vitals-business-owners-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
 | `/en/blog/zero-click-search-ai-overviews-b2b-geo-web-strategy` | EN | "landing page" | `/en/blog/why-ad-landing-pages-load-slowly-on-mobile` | Artikel Klaster (`website-dan-performa`) |
 | `/en/blog/b2b-warehouse-operations-stock-delivery-note-web-system` | EN | "custom software" | `/en/blog/track-daily-business-operations-and-reports-on-mobile` | Artikel Klaster (`otomasi-dan-software`) |
 | `/en/blog/cold-chain-temperature-inventory-defect-tracking-system-b2b` | EN | "Core Web Vitals" | `/en/blog/core-web-vitals-business-owners-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
-| `/en/blog/fast-sub-2-second-b2b-web-architecture-vs-heavy-templates` | EN | "landing page" | `/en/blog/why-ad-landing-pages-load-slowly-on-mobile` | Artikel Klaster (`website-dan-performa`) |
-| `/en/blog/internal-ai-for-admin-invoice-and-sop-automation` | EN | "Core Web Vitals" | `/en/blog/core-web-vitals-business-owners-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
-| `/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b` | EN | "internal ai" | `/en/blog/internal-ai-for-admin-invoice-and-sop-automation` | Artikel Klaster (`agentic-ai`) |
+| `/en/blog/fast-sub-2-second-b2b-web-architecture-vs-heavy-templates` | EN | "rumah tropis case study" | `/en/blog/rumah-tropis-case-study-sub-2-second-architecture-catalog` | Artikel Klaster (`website-dan-performa`) |
+| `/en/blog/internal-ai-for-admin-invoice-and-sop-automation` | EN | "rumah tropis case study" | `/en/blog/rumah-tropis-case-study-sub-2-second-architecture-catalog` | Artikel Klaster (`website-dan-performa`) |
+| `/en/blog/fast-sub-2-second-visual-catalog-websites-for-b2b` | EN | "rumah tropis case study" | `/en/blog/rumah-tropis-case-study-sub-2-second-architecture-catalog` | Artikel Klaster (`website-dan-performa`) |
 | `/en/blog/web-development-ai-agent-automation-south-tangerang` | EN | "custom software" | `/en/blog/track-daily-business-operations-and-reports-on-mobile` | Artikel Klaster (`otomasi-dan-software`) |
 | `/en/blog/mobile-attendance-and-shift-reporting-for-field-teams` | EN | "Core Web Vitals" | `/en/blog/core-web-vitals-business-owners-lcp-inp-cls` | Artikel Klaster (`website-dan-performa`) |
 | `/en/blog/automated-feedback-system-to-grow-google-maps-reviews` | EN | "local seo" | `/en/blog/how-to-get-your-business-found-on-chatgpt-and-google` | Artikel Klaster (`seo-lokal-dan-geo`) |

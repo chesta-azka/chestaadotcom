@@ -19,6 +19,7 @@
     "seo:audit": "tsx scripts/seo-audit.ts",
     "seo:parity": "tsx scripts/parity.mjs",
     "seo:indexability": "tsx scripts/indexability.mjs",
+    "seo:verify-build": "node scripts/verifySeoBuild.mjs",
     "lint:legacy": "node scripts/check-legacy-strings.mjs",
     "ssr:check": "tsx scripts/ssr-check.mjs"
   },

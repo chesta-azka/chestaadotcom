@@ -361,7 +361,7 @@ export const BLOG_POSTS_19_20_EN_RAW: RawBlogPostInput[] = [
     title:
       'When Chat Groups and Spreadsheets Start Hurting Your Company: How to Move to Custom Software for Business Operations Step by Step',
     seoTitle:
-      'Custom Software for Business Operations: Migration Guide',
+      'Move from Spreadsheets to Custom Software | chestaadotcom',
     excerpt:
       'Learn the warning signs that spreadsheets and chat groups are hurting your company, and how to transition to custom software for business operations safely.',
     metaDescription:

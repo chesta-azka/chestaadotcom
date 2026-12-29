@@ -20,6 +20,8 @@ import {
 import SEOMetadata from '../atoms/SEOMetadata';
 import FAQSchema from '../seo/FAQSchema';
 import { RelatedAiSolutionsSection } from '../organisms/relatedAiSolutionsSection';
+import { B2BProofSandbox } from '../organisms/B2BProofSandbox';
+import { RoiCalculator } from '../organisms/RoiCalculator';
 import type { ComparisonPageData } from '../../data/comparisonPagesData';
 import { getComparisonPath } from '../../data/comparisonPagesData';
 import { buildWhatsAppLink } from '../../lib/whatsapp';
@@ -233,6 +235,20 @@ export function ComparisonPageTemplate({
               </tbody>
             </table>
           </div>
+
+          {(page.slug === 'ai-agent-vs-chatbot-wa' ||
+            page.slug === 'ai-agent-vs-whatsapp-chatbot') && (
+            <B2BProofSandbox
+              serviceSlug="ai-agent"
+              isEn={isEn}
+              initialTab="sop-compare"
+            />
+          )}
+
+          {(page.slug === 'custom-system-vs-saas-langganan' ||
+            page.slug === 'custom-system-vs-saas-subscription') && (
+            <RoiCalculator locale={page.locale} />
+          )}
         </Container>
       </section>
 

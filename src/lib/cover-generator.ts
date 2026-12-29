@@ -1319,6 +1319,80 @@ function renderHeroScene(spec: CoverSpec): string {
       </g>`;
     }
 
+    case 'vitals-gauges': {
+      // Architectural Gallery + Sub-2s Mobile Viewport + Core Web Vitals Ring
+      return `<g>
+        <!-- Top Full-Width Architectural Photo Banner -->
+        <rect x="260" y="170" width="760" height="270" rx="24" fill="${COVER_TOKENS.ink}" />
+        <polygon points="320,400 520,235 720,400" fill="${COVER_TOKENS.purple600}" />
+        <polygon points="560,400 760,260 960,400" fill="${COVER_TOKENS.purple400}" />
+        <circle cx="880" cy="240" r="36" fill="${COVER_TOKENS.white}" />
+
+        <!-- Right Tall Mobile Viewport Card -->
+        <rect x="1060" y="170" width="280" height="560" rx="34" fill="${COVER_TOKENS.white}" stroke="${COVER_TOKENS.ink}" stroke-width="5" />
+        <rect x="1140" y="196" width="120" height="14" rx="7" fill="${COVER_TOKENS.ink}" />
+        <rect x="1090" y="236" width="220" height="165" rx="16" fill="${COVER_TOKENS.purple600}" />
+        <rect x="1090" y="424" width="160" height="26" rx="8" fill="${COVER_TOKENS.ink}" />
+        <rect x="1090" y="468" width="220" height="20" rx="6" fill="${COVER_TOKENS.purple300}" />
+        <rect x="1090" y="506" width="190" height="20" rx="6" fill="${COVER_TOKENS.purple200}" />
+        <rect x="1090" y="566" width="220" height="64" rx="32" fill="${COVER_TOKENS.purple600}" />
+        <rect x="1136" y="588" width="128" height="20" rx="6" fill="${COVER_TOKENS.white}" />
+
+        <!-- Lower-Left Two Speed Gauge Cards -->
+        <rect x="260" y="470" width="365" height="260" rx="24" fill="${COVER_TOKENS.white}" stroke="${COVER_TOKENS.purple600}" stroke-width="4" />
+        <circle cx="442" cy="600" r="84" fill="${COVER_TOKENS.bgTint}" stroke="${COVER_TOKENS.purple600}" stroke-width="18" />
+        <circle cx="442" cy="600" r="38" fill="${COVER_TOKENS.ink}" />
+
+        <rect x="655" y="470" width="365" height="260" rx="24" fill="${COVER_TOKENS.purple900}" />
+        <rect x="695" y="516" width="285" height="44" rx="12" fill="${COVER_TOKENS.purple400}" />
+        <rect x="695" y="582" width="220" height="36" rx="10" fill="${COVER_TOKENS.white}" />
+        <rect x="695" y="640" width="260" height="48" rx="12" fill="${COVER_TOKENS.purple600}" />
+      </g>`;
+    }
+
+    case 'wa-flow': {
+      // Paid Ad Click -> Sub-2s Mobile Landing -> 24/7 WhatsApp AI Agent Closing Funnel
+      return `<g>
+        <!-- Stage 1: Top-Left Paid Ad Card -->
+        <rect x="245" y="180" width="320" height="340" rx="24" fill="${COVER_TOKENS.purple900}" />
+        <rect x="280" y="220" width="250" height="120" rx="16" fill="${COVER_TOKENS.purple400}" />
+        <circle cx="340" cy="280" r="32" fill="${COVER_TOKENS.white}" />
+        <rect x="392" y="256" width="114" height="22" rx="6" fill="${COVER_TOKENS.ink}" />
+        <rect x="392" y="290" width="88" height="16" rx="5" fill="${COVER_TOKENS.white}" />
+        <rect x="280" y="368" width="250" height="46" rx="12" fill="${COVER_TOKENS.white}" />
+        <rect x="280" y="434" width="190" height="46" rx="23" fill="${COVER_TOKENS.purple600}" />
+
+        <!-- Connector 1 -->
+        <polygon points="585,320 645,350 585,380" fill="${COVER_TOKENS.ink}" />
+
+        <!-- Stage 2: Center Sub-2s Speed Filter Bar -->
+        <rect x="665" y="225" width="270" height="490" rx="28" fill="${COVER_TOKENS.white}" stroke="${COVER_TOKENS.ink}" stroke-width="5" />
+        <circle cx="800" cy="355" r="78" fill="${COVER_TOKENS.purple600}" />
+        <circle cx="800" cy="355" r="42" fill="${COVER_TOKENS.white}" />
+        <rect x="705" y="470" width="190" height="32" rx="8" fill="${COVER_TOKENS.ink}" />
+        <rect x="705" y="524" width="150" height="26" rx="8" fill="${COVER_TOKENS.purple300}" />
+        <rect x="705" y="576" width="190" height="96" rx="16" fill="${COVER_TOKENS.bgTint}" stroke="${COVER_TOKENS.purple600}" stroke-width="3" />
+
+        <!-- Connector 2 -->
+        <polygon points="955,440 1015,470 955,500" fill="${COVER_TOKENS.purple600}" />
+
+        <!-- Stage 3: Right 24/7 WhatsApp AI Agent Chat Stack -->
+        <rect x="1035" y="180" width="320" height="535" rx="28" fill="${COVER_TOKENS.ink}" />
+        <rect x="1070" y="220" width="210" height="68" rx="18" fill="${COVER_TOKENS.white}" />
+        <rect x="1115" y="314" width="205" height="84" rx="18" fill="${COVER_TOKENS.purple600}" />
+        <rect x="1070" y="424" width="225" height="72" rx="18" fill="${COVER_TOKENS.purple300}" />
+        <rect x="1070" y="522" width="250" height="152" rx="20" fill="${COVER_TOKENS.purple400}" />
+        <circle cx="1135" cy="598" r="36" fill="${COVER_TOKENS.white}" />
+        <rect x="1188" y="574" width="106" height="22" rx="6" fill="${COVER_TOKENS.ink}" />
+        <rect x="1188" y="608" width="84" height="16" rx="5" fill="${COVER_TOKENS.white}" />
+
+        <!-- Bottom Left Conversion Stat Pill -->
+        <rect x="245" y="555" width="320" height="160" rx="24" fill="${COVER_TOKENS.bgTint}" stroke="${COVER_TOKENS.purple600}" stroke-width="4" />
+        <rect x="285" y="596" width="240" height="32" rx="8" fill="${COVER_TOKENS.ink}" />
+        <rect x="285" y="646" width="175" height="28" rx="8" fill="${COVER_TOKENS.purple600}" />
+      </g>`;
+    }
+
     case 'vendor-matrix':
     default: {
       // Automation / Vendor Decision Matrix (4 quadrant comparison)

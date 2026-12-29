@@ -20,6 +20,8 @@ import LocationGeoFaqSection, {
 import FlowIllustration from '../components/atoms/FlowIllustration';
 import MobileDefectStockSimulator from '../components/blog/MobileDefectStockSimulator';
 import B2BProofSandbox from '../components/organisms/B2BProofSandbox';
+import { RoiCalculator } from '../components/organisms/RoiCalculator';
+import { WhatsAppAuditConfigurator } from '../components/organisms/WhatsAppAuditConfigurator';
 import CommercialProofAndDiagram, {
   ArchitectureDiagramVariant,
 } from '../components/seo/CommercialProofAndDiagram';
@@ -1176,10 +1178,33 @@ export default function ServiceDetailPage() {
             <B2BProofSandbox
               serviceSlug={service.slug}
               isEn={isEn}
+              initialTab={service.slug === 'ai-agent' ? 'sop-compare' : undefined}
               onRequestWhatsAppBridge={(url, brief, title) =>
                 openDesktopBridge(url, brief, title, `sandbox_${service.slug}`)
               }
             />
+          )}
+
+          {(service.slug === 'ai-agent' ||
+            service.slug === 'otomasi-workflow') && (
+            <>
+              <RoiCalculator
+                locale={locale}
+                id={`kalkulator-admin-${service.slug}`}
+              />
+              <div className="mt-10">
+                <WhatsAppAuditConfigurator
+                  locale={locale}
+                  compact
+                  embedded
+                  defaultNeed={
+                    service.slug === 'ai-agent' ? 'internal-ai' : 'automation'
+                  }
+                  id={`audit-config-${service.slug}`}
+                  pageUrl={`https://www.chestaa.com${getServicePath(service.slug, locale)}`}
+                />
+              </div>
+            </>
           )}
         </Container>
       </section>

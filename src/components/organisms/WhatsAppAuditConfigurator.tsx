@@ -16,6 +16,7 @@ import {
   Workflow,
 } from 'lucide-react';
 import type { SupportedLocale } from '../../lib/i18n';
+import { buildWhatsAppLink } from '../../lib/whatsapp';
 import { trackAuditFormCompose, trackWaClick } from '../../lib/analytics';
 import WhatsAppDesktopBridge, {
   isDesktopViewport,
@@ -29,6 +30,8 @@ export interface WhatsAppAuditConfiguratorProps {
   id?: string;
   pageUrl?: string;
   embedded?: boolean;
+  compact?: boolean;
+  defaultNeed?: AuditNeedKey;
 }
 
 interface NeedOption {
@@ -42,37 +45,47 @@ interface NeedOption {
 
 const NEED_OPTIONS: NeedOption[] = [
   {
-    key: 'website',
-    labelId: 'Website Cepat B2B (<2 Detik)',
-    labelEn: 'Fast B2B Website (<2 Seconds)',
-    subId: 'Katalog produk, arsitektur cepat, SEO/AEO',
-    subEn: 'Product catalog, fast mobile load, SEO/AEO',
-    icon: Globe,
-  },
-  {
     key: 'internal-ai',
-    labelId: 'Internal AI & Asisten SOP (HITL)',
-    labelEn: 'Internal AI & SOP Assistant (HITL)',
-    subId: 'Ekstraksi invoice & AI terisolasi SOP',
-    subEn: 'Invoice extraction & SOP-isolated AI',
+    labelId: 'Chat WA Luar Jam Kerja (AI Agent SOP)',
+    labelEn: 'After-Hours WhatsApp Chats (SOP AI Agent)',
+    subId: 'Booking, kualifikasi prospek & human-in-the-loop',
+    subEn: 'Booking, lead qualification & human-in-the-loop',
     icon: Bot,
   },
   {
     key: 'automation',
-    labelId: 'Otomasi Workflow & WhatsApp',
-    labelEn: 'Workflow & WhatsApp Automation',
-    subId: 'Sinkronisasi spreadsheet, form & notifikasi',
-    subEn: 'Spreadsheet, form & notification sync',
+    labelId: 'Rekap Sheet / Invoice Manual',
+    labelEn: 'Manual Sheet / Invoice Recaps',
+    subId: 'Otomasi alur WA ke kalender, sheet & dokumen',
+    subEn: 'Automate WhatsApp to calendar, sheets & docs',
     icon: Workflow,
   },
   {
+    key: 'website',
+    labelId: 'Web Iklan Lambat di HP (<2 Detik)',
+    labelEn: 'Slow Ad Website on Mobile (<2 Seconds)',
+    subId: 'Katalog cepat, Core Web Vitals & SEO/AEO',
+    subEn: 'Fast catalog, Core Web Vitals & SEO/AEO',
+    icon: Globe,
+  },
+  {
     key: 'custom-software',
-    labelId: 'Software Operasional Custom',
-    labelEn: 'Custom Operational Software',
-    subId: 'Dashboard RBAC tanpa biaya per pengguna',
-    subEn: 'RBAC operational portal with zero seat fees',
+    labelId: 'Sistem Internal Custom (Tanpa Per-User)',
+    labelEn: 'Custom Internal System (Zero Seat Fees)',
+    subId: 'Stok cabang, gudang & dashboard RBAC milik sendiri',
+    subEn: 'Branch stock, warehouse & owned RBAC portal',
     icon: Code2,
   },
+];
+
+const QUICK_INDUSTRY_OPTIONS: Array<{ id: string; labelId: string; labelEn: string }> = [
+  { id: 'klinik', labelId: 'Klinik Gigi / Estetika', labelEn: 'Dental / Aesthetic Clinic' },
+  { id: 'properti', labelId: 'Properti / Developer', labelEn: 'Property / Developer' },
+  { id: 'fnb', labelId: 'F&B Multi-Cabang', labelEn: 'Multi-Branch F&B' },
+  { id: 'logistik', labelId: 'Gudang & Logistik', labelEn: 'Warehouse & Logistics' },
+  { id: 'arsitektur', labelId: 'Arsitektur / Kontraktor', labelEn: 'Architecture / Contractor' },
+  { id: 'pendidikan', labelId: 'Sekolah / Pesantren', labelEn: 'School / Boarding' },
+  { id: 'b2b-lain', labelId: 'Jasa / Distribusi B2B', labelEn: 'B2B Services / Trade' },
 ];
 
 const QUICK_CITY_OPTIONS: string[] = [
@@ -85,17 +98,17 @@ const QUICK_CITY_OPTIONS: string[] = [
   'Jabodetabek',
 ];
 
-const WHATSAPP_BASE = 'https://wa.me/6282125447232';
-
 export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps> = ({
   locale,
   id = 'susun-ringkasan',
   pageUrl,
   embedded = false,
+  compact = false,
+  defaultNeed = 'internal-ai',
 }) => {
   const isEn = locale === 'en';
 
-  const [selectedNeed, setSelectedNeed] = useState<AuditNeedKey>('website');
+  const [selectedNeed, setSelectedNeed] = useState<AuditNeedKey>(defaultNeed);
   const [companyField, setCompanyField] = useState<string>('');
   const [selectedCity, setSelectedCity] = useState<string>('BSD City');
   const [meetingMode, setMeetingMode] = useState<MeetingPreferenceKey>('online');
@@ -103,6 +116,10 @@ export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps>
   const [copiedPreview, setCopiedPreview] = useState<boolean>(false);
   const [bridgeOpen, setBridgeOpen] = useState<boolean>(false);
   const copyTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    setSelectedNeed(defaultNeed);
+  }, [defaultNeed]);
 
   useEffect(() => {
     return () => {
@@ -217,8 +234,15 @@ export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps>
   }, [activeNeedOption, companyField, selectedCity, meetingMode, notes, isEn]);
 
   const waUrl = useMemo(
-    () => `${WHATSAPP_BASE}?text=${encodeURIComponent(previewMessage)}`,
-    [previewMessage]
+    () =>
+      buildWhatsAppLink(
+        {
+          type: 'custom',
+          message: previewMessage,
+        },
+        locale
+      ),
+    [locale, previewMessage]
   );
 
   const resolvedContextPage =
@@ -273,6 +297,7 @@ export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps>
   return (
     <div id={id} className="space-y-12">
       {/* BAGIAN A: AGENDA TRANSPARAN 30 MENIT */}
+      {!compact && (
       <div>
         <div className="max-w-2xl mb-8">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EFEAFB] border border-[rgba(91,60,196,0.18)] font-mono text-[11px] uppercase tracking-[0.08em] text-[#6A3FD0] font-semibold mb-3">
@@ -326,6 +351,7 @@ export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps>
           ))}
         </div>
       </div>
+      )}
 
       {/* BAGIAN B: CONFIGURATOR KONSULTASI WHATSAPP B2B */}
       <div className="p-6 sm:p-8 md:p-10 rounded-[24px] bg-[#F8F6FE] border border-[rgba(91,60,196,0.18)] space-y-7">
@@ -340,15 +366,15 @@ export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps>
           </h3>
           <p className="mt-2 text-[15px] text-[#5B5675] leading-[1.6]">
             {isEn
-              ? 'Select your priority system and operational area below. No form data is stored on any server—your structured brief opens directly in WhatsApp (+62 821-2544-7232).'
-              : 'Pilih prioritas solusi dan area operasional perusahaan Anda di bawah. Sistem ini tidak menyimpan data ke server—ringkasan langsung dirangkai ke WhatsApp resmi (+62 821-2544-7232).'}
+              ? 'Select your priority bottleneck and industry below. No form data is stored on any server—your structured brief opens directly in WhatsApp (+62 821-2544-7232).'
+              : 'Pilih satu kendala utama dan jenis industri Anda di bawah. Sistem ini tidak menyimpan data ke server—ringkasan langsung dirangkai ke WhatsApp resmi (+62 821-2544-7232).'}
           </p>
         </div>
 
-        {/* 1. Kebutuhan Utama Selector */}
+        {/* 1. Kendala Utama Selector */}
         <div className="space-y-3">
           <label className="block text-[14px] font-semibold text-[#17122B]">
-            {isEn ? '1. Primary Business Need' : '1. Kebutuhan Utama Perusahaan'}
+            {isEn ? '1. Primary Operational Bottleneck' : '1. Pilih 1 Kendala Utama Operasional'}
           </label>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
             {NEED_OPTIONS.map((option) => {
@@ -389,21 +415,39 @@ export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps>
           </div>
         </div>
 
-        {/* 2. Perusahaan / Bidang Usaha + Pilihan Cepat Kota */}
+        {/* 2. Jenis Industri + Pilihan Cepat Kota */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-          <div className="lg:col-span-5 space-y-2">
+          <div className="lg:col-span-6 space-y-2.5">
             <label
               htmlFor={`${id}-company-input`}
               className="flex items-center gap-2 text-[14px] font-semibold text-[#17122B]"
             >
               <Building2 size={15} className="text-[#6A3FD0]" />
               <span>
-                {isEn ? '2. Company / Industry' : '2. Nama Perusahaan / Bidang Usaha'}{' '}
-                <span className="font-normal text-[#5B5675]">
-                  ({isEn ? 'optional' : 'opsional'})
-                </span>
+                {isEn ? '2. Select Industry / Company Type' : '2. Pilih Jenis Industri / Bidang Usaha'}
               </span>
             </label>
+            <div className="flex flex-wrap gap-1.5">
+              {QUICK_INDUSTRY_OPTIONS.map((ind) => {
+                const label = isEn ? ind.labelEn : ind.labelId;
+                const isSelected = companyField === label;
+                return (
+                  <button
+                    key={ind.id}
+                    type="button"
+                    onClick={() => setCompanyField(label)}
+                    aria-pressed={isSelected}
+                    className={`px-3 py-1.5 rounded-full text-[12.5px] font-medium border transition-colors cursor-pointer ${
+                      isSelected
+                        ? 'bg-[#6A3FD0] text-[#FFFFFF] border-[#6A3FD0]'
+                        : 'bg-[#FFFFFF] text-[#17122B] border-[rgba(91,60,196,0.18)] hover:border-[#6A3FD0] hover:text-[#6A3FD0]'
+                    }`}
+                  >
+                    {label}
+                  </button>
+                );
+              })}
+            </div>
             <input
               id={`${id}-company-input`}
               type="text"
@@ -411,14 +455,14 @@ export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps>
               onChange={(e) => setCompanyField(e.target.value)}
               placeholder={
                 isEn
-                  ? 'e.g. Architecture contractor / F&B distributor'
-                  : 'Contoh: Kontraktor arsitektur / Distributor F&B'
+                  ? 'Or type your company / industry name...'
+                  : 'Atau ketik nama perusahaan / bidang usaha Anda...'
               }
-              className="w-full px-4 py-3 rounded-xl bg-[#FFFFFF] border border-[rgba(91,60,196,0.2)] text-[14.5px] text-[#17122B] placeholder:text-[#5B5675]/60 focus:outline-none focus:border-[#6A3FD0]"
+              className="w-full px-4 py-2.5 rounded-xl bg-[#FFFFFF] border border-[rgba(91,60,196,0.2)] text-[14px] text-[#17122B] placeholder:text-[#5B5675]/60 focus:outline-none focus:border-[#6A3FD0]"
             />
           </div>
 
-          <div className="lg:col-span-7 space-y-2.5">
+          <div className="lg:col-span-6 space-y-2.5">
             <div className="flex items-center gap-2 text-[14px] font-semibold text-[#17122B]">
               <MapPin size={15} className="text-[#6A3FD0]" />
               <span>
