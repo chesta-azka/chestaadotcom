@@ -6,18 +6,39 @@ import {
   Globe,
   MessageSquare
 } from 'lucide-react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams, Link, useLocation, Navigate } from 'react-router-dom';
 import SEOMetadata from '../components/atoms/SEOMetadata';
 import AeoSchema from '../components/atoms/AeoSchema';
 import FAQSchema from '../components/atoms/FAQSchema';
 import RoiCalculator from '../components/organisms/RoiCalculator';
 import { generateDynamicCopy } from '../utils/pseoUtils';
+import { IndustrySolutionTemplate } from '../components/templates/industrySolutionTemplate';
+import {
+  getIndustryPath,
+  getIndustryVerticalBySlug,
+} from '../data/industryVerticalsData';
+import { parseLocalizedPath } from '../lib/i18n';
 
 export default function ProgrammaticServicePage() {
-  const { industry = 'klinik-estetika', city = 'bsd-city' } = useParams<{ industry: string; city: string }>();
+  const { industry = 'klinik-estetika', city } = useParams<{ industry: string; city?: string }>();
+  const location = useLocation();
+  const { locale } = parseLocalizedPath(location.pathname);
+
+  if (!city) {
+    const curatedVertical = getIndustryVerticalBySlug(industry, locale);
+    if (curatedVertical) {
+      const canonicalPath = getIndustryPath(curatedVertical.slug, locale);
+      if (location.pathname !== canonicalPath) {
+        return <Navigate to={canonicalPath} replace />;
+      }
+      return <IndustrySolutionTemplate vertical={curatedVertical} />;
+    }
+  }
+
+  const resolvedCity = city || 'bsd-city';
   const aiSectionRef = useRef<HTMLDivElement>(null);
 
-  const pseo = generateDynamicCopy(industry, city);
+  const pseo = generateDynamicCopy(industry, resolvedCity);
 
   const [mousePos, setMousePos] = React.useState({ x: 0, y: 0 });
   const handleMouseMove = (e: React.MouseEvent<HTMLButtonElement>) => {

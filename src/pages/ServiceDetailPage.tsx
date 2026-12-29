@@ -29,6 +29,7 @@ import WhatsAppDesktopBridge, {
 } from '../components/molecules/WhatsAppDesktopBridge';
 import TechnicalFactSheet from '../components/molecules/TechnicalFactSheet';
 import QuickScanJumpBar from '../components/molecules/QuickScanJumpBar';
+import { RelatedAiSolutionsSection } from '../components/organisms/relatedAiSolutionsSection';
 import {
   getAdjacentServices,
   getServicePath,
@@ -232,10 +233,22 @@ export default function ServiceDetailPage() {
       )
     : [];
 
-  const primaryWaUrl = buildWhatsAppLink(
-    { type: 'service', serviceName: service.title, url: location.pathname },
-    locale
-  );
+  const primaryWaUrl =
+    service.slug === 'ai-agent'
+      ? buildWhatsAppLink(
+          {
+            type: 'custom',
+            message: isEn
+              ? `Hello Chesta & Zeeshan, I would like to book a Free 30-Minute Audit for a custom SOP-locked WhatsApp AI Agent for our business. Page: https://www.chestaa.com${location.pathname}`
+              : `Halo Chesta & Zeeshan, saya ingin menjadwalkan Audit Gratis 30 Menit untuk membangun AI Agent WhatsApp terkunci SOP untuk bisnis kami. Halaman: https://www.chestaa.com${location.pathname}`,
+            url: location.pathname,
+          },
+          locale
+        )
+      : buildWhatsAppLink(
+          { type: 'service', serviceName: service.title, url: location.pathname },
+          locale
+        );
   const waCtaLabel = getWhatsAppCtaLabel(locale);
 
   const openDesktopBridge = (
@@ -489,6 +502,39 @@ export default function ServiceDetailPage() {
                   ? 'Directly connected to Co-Founders Chesta Azka & Zeeshan · No sales team · No contract obligation'
                   : 'Langsung terhubung dengan Co-Founder Chesta Azka & Zeeshan · Tanpa tenaga sales · Tanpa ikatan kontrak'}
               </p>
+
+              {service.slug === 'ai-agent' && (
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+                  {[
+                    {
+                      title: isEn ? 'Anti-SaaS Bloat' : 'Anti-SaaS Bloat',
+                      desc: isEn
+                        ? 'Zero per-user fees, 100% client asset ownership'
+                        : 'Tanpa biaya per-user, 100% milik klien',
+                    },
+                    {
+                      title: isEn ? 'SOP-Locked + HITL' : 'AI Terkunci SOP + HITL',
+                      desc: isEn
+                        ? 'Meta AI Providers compliant & human handover'
+                        : 'Patuh aturan Meta & eskalasi staf manusia',
+                    },
+                    {
+                      title: isEn ? 'Free 30-Min Audit' : 'Audit Gratis 30 Menit',
+                      desc: isEn
+                        ? 'Directly with Chesta Azka & Zeeshan'
+                        : 'Langsung bersama Chesta & Zeeshan',
+                    },
+                  ].map((usp) => (
+                    <div
+                      key={usp.title}
+                      className="p-3.5 rounded-[14px] bg-[#F8F6FE] border border-[#EFEAFB] space-y-1"
+                    >
+                      <p className="text-[13px] font-bold text-[#17122B]">{usp.title}</p>
+                      <p className="text-[12px] text-[#5B5675] leading-[1.5]">{usp.desc}</p>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
 
             <div className="lg:col-span-5">
@@ -1556,6 +1602,9 @@ export default function ServiceDetailPage() {
           </div>
         </Container>
       </section>
+
+      {/* Hub-and-Spoke Internal Linking Hub */}
+      <RelatedAiSolutionsSection locale={locale} currentPath={location.pathname} />
 
       {/* Final CTA Block */}
       <section className="py-16 md:py-24 bg-gradient-to-b from-[#F8F6FE] to-[#EFEAFB] cv-auto">

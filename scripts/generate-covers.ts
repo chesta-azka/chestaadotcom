@@ -43,6 +43,12 @@ function getCategoryLabelForRoute(routePath: string, locale: 'id' | 'en'): strin
   if (barePath.startsWith('/jasa/')) {
     return locale === 'en' ? 'CORE SERVICE' : 'LAYANAN UTAMA';
   }
+  if (barePath.startsWith('/perbandingan/')) {
+    return locale === 'en' ? 'ARCHITECTURE COMPARISON' : 'PERBANDINGAN ARSITEKTUR';
+  }
+  if (barePath.startsWith('/industri/')) {
+    return locale === 'en' ? 'INDUSTRY SOLUTION' : 'SOLUSI INDUSTRI';
+  }
   if (barePath.startsWith('/area/')) {
     return locale === 'en' ? 'LOCAL SERVICE AREA' : 'AREA LAYANAN LOKAL';
   }

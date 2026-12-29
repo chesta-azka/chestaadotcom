@@ -235,7 +235,7 @@ export const BLOG_POSTS_77_ID_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'Untuk melihat bagaimana sistem percakapan ini tersambung ke pencatatan dan alur kerja belakang layar, Anda juga dapat meninjau layanan [Jasa Otomasi Workflow](/id/jasa/otomasi-workflow).',
+        text: 'Untuk membedah perbedaan struktur biaya dan batasan teknis antara pola bot menu SaaS dan arsitektur custom, baca juga halaman [Perbandingan AI Agent Custom vs Chatbot WA](/id/perbandingan/ai-agent-vs-chatbot-wa). Untuk melihat bagaimana sistem percakapan ini tersambung ke pencatatan dan alur kerja belakang layar, Anda juga dapat meninjau layanan [Jasa Otomasi Workflow](/id/jasa/otomasi-workflow).',
       },
       {
         type: 'h2',

@@ -48,6 +48,14 @@ import { AUDIT_FAQ_CAPSULES, FAQ_CATEGORIES, FAQ_THREADS } from '../data/faq';
 import { getLocationGeoFaqItems } from '../data/locationGeoFaqs';
 import { SITE_IMAGES } from '../config/images';
 import { SITE_URL } from './i18n';
+import {
+  getComparisonPageBySlug,
+  getComparisonPath,
+} from '../data/comparisonPagesData';
+import {
+  getIndustryVerticalBySlug,
+  getIndustryPath,
+} from '../data/industryVerticalsData';
 import { buildFaqSchemaNode } from './seo/faqSchema';
 import { getRouteOgPngPath } from './cover-generator';
 import { buildWhatsAppLink } from './whatsapp';
@@ -543,6 +551,87 @@ export function buildStructuredDataGraph(rawPathname: string): object {
         })),
       ];
       const faqNode = buildFaqSchemaNode(combinedServiceFaqs, `${canonicalUrl}#faq`);
+      if (faqNode) {
+        extraNodes.push(faqNode);
+      }
+    }
+  } else if (pathname.startsWith('/perbandingan/')) {
+    const slug = pathname.slice('/perbandingan/'.length).trim().toLowerCase();
+    const comparison = getComparisonPageBySlug(slug, locale);
+    const aiAgentPath = getServicePath('ai-agent', locale);
+    breadcrumbItems.push({
+      '@type': 'ListItem',
+      position: 2,
+      name: locale === 'en' ? 'AI Agent Services' : 'Layanan AI Agent',
+      item: `${SITE_URL}${aiAgentPath}`,
+    });
+    if (comparison) {
+      pageModified = comparison.updatedAt;
+      breadcrumbItems.push({
+        '@type': 'ListItem',
+        position: 3,
+        name: comparison.h1,
+        item: canonicalUrl,
+      });
+      extraNodes.push({
+        '@type': 'Service',
+        '@id': `${canonicalUrl}#service`,
+        name: comparison.h1,
+        description: comparison.directAnswerText,
+        serviceType:
+          locale === 'en'
+            ? 'B2B AI Agent & Custom Operational Software'
+            : 'AI Agent WhatsApp & Software Operasional Custom B2B',
+        provider: { '@id': `${SITE_URL}/#organization` },
+        areaServed: [
+          'BSD City',
+          'Tangerang Selatan',
+          'Bintaro',
+          'Alam Sutera',
+          'Jakarta Selatan',
+          'Jabodetabek',
+        ],
+      });
+      const faqNode = buildFaqSchemaNode(comparison.faqs, `${canonicalUrl}#faq`);
+      if (faqNode) {
+        extraNodes.push(faqNode);
+      }
+    }
+  } else if (pathname.startsWith('/industri/') && !pathname.slice('/industri/'.length).includes('/')) {
+    const slug = pathname.slice('/industri/'.length).trim().toLowerCase();
+    const vertical = getIndustryVerticalBySlug(slug, locale);
+    const aiAgentPath = getServicePath('ai-agent', locale);
+    breadcrumbItems.push({
+      '@type': 'ListItem',
+      position: 2,
+      name: locale === 'en' ? 'AI Agent Services' : 'Layanan AI Agent',
+      item: `${SITE_URL}${aiAgentPath}`,
+    });
+    if (vertical) {
+      pageModified = vertical.updatedAt;
+      breadcrumbItems.push({
+        '@type': 'ListItem',
+        position: 3,
+        name: vertical.shortLabel,
+        item: canonicalUrl,
+      });
+      extraNodes.push({
+        '@type': 'Service',
+        '@id': `${canonicalUrl}#service`,
+        name: vertical.h1,
+        description: vertical.directAnswerText,
+        serviceType: vertical.eyebrow,
+        provider: { '@id': `${SITE_URL}/#organization` },
+        areaServed: [
+          'BSD City',
+          'Tangerang Selatan',
+          'Bintaro',
+          'Alam Sutera',
+          'Jakarta Selatan',
+          'Jabodetabek',
+        ],
+      });
+      const faqNode = buildFaqSchemaNode(vertical.faqs, `${canonicalUrl}#faq`);
       if (faqNode) {
         extraNodes.push(faqNode);
       }
@@ -1340,6 +1429,54 @@ export function getMetaTagsForUrl(rawUrl: string): RouteMeta {
     }
   }
 
+  // 1B-2. Comparison Pages (/id/perbandingan/:slug | /en/comparison/:slug)
+  if (pathname.startsWith('/perbandingan/')) {
+    const slug = pathname.slice('/perbandingan/'.length).trim().toLowerCase();
+    const comparison = getComparisonPageBySlug(slug, locale);
+    if (comparison) {
+      return finalizeRouteMeta(
+        {
+          title: comparison.metaTitle,
+          description: comparison.metaDescription,
+          image: routeOgPngUrl,
+          imageAlt: `${comparison.h1} — chestaadotcom`,
+          url: canonicalUrl,
+          type: 'website',
+          locale,
+          modifiedTime: comparison.updatedAt,
+          robotsContent: 'index,follow,max-image-preview:large',
+          alternates,
+          jsonLd: structuredData,
+        },
+        `${locale}:comparison/${comparison.slug}`
+      );
+    }
+  }
+
+  // 1B-3. Curated Industry Verticals (/id/industri/:slug | /en/industries/:slug)
+  if (pathname.startsWith('/industri/') && !pathname.slice('/industri/'.length).includes('/')) {
+    const slug = pathname.slice('/industri/'.length).trim().toLowerCase();
+    const vertical = getIndustryVerticalBySlug(slug, locale);
+    if (vertical) {
+      return finalizeRouteMeta(
+        {
+          title: vertical.metaTitle,
+          description: vertical.metaDescription,
+          image: routeOgPngUrl,
+          imageAlt: `${vertical.h1} — chestaadotcom`,
+          url: canonicalUrl,
+          type: 'website',
+          locale,
+          modifiedTime: vertical.updatedAt,
+          robotsContent: 'index,follow,max-image-preview:large',
+          alternates,
+          jsonLd: structuredData,
+        },
+        `${locale}:industry/${vertical.slug}`
+      );
+    }
+  }
+
   // 1C. Unified Area Detail (/id/area/:slug | /en/areas/:slug)
   if (pathname.startsWith('/area/')) {
     const areaSlug = pathname.slice('/area/'.length).trim().toLowerCase();
@@ -2067,11 +2204,17 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
       const siblingServiceSlug: ServiceSlug =
         areaPage.serviceSlug === 'pembuatan-website' ? 'ai-agent' : 'pembuatan-website';
       const siblingService = getLocalizedService(siblingServiceSlug, locale);
-      const siblingAreaHref = getServiceAreaPath(siblingServiceSlug, areaPage.areaSlug, locale);
-      const siblingServiceLabel =
-        locale === 'en'
+      const siblingAreaPage = getServiceAreaPage(siblingServiceSlug, areaPage.areaSlug, locale);
+      const siblingAreaHref = siblingAreaPage?.indexable
+        ? getServiceAreaPath(siblingServiceSlug, areaPage.areaSlug, locale)
+        : getServicePath(siblingServiceSlug, locale);
+      const siblingServiceLabel = siblingAreaPage?.indexable
+        ? locale === 'en'
           ? `${siblingService?.shortTitle || 'Service'} in ${areaPage.areaName}`
-          : `Layanan lain di ${areaPage.areaName}: ${siblingService?.title || 'Layanan'}`;
+          : `Layanan lain di ${areaPage.areaName}: ${siblingService?.title || 'Layanan'}`
+        : locale === 'en'
+          ? `${siblingService?.shortTitle || 'Service'} — Main Service`
+          : `Layanan utama: ${siblingService?.title || 'Layanan'}`;
 
       const relatedAreaRealProjects = getRealProjectsByServiceSlug(areaPage.serviceSlug).slice(0, 1);
       const relatedAreaProjects = getProjectsByServiceSlug(areaPage.serviceSlug, locale).slice(0, 2);
@@ -2716,6 +2859,181 @@ export function getPrerenderedBodyHtml(rawUrl: string): string {
               )}" target="_blank" rel="noopener" class="inline-block px-6 py-3 rounded-full bg-[#6A3FD0] text-white font-bold text-sm hover:bg-[#5230B0] transition-colors">${
         locale === 'en' ? 'Free consultation on WhatsApp' : 'Konsultasi gratis via WhatsApp'
       }</a>
+            </section>
+          </article>
+        </main>
+      `;
+    }
+  }
+
+  // Comparison Pages (/id/perbandingan/:slug | /en/comparison/:slug)
+  if (pathname.startsWith('/perbandingan/')) {
+    const slug = pathname.slice('/perbandingan/'.length).trim().toLowerCase();
+    const comparison = getComparisonPageBySlug(slug, locale);
+    if (comparison) {
+      const isEnLoc = locale === 'en';
+      const aiAgentHref = getServicePath('ai-agent', locale);
+      const waHref = buildWhatsAppLink(
+        {
+          type: 'custom',
+          message: comparison.whatsappPrefillMessage,
+          url: `${SITE_URL}${getComparisonPath(comparison.slug, locale)}`,
+        },
+        locale
+      );
+      const rowsHtml = comparison.matrixRows
+        .map(
+          (row) => `<tr>
+            <th scope="row">${escapeHtmlAttr(row.dimension)}</th>
+            <td>${escapeHtmlAttr(row.legacyOption)}</td>
+            <td>${escapeHtmlAttr(row.chestaaOption)}</td>
+          </tr>`
+        )
+        .join('\n');
+      const faqHtml = comparison.faqs
+        .map(
+          (f) => `<article>
+            <h3>${escapeHtmlAttr(f.question)}</h3>
+            <p>${escapeHtmlAttr(f.answer)}</p>
+          </article>`
+        )
+        .join('\n');
+      return `
+        <main class="max-w-5xl mx-auto px-6 py-16 text-[#17122B]">
+          <article class="space-y-8">
+            <header class="space-y-4">
+              <p>${escapeHtmlAttr(comparison.eyebrow)}</p>
+              <h1>${escapeHtmlAttr(comparison.h1)}</h1>
+              <p>${escapeHtmlAttr(comparison.subheadline)}</p>
+              <section data-aeo-capsule="true">
+                <h2>${escapeHtmlAttr(comparison.directAnswerLabel)}</h2>
+                <p>${escapeHtmlAttr(comparison.directAnswerText)}</p>
+              </section>
+            </header>
+            <section>
+              <h2>${escapeHtmlAttr(comparison.matrixHeading)}</h2>
+              <p>${escapeHtmlAttr(comparison.matrixIntro)}</p>
+              <table>
+                <thead>
+                  <tr>
+                    <th>${isEnLoc ? 'Criteria' : 'Aspek Evaluasi'}</th>
+                    <th>${escapeHtmlAttr(comparison.legacyColumnLabel)}</th>
+                    <th>${escapeHtmlAttr(comparison.chestaaColumnLabel)}</th>
+                  </tr>
+                </thead>
+                <tbody>${rowsHtml}</tbody>
+              </table>
+            </section>
+            <section>
+              <h2>${escapeHtmlAttr(comparison.whenToChooseHeading)}</h2>
+              <h3>${escapeHtmlAttr(comparison.legacyFit.heading)}</h3>
+              <ul>${comparison.legacyFit.points.map((pt) => `<li>${escapeHtmlAttr(pt)}</li>`).join('')}</ul>
+              <h3>${escapeHtmlAttr(comparison.chestaaFit.heading)}</h3>
+              <ul>${comparison.chestaaFit.points.map((pt) => `<li>${escapeHtmlAttr(pt)}</li>`).join('')}</ul>
+            </section>
+            <section>
+              <h2>${isEnLoc ? 'Frequently Asked Questions' : 'Pertanyaan yang Sering Diajukan'}</h2>
+              ${faqHtml}
+            </section>
+            <section>
+              <a href="${escapeHtmlAttr(waHref)}" target="_blank" rel="noopener">${
+                isEnLoc
+                  ? 'Book Free 30-Minute Audit on WhatsApp'
+                  : 'Jadwalkan Audit Gratis 30 Menit via WhatsApp'
+              }</a>
+              <a href="${escapeHtmlAttr(aiAgentHref)}">${
+                isEnLoc ? 'Main AI Agent Pillar' : 'Pilar Utama Jasa AI Agent'
+              }</a>
+            </section>
+          </article>
+        </main>
+      `;
+    }
+  }
+
+  // Curated 6 Industry Vertical Pages (/id/industri/:slug | /en/industries/:slug)
+  if (pathname.startsWith('/industri/') && !pathname.slice('/industri/'.length).includes('/')) {
+    const slug = pathname.slice('/industri/'.length).trim().toLowerCase();
+    const vertical = getIndustryVerticalBySlug(slug, locale);
+    if (vertical) {
+      const isEnLoc = locale === 'en';
+      const aiAgentHref = getServicePath('ai-agent', locale);
+      const waHref = buildWhatsAppLink(
+        {
+          type: 'custom',
+          message: vertical.whatsappPrefillMessage,
+          url: `${SITE_URL}${getIndustryPath(vertical.slug, locale)}`,
+        },
+        locale
+      );
+      const stepsHtml = vertical.workflowSteps
+        .map(
+          (step) => `<li><strong>${escapeHtmlAttr(step.title)} (${escapeHtmlAttr(step.actor)}):</strong> ${escapeHtmlAttr(step.detail)}</li>`
+        )
+        .join('\n');
+      const matrixHtml = vertical.aiVsHumanRows
+        .map(
+          (row) => `<tr>
+            <td>${escapeHtmlAttr(row.scenario)}</td>
+            <td>${escapeHtmlAttr(row.handledBy)}</td>
+            <td>${escapeHtmlAttr(row.guardrailRule)}</td>
+          </tr>`
+        )
+        .join('\n');
+      const faqHtml = vertical.faqs
+        .map(
+          (f) => `<article>
+            <h3>${escapeHtmlAttr(f.question)}</h3>
+            <p>${escapeHtmlAttr(f.answer)}</p>
+          </article>`
+        )
+        .join('\n');
+      return `
+        <main class="max-w-5xl mx-auto px-6 py-16 text-[#17122B]">
+          <article class="space-y-8">
+            <header class="space-y-4">
+              <p>${escapeHtmlAttr(vertical.eyebrow)}</p>
+              <h1>${escapeHtmlAttr(vertical.h1)}</h1>
+              <p>${escapeHtmlAttr(vertical.subheadline)}</p>
+              <section data-aeo-capsule="true">
+                <h2>${isEnLoc ? 'Direct Summary (AEO Direct Answer)' : 'Ringkasan Langsung (AEO Direct Answer)'}</h2>
+                <p>${escapeHtmlAttr(vertical.directAnswerText)}</p>
+              </section>
+            </header>
+            <section>
+              <h2>${escapeHtmlAttr(vertical.fieldBottlenecksHeading)}</h2>
+              <ul>${vertical.fieldBottlenecks.map((item) => `<li>${escapeHtmlAttr(item)}</li>`).join('')}</ul>
+            </section>
+            <section>
+              <h2>${escapeHtmlAttr(vertical.workflowHeading)}</h2>
+              <ol>${stepsHtml}</ol>
+            </section>
+            <section>
+              <h2>${escapeHtmlAttr(vertical.aiVsHumanHeading)}</h2>
+              <table>
+                <thead>
+                  <tr>
+                    <th>${isEnLoc ? 'Scenario' : 'Skenario Operasional'}</th>
+                    <th>${isEnLoc ? 'Owner' : 'Penanggung Jawab'}</th>
+                    <th>${isEnLoc ? 'Guardrail Rule' : 'Aturan Guardrail'}</th>
+                  </tr>
+                </thead>
+                <tbody>${matrixHtml}</tbody>
+              </table>
+            </section>
+            <section>
+              <h2>${isEnLoc ? 'Frequently Asked Questions' : 'Pertanyaan Umum'}</h2>
+              ${faqHtml}
+            </section>
+            <section>
+              <a href="${escapeHtmlAttr(waHref)}" target="_blank" rel="noopener">${
+                isEnLoc
+                  ? `Book Free 30-Minute Audit (${vertical.shortLabel})`
+                  : `Jadwalkan Audit Gratis 30 Menit (${vertical.shortLabel})`
+              }</a>
+              <a href="${escapeHtmlAttr(aiAgentHref)}">${
+                isEnLoc ? 'Main AI Agent Pillar' : 'Pilar Utama Jasa AI Agent'
+              }</a>
             </section>
           </article>
         </main>

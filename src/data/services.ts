@@ -258,7 +258,7 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     h1: 'Jasa pembuatan website dan landing page untuk bisnis di Tangerang Selatan',
     sub: 'Website yang cepat dibuka, jelas menawarkan apa, dan siap dipasangi iklan. Dibuat supaya pengunjung benar-benar menghubungi kamu, bukan sekadar melihat.',
     ringkasanSingkat:
-      'Jasa pembuatan website B2B chestaadotcom berfokus pada arsitektur statis dan server-side dengan kecepatan muat <2 detik di ponsel, seperti terbukti pada studi kasus publik Rumah Tropis. Setiap situs dibekali struktur Schema.org bersih agar mudah dikutip mesin AI, terhubung langsung ke WhatsApp resmi, serta diserahkan 100% atas nama klien melalui Audit Gratis 30 Menit.',
+      'Jasa pembuatan website B2B chestaadotcom merancang arsitektur cepat di bawah 2 detik di ponsel untuk mengamankan efisiensi dan ROAS iklan Meta Ads maupun Google Ads, seperti terbukti pada studi kasus publik Rumah Tropis (<2 detik). Dibekali struktur Schema.org bersih siap dikutip AI, terhubung langsung ke WhatsApp resmi, dan 100% kepemilikan aset klien melalui Audit Gratis 30 Menit.',
     cocokKalau: [
       'Sudah memasang iklan tapi pengunjung langsung pergi.',
       'Belum punya website, atau websitemu lambat dan susah dibuka di HP.',
@@ -541,7 +541,7 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     h1: 'Jasa AI agent untuk bisnis: balas WhatsApp, booking, dan follow-up berjalan sendiri',
     sub: 'AI agent membaca maksud pelanggan, memakai tool seperti kalender dan database, lalu mengerjakan tugasnya sampai selesai. Kalau perlu manusia, agent menyerahkannya ke timmu beserta ringkasan.',
     ringkasanSingkat:
-      'chestaadotcom membangun AI Agent WhatsApp resmi dan Internal AI untuk perusahaan B2B di Tangerang Selatan dan Jabodetabek. Sistem dilengkapi batas tindakan deterministik (guardrails), persetujuan human-in-the-loop, ekstraksi dokumen, serta 100% kepemilikan kode tanpa biaya per-user. Mulai dengan Audit Gratis 30 Menit bersama Co-Founder untuk memetakan alur kerja, integrasi CRM, dan termin DP 50%/50%.',
+      'AI Agent WhatsApp B2B dari chestaadotcom membaca maksud pelanggan lalu menjalankan aksi tool-using nyata dari WhatsApp ke Kalender, Database/CRM, hingga draf Invoice. Setiap agen dikunci ketat pada SOP perusahaan dengan kendali Human-in-the-Loop, patuh aturan AI Providers Meta, bebas biaya lisensi per-user, dan 100% kepemilikan aset klien—dimulai dari Audit Gratis 30 Menit bersama Chesta Azka dan Zeeshan.',
     cocokKalau: [
       'Menjawab pertanyaan yang sama berulang kali setiap hari.',
       'Punya pesan masuk malam hari yang baru terbalas besok pagi.',
@@ -748,9 +748,19 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
         answer:
           'Ya, AI agent beroperasi melalui WhatsApp Business Platform resmi dari Meta yang memastikan keamanan nomor perusahaan dan kepatuhan aturan pesan bisnis. Selama Audit Gratis 30 Menit, kami menjelaskan persyaratan registrasi nomor, memilih alur konversi terbaik, serta mendampingi integrasi hingga siap digunakan.',
       },
+      {
+        question: 'Apakah AI Agent WhatsApp tetap aman dengan aturan AI Providers Meta 2026?',
+        answer:
+          'Ya. Bagian AI Providers pada ketentuan resmi WhatsApp Business Platform menyasar asisten AI umum ("tanya apa saja") sebagai produk utama, bukan bisnis yang memakai AI untuk melayani pelanggannya sendiri. Agen buatan chestaadotcom dikunci pada SOP resmi bisnis Anda dan tidak memakai data chat untuk melatih model AI umum pihak ketiga.',
+      },
+      {
+        question: 'Tool apa saja yang bisa dihubungkan ke AI Agent (Kalender, Database, hingga Invoice)?',
+        answer:
+          'AI Agent kami dirancang sebagai agen tool-using yang membaca dan mencatat data secara tervalidasi ke Google Calendar, Google Sheets, CRM, database internal perusahaan, hingga memicu pembuatan draf PDF quotation dan invoice otomatis tanpa salin-tempel manual.',
+      },
     ],
     hasAreaPages: true,
-    updatedAt: '2026-12-24',
+    updatedAt: '2026-12-30',
     title: 'AI agent',
     shortTitle: 'AI Agent',
     tagline: 'AI agent',
@@ -833,14 +843,14 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     },
     relatedCaseSlugs: ['wa-concierge-klinik', 'pemroses-dokumen'],
     relatedPostSlugs: [
+      'aturan-meta-ai-whatsapp-business-api-2026-aman-sop',
+      'agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b',
       'otomasi-whatsapp-ai-klinik-fnb-alur-kerja',
-      'ai-agent-vs-chatbot-perbedaan-untuk-bisnis',
-      'mcp-model-context-protocol-untuk-pemilik-bisnis',
     ],
     seo: {
-      title: 'Jasa Internal AI & Agent WhatsApp B2B | chestaadotcom',
+      title: 'Jasa AI Agent WhatsApp & Otomasi B2B | chestaadotcom',
       description:
-        'Jasa AI Agent WhatsApp & Internal AI dengan guardrails, human-in-the-loop, dan ekstraksi SOP. Tanpa biaya per-user, 100% hak milik klien. Audit gratis 30 menit.',
+        'Jasa pembuatan AI Agent WhatsApp Indonesia & otomasi B2B terkunci SOP, human-in-the-loop, patuh aturan Meta, tanpa biaya per-user. Audit gratis 30 menit.',
     },
     imageKey: 'serviceAiAgent',
   },
@@ -1099,7 +1109,7 @@ export const SERVICES_DATA_ID: ServiceItem[] = [
     h1: 'Jasa otomasi workflow bisnis: sambungkan WhatsApp, Sheets, kalender, dan invoice',
     sub: 'Pekerjaan berulang yang selama ini disalin manual antar aplikasi jadi berjalan otomatis, lengkap dengan notifikasi kalau ada yang gagal.',
     ringkasanSingkat:
-      'Jasa otomasi workflow B2B chestaadotcom menyambungkan WhatsApp Business, Google Sheets, kalender, dan invoice agar pekerjaan berulang berjalan otomatis tanpa salin-tempel manual, lengkap dengan audit log dan notifikasi gagal. Dibangun dengan skema Solusi Terukur Sesuai Skala Bisnis, tanpa biaya per pengguna, termin DP 50%/50%, 100% kepemilikan aset, dan Audit Gratis 30 Menit.',
+      'Jasa otomasi workflow B2B chestaadotcom mengotomatiskan rekap prospek WhatsApp ke spreadsheet/CRM, pengingat follow-up terjadwal, hingga pembuatan PDF quotation dan invoice otomatis tanpa salin-tempel manual—lengkap dengan audit log dan notifikasi gagal. Tanpa biaya per pengguna, termin DP 50%/50%, 100% kepemilikan aset klien, dimulai dari Audit Gratis 30 Menit.',
     cocokKalau: [
       'Memasukkan data yang sama ke dua atau tiga tempat.',
       'Menyusun laporan mingguan secara manual.',
@@ -1633,7 +1643,7 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     h1: 'AI agent services for business: automated WhatsApp replies, bookings, and follow-ups',
     sub: 'An AI agent reads customer intent, uses tools like your calendar and database, and completes the task through to the end. When a human is needed, the agent hands it over to your team with a summary.',
     ringkasanSingkat:
-      'chestaadotcom builds official WhatsApp AI Agents and Internal AI for B2B companies in South Tangerang and Greater Jakarta. Systems feature deterministic guardrails, human-in-the-loop approval, document extraction, zero per-user fees, and 100% code ownership. Start with a Free 30-Minute Audit with our Co-Founders to scope CRM integration and 50%/50% milestones.',
+      'chestaadotcom engineers tool-using WhatsApp AI Agents for B2B companies across Indonesia that connect WhatsApp directly to your Calendar, Database/CRM, and draft Invoices. Every agent is strictly SOP-locked with Human-in-the-Loop controls, complies with Meta AI Providers terms, eliminates per-user SaaS fees, and grants 100% asset ownership—starting with a Free 30-Minute Audit with Chesta Azka and Zeeshan.',
     cocokKalau: [
       'You answer the exact same questions repeatedly every day.',
       'You receive incoming messages at night that only get answered the next morning.',
@@ -1841,9 +1851,19 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
         answer:
           'Yes, our AI agents operate over Meta’s official WhatsApp Business Platform to protect your business phone number and maintain messaging compliance. During the Free 30-Minute Audit, we explain verification policies, map optimal booking flows, and guide your onboarding end to end.',
       },
+      {
+        question: 'Does a custom WhatsApp AI Agent remain compliant with Meta 2026 AI Providers rules?',
+        answer:
+          'Yes. The AI Providers section of Meta WhatsApp Business Platform terms targets standalone general-purpose ("ask anything") assistants as the primary product, not businesses using AI to serve their own customers. Our agents stay strictly locked to your company SOP and never train external models on your chat data.',
+      },
+      {
+        question: 'Which operational tools can the AI Agent connect to (Calendar, Database, Invoices)?',
+        answer:
+          'Our tool-using AI Agents read and write validated records across Google Calendar, Google Sheets, CRMs, internal operational databases, and automated PDF quotation or invoice drafts without manual copy-paste.',
+      },
     ],
     hasAreaPages: true,
-    updatedAt: '2026-12-24',
+    updatedAt: '2026-12-30',
     title: 'AI agent',
     shortTitle: 'AI Agent',
     tagline: 'AI agent',
@@ -1926,14 +1946,14 @@ export const SERVICES_DATA_EN: ServiceItem[] = [
     },
     relatedCaseSlugs: ['wa-concierge-klinik', 'pemroses-dokumen'],
     relatedPostSlugs: [
-      'otomasi-whatsapp-ai-klinik-fnb-alur-kerja',
-      'Apa-Bedanya-AI-Agent-dan-Chatbot-Biasa-untuk-Operasional-Bisnis',
-      'Mengenal-Model-Context-Protocol-MCP-Cara-AI-Terkoneksi-ke-Data-Bisnis',
+      'meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop',
+      'agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation',
+      'whatsapp-ai-automation-for-clinics-and-fnb-workflows',
     ],
     seo: {
-      title: 'B2B Internal AI & WhatsApp Agent Agency | chestaadotcom',
+      title: 'WhatsApp AI Agent & B2B Automation Agency | chestaadotcom',
       description:
-        'Official WhatsApp AI Agent & Internal AI engineering with guardrails, human-in-the-loop handover, and SOP extraction. Zero per-user fees, 100% ownership.',
+        'Custom WhatsApp AI Agent & B2B automation locked to your SOP with human-in-the-loop, Meta policy compliance, and zero per-user fees. Free 30-min audit.',
     },
     imageKey: 'serviceAiAgent',
   },

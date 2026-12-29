@@ -43,6 +43,34 @@ export const SITE_URL = SITE_BASE_URL;
  * - /services/ai-agents/bsd-city -> /jasa/ai-agent/bsd-city
  * - /areas -> /area
  */
+const COMPARISON_ID_TO_EN: Record<string, string> = {
+  'ai-agent-vs-chatbot-wa': 'ai-agent-vs-whatsapp-chatbot',
+  'custom-system-vs-saas-langganan': 'custom-system-vs-saas-subscription',
+};
+
+const COMPARISON_EN_TO_ID: Record<string, string> = {
+  'ai-agent-vs-whatsapp-chatbot': 'ai-agent-vs-chatbot-wa',
+  'custom-system-vs-saas-subscription': 'custom-system-vs-saas-langganan',
+};
+
+const INDUSTRY_ID_TO_EN: Record<string, string> = {
+  'klinik-gigi-estetika': 'dental-aesthetic-clinics',
+  'properti-developer': 'property-developers',
+  'fnb-multi-cabang': 'multi-branch-fnb',
+  'logistik-gudang': 'logistics-warehousing',
+  'arsitektur-kontraktor': 'architecture-contractors',
+  'sekolah-pesantren': 'schools-boarding-institutions',
+};
+
+const INDUSTRY_EN_TO_ID: Record<string, string> = {
+  'dental-aesthetic-clinics': 'klinik-gigi-estetika',
+  'property-developers': 'properti-developer',
+  'multi-branch-fnb': 'fnb-multi-cabang',
+  'logistics-warehousing': 'logistik-gudang',
+  'architecture-contractors': 'arsitektur-kontraktor',
+  'schools-boarding-institutions': 'sekolah-pesantren',
+};
+
 function normalizeInternalBarePath(rawBare: string): string {
   const path = rawBare.startsWith('/') ? rawBare : `/${rawBare}`;
   if (path === '/areas') return '/area';
@@ -67,6 +95,20 @@ function normalizeInternalBarePath(rawBare: string): string {
   }
   if (path.startsWith('/blog/page/')) {
     return `/blog/halaman/${path.slice('/blog/page/'.length)}`;
+  }
+
+  const comparisonMatch = path.match(/^\/(perbandingan|comparison)\/([^/]+)$/i);
+  if (comparisonMatch) {
+    const rawSlug = comparisonMatch[2].toLowerCase();
+    const canonicalId = COMPARISON_EN_TO_ID[rawSlug] || rawSlug;
+    return `/perbandingan/${canonicalId}`;
+  }
+
+  const industryMatch = path.match(/^\/(industri|industries)\/([^/]+)$/i);
+  if (industryMatch) {
+    const rawSlug = industryMatch[2].toLowerCase();
+    const canonicalId = INDUSTRY_EN_TO_ID[rawSlug] || rawSlug;
+    return `/industri/${canonicalId}`;
   }
 
   const serviceAreaMatch = path.match(/^\/(jasa|services|layanan)\/([^/]+)\/([^/]+)$/i);
@@ -309,6 +351,28 @@ function buildCanonicalLocalePath(barePath: string, locale: LocaleCode): string 
         return blogAlts.enSlug ? `/en/blog/${blogAlts.enSlug}` : '/en/blog';
       }
       return `/id/blog/${blogAlts.idSlug}`;
+    }
+  }
+
+  if (normalized.startsWith('/perbandingan/')) {
+    const rawSlug = normalized.slice('/perbandingan/'.length).trim().toLowerCase();
+    const idSlug = COMPARISON_EN_TO_ID[rawSlug] || rawSlug;
+    if (locale === 'en') {
+      const enSlug = COMPARISON_ID_TO_EN[idSlug] || idSlug;
+      return `/en/comparison/${enSlug}`;
+    }
+    return `/id/perbandingan/${idSlug}`;
+  }
+
+  if (normalized.startsWith('/industri/')) {
+    const rest = normalized.slice('/industri/'.length).trim().toLowerCase();
+    if (!rest.includes('/')) {
+      const idSlug = INDUSTRY_EN_TO_ID[rest] || rest;
+      if (locale === 'en') {
+        const enSlug = INDUSTRY_ID_TO_EN[idSlug] || idSlug;
+        return `/en/industries/${enSlug}`;
+      }
+      return `/id/industri/${idSlug}`;
     }
   }
 

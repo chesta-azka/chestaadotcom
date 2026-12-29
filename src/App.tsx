@@ -57,6 +57,7 @@ const AcademyQuizPage = React.lazy(() => import('./pages/AcademyQuizPage.tsx'));
 const BotAdminDashboard = React.lazy(() => import('./components/BotAdminDashboard.tsx'));
 const ClientPortalPage = React.lazy(() => import('./pages/ClientPortalPage.tsx'));
 const DevCoversPage = React.lazy(() => import('./pages/DevCoversPage.tsx'));
+const ComparisonPage = React.lazy(() => import('./pages/comparisonPage.tsx'));
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
@@ -238,7 +239,10 @@ function AppContent() {
                 <Route path={`${prefix}/jasa/:slug`} element={<PageWrapper><ServiceDetailPage /></PageWrapper>} />
                 <Route path={`${prefix}/services/:slug`} element={<PageWrapper><ServiceDetailPage /></PageWrapper>} />
                 <Route path={`${prefix}/layanan/:slug`} element={<PageWrapper><ServiceDetailPage /></PageWrapper>} />
+                <Route path={`${prefix}/perbandingan/:slug`} element={<PageWrapper><ComparisonPage /></PageWrapper>} />
+                <Route path={`${prefix}/comparison/:slug`} element={<PageWrapper><ComparisonPage /></PageWrapper>} />
                 <Route path={`${prefix}/industri/:industry`} element={<PageWrapper><ProgrammaticServicePage /></PageWrapper>} />
+                <Route path={`${prefix}/industries/:industry`} element={<PageWrapper><ProgrammaticServicePage /></PageWrapper>} />
                 <Route path={`${prefix}/industri/:industry/:city`} element={<PageWrapper><ProgrammaticServicePage /></PageWrapper>} />
                 <Route path={`${prefix}/kamus-ai-teknologi/:term`} element={<PageWrapper><GlossaryTermPage /></PageWrapper>} />
                 <Route path={`${prefix}/insights/:slug`} element={<PageWrapper><InsightDetailPage /></PageWrapper>} />

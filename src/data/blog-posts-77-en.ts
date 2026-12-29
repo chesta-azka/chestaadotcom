@@ -235,7 +235,7 @@ export const BLOG_POSTS_77_EN_RAW: RawBlogPostInput[] = [
       },
       {
         type: 'paragraph',
-        text: 'To see how conversational front desks connect cleanly into back-office records and approvals, explore our [Workflow Automation services](/en/services/workflow-automation).',
+        text: 'For an objective side-by-side breakdown of menu-based SaaS bots versus custom architecture, see our [Custom AI Agent vs WhatsApp Chatbot Comparison](/en/comparison/ai-agent-vs-whatsapp-chatbot). To see how conversational front desks connect cleanly into back-office records and approvals, explore our [Workflow Automation services](/en/services/workflow-automation).',
       },
       {
         type: 'h2',

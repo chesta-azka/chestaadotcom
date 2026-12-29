@@ -48,7 +48,7 @@
 ### Jasa pembuatan website dan landing page untuk bisnis di Tangerang Selatan
 - **URL**: https://www.chestaa.com/id/jasa/pembuatan-website
 - **Eyebrow**: Pembuatan website dan landing page
-- **Ringkasan / Summary**: Jasa pembuatan website B2B chestaadotcom berfokus pada arsitektur statis dan server-side dengan kecepatan muat <2 detik di ponsel, seperti terbukti pada studi kasus publik Rumah Tropis. Setiap situs dibekali struktur Schema.org bersih agar mudah dikutip mesin AI, terhubung langsung ke WhatsApp resmi, serta diserahkan 100% atas nama klien melalui Audit Gratis 30 Menit.
+- **Ringkasan / Summary**: Jasa pembuatan website B2B chestaadotcom merancang arsitektur cepat di bawah 2 detik di ponsel untuk mengamankan efisiensi dan ROAS iklan Meta Ads maupun Google Ads, seperti terbukti pada studi kasus publik Rumah Tropis (<2 detik). Dibekali struktur Schema.org bersih siap dikutip AI, terhubung langsung ke WhatsApp resmi, dan 100% kepemilikan aset klien melalui Audit Gratis 30 Menit.
 - **Cocok Kalau**: Landing page iklan, company profile, dan web custom bisnis
 - **Mulai Dari**: Audit gratis 30 menit via WhatsApp atau video call
 - **Harga**: Solusi Terukur Sesuai Skala Bisnis
@@ -85,7 +85,7 @@ Setiap solusi dihitung secara terukur sesuai skala bisnis, jumlah halaman, fitur
 ### Jasa AI agent untuk bisnis: balas WhatsApp, booking, dan follow-up berjalan sendiri
 - **URL**: https://www.chestaa.com/id/jasa/ai-agent
 - **Eyebrow**: AI agent
-- **Ringkasan / Summary**: chestaadotcom membangun AI Agent WhatsApp resmi dan Internal AI untuk perusahaan B2B di Tangerang Selatan dan Jabodetabek. Sistem dilengkapi batas tindakan deterministik (guardrails), persetujuan human-in-the-loop, ekstraksi dokumen, serta 100% kepemilikan kode tanpa biaya per-user. Mulai dengan Audit Gratis 30 Menit bersama Co-Founder untuk memetakan alur kerja, integrasi CRM, dan termin DP 50%/50%.
+- **Ringkasan / Summary**: AI Agent WhatsApp B2B dari chestaadotcom membaca maksud pelanggan lalu menjalankan aksi tool-using nyata dari WhatsApp ke Kalender, Database/CRM, hingga draf Invoice. Setiap agen dikunci ketat pada SOP perusahaan dengan kendali Human-in-the-Loop, patuh aturan AI Providers Meta, bebas biaya lisensi per-user, dan 100% kepemilikan aset klien—dimulai dari Audit Gratis 30 Menit bersama Chesta Azka dan Zeeshan.
 - **Cocok Kalau**: Balas WhatsApp, booking kalender, pencatatan CRM, dan follow-up
 - **Mulai Dari**: Audit gratis 30 menit via WhatsApp atau video call
 - **Harga**: Dihitung setelah audit gratis
@@ -118,6 +118,10 @@ Biaya AI agent dihitung setelah audit gratis, karena bergantung pada jumlah tool
   A: Seluruh data pelanggan, SOP internal, dan riwayat percakapan tetap menjadi hak milik penuh perusahaan Anda sesuai prinsip UU PDP. Tim chestaadotcom menerapkan prinsip akses seminimal mungkin selama masa integrasi dan mencabut seluruh kredensial akses teknis setelah sistem resmi diserahterimakan.
 - **Q: Apakah bisa lewat WhatsApp?**
   A: Ya, AI agent beroperasi melalui WhatsApp Business Platform resmi dari Meta yang memastikan keamanan nomor perusahaan dan kepatuhan aturan pesan bisnis. Selama Audit Gratis 30 Menit, kami menjelaskan persyaratan registrasi nomor, memilih alur konversi terbaik, serta mendampingi integrasi hingga siap digunakan.
+- **Q: Apakah AI Agent WhatsApp tetap aman dengan aturan AI Providers Meta 2026?**
+  A: Ya. Bagian AI Providers pada ketentuan resmi WhatsApp Business Platform menyasar asisten AI umum ("tanya apa saja") sebagai produk utama, bukan bisnis yang memakai AI untuk melayani pelanggannya sendiri. Agen buatan chestaadotcom dikunci pada SOP resmi bisnis Anda dan tidak memakai data chat untuk melatih model AI umum pihak ketiga.
+- **Q: Tool apa saja yang bisa dihubungkan ke AI Agent (Kalender, Database, hingga Invoice)?**
+  A: AI Agent kami dirancang sebagai agen tool-using yang membaca dan mencatat data secara tervalidasi ke Google Calendar, Google Sheets, CRM, database internal perusahaan, hingga memicu pembuatan draf PDF quotation dan invoice otomatis tanpa salin-tempel manual.
 
 ### Jasa pembuatan software custom: aplikasi web, dashboard, dan sistem operasional
 - **URL**: https://www.chestaa.com/id/jasa/software-custom
@@ -159,7 +163,7 @@ Dihitung setelah audit gratis. Yang memengaruhi biaya: jumlah peran pengguna, ju
 ### Jasa otomasi workflow bisnis: sambungkan WhatsApp, Sheets, kalender, dan invoice
 - **URL**: https://www.chestaa.com/id/jasa/otomasi-workflow
 - **Eyebrow**: Otomasi workflow
-- **Ringkasan / Summary**: Jasa otomasi workflow B2B chestaadotcom menyambungkan WhatsApp Business, Google Sheets, kalender, dan invoice agar pekerjaan berulang berjalan otomatis tanpa salin-tempel manual, lengkap dengan audit log dan notifikasi gagal. Dibangun dengan skema Solusi Terukur Sesuai Skala Bisnis, tanpa biaya per pengguna, termin DP 50%/50%, 100% kepemilikan aset, dan Audit Gratis 30 Menit.
+- **Ringkasan / Summary**: Jasa otomasi workflow B2B chestaadotcom mengotomatiskan rekap prospek WhatsApp ke spreadsheet/CRM, pengingat follow-up terjadwal, hingga pembuatan PDF quotation dan invoice otomatis tanpa salin-tempel manual—lengkap dengan audit log dan notifikasi gagal. Tanpa biaya per pengguna, termin DP 50%/50%, 100% kepemilikan aset klien, dimulai dari Audit Gratis 30 Menit.
 - **Cocok Kalau**: Sambungkan WhatsApp, Sheets, kalender, dan invoice otomatis
 - **Mulai Dari**: Audit gratis 30 menit via WhatsApp atau video call
 - **Harga**: Solusi Terukur Sesuai Skala Bisnis
@@ -237,7 +241,7 @@ Tailored to your business scale based on page architecture, features (such as bo
 ### AI agent services for business: automated WhatsApp replies, bookings, and follow-ups
 - **URL**: https://www.chestaa.com/en/services/ai-agents
 - **Eyebrow**: AI agent
-- **Ringkasan / Summary**: chestaadotcom builds official WhatsApp AI Agents and Internal AI for B2B companies in South Tangerang and Greater Jakarta. Systems feature deterministic guardrails, human-in-the-loop approval, document extraction, zero per-user fees, and 100% code ownership. Start with a Free 30-Minute Audit with our Co-Founders to scope CRM integration and 50%/50% milestones.
+- **Ringkasan / Summary**: chestaadotcom engineers tool-using WhatsApp AI Agents for B2B companies across Indonesia that connect WhatsApp directly to your Calendar, Database/CRM, and draft Invoices. Every agent is strictly SOP-locked with Human-in-the-Loop controls, complies with Meta AI Providers terms, eliminates per-user SaaS fees, and grants 100% asset ownership—starting with a Free 30-Minute Audit with Chesta Azka and Zeeshan.
 - **Cocok Kalau**: WhatsApp replies, calendar bookings, CRM logging, and follow-ups
 - **Mulai Dari**: Free 30-minute audit via WhatsApp or video call
 - **Harga**: Tailored to Business Scale
@@ -270,6 +274,10 @@ AI agent pricing is calculated after the free audit, because it depends on the n
   A: Your company retains 100% ownership of all customer records, internal SOP documents, and conversation histories in compliance with Indonesian PDP principles. Our engineers enforce strict least-privilege access during integration and revoke all technical credentials immediately upon handover or plan completion.
 - **Q: Can it run on WhatsApp?**
   A: Yes, our AI agents operate over Meta’s official WhatsApp Business Platform to protect your business phone number and maintain messaging compliance. During the Free 30-Minute Audit, we explain verification policies, map optimal booking flows, and guide your onboarding end to end.
+- **Q: Does a custom WhatsApp AI Agent remain compliant with Meta 2026 AI Providers rules?**
+  A: Yes. The AI Providers section of Meta WhatsApp Business Platform terms targets standalone general-purpose ("ask anything") assistants as the primary product, not businesses using AI to serve their own customers. Our agents stay strictly locked to your company SOP and never train external models on your chat data.
+- **Q: Which operational tools can the AI Agent connect to (Calendar, Database, Invoices)?**
+  A: Our tool-using AI Agents read and write validated records across Google Calendar, Google Sheets, CRMs, internal operational databases, and automated PDF quotation or invoice drafts without manual copy-paste.
 
 ### Custom software development: web applications, dashboards, and operational systems
 - **URL**: https://www.chestaa.com/en/services/custom-software
@@ -1084,3 +1092,43 @@ Scoped transparently under our Tailored to Business Scale model after a Free 30-
   An honest breakdown of AI agents for businesses in South Tangerang and Greater Jakarta: which workflows actually save team time and which waste budget.
 - **Starter vs Enterprise Business Websites: What Are You Paying For?** (2026-11-29) — https://www.chestaa.com/en/blog/business-website-pricing-1-million-vs-10-million-rupiah
   An honest breakdown of business website scoping in South Tangerang by deliverables so you can match Phase 1 scope to budget without paying for unused bloat.
+
+---
+
+## 12. Perbandingan Arsitektur & 6 Solusi Vertikal Industri (ID & EN)
+
+### Perbandingan Arsitektur (ID & EN)
+- **AI Agent Custom vs Chatbot WA FAQ: Mana yang Tepat untuk Operasional B2B?** — https://www.chestaa.com/id/perbandingan/ai-agent-vs-chatbot-wa
+  Chatbot WhatsApp berbasis menu cocok untuk balasan FAQ statis dan broadcast sederhana dengan struktur biaya langganan per-agent. Sebaliknya, AI Agent Custom chestaadotcom membaca bahasa alami pelanggan, menjalankan aksi nyata ke kalender, CRM, database, dan invoice, dikunci ketat pada SOP resmi perusahaan dengan human-in-the-loop, patuh aturan AI Providers Meta, serta dimiliki 100% oleh perusahaan tanpa biaya lisensi per-user.
+- **Sistem Operasional Custom vs SaaS Langganan: Mengatasi SaaS Bloat & Biaya Per-User** — https://www.chestaa.com/id/perbandingan/custom-system-vs-saas-langganan
+  Aplikasi SaaS langganan membantu tim kecil memulai cepat, tetapi sering memicu SaaS bloat dan eskalasi biaya lisensi per-user ketika jumlah staf, cabang, atau alur kerja bertumbuh. Sistem operasional custom chestaadotcom dirancang khusus mengikuti SOP lapangan Anda—sekali bangun sesuai ruang lingkup setelah Audit Gratis 30 Menit, tanpa biaya kursi bulanan, dengan 100% domain, server, kode sumber, dan database milik perusahaan Anda.
+- **Custom AI Agent vs WhatsApp FAQ Chatbot: Which Fits B2B Operations?** — https://www.chestaa.com/en/comparison/ai-agent-vs-whatsapp-chatbot
+  Menu-based WhatsApp chatbots suit static FAQ replies and simple broadcasts under recurring per-agent subscriptions. In contrast, a chestaadotcom Custom AI Agent understands natural conversation, executes live actions across calendars, CRMs, databases, and invoices, stays strictly locked to your company SOP with human-in-the-loop handover, complies with Meta AI Providers rules, and gives you 100% asset ownership without per-user fees.
+- **Custom Operational System vs SaaS Subscription: Avoiding SaaS Bloat & Per-User Escalation** — https://www.chestaa.com/en/comparison/custom-system-vs-saas-subscription
+  Subscription SaaS helps small teams start quickly, but often creates SaaS bloat and rising per-user seat fees as staff, branches, and workflows expand. A chestaadotcom custom operational system is engineered around your exact field SOP—scoped once after a Free 30-Minute Audit, free from recurring per-user seat fees, with 100% ownership of domain, servers, source code, and database under your company.
+
+### 6 Vertikal Industri B2B (ID & EN)
+- **AI Agent WhatsApp untuk Klinik Gigi & Estetika: Booking 24 Jam & Eskalasi Medis Aman** — https://www.chestaa.com/id/industri/klinik-gigi-estetika
+  AI Agent WhatsApp untuk klinik gigi dan estetika yang dibangun chestaadotcom menangani booking jadwal 24 jam langsung ke kalender dokter atau terapis, menjawab prosedur non-medis sesuai SOP klinik, mengirim pengingat kontrol pasien otomatis, serta menerapkan guardrails ketat agar setiap pertanyaan diagnosis atau keluhan medis langsung dialihkan ke perawat atau admin manusia tanpa biaya per-user.
+- **AI Agent WhatsApp untuk Developer & Agen Properti: Kualifikasi Prospek Iklan & Jadwal Survei 24 Jam** — https://www.chestaa.com/id/industri/properti-developer
+  AI Agent WhatsApp untuk developer dan agen properti dari chestaadotcom menyaring prospek masuk dari iklan Meta dan Google Ads selama 24 jam, mencocokkan preferensi lokasi serta tipe unit dengan katalog resmi proyek, menjadwalkan survei lokasi langsung ke kalender tim pemasaran, dan menyerahkan ringkasan prospek hangat ke agen manusia dengan kepemilikan database 100% di tangan perusahaan.
+- **AI Agent WhatsApp & Sistem Operasional untuk Restoran, Kafe & Brand F&B Multi-Cabang** — https://www.chestaa.com/id/industri/fnb-multi-cabang
+  chestaadotcom membangun solusi operasional F&B multi-cabang yang memadukan sistem pencatatan suhu, stok, dan barang gagal harian dari HP staf outlet bersama AI Agent WhatsApp untuk reservasi meja dan pesanan katering. Berangkat dari pengalaman proyek nyata (klien dirahasiakan) pada brand minuman, seluruh data outlet tersentralisasi real-time di bawah kepemilikan penuh perusahaan tanpa biaya per-cabang atau per-user.
+- **AI Agent WhatsApp & Sistem Operasional Gudang Logistik: Alur Barang & Surat Jalan Tanpa Input Ganda** — https://www.chestaa.com/id/industri/logistik-gudang
+  Solusi logistik dan gudang chestaadotcom menggabungkan sistem operasional inbound, outbound, dan validasi surat jalan (DO) langsung dari browser HP checker dengan AI Agent WhatsApp yang melayani cek status pengiriman serta rekap stok harian tanpa input ganda. Berbasis pengalaman proyek nyata sistem operasional gudang logistik (klien dirahasiakan), seluruh aset dimiliki penuh 100% tanpa biaya lisensi per-user.
+- **Website Katalog Cepat (<2 Detik) & AI Agent WhatsApp untuk Studio Arsitektur & Kontraktor** — https://www.chestaa.com/id/industri/arsitektur-kontraktor
+  Untuk studio arsitektur dan kontraktor desain-bangun, chestaadotcom memadukan website katalog portofolio berkecepatan muat di bawah 2 detik di seluler (terbukti pada studi kasus Rumah Tropis) dengan AI Agent WhatsApp yang menyaring kebutuhan awal proyek—lokasi, jenis bangunan, perkiraan luas, dan timeline—sebelum menjadwalkan konsultasi langsung bersama arsitek atau pimpinan proyek Anda.
+- **AI Agent PPDB 24 Jam & Sistem Operasional Terpusat untuk Sekolah Swasta & Pondok Pesantren** — https://www.chestaa.com/id/industri/sekolah-pesantren
+  chestaadotcom membangun AI Agent WhatsApp informasi PPDB 24 jam yang dikunci pada pedoman resmi yayasan serta sistem administrasi operasional sekolah dan pondok pesantren terpusat. Berdasarkan pengalaman proyek nyata sistem internal pondok pesantren (klien dirahasiakan), seluruh pengelolaan data santri, pencatatan pembayaran, dan informasi wali berjalan tertib dengan kepemilikan 100% lembaga tanpa biaya bulanan per-siswa.
+- **WhatsApp AI Agent for Dental & Aesthetic Clinics: 24/7 Booking & Safe Medical Escalation** — https://www.chestaa.com/en/industries/dental-aesthetic-clinics
+  chestaadotcom engineers WhatsApp AI Agents for dental and aesthetic clinics that manage 24/7 appointment booking directly against live doctor calendars, answer non-medical SOP preparation questions, send automated control reminders, and enforce strict deterministic guardrails routing every medical or diagnostic inquiry directly to human clinic staff with zero per-user fees.
+- **WhatsApp AI Agent for Property Developers & Agencies: 24/7 Ad Lead Qualification & Site Visits** — https://www.chestaa.com/en/industries/property-developers
+  chestaadotcom builds WhatsApp AI Agents for property developers and agencies that qualify Meta and Google Ads inquiries 24/7, share official unit catalogs matching buyer criteria, schedule site visits directly into sales calendars, and hand warm buyer summaries to human agents while keeping 100% lead database ownership under your company.
+- **WhatsApp AI Agent & Operational System for Restaurants, Cafes & Multi-Branch F&B** — https://www.chestaa.com/en/industries/multi-branch-fnb
+  chestaadotcom engineers multi-branch F&B solutions combining mobile-first daily temperature, stock, and defect logging with a WhatsApp AI Agent for reservations and catering requests. Backed by real confidential project experience (client kept confidential) for a beverage brand, all branch records consolidate cleanly under 100% client ownership with zero per-branch or per-user fees.
+- **WhatsApp AI Agent & Logistics Warehouse System: Stock Flow & Delivery Notes Without Double Entry** — https://www.chestaa.com/en/industries/logistics-warehousing
+  chestaadotcom builds logistics warehouse systems uniting mobile-browser inbound, outbound, and delivery-note verification with a WhatsApp AI Agent for shipment status checks and daily stock recaps without double entry. Informed by our real logistics warehouse operations project (client kept confidential), your company retains 100% asset ownership with zero per-user licensing fees.
+- **Sub-2-Second Catalog Website & WhatsApp AI Agent for Architecture Studios & Contractors** — https://www.chestaa.com/en/industries/architecture-contractors
+  For architecture studios and design-build contractors, chestaadotcom pairs sub-2-second mobile portfolio websites (proven in our Rumah Tropis case study) with a WhatsApp AI Agent that qualifies project location, building type, estimated area, and timeline before booking consultations with your architects—never guessing construction budgets without a survey.
+- **24/7 Admissions AI Agent & Centralized Operational System for Private Schools & Boarding Institutions** — https://www.chestaa.com/en/industries/schools-boarding-institutions
+  chestaadotcom builds 24/7 admissions WhatsApp AI Agents locked to official school foundation SOPs alongside centralized operational portals for private schools and Islamic boarding institutions. Backed by real confidential project experience (client kept confidential) for a boarding institution, student administration, billing recaps, and guardian updates run cleanly with 100% ownership and zero per-student SaaS fees.

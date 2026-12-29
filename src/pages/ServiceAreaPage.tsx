@@ -45,6 +45,7 @@ import {
 } from '../components/ui/DesignSystem';
 import { buildWhatsAppLink, getWhatsAppCtaLabel } from '../lib/whatsapp';
 import { trackWaClick } from '../lib/analytics';
+import { RelatedAiSolutionsSection } from '../components/organisms/relatedAiSolutionsSection';
 
 export default function ServiceAreaPage() {
   const { serviceSlug, areaSlug } = useParams<{
@@ -776,6 +777,11 @@ export default function ServiceAreaPage() {
           )}
         </Container>
       </section>
+
+      {/* Hub-and-Spoke Internal Linking for AI Agent Local Corridors */}
+      {pageData.serviceSlug === 'ai-agent' && (
+        <RelatedAiSolutionsSection locale={locale} currentPath={location.pathname} />
+      )}
 
       {/* Final CTA Block */}
       <section className="py-16 md:py-24 bg-gradient-to-b from-[#F8F6FE] to-[#EFEAFB] cv-auto">

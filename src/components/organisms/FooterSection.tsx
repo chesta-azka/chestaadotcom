@@ -4,6 +4,9 @@ import { MessageCircle, Mail, MapPin, Camera } from 'lucide-react';
 import {
   FOOTER_TOP_10_AREAS,
   FOOTER_LIVE_SERVICE_AREAS,
+  FOOTER_AI_AGENT_CORRIDORS,
+  FOOTER_COMPARISONS,
+  FOOTER_INDUSTRY_VERTICALS,
   FOOTER_BLOG_POSTS,
 } from '../../data/footer-links';
 import { getUnifiedAreaPath } from '../../data/area-slugs';
@@ -82,7 +85,9 @@ export default function FooterSection() {
   const whatsappCtaLabel = getWhatsAppCtaLabel(locale);
 
   const webAreaPages = FOOTER_LIVE_SERVICE_AREAS;
-  const aiAreaPages = FOOTER_LIVE_SERVICE_AREAS;
+  const aiAreaPages = FOOTER_AI_AGENT_CORRIDORS;
+  const footerComparisons = FOOTER_COMPARISONS[locale] || FOOTER_COMPARISONS.id;
+  const footerIndustries = FOOTER_INDUSTRY_VERTICALS[locale] || FOOTER_INDUSTRY_VERTICALS.id;
   const top10FooterAreas = FOOTER_TOP_10_AREAS;
   const footerBlogPosts = FOOTER_BLOG_POSTS[locale] || FOOTER_BLOG_POSTS.id;
   const areasHubHref = locale === 'en' ? '/en/areas' : '/id/area';
@@ -263,8 +268,48 @@ export default function FooterSection() {
                     className="link-underline py-0.5 hover:text-[#6A3FD0] transition-colors"
                   >
                     {locale === 'en'
-                      ? `AI agent development in ${p.name}`
+                      ? `AI agent development in ${p.nameEn}`
                       : `Jasa AI agent ${p.name}`}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4 border-t border-[rgba(91,60,196,0.10)]">
+            <div className="space-y-2.5">
+              <h3 className="font-mono text-[11px] uppercase tracking-[0.08em] font-semibold text-[#17122B]">
+                {locale === 'en'
+                  ? 'ARCHITECTURE COMPARISONS'
+                  : 'PERBANDINGAN ARSITEKTUR B2B'}
+              </h3>
+              <div className="flex flex-wrap gap-x-4 gap-y-1.5 text-[13px]">
+                {footerComparisons.map((item) => (
+                  <Link
+                    key={item.href}
+                    to={item.href}
+                    className="link-underline py-0.5 hover:text-[#6A3FD0] transition-colors"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            <div className="space-y-2.5">
+              <h3 className="font-mono text-[11px] uppercase tracking-[0.08em] font-semibold text-[#17122B]">
+                {locale === 'en'
+                  ? 'AI AGENT BY INDUSTRY VERTICAL'
+                  : 'SOLUSI AI AGENT PER INDUSTRI'}
+              </h3>
+              <div className="flex flex-wrap gap-x-4 gap-y-1.5 text-[13px]">
+                {footerIndustries.map((item) => (
+                  <Link
+                    key={item.href}
+                    to={item.href}
+                    className="link-underline py-0.5 hover:text-[#6A3FD0] transition-colors"
+                  >
+                    {item.label}
                   </Link>
                 ))}
               </div>

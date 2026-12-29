@@ -24,6 +24,56 @@ export const FOOTER_LIVE_SERVICE_AREAS = [
   { slug: 'lebak-bulus', name: 'Lebak Bulus' },
 ] as const;
 
+export const FOOTER_AI_AGENT_CORRIDORS = [
+  { slug: 'bsd-city', name: 'BSD City', nameEn: 'BSD City' },
+  { slug: 'tangerang-selatan', name: 'Tangerang Selatan', nameEn: 'South Tangerang' },
+  { slug: 'bintaro', name: 'Bintaro', nameEn: 'Bintaro' },
+  { slug: 'alam-sutera', name: 'Alam Sutera', nameEn: 'Alam Sutera' },
+  { slug: 'jakarta-selatan', name: 'Jakarta Selatan', nameEn: 'South Jakarta' },
+] as const;
+
+export const FOOTER_COMPARISONS = {
+  id: [
+    {
+      href: '/id/perbandingan/ai-agent-vs-chatbot-wa',
+      label: 'AI Agent Custom vs Chatbot WA FAQ',
+    },
+    {
+      href: '/id/perbandingan/custom-system-vs-saas-langganan',
+      label: 'Sistem Custom vs SaaS Langganan',
+    },
+  ],
+  en: [
+    {
+      href: '/en/comparison/ai-agent-vs-whatsapp-chatbot',
+      label: 'Custom AI Agent vs WhatsApp FAQ Chatbot',
+    },
+    {
+      href: '/en/comparison/custom-system-vs-saas-subscription',
+      label: 'Custom Operational System vs SaaS Subscription',
+    },
+  ],
+} as const;
+
+export const FOOTER_INDUSTRY_VERTICALS = {
+  id: [
+    { href: '/id/industri/klinik-gigi-estetika', label: 'AI Agent Klinik Gigi & Estetika' },
+    { href: '/id/industri/properti-developer', label: 'AI Agent Properti & Developer' },
+    { href: '/id/industri/fnb-multi-cabang', label: 'AI Agent & Sistem F&B Multi-Cabang' },
+    { href: '/id/industri/logistik-gudang', label: 'AI Agent & Sistem Gudang Logistik' },
+    { href: '/id/industri/arsitektur-kontraktor', label: 'Web <2 Detik & AI Arsitektur' },
+    { href: '/id/industri/sekolah-pesantren', label: 'AI Agent PPDB & Sekolah Pesantren' },
+  ],
+  en: [
+    { href: '/en/industries/dental-aesthetic-clinics', label: 'Dental & Aesthetic Clinics AI Agent' },
+    { href: '/en/industries/property-developers', label: 'Property & Developers AI Agent' },
+    { href: '/en/industries/multi-branch-fnb', label: 'Multi-Branch F&B AI & Ops' },
+    { href: '/en/industries/logistics-warehousing', label: 'Logistics & Warehousing AI & Ops' },
+    { href: '/en/industries/architecture-contractors', label: 'Architecture & Contractors Web + AI' },
+    { href: '/en/industries/schools-boarding-institutions', label: 'Schools & Boarding Institutions AI' },
+  ],
+} as const;
+
 export interface FooterBlogPostLink {
   slug: string;
   title: string;

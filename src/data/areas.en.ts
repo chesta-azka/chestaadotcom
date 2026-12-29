@@ -1212,6 +1212,366 @@ export const SERVICE_AREA_PAGES_EN: ServiceAreaPageData[] = [
     updatedAt: '2026-03-20',
     ogImageKey: 'ogAreaLebakBulus',
   },
+
+  // 6. AI AGENT — BINTARO
+  {
+    serviceSlug: 'ai-agent',
+    serviceName: 'AI agent',
+    areaSlug: 'bintaro',
+    areaName: 'Bintaro',
+    indexable: true,
+    eyebrow: 'AI agent · Bintaro',
+    metaTitle: 'WhatsApp AI Agent Services in Bintaro | chestaadotcom',
+    metaDescription:
+      'WhatsApp AI Agent for clinics, property agencies, and B2B offices in Bintaro. SOP-locked, human-in-the-loop, zero per-user fees. Free 30-minute audit.',
+    h1: 'WhatsApp AI agent services for businesses in Bintaro',
+    quickSummary:
+      'chestaadotcom builds WhatsApp AI Agents for clinics, property developers, private schools, and professional offices across Bintaro Jaya and Pondok Aren. Agents understand natural messages, read calendars or databases, stay locked to your official SOP, and hand sensitive cases to human staff. Scheduled in-person audits are available in South Tangerang with Chesta Azka and Zeeshan.',
+    cekCepat: {
+      cocokKalau:
+        'Your business in Bintaro receives frequent evening or weekend WhatsApp inquiries from patients, parents, or property buyers waiting for prompt replies.',
+      mulaiDari:
+        'A Free 30-Minute Audit online or in person around Bintaro–BSD directly with Chesta Azka and Zeeshan.',
+      harga:
+        'Scoped transparently after the 30-minute free audit, 50% deposit / 50% handover, zero per-user fees.',
+    },
+    localContextHeading: 'Why businesses in the Bintaro Jaya corridor adopt SOP-locked AI Agents',
+    localContextParagraphs: [
+      'The Bintaro Jaya corridor (Sectors 1 to 9, Bintaro Xchange, and Boulevard Bintaro) houses dental and aesthetic clinics, private schools, property agencies, and service studios serving South Tangerang and South Jakarta.',
+      'High-intent inquiries frequently arrive after office hours or on weekends. Without a 24/7 SOP-locked intake connected to your live calendar and records, warm leads often cool off before morning.',
+      'chestaadotcom engineers WhatsApp AI Agents that reply accurately from your official SOP, log bookings or leads cleanly, and escalate clinical, financial, or sensitive matters immediately to your human team.',
+    ],
+    businessMixList: [
+      'Dental clinics, aesthetic centers, and specialist practices along Boulevard Bintaro Jaya',
+      'Property marketing offices and residential agencies across Sectors 7 to 9',
+      'Private schools and education centers managing parent admissions inquiries',
+      'Family restaurants, cafes, and catering businesses across commercial Bintaro',
+    ],
+    scenarios: [
+      {
+        label: 'Example scenario',
+        title: 'Dental & aesthetic clinic managing 24/7 bookings and reminders',
+        businessType: 'Clinic in Bintaro Jaya',
+        challenge:
+          'Patients message after hours asking for weekend dental or facial slots while receptionists can only reply the next afternoon.',
+        solution:
+          'The AI Agent verifies live practitioner calendars, confirms bookings per SOP, sends H-1 reminders, and routes medical questions straight to nurses.',
+        expectedOutcome:
+          'Clean schedules with zero double bookings and less manual reception typing.',
+      },
+      {
+        label: 'Example scenario',
+        title: 'Private school handling peak admissions inquiries',
+        businessType: 'Educational Institution in Bintaro',
+        challenge:
+          'During admissions season, committee admins spend hours repeating checklists, curriculum details, and campus tour dates on WhatsApp.',
+        solution:
+          'An SOP-locked WhatsApp AI Agent answers parent inquiries 24/7 strictly from official school handbooks and logs visit slots cleanly.',
+        expectedOutcome:
+          'Parents receive accurate answers anytime and applicant records stay centralized.',
+      },
+    ],
+    collaborationHeading: 'Direct co-founder collaboration across Bintaro & South Tangerang',
+    collaborationParagraphs: [
+      'Based nearby in BSD, South Tangerang, our co-founders Chesta Azka and Zeeshan work with Bintaro teams via fast online sessions or scheduled face-to-face meetings.',
+      'Every build follows four structured stages from a free 30-minute audit through prototyping, real-transcript testing, and full 100% asset handover.',
+    ],
+    processSteps: [
+      {
+        stepNumber: '1',
+        title: 'Free audit (30 minutes)',
+        sentence:
+          'Review your real WhatsApp inquiry patterns in Bintaro and draw clear boundaries between AI and human staff.',
+      },
+      {
+        stepNumber: '2',
+        title: 'Design and prototype',
+        sentence:
+          'Configure your SOP knowledge base, calendar/CRM tools, and human-in-the-loop escalation triggers.',
+      },
+      {
+        stepNumber: '3',
+        title: 'Build and test',
+        sentence:
+          'Validate the AI Agent against tricky edge cases on the official Meta WhatsApp Business Platform.',
+      },
+      {
+        stepNumber: '4',
+        title: 'Launch and monitor',
+        sentence:
+          'Hand over 100% ownership of source code, servers, and databases with initial log monitoring.',
+      },
+    ],
+    priceHeading: 'Scope & commercial structure for Bintaro clients',
+    priceCopy:
+      'Investment is scoped transparently after a Free 30-Minute Audit (50% deposit before development and 50% settlement before handover) with zero per-user licensing fees to chestaadotcom.',
+    priceNote: {
+      startingPrice: 'Scoped after a free 30-minute audit',
+      timeline: 'Weeks; confirmed schedule after audit',
+      note: '100% client ownership of domain, servers, source code, and data.',
+    },
+    relatedProjectSlugs: ['wa-concierge-klinik', 'pemroses-dokumen'],
+    relatedBlogSlug: 'meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop',
+    faqs: [
+      {
+        question: 'Can chestaadotcom meet in person with our team in Bintaro Jaya?',
+        answer:
+          'Yes. Based in BSD, South Tangerang, Chesta Azka and Zeeshan support both online audits and scheduled face-to-face meetings across Bintaro, BSD, and South Tangerang.',
+      },
+      {
+        question: 'Is a custom WhatsApp AI Agent compliant with Meta 2026 AI Providers terms?',
+        answer:
+          'Yes. It runs on the official WhatsApp Business Platform strictly as an incidental support function for your own business and never uses chat data to train external AI models.',
+      },
+      {
+        question: 'Do fees increase when we add more clinic or office admins in Bintaro?',
+        answer:
+          'No. There are zero per-user fees to chestaadotcom and your company owns 100% of the code and data.',
+      },
+    ],
+    updatedAt: '2026-12-30',
+    ogImageKey: 'ogAreaTangerangSelatan',
+  },
+
+  // 7. AI AGENT — ALAM SUTERA
+  {
+    serviceSlug: 'ai-agent',
+    serviceName: 'AI agent',
+    areaSlug: 'alam-sutera',
+    areaName: 'Alam Sutera',
+    indexable: true,
+    eyebrow: 'AI agent · Alam Sutera',
+    metaTitle: 'WhatsApp AI Agent in Alam Sutera B2B | chestaadotcom',
+    metaDescription:
+      'WhatsApp AI Agent for B2B companies, clinics, and F&B brands in Alam Sutera. 24/7 lead qualification, SOP-locked guardrails, and full ownership. Free audit.',
+    h1: 'WhatsApp AI agent services for businesses in Alam Sutera',
+    quickSummary:
+      'chestaadotcom engineers WhatsApp AI Agents for B2B offices, property showrooms, clinics, and F&B brands across Alam Sutera and North Serpong. Qualify ad leads 24/7, connect directly to calendars and databases, and enforce human-in-the-loop handover without per-user fees.',
+    cekCepat: {
+      cocokKalau:
+        'Your office or showroom in Alam Sutera handles recurring paid-ad leads and daily WhatsApp inquiries that drain admin hours.',
+      mulaiDari:
+        'A Free 30-Minute Audit online or in person around Alam Sutera–BSD with Chesta Azka and Zeeshan.',
+      harga:
+        'Scoped transparently after the 30-minute free audit, 50% deposit / 50% handover, zero per-user fees.',
+    },
+    localContextHeading: 'B2B WhatsApp automation demands across the Alam Sutera corridor',
+    localContextParagraphs: [
+      'Alam Sutera concentrates modern B2B office towers (Jalur Sutera commercial district), interior and architecture showrooms, specialist clinics, and high-volume F&B outlets.',
+      'Companies here rely heavily on Meta Ads, Google Ads, and B2B referrals landing on WhatsApp. When after-hours inquiries hit rigid numbered menus, high-value prospects move on quickly.',
+      'Our SOP-locked WhatsApp AI Agents handle multi-part questions naturally, write qualified lead summaries straight into your CRM or sheets, and route warm conversations cleanly to human sales staff.',
+    ],
+    businessMixList: [
+      'B2B offices, distributors, and service companies along Jalur Sutera',
+      'Architecture studios, interior showrooms, contractors, and property developers',
+      'Dental, aesthetic, and family specialist clinics',
+      'Multi-branch restaurants, cafes, and F&B brands in commercial Alam Sutera',
+    ],
+    scenarios: [
+      {
+        label: 'Example scenario',
+        title: 'Interior showroom & contractor qualifying Meta Ads project briefs',
+        businessType: 'Studio & Contractor in Alam Sutera',
+        challenge:
+          'Incoming ad leads ask for renovation quotes without sharing property location or size, pulling estimators into repetitive intake chats.',
+        solution:
+          'The AI Agent collects site location, property type, estimated area, and preferred consultation slot without guessing budgets, writing clean briefs to your sales tracker.',
+        expectedOutcome:
+          'Estimators start every call with complete project context and confirmed slots.',
+      },
+      {
+        label: 'Example scenario',
+        title: 'B2B distributor handling stock checks and quote requests',
+        businessType: 'B2B Distributor in Alam Sutera',
+        challenge:
+          'Sales admins field concurrent stock availability and delivery inquiries from retail buyers throughout the day.',
+        solution:
+          'The AI Agent verifies authorized availability records, logs quote requests into internal sheets, and hands custom pricing negotiations to human sales reps.',
+        expectedOutcome:
+          'Faster buyer responses while keeping commercial pricing firmly under human control.',
+      },
+    ],
+    collaborationHeading: 'Direct sessions with Chesta Azka & Zeeshan near Alam Sutera',
+    collaborationParagraphs: [
+      'Located minutes away in BSD, South Tangerang, we support Alam Sutera clients via streamlined online reviews and scheduled face-to-face audits with both co-founders.',
+      'Our engineering track record includes the Rumah Tropis sub-2-second case study alongside real confidential operational systems (client kept confidential) for a beverage brand, a logistics warehouse, and an Islamic boarding school.',
+    ],
+    processSteps: [
+      {
+        stepNumber: '1',
+        title: 'Free audit (30 minutes)',
+        sentence:
+          'Map your real WhatsApp transcripts, ad lead sources, and operational handoffs in Alam Sutera.',
+      },
+      {
+        stepNumber: '2',
+        title: 'Design and prototype',
+        sentence:
+          'Define SOP documents, validated calendar/database tools, and human escalation rules.',
+      },
+      {
+        stepNumber: '3',
+        title: 'Build and test',
+        sentence:
+          'Stress-test real customer phrasing, typos, and guardrail boundaries before go-live.',
+      },
+      {
+        stepNumber: '4',
+        title: 'Launch and monitor',
+        sentence:
+          'Deliver 100% client asset ownership with transparent action logs and early-stage tuning.',
+      },
+    ],
+    priceHeading: 'Scope & full asset ownership for Alam Sutera teams',
+    priceCopy:
+      'Scope is documented clearly after a Free 30-Minute Audit with zero per-user licensing fees, billed at 50% upfront deposit and 50% settlement prior to handover.',
+    priceNote: {
+      startingPrice: 'Scoped after a free 30-minute audit',
+      timeline: 'Weeks; confirmed schedule after audit',
+      note: '100% client ownership of domain, servers, source code, and data.',
+    },
+    relatedProjectSlugs: ['lead-properti', 'pemroses-dokumen'],
+    relatedBlogSlug: 'meta-whatsapp-business-api-ai-provider-policy-2026-safe-sop',
+    faqs: [
+      {
+        question: 'Can your co-founders meet on-site around Alam Sutera?',
+        answer:
+          'Yes. Face-to-face meetings around Alam Sutera, BSD City, and South Tangerang can be scheduled directly with Chesta Azka and Zeeshan.',
+      },
+      {
+        question: 'Can the AI Agent connect to our existing spreadsheets or CRM?',
+        answer:
+          'Yes. During the 30-minute audit we review your current operational tools so integrations fit smoothly without forcing a rip-and-replace.',
+      },
+      {
+        question: 'How do you guarantee the AI never invents prices or unauthorized commitments?',
+        answer:
+          'Server-side deterministic guardrails and Human-in-the-Loop triggers lock out unauthorized quotes and escalate commercial exceptions straight to your staff.',
+      },
+    ],
+    updatedAt: '2026-12-30',
+    ogImageKey: 'ogAreaBsdCity',
+  },
+
+  // 8. AI AGENT — SOUTH JAKARTA
+  {
+    serviceSlug: 'ai-agent',
+    serviceName: 'AI agent',
+    areaSlug: 'jakarta-selatan',
+    areaName: 'South Jakarta',
+    indexable: true,
+    eyebrow: 'AI agent · South Jakarta',
+    metaTitle: 'WhatsApp AI Agent in South Jakarta B2B | chestaadotcom',
+    metaDescription:
+      'B2B WhatsApp AI Agent in South Jakarta: automate 24/7 CS, calendar booking, CRM logging, and follow-ups locked to your SOP with zero per-user seat fees.',
+    h1: 'WhatsApp AI agent services for B2B companies in South Jakarta',
+    quickSummary:
+      'chestaadotcom builds SOP-locked WhatsApp AI Agents and workflow automation for B2B firms, specialist clinics, studios, and developers across South Jakarta (TB Simatupang, Cilandak, Pondok Indah, Kemang, and Kebayoran). Backed by human-in-the-loop controls, Meta policy compliance, and 100% asset ownership without per-user fees.',
+    cekCepat: {
+      cocokKalau:
+        'Your sales, admin, or front-office team in South Jakarta loses hours to repetitive B2B WhatsApp inquiries and manual cross-app data entry.',
+      mulaiDari:
+        'A Free 30-Minute Audit with Chesta Azka & Zeeshan (online via Google Meet or scheduled meetings across the South Jakarta–Tangsel corridor).',
+      harga:
+        'Scoped transparently after the 30-minute free audit, 50% deposit / 50% handover, zero per-user fees.',
+    },
+    localContextHeading: 'Fast response standards & strict data governance in South Jakarta',
+    localContextParagraphs: [
+      'B2B service firms, specialist clinics, architecture studios, and corporate offices across TB Simatupang, Cilandak, Pondok Indah, Kemang, and Kebayoran face demanding buyer response expectations alongside strict data privacy requirements.',
+      'Decision-makers expect fast, contextual replies after clicking an ad or visiting your website—yet leadership cannot risk unguarded generic bots fabricating quotes or exposing chat logs to third-party model training.',
+      'chestaadotcom builds custom WhatsApp AI Agents grounded exclusively in your isolated SOP repository, executing validated calendar, CRM, and document actions while escalating contract negotiations and NDA discussions directly to human staff.',
+    ],
+    businessMixList: [
+      'B2B service companies, consultancies, and operational offices along TB Simatupang & Cilandak',
+      'Dental, aesthetic, and specialist medical clinics in Pondok Indah, Kemang & Kebayoran',
+      'Property developers, architecture studios, and commercial contractors across South Jakarta',
+      'Multi-branch distributors and retail brands integrating WhatsApp into internal databases',
+    ],
+    scenarios: [
+      {
+        label: 'Example scenario',
+        title: 'B2B consultancy on TB Simatupang qualifying leads & booking discovery calls',
+        businessType: 'B2B Service Firm in South Jakarta',
+        challenge:
+          'Corporate buyers message on WhatsApp between meetings to check service scope and call availability, but delayed replies cost warm opportunities.',
+        solution:
+          'The AI Agent explains scope per SOP, records company details and objectives, checks live team calendar slots, and hands a brief directly to account executives.',
+        expectedOutcome:
+          'Consistent 24/7 corporate responsiveness without adding manual admin overhead.',
+      },
+      {
+        label: 'Example scenario',
+        title: 'Specialist clinic in Pondok Indah & Kemang easing front-office chat queues',
+        businessType: 'Specialist Clinic in South Jakarta',
+        challenge:
+          'High WhatsApp volume for doctor slots, preparation rules, and reschedules pulls receptionists away from in-clinic patients.',
+        solution:
+          'The AI Agent automates booking and H-1 reminders while deterministically routing clinical inquiries straight to medical staff.',
+        expectedOutcome:
+          'Front-office staff focus on arriving patients while online bookings run reliably.',
+      },
+    ],
+    collaborationHeading: 'Direct access between South Jakarta & our BSD Tangsel engineering studio',
+    collaborationParagraphs: [
+      'Directly linked via the Serpong–Pondok Indah–TB Simatupang corridor, we collaborate daily online with South Jakarta clients and arrange scheduled in-person sessions with Co-Founders Chesta Azka and Zeeshan.',
+      'Every project is protected under NDA, free of recurring per-user seat fees, and delivers 100% ownership of source code, servers, and databases to your company.',
+    ],
+    processSteps: [
+      {
+        stepNumber: '1',
+        title: 'Free audit (30 minutes)',
+        sentence:
+          'Audit your WhatsApp intake, CRM/database integrations, and SOP compliance boundaries.',
+      },
+      {
+        stepNumber: '2',
+        title: 'Design and prototype',
+        sentence:
+          'Blueprint tool-calling schemas, deterministic guardrails, and human handover triggers before full development.',
+      },
+      {
+        stepNumber: '3',
+        title: 'Build and test',
+        sentence:
+          'Stress-test real B2B scenarios on the official Meta WhatsApp Business Platform.',
+      },
+      {
+        stepNumber: '4',
+        title: 'Launch and monitor',
+        sentence:
+          'Complete 100% asset handover with auditable action logs and post-launch operational tuning.',
+      },
+    ],
+    priceHeading: 'Investment structure & full ownership for South Jakarta clients',
+    priceCopy:
+      'Every project is scoped objectively after a Free 30-Minute Audit. Terms stay transparent (50% deposit upfront and 50% settlement prior to handover) with 100% asset ownership and zero per-user licensing fees.',
+    priceNote: {
+      startingPrice: 'Scoped after a free 30-minute audit',
+      timeline: 'Weeks; written timeline after audit',
+      note: '100% client ownership of domain, servers, source code, and data.',
+    },
+    relatedProjectSlugs: ['wa-concierge-klinik', 'pemroses-dokumen'],
+    relatedBlogSlug: 'agentic-ai-vs-legacy-faq-chatbot-b2b-whatsapp-automation',
+    faqs: [
+      {
+        question: 'Does chestaadotcom serve companies across TB Simatupang, Cilandak, and South Jakarta?',
+        answer:
+          'Yes. We work with B2B teams across South Jakarta and Greater Jakarta through efficient online collaboration plus scheduled in-person meetings with our co-founders.',
+      },
+      {
+        question: 'How are our corporate SOP documents and customer databases protected?',
+        answer:
+          'Engagements are covered under NDA, conversation data is never used to train external AI models, and all servers and databases remain under your company full ownership.',
+      },
+      {
+        question: 'Will we pay monthly per-seat licensing fees as our admin team grows?',
+        answer:
+          'No. chestaadotcom charges zero per-user fees; your company pays only direct infrastructure and official API usage under its own accounts.',
+      },
+    ],
+    updatedAt: '2026-12-30',
+    ogImageKey: 'ogAreaLebakBulus',
+  },
 ];
 
 const NON_INDEXABLE_SLUGS: NonIndexableAreaSlug[] = [
@@ -1222,10 +1582,14 @@ const NON_INDEXABLE_SLUGS: NonIndexableAreaSlug[] = [
   'ciputat',
 ];
 
+const PROMOTED_AI_AGENT_AREAS = new Set<string>(['alam-sutera', 'bintaro', 'jakarta-selatan']);
+
 export const PREPARED_NON_INDEXABLE_PAGES_EN: ServiceAreaPageData[] =
   NON_INDEXABLE_SLUGS.flatMap((areaSlug) => {
     const area = AREAS[areaSlug];
-    return (['pembuatan-website', 'ai-agent'] as const).map((serviceSlug) => {
+    return (['pembuatan-website', 'ai-agent'] as const)
+      .filter((serviceSlug) => !(serviceSlug === 'ai-agent' && PROMOTED_AI_AGENT_AREAS.has(areaSlug)))
+      .map((serviceSlug) => {
       const isWeb = serviceSlug === 'pembuatan-website';
       return {
         serviceSlug,

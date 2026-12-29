@@ -26,6 +26,9 @@ import {
 import { getHreflangAlternates } from '../lib/i18n';
 import { getRouteOgPngPath } from '../lib/cover-generator';
 import { resolveRedirectTarget } from '../config/redirects';
+import { getAllComparisonPages, getComparisonPath } from '../data/comparisonPagesData';
+import { getAllIndustryVerticals, getIndustryPath } from '../data/industryVerticalsData';
+import { getSeoRouteRegistry } from '../data/seoRouteRegistry';
 
 export const SITE_URL = (
   (typeof process !== 'undefined' && process.env?.SITE_URL) ||
@@ -119,7 +122,7 @@ function normalizeIsoDate(dateStr?: string, fallbackFiles?: string[]): string {
   return '2026-03-20';
 }
 
-const UPGRADED_COMMERCIAL_DATE = '2026-12-24';
+const UPGRADED_COMMERCIAL_DATE = '2026-12-30';
 const UPGRADED_SERVICE_SLUGS = new Set([
   'pembuatan-website',
   'ai-agent',
@@ -150,6 +153,17 @@ export function getSitemapServiceRoutes(): SitemapRouteEntry[] {
       category: 'pages',
     });
   }
+
+  for (const entry of getSeoRouteRegistry()) {
+    if (entry.group === 'comparison' || entry.group === 'industry-vertical') {
+      routes.push({
+        path: entry.canonicalPath,
+        lastmod: entry.updatedAt > MAX_BUILD_DATE ? MAX_BUILD_DATE : entry.updatedAt,
+        category: 'pages',
+      });
+    }
+  }
+
   return routes;
 }
 
@@ -810,6 +824,20 @@ export function generateLlmsTxt(baseUrl: string = SITE_URL): string {
     '## 4 Core Services — English (/en/services/*)',
     serviceLinesEn,
     '',
+    '## Perbandingan Arsitektur & Solusi Industri B2B (ID & EN)',
+    ...getAllComparisonPages('id').map(
+      (c) => `- [${c.h1}](${cleanBase}${getComparisonPath(c.slug, 'id')}): ${c.metaDescription}`
+    ),
+    ...getAllComparisonPages('en').map(
+      (c) => `- [${c.h1}](${cleanBase}${getComparisonPath(c.slug, 'en')}): ${c.metaDescription}`
+    ),
+    ...getAllIndustryVerticals('id').map(
+      (v) => `- [${v.h1}](${cleanBase}${getIndustryPath(v.slug, 'id')}): ${v.metaDescription}`
+    ),
+    ...getAllIndustryVerticals('en').map(
+      (v) => `- [${v.h1}](${cleanBase}${getIndustryPath(v.slug, 'en')}): ${v.metaDescription}`
+    ),
+    '',
     '## Halaman Area Layanan Terpadu Indexable — Bahasa Indonesia (/id/area/{slug})',
     `- [Indeks Area Layanan (ID)](${cleanBase}/id/area): Ringkasan area layanan berdasarkan wilayah (Tangerang Selatan, Kabupaten Tangerang, Kota Tangerang, Kota Depok, Jakarta Selatan).`,
     unifiedAreaLinesId,
@@ -1165,6 +1193,26 @@ export function generateLlmsFullTxt(baseUrl: string = SITE_URL): string {
         (post) =>
           `- **${post.title}** (${post.date}) — ${cleanBase}/en/blog/${post.slug}\n  ${post.metaDescription}`
       ),
+    '',
+    '---',
+    '',
+    '## 12. Perbandingan Arsitektur & 6 Solusi Vertikal Industri (ID & EN)',
+    '',
+    '### Perbandingan Arsitektur (ID & EN)',
+    ...getAllComparisonPages('id').map(
+      (c) => `- **${c.h1}** — ${cleanBase}${getComparisonPath(c.slug, 'id')}\n  ${c.directAnswerText}`
+    ),
+    ...getAllComparisonPages('en').map(
+      (c) => `- **${c.h1}** — ${cleanBase}${getComparisonPath(c.slug, 'en')}\n  ${c.directAnswerText}`
+    ),
+    '',
+    '### 6 Vertikal Industri B2B (ID & EN)',
+    ...getAllIndustryVerticals('id').map(
+      (v) => `- **${v.h1}** — ${cleanBase}${getIndustryPath(v.slug, 'id')}\n  ${v.directAnswerText}`
+    ),
+    ...getAllIndustryVerticals('en').map(
+      (v) => `- **${v.h1}** — ${cleanBase}${getIndustryPath(v.slug, 'en')}\n  ${v.directAnswerText}`
+    ),
     '',
   ].join('\n'));
 }

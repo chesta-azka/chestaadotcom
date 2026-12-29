@@ -2029,9 +2029,369 @@ export const SERVICE_AREA_PAGES_ID: ServiceAreaPageData[] = [
     updatedAt: '2026-03-20',
     ogImageKey: 'ogAreaLebakBulus',
   },
+
+  // 6. AI AGENT — BINTARO
+  {
+    serviceSlug: 'ai-agent',
+    serviceName: 'AI agent',
+    areaSlug: 'bintaro',
+    areaName: 'Bintaro',
+    indexable: true,
+    eyebrow: 'AI agent · Bintaro',
+    metaTitle: 'Jasa AI Agent WhatsApp Bisnis di Bintaro | chestaadotcom',
+    metaDescription:
+      'Jasa AI Agent WhatsApp untuk klinik, properti, dan kantor B2B di Bintaro. Terkunci SOP, human-in-the-loop, tanpa biaya per-user. Audit gratis 30 menit.',
+    h1: 'Jasa AI agent WhatsApp untuk bisnis di Bintaro',
+    quickSummary:
+      'chestaadotcom membangun AI Agent WhatsApp untuk klinik, developer properti, sekolah swasta, dan kantor jasa di koridor Bintaro Jaya dan Pondok Aren. Agent membaca bahasa alami pelanggan, mengecek kalender atau database, terkunci ketat pada SOP resmi, dan menyerahkan kasus sensitif ke staf manusia. Pertemuan tatap muka di Tangsel tersedia bersama Chesta Azka dan Zeeshan.',
+    cekCepat: {
+      cocokKalau:
+        'Bisnismu di Bintaro menerima banyak chat WhatsApp pasien, orang tua murid, atau calon pembeli properti yang membutuhkan balasan cepat di luar jam kerja.',
+      mulaiDari:
+        'Audit gratis 30 menit online atau tatap muka di koridor Bintaro–BSD bersama Chesta Azka dan Zeeshan.',
+      harga:
+        'Dihitung sesuai ruang lingkup setelah audit gratis 30 menit, DP 50% / pelunasan 50%, tanpa biaya per-user.',
+    },
+    localContextHeading: 'Konteks bisnis koridor Bintaro Jaya yang membutuhkan AI Agent terkunci SOP',
+    localContextParagraphs: [
+      'Koridor Bintaro Jaya (Sektor 1 hingga Sektor 9, Bintaro Xchange, dan kawasan komersial Boulevard Bintaro) dipadati klinik gigi dan estetika, sekolah swasta, agensi properti, serta studio jasa profesional yang melayani keluarga dan pelaku usaha Tangerang Selatan hingga Jakarta Selatan.',
+      'Banyak pertanyaan WhatsApp di koridor ini masuk pada malam hari setelah jam pulang kantor atau akhir pekan. Tanpa sistem penerimaan 24 jam yang terhubung ke kalender dan SOP resmi, prospek berkualitas sering dingin sebelum admin membuka ponsel keesokan paginya.',
+      'Dengan AI Agent WhatsApp dari chestaadotcom, setiap pesan dijawab sesuai panduan resmi bisnis Anda, dicatat otomatis ke kalender atau spreadsheet/CRM, dan segera diserahkan ke staf manusia saat muncul pertanyaan medis, komplain, atau negosiasi khusus.',
+    ],
+    businessMixList: [
+      'Klinik gigi, klinik estetika, dan praktik spesialis di koridor Boulevard Bintaro Jaya',
+      'Kantor pemasaran properti dan agen hunian sekunder sekitar Sektor 7 hingga Sektor 9',
+      'Sekolah swasta dan lembaga kursus yang menangani pertanyaan pendaftaran orang tua',
+      'Restoran keluarga, kafe, dan jasa katering sekitar kawasan komersial Bintaro',
+    ],
+    scenarios: [
+      {
+        label: 'Contoh skenario',
+        title: 'Klinik estetika & gigi di Bintaro mengelola booking dan pengingat kontrol',
+        businessType: 'Klinik di Bintaro Jaya',
+        challenge:
+          'Pasien mengirim pesan malam hari untuk menanyakan slot dokter gigi atau perawatan kulit akhir pekan, sementara resepsionis baru membalas keesokan siang.',
+        solution:
+          'AI Agent mengecek slot kalender dokter, mengonfirmasi jadwal sesuai SOP, mengirim pengingat H-1, dan mengalihkan pertanyaan medis langsung ke perawat.',
+        expectedOutcome:
+          'Jadwal terisi rapi tanpa bentrok dan front office bebas dari pencatatan ulang manual.',
+      },
+      {
+        label: 'Contoh skenario',
+        title: 'Sekolah swasta menangani lonjakan pertanyaan PPDB orang tua',
+        businessType: 'Lembaga Pendidikan di Bintaro',
+        challenge:
+          'Saat masa penerimaan siswa baru, admin kewalahan menjawab pertanyaan syarat dokumen, jadwal observasi, dan program pendidikan yang berulang.',
+        solution:
+          'AI Agent menjawab panduan PPDB 24 jam terkunci pada buku panduan yayasan, mencatat jadwal kunjungan orang tua, dan meneruskan pertanyaan khusus ke panitia.',
+        expectedOutcome:
+          'Orang tua memperoleh informasi akurat kapan saja dan data calon pendaftar langsung tersusun rapi.',
+      },
+    ],
+    collaborationHeading: 'Kolaborasi langsung bersama Co-Founder di koridor Bintaro & Tangsel',
+    collaborationParagraphs: [
+      'Karena basis kami di BSD, Tangerang Selatan berdekatan langsung dengan Bintaro Jaya, diskusi awal dapat dilakukan secara online lewat video call maupun pertemuan tatap muka terjadwal bersama Chesta Azka dan Zeeshan.',
+      'Setiap proyek berjalan bertahap mulai dari audit gratis 30 menit, perancangan prototipe alur & guardrails SOP, pengujian skenario lapangan, hingga serah terima 100% kepemilikan aset kepada perusahaan Anda.',
+    ],
+    processSteps: [
+      {
+        stepNumber: '1',
+        title: 'Audit gratis (30 menit)',
+        sentence:
+          'Membedah pola pesan WhatsApp bisnis Anda di Bintaro serta menentukan batas tindakan AI dan staf manusia.',
+      },
+      {
+        stepNumber: '2',
+        title: 'Rancang dan prototipe',
+        sentence:
+          'Menyusun basis pengetahuan SOP resmi, skema tool kalender/CRM, dan pemicu human-in-the-loop.',
+      },
+      {
+        stepNumber: '3',
+        title: 'Bangun dan uji',
+        sentence:
+          'Menguji AI Agent pada transkrip nyata termasuk skenario di luar SOP melalui WhatsApp Business Platform resmi.',
+      },
+      {
+        stepNumber: '4',
+        title: 'Rilis dan rawat',
+        sentence:
+          'Serah terima penuh 100% kode, server, dan database kepada bisnis Anda disertai pemantauan log awal.',
+      },
+    ],
+    priceHeading: 'Ruang lingkup & struktur kerja sama AI Agent di Bintaro',
+    priceCopy:
+      'Investasi dihitung transparan sesuai ruang lingkup setelah sesi Audit Gratis 30 Menit (DP 50% sebelum pengerjaan dan pelunasan 50% sebelum serah terima) tanpa biaya lisensi per-user kepada chestaadotcom.',
+    priceNote: {
+      startingPrice: 'Dihitung sesuai ruang lingkup setelah audit gratis 30 menit',
+      timeline: 'Hitungan minggu; jadwal pasti setelah sesi audit',
+      note: '100% kepemilikan domain, server, kode sumber, dan data di tangan klien.',
+    },
+    relatedProjectSlugs: ['wa-concierge-klinik', 'pemroses-dokumen'],
+    relatedBlogSlug: 'aturan-meta-ai-whatsapp-business-api-2026-aman-sop',
+    faqs: [
+      {
+        question: 'Bisakah tim chestaadotcom bertemu tatap muka di area Bintaro Jaya?',
+        answer:
+          'Bisa. Kami berbasis di BSD, Tangerang Selatan dan melayani diskusi online maupun pertemuan tatap muka terjadwal bersama Chesta Azka dan Zeeshan di area Bintaro, BSD, dan Tangerang Selatan.',
+      },
+      {
+        question: 'Apakah AI Agent WhatsApp aman dari blokir dan patuh aturan Meta 2026?',
+        answer:
+          'Ya. Sistem dibangun di atas WhatsApp Business Platform resmi sebagai pendukung layanan bisnis Anda sendiri, terkunci pada SOP resmi, dan tidak memakai data percakapan untuk melatih model AI pihak ketiga.',
+      },
+      {
+        question: 'Apakah ada biaya tambahan setiap kali kami menambah jumlah admin cabang di Bintaro?',
+        answer:
+          'Tidak ada biaya per-user kepada chestaadotcom. Perusahaan Anda memegang 100% kepemilikan kode sumber, infrastruktur, dan data.',
+      },
+    ],
+    updatedAt: '2026-12-30',
+    ogImageKey: 'ogAreaTangerangSelatan',
+  },
+
+  // 7. AI AGENT — ALAM SUTERA
+  {
+    serviceSlug: 'ai-agent',
+    serviceName: 'AI agent',
+    areaSlug: 'alam-sutera',
+    areaName: 'Alam Sutera',
+    indexable: true,
+    eyebrow: 'AI agent · Alam Sutera',
+    metaTitle: 'Jasa AI Agent WhatsApp di Alam Sutera | chestaadotcom',
+    metaDescription:
+      'Jasa AI Agent WhatsApp untuk perusahaan, klinik, dan bisnis F&B di Alam Sutera. Kualifikasi prospek 24 jam, SOP-locked, dan milik penuh. Audit gratis.',
+    h1: 'Jasa AI agent WhatsApp untuk bisnis di Alam Sutera',
+    quickSummary:
+      'chestaadotcom merancang AI Agent WhatsApp untuk perkantoran B2B, showroom properti, klinik spesialis, dan brand F&B di koridor Alam Sutera dan Serpong Utara. Sistem mengkualifikasi prospek iklan 24 jam, terhubung ke kalender dan database internal, serta dilengkapi human-in-the-loop tanpa biaya per-user.',
+    cekCepat: {
+      cocokKalau:
+        'Perusahaan atau outlet Anda di Alam Sutera menerima banyak pesan prospek iklan dan pertanyaan operasional harian yang menguras waktu admin.',
+      mulaiDari:
+        'Audit gratis 30 menit online atau tatap muka terjadwal di area Alam Sutera–BSD bersama Chesta Azka dan Zeeshan.',
+      harga:
+        'Dihitung sesuai ruang lingkup setelah audit gratis 30 menit, DP 50% / pelunasan 50%, tanpa biaya per-user.',
+    },
+    localContextHeading: 'Kebutuhan otomasi WhatsApp B2B di koridor bisnis Alam Sutera',
+    localContextParagraphs: [
+      'Kawasan Alam Sutera berkembang pesat sebagai koridor perkantoran modern (Synergy Building, Prominence Tower, kawasan bisnis Jalur Sutera), showroom arsitektur dan interior, klinik kesehatan, hingga klaster kuliner dan ritel bervolume tinggi.',
+      'Bisnis di koridor ini umumnya mengandalkan kampanye Meta Ads, Google Ads, dan rujukan B2B yang bermuara di WhatsApp. Ketika pesan masuk di malam hari atau akhir pekan hanya dibalas menu angka kaku, calon klien bernilai tinggi cepat berpindah ke kompetitor.',
+      'AI Agent WhatsApp buatan chestaadotcom memahami pertanyaan berlapis secara alami, menarik jawaban akurat khusus dari SOP resmi perusahaan Anda, mencatat ringkasan prospek langsung ke CRM atau spreadsheet, lalu menyerahkan percakapan hangat kepada sales atau PIC terkait.',
+    ],
+    businessMixList: [
+      'Perusahaan B2B, distributor, dan kantor layanan profesional di sepanjang Jalur Sutera',
+      'Showroom interior, studio arsitektur, kontraktor, dan developer properti Alam Sutera',
+      'Klinik gigi, estetika, dan pusat layanan kesehatan keluarga',
+      'Restoran, kafe, dan brand F&B multi-cabang di kawasan komersial Alam Sutera',
+    ],
+    scenarios: [
+      {
+        label: 'Contoh skenario',
+        title: 'Showroom interior & kontraktor menyaring brief proyek dari iklan Meta Ads',
+        businessType: 'Studio & Kontraktor di Alam Sutera',
+        challenge:
+          'Pesan masuk menanyakan estimasi renovasi ruko atau hunian tanpa rincian lokasi dan luas, sehingga tim estimator habis waktu melakukan tanya-jawab dasar.',
+        solution:
+          'AI Agent menyaring lokasi, jenis bangunan, estimasi luas, dan jadwal konsultasi sesuai SOP tanpa menebak angka RAB, lalu menyimpan brief terstruktur ke tabel pipeline.',
+        expectedOutcome:
+          'Estimator langsung menerima brief proyek lengkap beserta jadwal pertemuan terkonfirmasi.',
+      },
+      {
+        label: 'Contoh skenario',
+        title: 'Kantor distribusi B2B melayani cek stok dan permintaan penawaran',
+        businessType: 'Distributor B2B di Alam Sutera',
+        challenge:
+          'Tim admin sales kewalahan menjawab pertanyaan ketersediaan item dan jadwal pengiriman dari puluhan pelanggan ritel secara bersamaan.',
+        solution:
+          'AI Agent memeriksa data ketersediaan sesuai hak akses, mencatat permintaan penawaran ke sistem internal, dan meneruskan negosiasi harga khusus ke sales manusia.',
+        expectedOutcome:
+          'Respons pelanggan jauh lebih cepat sementara kendali komersial tetap di tangan tim sales.',
+      },
+    ],
+    collaborationHeading: 'Diskusi langsung bersama Chesta Azka & Zeeshan di Tangerang Selatan',
+    collaborationParagraphs: [
+      'Lokasi kami di BSD hanya berjarak singkat dari Alam Sutera, sehingga Anda dapat memilih audit online via Google Meet maupun diskusi tatap muka terjadwal langsung bersama kedua pendiri kami.',
+      'Rekam jejak kami mencakup studi kasus Rumah Tropis (<2 detik di seluler) serta pengalaman proyek nyata (klien dirahasiakan) pada sistem pencatatan suhu/stok brand minuman, gudang logistik, dan pondok pesantren.',
+    ],
+    processSteps: [
+      {
+        stepNumber: '1',
+        title: 'Audit gratis (30 menit)',
+        sentence:
+          'Memetakan transkrip chat, sumber iklan, dan alur tindak lanjut operasional tim Anda di Alam Sutera.',
+      },
+      {
+        stepNumber: '2',
+        title: 'Rancang dan prototipe',
+        sentence:
+          'Menetapkan dokumen SOP, validasi tool database/kalender, dan titik eskalasi ke staf manusia.',
+      },
+      {
+        stepNumber: '3',
+        title: 'Bangun dan uji',
+        sentence:
+          'Menguji skenario percakapan nyata, salah ketik, dan batas keamanan sebelum aktivasi penuh.',
+      },
+      {
+        stepNumber: '4',
+        title: 'Rilis dan rawat',
+        sentence:
+          'Serah terima penuh 100% kepemilikan aset kepada perusahaan Anda dengan pemantauan log awal.',
+      },
+    ],
+    priceHeading: 'Ruang lingkup & kepemilikan sistem AI Agent di Alam Sutera',
+    priceCopy:
+      'Ruang lingkup disusun tertulis setelah Audit Gratis 30 Menit tanpa biaya lisensi per-user. Termin pembayaran jelas: DP 50% sebelum mulai dan pelunasan 50% sebelum serah terima.',
+    priceNote: {
+      startingPrice: 'Dihitung sesuai ruang lingkup setelah audit gratis 30 menit',
+      timeline: 'Hitungan minggu; jadwal pasti setelah sesi audit',
+      note: '100% kepemilikan domain, server, kode sumber, dan data di tangan klien.',
+    },
+    relatedProjectSlugs: ['lead-properti', 'pemroses-dokumen'],
+    relatedBlogSlug: 'aturan-meta-ai-whatsapp-business-api-2026-aman-sop',
+    faqs: [
+      {
+        question: 'Apakah tim chestaadotcom bisa datang berdiskusi langsung di kawasan Alam Sutera?',
+        answer:
+          'Ya. Pertemuan tatap muka di area Alam Sutera, BSD City, dan Tangerang Selatan dapat dijadwalkan langsung bersama Chesta Azka dan Zeeshan setelah kontak awal via WhatsApp.',
+      },
+      {
+        question: 'Apakah AI Agent bisa diintegrasikan dengan spreadsheet atau CRM yang sudah kami pakai?',
+        answer:
+          'Bisa. Saat sesi audit 30 menit kami meninjau alat yang sudah digunakan tim Anda agar integrasi berjalan rapi tanpa memaksa ganti sistem dari nol.',
+      },
+      {
+        question: 'Bagaimana jaminan bahwa AI tidak mengarang angka harga atau janji di luar SOP?',
+        answer:
+          'Setiap AI Agent dilengkapi guardrails deterministik di sisi server dan jalur Human-in-the-Loop sehingga topik komersial sensitif otomatis dialihkan ke staf manusia.',
+      },
+    ],
+    updatedAt: '2026-12-30',
+    ogImageKey: 'ogAreaBsdCity',
+  },
+
+  // 8. AI AGENT — JAKARTA SELATAN
+  {
+    serviceSlug: 'ai-agent',
+    serviceName: 'AI agent',
+    areaSlug: 'jakarta-selatan',
+    areaName: 'Jakarta Selatan',
+    indexable: true,
+    eyebrow: 'AI agent · Jakarta Selatan',
+    metaTitle: 'Jasa AI Agent WhatsApp Jakarta Selatan | chestaadotcom',
+    metaDescription:
+      'Jasa AI Agent WhatsApp B2B di Jakarta Selatan: otomatisasi CS, booking kalender, CRM & follow-up terkunci SOP tanpa biaya per-user. Audit gratis 30 menit.',
+    h1: 'Jasa AI agent WhatsApp untuk perusahaan B2B di Jakarta Selatan',
+    quickSummary:
+      'chestaadotcom membangun AI Agent WhatsApp dan otomasi workflow B2B bagi perusahaan, klinik premium, konsultan, dan developer di Jakarta Selatan (TB Simatupang, Cilandak, Pondok Indah, Kemang, hingga SCBD). Terkunci SOP resmi dengan human-in-the-loop, patuh aturan Meta, dan 100% kepemilikan aset tanpa biaya per-user.',
+    cekCepat: {
+      cocokKalau:
+        'Tim sales, admin, atau front office perusahaan Anda di Jakarta Selatan kewalahan menangani volume WhatsApp B2B dan pencatatan manual lintas aplikasi.',
+      mulaiDari:
+        'Audit gratis 30 menit bersama Chesta Azka & Zeeshan (online via Google Meet atau pertemuan terjadwal koridor Jaksel–Tangsel).',
+      harga:
+        'Dihitung sesuai ruang lingkup setelah audit gratis 30 menit, DP 50% / pelunasan 50%, tanpa biaya per-user.',
+    },
+    localContextHeading: 'Standar respons cepat & tata kelola data bagi perusahaan di Jakarta Selatan',
+    localContextParagraphs: [
+      'Perusahaan jasa B2B, klinik spesialis, studio arsitektur, dan kantor korporasi di koridor Jakarta Selatan (TB Simatupang, Cilandak, Pondok Indah, Kebayoran, dan Kemang) beroperasi dengan ekspektasi kecepatan respons tinggi serta disiplin kepatuhan data pelanggan yang ketat.',
+      'Di satu sisi, prospek korporasi mengharapkan jawaban kontekstual segera setelah mengklik iklan atau website; di sisi lain, manajemen tidak dapat menoleransi bot generik yang mengarang estimasi biaya, melanggar aturan WhatsApp Business Platform, atau menyimpan data chat di platform vendor tanpa kendali.',
+      'chestaadotcom merancang AI Agent WhatsApp custom yang membaca dokumen SOP terisolasi milik perusahaan Anda, mengeksekusi aksi nyata ke kalender, CRM, dan alur quotation/invoice, serta memicu eskalasi human-in-the-loop saat percakapan masuk ke tahap negosiasi atau NDA.',
+    ],
+    businessMixList: [
+      'Perusahaan jasa B2B, konsultan, dan kantor operasional di koridor TB Simatupang & Cilandak',
+      'Klinik gigi, klinik estetika, dan pusat layanan kesehatan di Pondok Indah, Kemang & Kebayoran',
+      'Developer properti, studio arsitektur, dan kontraktor komersial Jakarta Selatan',
+      'Distributor dan brand ritel multi-cabang yang membutuhkan integrasi WhatsApp ke database internal',
+    ],
+    scenarios: [
+      {
+        label: 'Contoh skenario',
+        title: 'Kantor jasa B2B di TB Simatupang mengkualifikasi prospek & menjadwalkan rapat',
+        businessType: 'Perusahaan Jasa B2B di Jakarta Selatan',
+        challenge:
+          'Calon klien korporasi menghubungi via WhatsApp di sela jadwal rapat untuk menanyakan ruang lingkup layanan dan ketersediaan diskusi teknis, namun respons lambat membuat peluang terlewat.',
+        solution:
+          'AI Agent menjawab ruang lingkup sesuai SOP, menangkap nama perusahaan, kebutuhan inti, dan slot rapat dari kalender tim, lalu mengirim ringkasan ke account executive.',
+        expectedOutcome:
+          'Prospek B2B terlayani profesional 24 jam tanpa menambah beban administrasi manual.',
+      },
+      {
+        label: 'Contoh skenario',
+        title: 'Klinik spesialis di Pondok Indah & Kemang mengurangi antrean chat front office',
+        businessType: 'Klinik Spesialis di Jakarta Selatan',
+        challenge:
+          'Tingginya volume chat pertanyaan jadwal dokter, persiapan tindakan, dan perubahan janji membuat staf front office kewalahan melayani pasien di lokasi.',
+        solution:
+          'AI Agent mengelola booking dan pengingat kontrol H-1 otomatis sambil mengunci seluruh pertanyaan medis agar langsung ditangani tim klinis.',
+        expectedOutcome:
+          'Front office fokus melayani pasien yang hadir langsung sementara konversi chat tetap terjaga.',
+      },
+    ],
+    collaborationHeading: 'Akses mudah antara koridor Jakarta Selatan dan basis kami di BSD Tangsel',
+    collaborationParagraphs: [
+      'Terhubung langsung melalui koridor tol Serpong–Pondok Indah–TB Simatupang, tim kami melayani klien Jakarta Selatan dengan kolaborasi harian online yang cepat serta pertemuan tatap muka terjadwal langsung bersama Co-Founders Chesta Azka dan Zeeshan.',
+      'Semua proyek dilindungi kerahasiaan data (NDA), bebas biaya langganan per-user, dan menyerahkan 100% repositori kode, server, serta basis data ke perusahaan Anda.',
+    ],
+    processSteps: [
+      {
+        stepNumber: '1',
+        title: 'Audit gratis (30 menit)',
+        sentence:
+          'Menganalisis alur pesan WhatsApp, kebutuhan integrasi CRM/database, dan garis batas kepatuhan SOP perusahaan Anda.',
+      },
+      {
+        stepNumber: '2',
+        title: 'Rancang dan prototipe',
+        sentence:
+          'Menyusun arsitektur tool-calling, aturan deterministik, dan alur serah terima ke staf sebelum pengembangan penuh.',
+      },
+      {
+        stepNumber: '3',
+        title: 'Bangun dan uji',
+        sentence:
+          'Pengujian ketat pada skenario B2B nyata di atas WhatsApp Business Platform resmi Meta.',
+      },
+      {
+        stepNumber: '4',
+        title: 'Rilis dan rawat',
+        sentence:
+          'Serah terima penuh 100% aset digital dengan log audit transparan dan pendampingan operasional awal.',
+      },
+    ],
+    priceHeading: 'Struktur investasi & kepemilikan penuh untuk klien Jakarta Selatan',
+    priceCopy:
+      'Setiap proyek dihitung secara objektif sesuai ruang lingkup setelah sesi Audit Gratis 30 Menit. Termin pembayaran transparan (DP 50% dan pelunasan 50% sebelum serah terima) dengan 100% kepemilikan aset dan tanpa biaya lisensi per-user.',
+    priceNote: {
+      startingPrice: 'Dihitung sesuai ruang lingkup setelah audit gratis 30 menit',
+      timeline: 'Hitungan minggu; estimasi tertulis setelah audit',
+      note: '100% kepemilikan domain, server, kode sumber, dan data di tangan perusahaan Anda.',
+    },
+    relatedProjectSlugs: ['wa-concierge-klinik', 'pemroses-dokumen'],
+    relatedBlogSlug: 'agentic-ai-vs-chatbot-faq-whatsapp-bisnis-b2b',
+    faqs: [
+      {
+        question: 'Apakah chestaadotcom melayani perusahaan di TB Simatupang, Cilandak, dan area Jakarta Selatan lainnya?',
+        answer:
+          'Ya. Kami rutin melayani klien B2B di seluruh koridor Jakarta Selatan dan Jabodetabek dengan kolaborasi online yang efisien serta opsi pertemuan tatap muka terjadwal bersama kedua co-founder.',
+      },
+      {
+        question: 'Bagaimana jaminan kerahasiaan dokumen SOP dan database pelanggan korporasi kami?',
+        answer:
+          'Setiap kerja sama dilindungi NDA, data percakapan tidak dipakai melatih model AI pihak ketiga, dan seluruh server serta database berada di bawah kendali dan kepemilikan penuh perusahaan Anda.',
+      },
+      {
+        question: 'Apakah tim kami harus membayar lisensi bulanan per kursi admin saat volume operasional bertambah?',
+        answer:
+          'Tidak. Tidak ada biaya per-user kepada chestaadotcom; perusahaan Anda hanya menanggung biaya pemakaian infrastruktur dan API resmi langsung pada akun sendiri.',
+      },
+    ],
+    updatedAt: '2026-12-30',
+    ogImageKey: 'ogAreaLebakBulus',
+  },
 ];
 
-// Generate prepared non-indexable area records (indexable: false) for alam-sutera, bintaro, gading-serpong, serpong, ciputat
+// Generate prepared non-indexable area records (indexable: false) for remaining prepared areas
 const NON_INDEXABLE_SLUGS: NonIndexableAreaSlug[] = [
   'alam-sutera',
   'bintaro',
@@ -2040,10 +2400,14 @@ const NON_INDEXABLE_SLUGS: NonIndexableAreaSlug[] = [
   'ciputat',
 ];
 
+const PROMOTED_AI_AGENT_AREAS = new Set<AreaSlug>(['alam-sutera', 'bintaro', 'jakarta-selatan']);
+
 export const PREPARED_NON_INDEXABLE_PAGES_ID: ServiceAreaPageData[] =
   NON_INDEXABLE_SLUGS.flatMap((areaSlug) => {
     const area = AREAS[areaSlug];
-    return (['pembuatan-website', 'ai-agent'] as const).map((serviceSlug) => {
+    return (['pembuatan-website', 'ai-agent'] as const)
+      .filter((serviceSlug) => !(serviceSlug === 'ai-agent' && PROMOTED_AI_AGENT_AREAS.has(areaSlug)))
+      .map((serviceSlug) => {
       const isWeb = serviceSlug === 'pembuatan-website';
       return {
         serviceSlug,

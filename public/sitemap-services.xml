@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.chestaa.com/id/jasa/pembuatan-website</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/services/website-development</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/website-development" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/pembuatan-website" />
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/jasa/ai-agent</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent" />
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/services/ai-agents</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/ai-agent" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/ai-agents" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/ai-agent" />
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/jasa/software-custom</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/software-custom" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/custom-software" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/software-custom" />
@@ -52,7 +52,7 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/services/custom-software</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/software-custom" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/custom-software" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/software-custom" />
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/id/jasa/otomasi-workflow</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/workflow-automation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
@@ -72,12 +72,172 @@
   </url>
   <url>
     <loc>https://www.chestaa.com/en/services/workflow-automation</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/services/workflow-automation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/jasa/otomasi-workflow" />
     <image:image>
       <image:loc>https://www.chestaa.com/images/og/en/services/workflow-automation.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/perbandingan/ai-agent-vs-chatbot-wa</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/perbandingan/ai-agent-vs-chatbot-wa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/comparison/ai-agent-vs-whatsapp-chatbot" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/perbandingan/ai-agent-vs-chatbot-wa" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/perbandingan/ai-agent-vs-chatbot-wa.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/perbandingan/custom-system-vs-saas-langganan</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/perbandingan/custom-system-vs-saas-langganan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/comparison/custom-system-vs-saas-subscription" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/perbandingan/custom-system-vs-saas-langganan" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/perbandingan/custom-system-vs-saas-langganan.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/industri/klinik-gigi-estetika</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/industri/klinik-gigi-estetika" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/industries/dental-aesthetic-clinics" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/industri/klinik-gigi-estetika" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/industri/klinik-gigi-estetika.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/industri/properti-developer</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/industri/properti-developer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/industries/property-developers" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/industri/properti-developer" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/industri/properti-developer.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/industri/fnb-multi-cabang</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/industri/fnb-multi-cabang" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/industries/multi-branch-fnb" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/industri/fnb-multi-cabang" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/industri/fnb-multi-cabang.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/industri/logistik-gudang</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/industri/logistik-gudang" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/industries/logistics-warehousing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/industri/logistik-gudang" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/industri/logistik-gudang.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/industri/arsitektur-kontraktor</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/industri/arsitektur-kontraktor" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/industries/architecture-contractors" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/industri/arsitektur-kontraktor" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/industri/arsitektur-kontraktor.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/id/industri/sekolah-pesantren</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/industri/sekolah-pesantren" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/industries/schools-boarding-institutions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/industri/sekolah-pesantren" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/id/industri/sekolah-pesantren.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/comparison/ai-agent-vs-whatsapp-chatbot</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/perbandingan/ai-agent-vs-chatbot-wa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/comparison/ai-agent-vs-whatsapp-chatbot" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/perbandingan/ai-agent-vs-chatbot-wa" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/comparison/ai-agent-vs-whatsapp-chatbot.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/comparison/custom-system-vs-saas-subscription</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/perbandingan/custom-system-vs-saas-langganan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/comparison/custom-system-vs-saas-subscription" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/perbandingan/custom-system-vs-saas-langganan" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/comparison/custom-system-vs-saas-subscription.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/industries/dental-aesthetic-clinics</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/industri/klinik-gigi-estetika" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/industries/dental-aesthetic-clinics" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/industri/klinik-gigi-estetika" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/industries/dental-aesthetic-clinics.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/industries/property-developers</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/industri/properti-developer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/industries/property-developers" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/industri/properti-developer" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/industries/property-developers.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/industries/multi-branch-fnb</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/industri/fnb-multi-cabang" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/industries/multi-branch-fnb" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/industri/fnb-multi-cabang" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/industries/multi-branch-fnb.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/industries/logistics-warehousing</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/industri/logistik-gudang" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/industries/logistics-warehousing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/industri/logistik-gudang" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/industries/logistics-warehousing.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/industries/architecture-contractors</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/industri/arsitektur-kontraktor" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/industries/architecture-contractors" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/industri/arsitektur-kontraktor" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/industries/architecture-contractors.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.chestaa.com/en/industries/schools-boarding-institutions</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://www.chestaa.com/id/industri/sekolah-pesantren" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.chestaa.com/en/industries/schools-boarding-institutions" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chestaa.com/id/industri/sekolah-pesantren" />
+    <image:image>
+      <image:loc>https://www.chestaa.com/images/og/en/industries/schools-boarding-institutions.png</image:loc>
     </image:image>
   </url>
 </urlset>
