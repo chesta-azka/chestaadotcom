@@ -43,6 +43,7 @@ import {
 } from '../components/ui/DesignSystem';
 import { buildWhatsAppLink, getWhatsAppCtaLabel } from '../lib/whatsapp';
 import { trackServiceCardClick, trackWaClick } from '../lib/analytics';
+import { getCurrentPath, trackPlausibleEvent } from '../lib/analytics/trackPlausibleEvent';
 
 export default function HomePage() {
   const location = useLocation();
@@ -313,7 +314,13 @@ export default function HomePage() {
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
                 <Button
                   href={primaryWaUrl}
-                  onClick={() => trackWaClick('default', 'home_hero', locale)}
+                  onClick={() => {
+                    trackWaClick('default', 'home_hero', locale);
+                    trackPlausibleEvent('wa_cta_click', {
+                      source: 'home_hero',
+                      path: getCurrentPath(),
+                    });
+                  }}
                   variant="primary"
                 >
                   <MessageCircle size={16} />

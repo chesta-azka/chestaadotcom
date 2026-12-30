@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, MessageCircle } from 'lucide-react';
 import { Badge, Button, Card } from '../ui/DesignSystem';
 import { buildWhatsAppLink } from '../../lib/whatsapp';
+import { getCurrentPath, trackPlausibleEvent } from '../../lib/analytics/trackPlausibleEvent';
 import type { LocaleCode } from '../../lib/i18n';
 
 export interface ArticleContextualCtaProps {
@@ -40,6 +41,13 @@ export function ArticleContextualCta({
     locale
   );
 
+  const handleAuditWaClick = (): void => {
+    trackPlausibleEvent('wa_cta_click', {
+      source: 'article_contextual_cta',
+      path: getCurrentPath(canonicalUrl),
+    });
+  };
+
   return (
     <section
       id="baca-juga"
@@ -63,7 +71,7 @@ export function ArticleContextualCta({
         </div>
 
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
-          <Button href={auditWaUrl} variant="primary">
+          <Button href={auditWaUrl} variant="primary" onClick={handleAuditWaClick}>
             <MessageCircle size={15} />
             <span>
               {isEn

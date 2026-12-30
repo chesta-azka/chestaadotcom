@@ -18,6 +18,7 @@ import {
 import type { SupportedLocale } from '../../lib/i18n';
 import { buildWhatsAppLink } from '../../lib/whatsapp';
 import { trackAuditFormCompose, trackWaClick } from '../../lib/analytics';
+import { getCurrentPath, trackPlausibleEvent } from '../../lib/analytics/trackPlausibleEvent';
 import WhatsAppDesktopBridge, {
   isDesktopViewport,
 } from '../molecules/WhatsAppDesktopBridge';
@@ -279,13 +280,18 @@ export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps>
     }
   };
 
-  const handlePrimaryCtaClick = (event: React.MouseEvent<HTMLAnchorElement>) => {
+  const handlePrimaryCtaClick = (event: React.MouseEvent<HTMLAnchorElement>): void => {
     const needLabel = isEn ? activeNeedOption.labelEn : activeNeedOption.labelId;
     trackAuditFormCompose(needLabel, Boolean(notes.trim() || companyField.trim()), locale);
     trackWaClick({
       page: resolvedContextPage,
       locale,
       context: `audit_configurator_${selectedNeed}`,
+    });
+    trackPlausibleEvent('audit_configurator_click', {
+      industry: companyField.trim() || 'unspecified',
+      need: selectedNeed,
+      path: getCurrentPath(resolvedContextPage),
     });
 
     if (isDesktopViewport()) {

@@ -6,6 +6,7 @@ import {
   type WhatsAppContext,
 } from '../../lib/whatsapp';
 import { trackWaClick } from '../../lib/analytics';
+import { getCurrentPath, trackPlausibleEvent } from '../../lib/analytics/trackPlausibleEvent';
 import type { SupportedLocale } from '../../lib/i18n';
 
 export interface WhatsAppButtonProps {
@@ -36,6 +37,7 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
   showIcon = true,
   children,
   onClick,
+  location,
 }) => {
   const locale: SupportedLocale = propLocale || context.locale || 'id';
   const href = buildWhatsAppLink({ ...context, locale }, locale);
@@ -59,11 +61,15 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
     lg: 'h-[52px] px-7 text-[16px]',
   };
 
-  const handleClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+  const handleClick = (e: React.MouseEvent<HTMLAnchorElement>): void => {
     trackWaClick({
       page: context.url,
       locale,
       context: context.type || 'default',
+    });
+    trackPlausibleEvent('wa_cta_click', {
+      source: location || context.type || 'whatsapp_button',
+      path: getCurrentPath(context.url),
     });
     if (onClick) {
       onClick(e);

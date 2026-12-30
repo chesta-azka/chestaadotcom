@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { ArrowUpRight, Calculator, Clock, MessageCircle, ShieldCheck, Users } from 'lucide-react';
 import { buildWhatsAppLink } from '../../lib/whatsapp';
 import { trackWaClick } from '../../lib/analytics';
+import { getCurrentPath, trackPlausibleEvent } from '../../lib/analytics/trackPlausibleEvent';
 
 export interface RoiCalculatorProps {
   locale?: 'id' | 'en';
@@ -242,7 +243,13 @@ export function RoiCalculator({
               href={waUrl}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackWaClick('calculator', 'admin_hours_estimator', locale)}
+              onClick={() => {
+                trackWaClick('calculator', 'admin_hours_estimator', locale);
+                trackPlausibleEvent('calculator_cta_click', {
+                  estimatedHours: monthlyHoursTotal,
+                  path: getCurrentPath(),
+                });
+              }}
               className="w-full inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded-full bg-[#6A3FD0] hover:bg-[#5230B0] text-[#FFFFFF] text-[14px] font-semibold shadow-[0_6px_18px_-4px_rgba(106,63,208,0.28)] transition-colors text-center"
             >
               <MessageCircle size={16} />

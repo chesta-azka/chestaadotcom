@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import MagneticButton from "../atoms/MagneticButton";
+import { getCurrentPath, trackPlausibleEvent } from "../../lib/analytics/trackPlausibleEvent";
 
 interface HeroProps {
   eyebrow?: string;
@@ -80,7 +81,7 @@ export function HeroPurple({
   ctaHref = "https://wa.me/6282125447232?text=Halo%20Mas%20Chesta,%20saya%20ingin%20berdiskusi%20mengenai%20arsitektur%20AI%20enterprise%20dan%20modernisasi%20sistem%20bisnis.",
   secondaryCtaLabel = "Jelajahi Katalog Solusi",
   secondaryCtaHref = "/services",
-}: HeroProps) {
+}: HeroProps): React.ReactElement {
   const heroRef = useRef<HTMLElement>(null);
   const [activeTabId, setActiveTabId] = useState("ai");
 
@@ -153,6 +154,12 @@ export function HeroPurple({
         >
           <MagneticButton
             href={ctaHref}
+            onClick={() =>
+              trackPlausibleEvent("wa_cta_click", {
+                source: "hero_purple_primary",
+                path: getCurrentPath(),
+              })
+            }
             className="px-8 py-4 bg-purple-900 hover:bg-purple-800 text-white rounded-2xl font-medium text-sm shadow-md hover:shadow-lg transition-all border border-purple-800 whitespace-nowrap cursor-pointer flex items-center gap-2 group"
             strength={28}
           >
@@ -247,6 +254,12 @@ export function HeroPurple({
                     href="https://wa.me/6282125447232?text=Halo%20chestaadotcom,%20saya%20tertarik%20melihat%20demo%20sistem%20arsitektur%20ini."
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={() =>
+                      trackPlausibleEvent("wa_cta_click", {
+                        source: "hero_purple_demo",
+                        path: getCurrentPath(),
+                      })
+                    }
                     className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-900 font-mono text-xs font-bold border border-purple-200 transition-colors shrink-0 cursor-pointer"
                   >
                     <Sparkles size={13} className="text-purple-700" />

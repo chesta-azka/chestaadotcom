@@ -1,18 +1,18 @@
 "use client";
 import React, { useState, useEffect, useRef } from 'react';
 import { ArrowUpRight, Download, ArrowRight } from 'lucide-react';
-import jsPDF from 'jspdf';
 import { Link } from 'react-router-dom';
 import { caseStudyDB } from '../lib/caseStudies';
 import { useMotionMode, createSectionTimeline } from '../lib/motion';
 
-function CaseCard({ study, index }: { study: typeof caseStudyDB[0]; index: number }) {
+function CaseCard({ study, index }: { study: typeof caseStudyDB[0]; index: number }): React.ReactElement {
   const motionMode = useMotionMode();
   const isFull = motionMode === 'full';
 
-  const generatePDF = (e: React.MouseEvent) => {
+  const generatePDF = async (e: React.MouseEvent): Promise<void> => {
     e.stopPropagation();
     e.preventDefault();
+    const { default: jsPDF } = await import('jspdf');
     const doc = new jsPDF();
 
     doc.setFont("helvetica", "bold");

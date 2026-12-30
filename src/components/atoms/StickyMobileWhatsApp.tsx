@@ -8,8 +8,9 @@ import {
   resolveWhatsAppContextFromPathname,
 } from '../../lib/whatsapp';
 import { trackWaClick } from '../../lib/analytics';
+import { getCurrentPath, trackPlausibleEvent } from '../../lib/analytics/trackPlausibleEvent';
 
-export default function StickyMobileWhatsApp() {
+export default function StickyMobileWhatsApp(): React.ReactElement | null {
   const [visible, setVisible] = useState(false);
   const location = useLocation();
   const { locale } = parseLocalizedPath(location.pathname);
@@ -47,9 +48,13 @@ export default function StickyMobileWhatsApp() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener"
-        onClick={() =>
-          trackWaClick(waContext.type || 'default', 'sticky_mobile_wa', locale)
-        }
+        onClick={() => {
+          trackWaClick(waContext.type || 'default', 'sticky_mobile_wa', locale);
+          trackPlausibleEvent('wa_cta_click', {
+            source: 'sticky_mobile_wa',
+            path: getCurrentPath(location.pathname),
+          });
+        }}
         className="pointer-events-auto max-w-[400px] w-full min-h-[48px] py-2 px-3.5 sm:px-4 rounded-full glass-pill flex items-center justify-between gap-2.5 text-[#17122B] active:scale-[0.99] transition-transform"
       >
         <div className="flex items-center gap-2.5 min-w-0">

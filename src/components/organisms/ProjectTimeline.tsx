@@ -1,6 +1,4 @@
 import React, { useEffect, useRef, useState } from 'react';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SearchCode, ShieldCheck, Activity, LockKeyhole } from 'lucide-react';
 import { useMotionMode, MOTION_TOKENS } from '../../lib/motion';
 
@@ -17,7 +15,7 @@ const timelineSteps = [
  * - Scoped GSAP ScrollTrigger animation for the process line on desktop Full mode.
  * - Lite & Reduced motion: Immediate static render, zero GSAP listeners.
  */
-export default function ProjectTimeline() {
+export default function ProjectTimeline(): React.ReactElement {
   const containerRef = useRef<HTMLDivElement>(null);
   const lineRef = useRef<HTMLDivElement>(null);
   const motionMode = useMotionMode();
@@ -47,27 +45,43 @@ export default function ProjectTimeline() {
       return () => observer.disconnect();
     }
 
-    // Full Mode: GSAP ScrollTrigger animating transform: scaleX
+    // Full Mode: Dynamic GSAP ScrollTrigger animating transform: scaleX
+    let cancelled = false;
+    let killTrigger: (() => void) | null = null;
     line.style.willChange = 'transform';
-    const st = ScrollTrigger.create({
-      trigger: container,
-      start: 'top 80%',
-      onEnter: () => {
-        setIsRevealed(true);
-        gsap.to(line, {
-          scaleX: 1,
-          duration: 1.1,
-          ease: MOTION_TOKENS.easings.gsapOut,
-          onComplete: () => {
-            line.style.willChange = 'auto';
+
+    Promise.all([import('gsap'), import('gsap/ScrollTrigger')])
+      .then(([{ default: gsap }, { ScrollTrigger }]) => {
+        if (cancelled) return;
+        gsap.registerPlugin(ScrollTrigger);
+        const st = ScrollTrigger.create({
+          trigger: container,
+          start: 'top 80%',
+          onEnter: () => {
+            setIsRevealed(true);
+            gsap.to(line, {
+              scaleX: 1,
+              duration: 1.1,
+              ease: MOTION_TOKENS.easings.gsapOut,
+              onComplete: () => {
+                line.style.willChange = 'auto';
+              },
+            });
           },
+          once: true,
         });
-      },
-      once: true,
-    });
+        killTrigger = () => st.kill();
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setIsRevealed(true);
+          line.style.willChange = 'auto';
+        }
+      });
 
     return () => {
-      st.kill();
+      cancelled = true;
+      killTrigger?.();
     };
   }, [motionMode]);
 

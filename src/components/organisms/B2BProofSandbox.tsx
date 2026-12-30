@@ -17,6 +17,7 @@ import {
 import { Card, Badge } from '../ui/DesignSystem';
 import { buildWhatsAppLink, WHATSAPP_NUMBER } from '../../lib/whatsapp';
 import { trackWaClick } from '../../lib/analytics';
+import { getCurrentPath, trackPlausibleEvent } from '../../lib/analytics/trackPlausibleEvent';
 import WhatsAppDesktopBridge, {
   isDesktopViewport,
 } from '../molecules/WhatsAppDesktopBridge';
@@ -602,7 +603,13 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
                   <button
                     key={scenario.id}
                     type="button"
-                    onClick={() => setSelectedSopScenarioId(scenario.id)}
+                    onClick={() => {
+                      setSelectedSopScenarioId(scenario.id);
+                      trackPlausibleEvent('sandbox_scenario_click', {
+                        scenario: scenario.id,
+                        path: getCurrentPath(),
+                      });
+                    }}
                     aria-pressed={isSelected}
                     className={`text-left p-4 rounded-[16px] border transition-all cursor-pointer ${
                       isSelected
@@ -702,9 +709,13 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
                 href={sopSandboxWaUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() =>
-                  trackWaClick('service', `sandbox_sop_${activeSopScenario.id}`, isEn ? 'en' : 'id')
-                }
+                onClick={() => {
+                  trackWaClick('service', `sandbox_sop_${activeSopScenario.id}`, isEn ? 'en' : 'id');
+                  trackPlausibleEvent('wa_cta_click', {
+                    source: `sandbox_sop_${activeSopScenario.id}`,
+                    path: getCurrentPath(),
+                  });
+                }}
                 className="inline-flex items-center justify-center gap-2 shrink-0 min-h-[44px] px-5 py-2.5 rounded-full bg-[#6A3FD0] hover:bg-[#5230B0] text-[#FFFFFF] text-[13.5px] font-semibold transition-colors"
               >
                 <MessageCircle size={15} />
@@ -738,6 +749,10 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
                       onClick={() => {
                         setSelectedSample(id);
                         setSupervisorVerified(false);
+                        trackPlausibleEvent('sandbox_scenario_click', {
+                          scenario: `invoice_${id}`,
+                          path: getCurrentPath(),
+                        });
                       }}
                       className={`text-left p-4 rounded-[16px] border transition-all cursor-pointer ${
                         isActive
