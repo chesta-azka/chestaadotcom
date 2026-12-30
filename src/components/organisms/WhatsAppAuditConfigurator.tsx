@@ -18,7 +18,7 @@ import {
 import type { SupportedLocale } from '../../lib/i18n';
 import { buildWhatsAppLink } from '../../lib/whatsapp';
 import { trackAuditFormCompose, trackWaClick } from '../../lib/analytics';
-import { getCurrentPath, trackPlausibleEvent } from '../../lib/analytics/trackPlausibleEvent';
+import { getCurrentPath, trackAnalyticsEvent } from '../../lib/analytics/trackAnalyticsEvent';
 import WhatsAppDesktopBridge, {
   isDesktopViewport,
 } from '../molecules/WhatsAppDesktopBridge';
@@ -288,7 +288,7 @@ export const WhatsAppAuditConfigurator: React.FC<WhatsAppAuditConfiguratorProps>
       locale,
       context: `audit_configurator_${selectedNeed}`,
     });
-    trackPlausibleEvent('audit_configurator_click', {
+    trackAnalyticsEvent('audit_configurator_click', {
       industry: companyField.trim() || 'unspecified',
       need: selectedNeed,
       path: getCurrentPath(resolvedContextPage),

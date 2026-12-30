@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import MagneticButton from "../atoms/MagneticButton";
-import { getCurrentPath, trackPlausibleEvent } from "../../lib/analytics/trackPlausibleEvent";
+import { getCurrentPath, trackAnalyticsEvent } from "../../lib/analytics/trackAnalyticsEvent";
 
 interface HeroProps {
   eyebrow?: string;
@@ -155,7 +155,7 @@ export function HeroPurple({
           <MagneticButton
             href={ctaHref}
             onClick={() =>
-              trackPlausibleEvent("wa_cta_click", {
+              trackAnalyticsEvent("wa_cta_click", {
                 source: "hero_purple_primary",
                 path: getCurrentPath(),
               })
@@ -255,7 +255,7 @@ export function HeroPurple({
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() =>
-                      trackPlausibleEvent("wa_cta_click", {
+                      trackAnalyticsEvent("wa_cta_click", {
                         source: "hero_purple_demo",
                         path: getCurrentPath(),
                       })

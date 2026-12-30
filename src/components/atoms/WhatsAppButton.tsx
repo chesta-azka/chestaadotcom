@@ -6,7 +6,7 @@ import {
   type WhatsAppContext,
 } from '../../lib/whatsapp';
 import { trackWaClick } from '../../lib/analytics';
-import { getCurrentPath, trackPlausibleEvent } from '../../lib/analytics/trackPlausibleEvent';
+import { getCurrentPath, trackAnalyticsEvent } from '../../lib/analytics/trackAnalyticsEvent';
 import type { SupportedLocale } from '../../lib/i18n';
 
 export interface WhatsAppButtonProps {
@@ -67,7 +67,7 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
       locale,
       context: context.type || 'default',
     });
-    trackPlausibleEvent('wa_cta_click', {
+    trackAnalyticsEvent('wa_cta_click', {
       source: location || context.type || 'whatsapp_button',
       path: getCurrentPath(context.url),
     });

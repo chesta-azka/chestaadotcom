@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { ArrowUpRight, Calculator, Clock, MessageCircle, ShieldCheck, Users } from 'lucide-react';
 import { buildWhatsAppLink } from '../../lib/whatsapp';
 import { trackWaClick } from '../../lib/analytics';
-import { getCurrentPath, trackPlausibleEvent } from '../../lib/analytics/trackPlausibleEvent';
+import { getCurrentPath, trackAnalyticsEvent } from '../../lib/analytics/trackAnalyticsEvent';
 
 export interface RoiCalculatorProps {
   locale?: 'id' | 'en';
@@ -245,7 +245,7 @@ export function RoiCalculator({
               rel="noopener noreferrer"
               onClick={() => {
                 trackWaClick('calculator', 'admin_hours_estimator', locale);
-                trackPlausibleEvent('calculator_cta_click', {
+                trackAnalyticsEvent('calculator_cta_click', {
                   estimatedHours: monthlyHoursTotal,
                   path: getCurrentPath(),
                 });

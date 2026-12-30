@@ -7,7 +7,7 @@ export type AnalyticsEventName =
   | 'case_study_open'
   | 'language_switch';
 
-export type AnalyticsProvider = 'plausible' | 'umami' | 'custom';
+export type AnalyticsProvider = 'umami' | 'custom';
 
 export interface AnalyticsEventPayload {
   page?: string;
@@ -21,10 +21,6 @@ export interface AnalyticsEventPayload {
 
 declare global {
   interface Window {
-    plausible?: (
-      eventName: string,
-      options?: { props?: Record<string, string | number | boolean> },
-    ) => void;
     umami?: {
       track: (eventName: string, data?: Record<string, string | number | boolean>) => void;
     };
@@ -47,9 +43,9 @@ function getCleanPathname(explicitPath?: string): string {
 }
 
 /**
- * Cookieless, privacy-friendly event dispatcher (< 2 KB).
- * Default provider: Plausible Analytics (window.plausible), with configurable
- * adapter support for Umami or a custom hook. Never sets cookies or Fingerprints.
+ * Cookieless, privacy-friendly event dispatcher (~2 KB).
+ * Default provider: Umami Cloud (window.umami.track), with configurable
+ * adapter support for a custom hook. Never sets cookies or fingerprints.
  */
 export function trackEvent(
   name: AnalyticsEventName,
@@ -69,23 +65,15 @@ export function trackEvent(
     }
 
     const provider: AnalyticsProvider =
-      window.__CHESTAA_ANALYTICS_PROVIDER__ || 'plausible';
+      window.__CHESTAA_ANALYTICS_PROVIDER__ || 'umami';
 
-    if (provider === 'plausible' && typeof window.plausible === 'function') {
-      window.plausible(name, { props });
-    } else if (
-      provider === 'umami' &&
-      window.umami &&
-      typeof window.umami.track === 'function'
-    ) {
-      window.umami.track(name, props);
-    } else if (
+    if (
       provider === 'custom' &&
       typeof window.__CHESTAA_CUSTOM_TRACKER__ === 'function'
     ) {
       window.__CHESTAA_CUSTOM_TRACKER__(name, props);
-    } else if (typeof window.plausible === 'function') {
-      window.plausible(name, { props });
+    } else if (typeof window.umami?.track === 'function') {
+      window.umami.track(name, props);
     }
   } catch {
     // Never block user navigation if analytics script is blocked by browser

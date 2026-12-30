@@ -9,9 +9,11 @@
     <!-- Self-hosted WOFF2 Latin Font Preload (1 file) -->
     <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
 
-    <!-- Privacy-friendly cookieless analytics (Plausible, loaded deferred on idle, zero cookies) -->
+    <!-- Privacy-friendly cookieless analytics (Umami Cloud, ~2 KB, deferred, zero cookies) -->
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="b4ad0bbe-e840-4f78-b4f7-cca4c8db6f5a"></script>
+
+    <!-- Motion mode detection and progressive reveal fallback -->
     <script>
-      window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) };
       (function () {
         var docEl = document.documentElement;
         docEl.classList.add('js');
@@ -38,22 +40,6 @@
         window.setTimeout(function () {
           docEl.classList.add('js-reveal-safe');
         }, 1500);
-
-        var loadPlausible = function () {
-          if (document.querySelector('script[data-domain="chestaa.com"]')) return;
-          var s = document.createElement('script');
-          s.defer = true;
-          s.setAttribute('data-domain', 'chestaa.com');
-          s.src = 'https://plausible.io/js/script.js';
-          document.head.appendChild(s);
-        };
-        if ('requestIdleCallback' in window) {
-          window.requestIdleCallback(loadPlausible, { timeout: 3500 });
-        } else {
-          window.addEventListener('load', function () {
-            window.setTimeout(loadPlausible, 1200);
-          }, { once: true });
-        }
       })();
     </script>
 

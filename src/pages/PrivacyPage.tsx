@@ -69,7 +69,7 @@ export default function PrivacyPage() {
           id: 'analitik-tanpa-cookie',
           title: '4. Cookieless Website Analytics',
           paragraphs: [
-            'To understand which articles and service pages are genuinely useful to visitors, we use lightweight, privacy-friendly, cookieless analytics (Plausible Analytics, loaded deferred on idle).',
+            'To understand which articles and service pages are genuinely useful to visitors, we use lightweight, privacy-friendly, cookieless analytics (Umami Analytics, loaded with defer).',
             'There are no cookies from this site: this measurement does not set any cookies on your device, does not collect personal identifiers, and does not track you across other websites. All visitor statistics are aggregated and anonymous.',
           ],
         },
@@ -122,7 +122,7 @@ export default function PrivacyPage() {
           id: 'analitik-tanpa-cookie',
           title: '4. Analitik Website Tanpa Cookie',
           paragraphs: [
-            'Untuk mengetahui halaman layanan dan artikel blog mana yang paling bermanfaat bagi pembaca, kami menggunakan satu analitik ringan yang ramah privasi dan bebas cookie (Plausible Analytics, dimuat saat browser idle).',
+            'Untuk mengetahui halaman layanan dan artikel blog mana yang paling bermanfaat bagi pembaca, kami menggunakan satu analitik ringan yang ramah privasi dan bebas cookie (Umami Analytics, dimuat secara deferred).',
             'Tidak ada cookie dari situs: pengukuran ini tidak menyimpan cookie apa pun di perangkatmu, tidak mengambil identitas pribadi, dan tidak melacak aktivitasmu di situs lain. Seluruh data kunjungan bersifat agregat dan anonim.',
           ],
         },

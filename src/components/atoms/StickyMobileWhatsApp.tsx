@@ -8,7 +8,7 @@ import {
   resolveWhatsAppContextFromPathname,
 } from '../../lib/whatsapp';
 import { trackWaClick } from '../../lib/analytics';
-import { getCurrentPath, trackPlausibleEvent } from '../../lib/analytics/trackPlausibleEvent';
+import { getCurrentPath, trackAnalyticsEvent } from '../../lib/analytics/trackAnalyticsEvent';
 
 export default function StickyMobileWhatsApp(): React.ReactElement | null {
   const [visible, setVisible] = useState(false);
@@ -50,7 +50,7 @@ export default function StickyMobileWhatsApp(): React.ReactElement | null {
         rel="noopener"
         onClick={() => {
           trackWaClick(waContext.type || 'default', 'sticky_mobile_wa', locale);
-          trackPlausibleEvent('wa_cta_click', {
+          trackAnalyticsEvent('wa_cta_click', {
             source: 'sticky_mobile_wa',
             path: getCurrentPath(location.pathname),
           });

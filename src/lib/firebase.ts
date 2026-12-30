@@ -7,5 +7,5 @@ export const auth: any = null;
 export const storage: any = null;
 
 export const logAnalyticsEvent = (_eventName: string, _eventParams?: Record<string, any>) => {
-  // No-op: Plausible cookieless analytics is used via src/lib/analytics.ts
+  // No-op: Umami Cloud cookieless analytics is used via src/lib/analytics.ts
 };

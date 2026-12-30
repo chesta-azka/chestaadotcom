@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, MessageCircle } from 'lucide-react';
 import { Badge, Button, Card } from '../ui/DesignSystem';
 import { buildWhatsAppLink } from '../../lib/whatsapp';
-import { getCurrentPath, trackPlausibleEvent } from '../../lib/analytics/trackPlausibleEvent';
+import { getCurrentPath, trackAnalyticsEvent } from '../../lib/analytics/trackAnalyticsEvent';
 import type { LocaleCode } from '../../lib/i18n';
 
 export interface ArticleContextualCtaProps {
@@ -42,7 +42,7 @@ export function ArticleContextualCta({
   );
 
   const handleAuditWaClick = (): void => {
-    trackPlausibleEvent('wa_cta_click', {
+    trackAnalyticsEvent('wa_cta_click', {
       source: 'article_contextual_cta',
       path: getCurrentPath(canonicalUrl),
     });

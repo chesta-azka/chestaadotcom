@@ -17,7 +17,7 @@ import {
 import { Card, Badge } from '../ui/DesignSystem';
 import { buildWhatsAppLink, WHATSAPP_NUMBER } from '../../lib/whatsapp';
 import { trackWaClick } from '../../lib/analytics';
-import { getCurrentPath, trackPlausibleEvent } from '../../lib/analytics/trackPlausibleEvent';
+import { getCurrentPath, trackAnalyticsEvent } from '../../lib/analytics/trackAnalyticsEvent';
 import WhatsAppDesktopBridge, {
   isDesktopViewport,
 } from '../molecules/WhatsAppDesktopBridge';
@@ -605,7 +605,7 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
                     type="button"
                     onClick={() => {
                       setSelectedSopScenarioId(scenario.id);
-                      trackPlausibleEvent('sandbox_scenario_click', {
+                      trackAnalyticsEvent('sandbox_scenario_click', {
                         scenario: scenario.id,
                         path: getCurrentPath(),
                       });
@@ -711,7 +711,7 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
                 rel="noopener noreferrer"
                 onClick={() => {
                   trackWaClick('service', `sandbox_sop_${activeSopScenario.id}`, isEn ? 'en' : 'id');
-                  trackPlausibleEvent('wa_cta_click', {
+                  trackAnalyticsEvent('wa_cta_click', {
                     source: `sandbox_sop_${activeSopScenario.id}`,
                     path: getCurrentPath(),
                   });
@@ -749,7 +749,7 @@ export const B2BProofSandbox: React.FC<B2BProofSandboxProps> = ({
                       onClick={() => {
                         setSelectedSample(id);
                         setSupervisorVerified(false);
-                        trackPlausibleEvent('sandbox_scenario_click', {
+                        trackAnalyticsEvent('sandbox_scenario_click', {
                           scenario: `invoice_${id}`,
                           path: getCurrentPath(),
                         });

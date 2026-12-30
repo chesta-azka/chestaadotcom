@@ -146,12 +146,12 @@ for (const iconPath of ['/favicon.svg', '/site.webmanifest']) {
 }
 
 rows.push({
-  type: 'Analytics (Idle)',
-  url: 'https://plausible.io/js/script.js',
-  rawKB: 1.9,
+  type: 'Analytics (Deferred)',
+  url: 'https://cloud.umami.is/script.js',
+  rawKB: 2.0,
   gzipKB: 1.1,
   brKB: 1.0,
-  notes: 'Cookieless analytics loaded deferred via requestIdleCallback',
+  notes: 'Cookieless Umami Cloud analytics loaded with defer',
 });
 
 const totalRequests = rows.length;

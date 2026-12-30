@@ -1,10 +1,21 @@
-export type PlausibleEventName =
+export type SxoAnalyticsEventName =
   | 'wa_cta_click'
   | 'sandbox_scenario_click'
   | 'calculator_cta_click'
   | 'audit_configurator_click';
 
-export type PlausibleEventProps = Record<string, string | number | boolean>;
+export type AnalyticsEventProps = Record<string, string | number | boolean>;
+
+declare global {
+  interface Window {
+    umami?: {
+      track: (
+        eventName: string,
+        data?: Record<string, string | number | boolean>
+      ) => void;
+    };
+  }
+}
 
 export function getCurrentPath(fallbackPath?: string): string {
   if (typeof window !== 'undefined' && window.location?.pathname) {
@@ -24,27 +35,26 @@ export function getCurrentPath(fallbackPath?: string): string {
 }
 
 /**
- * SSR-safe, ad-blocker-safe Plausible Analytics custom event helper.
- * Never throws during Vite SSG pre-rendering or when window.plausible is blocked.
+ * SSR-safe, ad-blocker-safe Umami Cloud custom event helper.
+ * Never throws during Vite SSG pre-rendering or when window.umami is blocked.
  */
-export function trackPlausibleEvent(
-  eventName: PlausibleEventName,
-  props?: PlausibleEventProps
+export function trackAnalyticsEvent(
+  eventName: SxoAnalyticsEventName,
+  props?: AnalyticsEventProps
 ): void {
   if (typeof window === 'undefined') {
     return;
   }
 
   try {
-    const plausible = window.plausible;
-    if (typeof plausible !== 'function') {
+    if (typeof window.umami?.track !== 'function') {
       return;
     }
 
     if (props && Object.keys(props).length > 0) {
-      plausible(eventName, { props });
+      window.umami.track(eventName, props);
     } else {
-      plausible(eventName);
+      window.umami.track(eventName);
     }
   } catch {
     // Intentionally swallow errors from blocked or unavailable analytics scripts
